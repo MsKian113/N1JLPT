@@ -3,6 +3,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import {
   ArrowLeft,
+  BellOff,
   BookOpen,
   CheckCircle2,
   Database,
@@ -15,6 +16,7 @@ import {
   RotateCcw,
   Search,
   Shuffle,
+  Sprout,
   Star,
   Sun,
   Target,
@@ -36,10 +38,11 @@ import { computeNextSrsState, getSrsBadge, type SrsRating } from "@/lib/srs";
 import TapReadingView from "./TapReadingView";
 import DokkaiPracticeView from "./DokkaiPracticeView";
 import StarStrategyGuide from "./StarStrategyGuide";
+import OverviewDashboard, { type StudyActivity } from "./OverviewDashboard";
 import AiTranslateButton from "./AiTranslateButton";
 import RubyText from "./RubyText";
 
-type PillarKey = "learn" | "practice" | "review";
+type PillarKey = "overview" | "learn" | "practice" | "review";
 type LearnSubKey = "flashcard" | "browse";
 type PracticeMode = "hub" | "star" | "vocab" | "reading" | "quiz" | "tap_reading" | "dokkai";
 
@@ -91,6 +94,16 @@ export default function N1MasterApp() {
   const [wrongVocab, setWrongVocab] = useState<Set<number>>(new Set());
   const [wrongStar, setWrongStar] = useState<Set<number>>(new Set());
   const [stats, setStats] = useState({ answered: 0, correct: 0 });
+  const [activity, setActivity] = useState<StudyActivity>({
+    dates: [],
+    todayDate: "",
+    todayCount: 0,
+    waterUsed: 0,
+  });
+
+  // Focus Mode (Chế độ Tập Trung — ẩn menu + Wake Lock + Pomodoro)
+  const [focusActive, setFocusActive] = useState(false);
+  const [focusSecondsLeft, setFocusSecondsLeft] = useState(25 * 60);
 
   // Grammar browse filters
   const [gLevel, setGLevel] = useState<"N1" | "N2" | "N3">("N1");
@@ -188,10 +201,115 @@ export default function N1MasterApp() {
       setWrongVocab(new Set(JSON.parse(localStorage.getItem("n1_v_wrong") || "[]")));
       setWrongStar(new Set(JSON.parse(localStorage.getItem("n1_s_wrong") || "[]")));
       setStats(JSON.parse(localStorage.getItem("n1_stats") || '{"answered":0,"correct":0}'));
+      const todayKey = new Date().toISOString().slice(0, 10);
+      const savedAct = JSON.parse(localStorage.getItem("n1_study_activity") || "null");
+      if (savedAct && Array.isArray(savedAct.dates)) {
+        setActivity({
+          dates: savedAct.dates,
+          todayDate: todayKey,
+          todayCount: savedAct.todayDate === todayKey ? Number(savedAct.todayCount || 0) : 0,
+          waterUsed: Number(savedAct.waterUsed || 0),
+        });
+      } else {
+        setActivity({ dates: [], todayDate: todayKey, todayCount: 0, waterUsed: 0 });
+      }
     } catch {
       // ignore malformed localStorage
     }
   }, []);
+
+  // Focus Mode: đếm ngược Pomodoro + giữ sáng màn hình (Screen Wake Lock)
+  useEffect(() => {
+    if (!focusActive) return;
+    let wakeLock: { release: () => Promise<void> } | null = null;
+    const nav = navigator as Navigator & {
+      wakeLock?: { request: (type: "screen") => Promise<{ release: () => Promise<void> }> };
+    };
+    if (nav.wakeLock) {
+      nav.wakeLock
+        .request("screen")
+        .then((wl) => {
+          wakeLock = wl;
+        })
+        .catch(() => {
+          // ignore unsupported / battery saver
+        });
+    }
+    const timer = setInterval(() => {
+      setFocusSecondsLeft((s) => {
+        if (s <= 1) {
+          setFocusActive(false);
+          return 0;
+        }
+        return s - 1;
+      });
+    }, 1000);
+    return () => {
+      clearInterval(timer);
+      if (wakeLock) void wakeLock.release();
+    };
+  }, [focusActive]);
+
+  // Kiểm tra nhắc học hằng ngày trên trình duyệt (mỗi 60s)
+  useEffect(() => {
+    if (typeof window === "undefined" || !("Notification" in window)) return;
+    const checkReminder = () => {
+      try {
+        const raw = localStorage.getItem("n1_daily_reminder");
+        if (!raw) return;
+        const { enabled, time } = JSON.parse(raw);
+        if (!enabled || !time || Notification.permission !== "granted") return;
+        const now = new Date();
+        const curHHMM = `${String(now.getHours()).padStart(2, "0")}:${String(now.getMinutes()).padStart(2, "0")}`;
+        const todayKey = now.toISOString().slice(0, 10);
+        const lastNotified = localStorage.getItem("n1_last_reminder_date");
+        if (curHHMM >= time && lastNotified !== todayKey) {
+          localStorage.setItem("n1_last_reminder_date", todayKey);
+          new Notification("🌱 Đến giờ học JLPT & tưới cây!", {
+            body: "Ôn 10 mẫu ngữ pháp Flashcard SRS hôm nay để giữ chuỗi streak nhé!",
+          });
+        }
+      } catch {
+        // ignore
+      }
+    };
+    checkReminder();
+    const id = setInterval(checkReminder, 60_000);
+    return () => clearInterval(id);
+  }, []);
+
+  const recordStudyActivity = () => {
+    const todayKey = new Date().toISOString().slice(0, 10);
+    setActivity((prev) => {
+      const dates = prev.dates.includes(todayKey) ? prev.dates : [...prev.dates, todayKey];
+      const todayCount = prev.todayDate === todayKey ? prev.todayCount + 1 : 1;
+      const next: StudyActivity = {
+        dates,
+        todayDate: todayKey,
+        todayCount,
+        waterUsed: prev.waterUsed,
+      };
+      localStorage.setItem("n1_study_activity", JSON.stringify(next));
+      return next;
+    });
+  };
+
+  const handleWaterTree = () => {
+    setActivity((prev) => {
+      const next: StudyActivity = { ...prev, waterUsed: prev.waterUsed + 1 };
+      localStorage.setItem("n1_study_activity", JSON.stringify(next));
+      return next;
+    });
+  };
+
+  const startFocusMode = (minutes: number) => {
+    setFocusSecondsLeft(minutes * 60);
+    setFocusActive(true);
+    if (pillar === "overview") {
+      setPillar("learn");
+      setLearnSub("flashcard");
+    }
+  };
 
   const toggleTheme = () => {
     setDark((prev) => {
@@ -299,6 +417,7 @@ export default function N1MasterApp() {
     };
     setSrsMap(updated);
     localStorage.setItem("n1_srs_cards", JSON.stringify(updated));
+    recordStudyActivity();
 
     const shouldMaster = nextState.box >= 3;
     if (shouldMaster !== masteredGrammar.has(grammarId)) {
@@ -311,6 +430,7 @@ export default function N1MasterApp() {
     id: number,
     isCorrect: boolean
   ) => {
+    recordStudyActivity();
     setStats((prev) => {
       const next = { answered: prev.answered + 1, correct: prev.correct + (isCorrect ? 1 : 0) };
       localStorage.setItem("n1_stats", JSON.stringify(next));
@@ -516,89 +636,127 @@ export default function N1MasterApp() {
 
   return (
     <div className="min-h-screen pb-16">
-      {/* Clean 3-Pillar Editorial Header */}
+      {/* Header (tự thu gọn thành thanh Tập Trung khi bật Focus Mode) */}
       <header className="sticky top-0 z-40 shadow-xs">
-        <div className="bg-[#004646] text-white">
-          <div className="max-w-[1140px] mx-auto px-3 sm:px-4 py-2 sm:py-2.5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 sm:gap-3">
-            {/* Brand + Mobile Theme Button on Row 1 */}
-            <div className="flex items-center justify-between gap-2">
-              <div className="flex items-center gap-2">
-                <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-[#003838] border border-[#27c4b5]/40 text-[#27c4b5] flex items-center justify-center font-extrabold text-xs sm:text-sm">
-                  N1
-                </div>
-                <div>
-                  <h1 className="font-bold text-sm sm:text-base leading-tight tracking-tight">
-                    JLPT Master
-                  </h1>
-                  <p className="text-[11px] text-white/70 hidden sm:block">
-                    Học Ngữ Pháp (SRS) · Luyện Tập Toàn Diện
-                  </p>
-                </div>
-              </div>
-
-              <button
-                onClick={toggleTheme}
-                className="sm:hidden p-1.5 rounded-full bg-[#003838] border border-white/15 hover:bg-white/10 transition cursor-pointer"
-                title="Đổi giao diện Sáng / Tối"
-              >
-                {dark ? <Sun className="w-4 h-4 text-[#27c4b5]" /> : <Moon className="w-4 h-4 text-white" />}
-              </button>
-            </div>
-
-            {/* 3 Main Pillars (gọn 1 hàng trên mobile, không rớt chữ) */}
-            <nav className="grid grid-cols-3 sm:flex items-center gap-1 p-1 rounded-xl bg-[#003838] border border-white/10">
-              {(
-                [
-                  { key: "learn", label: "Ngữ Pháp", icon: BookOpen },
-                  { key: "practice", label: "Luyện Tập", icon: Target },
-                  { key: "review", label: "Ôn Tập", icon: Repeat },
-                ] as const
-              ).map((item) => {
-                const Icon = item.icon;
-                const active = pillar === item.key;
-                return (
-                  <button
-                    key={item.key}
-                    onClick={() => {
-                      setPillar(item.key);
-                      if (item.key === "practice") setPracticeMode("hub");
-                    }}
-                    className={`flex items-center justify-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer whitespace-nowrap ${
-                      active
-                        ? "bg-[#27c4b5] text-[#003838] shadow-xs"
-                        : "text-white/80 hover:text-white hover:bg-white/10"
-                    }`}
-                  >
-                    <Icon className="w-3.5 h-3.5 shrink-0" />
-                    <span>{item.label}</span>
-                  </button>
-                );
-              })}
-            </nav>
-
-            <div className="hidden sm:flex items-center gap-2">
-              <div className="hidden md:flex items-center gap-3 text-xs font-semibold px-3 py-1.5 rounded-full bg-[#003838] border border-white/10">
-                <span className="text-[#27c4b5]">
-                  Thuộc: {masteredGrammar.size}/{data?.grammarPoints.length ?? 0}
+        {focusActive ? (
+          <div className="bg-[#003838] text-white border-b border-[#27c4b5]/25">
+            <div className="max-w-[1140px] mx-auto px-3 sm:px-4 py-2 flex items-center justify-between gap-2">
+              <div className="flex items-center gap-2 text-xs sm:text-sm font-bold">
+                <BellOff className="w-4 h-4 text-[#27c4b5]" />
+                <span>Chế độ Tập Trung</span>
+                <span className="px-2 py-0.5 rounded-full bg-[#004646] text-[#27c4b5] font-mono text-xs">
+                  {String(Math.floor(focusSecondsLeft / 60)).padStart(2, "0")}:
+                  {String(focusSecondsLeft % 60).padStart(2, "0")}
                 </span>
-                <span className="text-[#ff8585]">Sai: {totalWrong}</span>
-                <span className="text-white/90">Đúng: {accuracy}%</span>
               </div>
               <button
-                onClick={toggleTheme}
-                className="p-2 rounded-full bg-[#003838] border border-white/15 hover:bg-white/10 transition cursor-pointer"
-                title="Đổi giao diện Sáng / Tối"
+                onClick={() => setFocusActive(false)}
+                className="px-3 py-1 rounded-lg text-xs font-bold bg-white/10 hover:bg-white/20 text-white cursor-pointer transition"
               >
-                {dark ? <Sun className="w-4 h-4 text-[#27c4b5]" /> : <Moon className="w-4 h-4 text-white" />}
+                Thoát
               </button>
             </div>
           </div>
-        </div>
+        ) : (
+          <div className="bg-[#004646] text-white">
+            <div className="max-w-[1140px] mx-auto px-3 sm:px-4 py-2 sm:py-2.5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 sm:gap-3">
+              {/* Brand + Mobile Quick Tools on Row 1 */}
+              <div className="flex items-center justify-between gap-2">
+                <div className="flex items-center gap-2">
+                  <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-[#003838] border border-[#27c4b5]/40 text-[#27c4b5] flex items-center justify-center font-extrabold text-xs sm:text-sm">
+                    N1
+                  </div>
+                  <div>
+                    <h1 className="font-bold text-sm sm:text-base leading-tight tracking-tight">
+                      JLPT Master
+                    </h1>
+                    <p className="text-[11px] text-white/70 hidden sm:block">
+                      Học Ngữ Pháp (SRS) · Luyện Tập Toàn Diện
+                    </p>
+                  </div>
+                </div>
+
+                <div className="flex sm:hidden items-center gap-1.5">
+                  <button
+                    onClick={() => startFocusMode(25)}
+                    className="p-1.5 rounded-full bg-[#003838] border border-white/15 hover:bg-white/10 transition cursor-pointer"
+                    title="Bật chế độ Tập Trung (25 phút)"
+                  >
+                    <BellOff className="w-4 h-4 text-[#27c4b5]" />
+                  </button>
+                  <button
+                    onClick={toggleTheme}
+                    className="p-1.5 rounded-full bg-[#003838] border border-white/15 hover:bg-white/10 transition cursor-pointer"
+                    title="Đổi giao diện Sáng / Tối"
+                  >
+                    {dark ? <Sun className="w-4 h-4 text-[#27c4b5]" /> : <Moon className="w-4 h-4 text-white" />}
+                  </button>
+                </div>
+              </div>
+
+              {/* 4 Main Pillars (gọn 1 hàng trên mobile, không rớt chữ) */}
+              <nav className="grid grid-cols-4 sm:flex items-center gap-1 p-1 rounded-xl bg-[#003838] border border-white/10">
+                {(
+                  [
+                    { key: "overview", label: "Tổng Quan", icon: Sprout },
+                    { key: "learn", label: "Ngữ Pháp", icon: BookOpen },
+                    { key: "practice", label: "Luyện Tập", icon: Target },
+                    { key: "review", label: "Ôn Tập", icon: Repeat },
+                  ] as const
+                ).map((item) => {
+                  const Icon = item.icon;
+                  const active = pillar === item.key;
+                  return (
+                    <button
+                      key={item.key}
+                      onClick={() => {
+                        setPillar(item.key);
+                        if (item.key === "practice") setPracticeMode("hub");
+                      }}
+                      className={`flex items-center justify-center gap-1 sm:gap-1.5 px-1.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer whitespace-nowrap ${
+                        active
+                          ? "bg-[#27c4b5] text-[#003838] shadow-xs"
+                          : "text-white/80 hover:text-white hover:bg-white/10"
+                      }`}
+                    >
+                      <Icon className="w-3.5 h-3.5 shrink-0 hidden xs:inline sm:inline" />
+                      <span>{item.label}</span>
+                    </button>
+                  );
+                })}
+              </nav>
+
+              <div className="hidden sm:flex items-center gap-2">
+                <div className="hidden md:flex items-center gap-3 text-xs font-semibold px-3 py-1.5 rounded-full bg-[#003838] border border-white/10">
+                  <span className="text-[#27c4b5]">
+                    Thuộc: {masteredGrammar.size}/{data?.grammarPoints.length ?? 0}
+                  </span>
+                  <span className="text-[#ff8585]">Sai: {totalWrong}</span>
+                  <span className="text-white/90">Đúng: {accuracy}%</span>
+                </div>
+                <button
+                  onClick={() => startFocusMode(25)}
+                  className="p-2 rounded-full bg-[#003838] border border-white/15 hover:bg-white/10 transition cursor-pointer"
+                  title="Bật chế độ Tập Trung (25 phút)"
+                >
+                  <BellOff className="w-4 h-4 text-[#27c4b5]" />
+                </button>
+                <button
+                  onClick={toggleTheme}
+                  className="p-2 rounded-full bg-[#003838] border border-white/15 hover:bg-white/10 transition cursor-pointer"
+                  title="Đổi giao diện Sáng / Tối"
+                >
+                  {dark ? <Sun className="w-4 h-4 text-[#27c4b5]" /> : <Moon className="w-4 h-4 text-white" />}
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
       </header>
 
-      <main className="max-w-[1140px] mx-auto px-4 pt-6">
+      <main className="max-w-[1140px] mx-auto px-3 sm:px-4 pt-4 sm:pt-6">
         {loading && (
-          <div className="p-10 text-center text-[#667279]">Đang tải dữ liệu N1...</div>
+          <div className="p-10 text-center text-[#667279]">Đang tải dữ liệu...</div>
         )}
 
         {error && (
@@ -609,6 +767,27 @@ export default function N1MasterApp() {
 
         {!loading && data && (
           <>
+            {/* ==================== PILLAR 0: BẢNG TỔNG QUAN & CÂY HỌC TẬP ==================== */}
+            {pillar === "overview" && (
+              <OverviewDashboard
+                grammarPoints={data.grammarPoints}
+                srsMap={srsMap}
+                masteredGrammar={masteredGrammar}
+                totalAnswered={stats.answered}
+                activity={activity}
+                onWaterTree={handleWaterTree}
+                onJumpToLevel={(lv) => {
+                  setGLevel(lv);
+                  setGGroup(0);
+                  setActiveGrammarId(null);
+                  setLearnSub("flashcard");
+                  setPillar("learn");
+                }}
+                focusActive={focusActive}
+                onStartFocus={startFocusMode}
+                onStopFocus={() => setFocusActive(false)}
+              />
+            )}
             {/* ==================== PILLAR 1: HỌC NGỮ PHÁP (130 MẪU) ==================== */}
             {pillar === "learn" && (
               <section className="space-y-3.5">

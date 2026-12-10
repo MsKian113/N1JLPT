@@ -1,0 +1,10 @@
+{
+  "name": "JLPT Master — N3 · N2 · N1",
+  "short_name": "JLPT Master",
+  "description": "Học Ngữ pháp Flashcard SRS, Điền Sao, Đọc hiểu & Từ vựng JLPT N3–N1",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fbfa",
+  "theme_color": "#004646",
+  "orientation": "portrait-primary"
+}
