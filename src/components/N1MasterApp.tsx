@@ -1323,6 +1323,18 @@ export default function N1MasterApp() {
                               )}
                             </div>
 
+                            <div>
+                              <AiTranslateButton
+                                text={
+                                  currentStar.full_sentence ||
+                                  `${currentStar.prefix}${currentStar.choices.join(" ")}${currentStar.suffix}`
+                                }
+                                context={`Câu Điền Sao JLPT ${currentStar.level || "N1"}`}
+                                label="AI Dịch câu này"
+                                compact
+                              />
+                            </div>
+
                             {starChecked && (
                               <div className="p-4 rounded-xl bg-[#f7f4ed] dark:bg-[#162024] border border-[#e3dec9] dark:border-slate-800 space-y-2 text-sm">
                                 {starSlots[currentStar.star - 1] === null ? (
@@ -1522,16 +1534,25 @@ export default function N1MasterApp() {
                               })}
                             </div>
 
-                            {qSelected === null && (
-                              <div>
+                            <div className="flex flex-wrap items-center gap-2">
+                              {qSelected === null && (
                                 <button
                                   onClick={() => setQSelected(0)}
                                   className="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-800 cursor-pointer"
                                 >
                                   💡 Xem hướng dẫn giải
                                 </button>
-                              </div>
-                            )}
+                              )}
+                              <AiTranslateButton
+                                text={
+                                  currentGrammarQuiz.completed_sentence ||
+                                  currentGrammarQuiz.question
+                                }
+                                context={`Câu trắc nghiệm ngữ pháp JLPT ${currentGrammarQuiz.level || "N1"}`}
+                                label="AI Dịch câu này"
+                                compact
+                              />
+                            </div>
 
                             {qSelected !== null && (
                               <div className="p-4 rounded-xl bg-[#f7f4ed] dark:bg-[#162024] border border-[#e3dec9] dark:border-slate-800 space-y-2 text-sm">
@@ -1847,16 +1868,22 @@ export default function N1MasterApp() {
                               })}
                             </div>
 
-                            {vSelected === null && (
-                              <div>
+                            <div className="flex flex-wrap items-center gap-2">
+                              {vSelected === null && (
                                 <button
                                   onClick={() => setVSelected(0)}
                                   className="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-800 cursor-pointer"
                                 >
                                   💡 Xem hướng dẫn giải
                                 </button>
-                              </div>
-                            )}
+                              )}
+                              <AiTranslateButton
+                                text={currentVocabQuiz.question.replace(/[【】]/g, "")}
+                                context={`Câu Từ vựng / Kanji JLPT ${currentVocabQuiz.level || "N1"} · Từ hỏi: ${currentVocabQuiz.target_word || ""}`}
+                                label="AI Dịch câu này"
+                                compact
+                              />
+                            </div>
 
                             {vSelected !== null && (
                               <div className="p-4 rounded-xl bg-[#f7f4ed] dark:bg-[#162024] border border-[#e3dec9] dark:border-slate-800 space-y-2 text-sm">

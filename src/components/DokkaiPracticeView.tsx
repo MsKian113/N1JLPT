@@ -393,27 +393,24 @@ export default function DokkaiPracticeView() {
               })}
             </div>
 
-            {/* Optional Translation or AI Translate button for passages without static translation */}
-            {currentPassage.translation ? (
-              showTranslation && (
-                <div className="p-4 rounded-xl bg-[#eefaf8] dark:bg-[#0d2424] border border-[#b9ebe4] dark:border-[#184848] space-y-1.5">
-                  <div className="text-xs font-extrabold text-[#004646] dark:text-[#27c4b5] uppercase tracking-wider">
-                    Dịch bài đọc
-                  </div>
-                  <div className="text-xs sm:text-sm leading-relaxed whitespace-pre-line text-slate-800 dark:text-slate-200">
-                    {currentPassage.translation}
-                  </div>
+            {/* Static Translation (if toggled) + Always-available AI Translate button */}
+            {currentPassage.translation && showTranslation && (
+              <div className="p-4 rounded-xl bg-[#eefaf8] dark:bg-[#0d2424] border border-[#b9ebe4] dark:border-[#184848] space-y-1.5">
+                <div className="text-xs font-extrabold text-[#004646] dark:text-[#27c4b5] uppercase tracking-wider">
+                  Dịch bài đọc (Sách gốc)
                 </div>
-              )
-            ) : (
-              <div>
-                <AiTranslateButton
-                  text={currentPassage.passage}
-                  context={`Bài đọc hiểu JLPT ${currentPassage.level} (${currentPassage.title})`}
-                  label="AI Dịch bài đọc này"
-                />
+                <div className="text-xs sm:text-sm leading-relaxed whitespace-pre-line text-slate-800 dark:text-slate-200">
+                  {currentPassage.translation}
+                </div>
               </div>
             )}
+            <div>
+              <AiTranslateButton
+                text={currentPassage.passage}
+                context={`Bài đọc hiểu JLPT ${currentPassage.level} (${currentPassage.title})`}
+                label={currentPassage.translation ? "AI Dịch & Phân tích thêm" : "AI Dịch bài đọc này"}
+              />
+            </div>
 
             {/* Structure & Strategy Analysis Guide (KHỐI 3 & KHỐI 5 from Shinkanzen N2) */}
             {(checked || showGuide) && currentPassage.analysis && (
