@@ -97,8 +97,22 @@ export interface StudyLog {
   total_correct: number;
 }
 
+export interface StarQuestionItem {
+  id: number;
+  part: number;
+  prefix: string;
+  suffix: string;
+  choices: string[];
+  order: number[]; // 0-based indices into choices
+  star: number; // 1..4 position of ★
+  answer: number; // 1..4 choice number at ★
+  full_sentence?: string;
+  meaning?: string;
+}
+
 export interface AppDataPayload {
   storageMode: "neon" | "json_fallback";
+  starQuestions: StarQuestionItem[];
   grammarPoints: GrammarPoint[];
   grammarQuiz: GrammarQuizItem[];
   readingPassages: ReadingPassage[];

@@ -6,17 +6,22 @@ import type {
   GrammarPoint,
   GrammarQuizItem,
   ReadingPassage,
+  StarQuestionItem,
   VocabQuizItem,
 } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
+
+const CACHE_HEADERS = {
+  "Cache-Control": "public, s-maxage=300, stale-while-revalidate=600",
+};
 
 export async function GET() {
   const sql = getSql();
 
   if (sql) {
     try {
-      const [gpRows, qRows, readRows] = await Promise.all([
+      const [gpRows, qRows, readRows, starRows] = await Promise.all([
         sql`
           SELECT id, topic_id AS group_id, group_name, pattern, meaning, core, structure,
                  explanation, examples, comparison, notes
@@ -40,9 +45,31 @@ export async function GET() {
           FROM reading_passages
           ORDER BY id ASC
         `,
+        sql`
+          SELECT id, part, prefix, suffix, choices, "order", star, answer, full_sentence, meaning
+          FROM star_questions
+          ORDER BY id ASC
+        `.catch(() => []),
       ]);
 
       if (gpRows.length > 0 || qRows.length > 0) {
+        const fallback = loadFallbackData();
+        const starQuestions: StarQuestionItem[] =
+          starRows.length > 0
+            ? starRows.map((r) => ({
+                id: Number(r.id),
+                part: Number(r.part ?? 1),
+                prefix: String(r.prefix ?? ""),
+                suffix: String(r.suffix ?? ""),
+                choices: Array.isArray(r.choices) ? (r.choices as string[]) : [],
+                order: Array.isArray(r.order) ? (r.order as number[]) : [0, 1, 2, 3],
+                star: Number(r.star ?? 3),
+                answer: Number(r.answer ?? 1),
+                full_sentence: r.full_sentence ? String(r.full_sentence) : undefined,
+                meaning: r.meaning ? String(r.meaning) : undefined,
+              }))
+            : fallback.starQuestions;
+
         const grammarPoints: GrammarPoint[] = gpRows.map((r) => ({
           id: Number(r.id),
           group_id: Number(r.group_id ?? 1),
@@ -121,12 +148,13 @@ export async function GET() {
 
         const payload: AppDataPayload = {
           storageMode: "neon",
+          starQuestions,
           grammarPoints,
           grammarQuiz,
           readingPassages,
           vocabQuiz,
         };
-        return NextResponse.json(payload);
+        return NextResponse.json(payload, { headers: CACHE_HEADERS });
       }
     } catch (err) {
       console.warn("Neon query failed, falling back to local JSON:", err);
@@ -138,5 +166,5 @@ export async function GET() {
     storageMode: "json_fallback",
     ...fallback,
   };
-  return NextResponse.json(payload);
+  return NextResponse.json(payload, { headers: CACHE_HEADERS });
 }

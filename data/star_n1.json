@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "part": 1,
+    "prefix": "彼女は電話を切る",
+    "suffix": "部屋を飛び出していった。",
+    "choices": ["が早いか", "も言わず", "何も", "靴も履かずに"],
+    "order": [0, 2, 1, 3],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼女は電話を切るが早いか何もも言わず靴も履かずに部屋を飛び出していった。",
+    "meaning": "Cô ấy vừa cúp máy liền chẳng nói lời nào, không kịp xỏ giày mà lao ra khỏi phòng."
+  },
+  {
+    "id": 2,
+    "part": 1,
+    "prefix": "この大作は、",
+    "suffix": "完成させることができたのだ。",
+    "choices": ["はじめて", "彼にして", "天才と", "呼ばれた"],
+    "order": [2, 3, 1, 0],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この大作は、天才と呼ばれた彼にしてはじめて完成させることができたのだ。",
+    "meaning": "Tác phẩm đồ sộ này phải là người được gọi là thiên tài như ông ấy mới có thể hoàn thành được."
+  },
+  {
+    "id": 3,
+    "part": 1,
+    "prefix": "本番まであと三日だ。",
+    "suffix": "休むわけにはいかない。",
+    "choices": ["練習を", "一日", "たりとも", "おろそかにして"],
+    "order": [1, 2, 0, 3],
+    "star": 2,
+    "answer": 3,
+    "full_sentence": "本番まであと三日だ。一日たりとも練習をおろそかにして休むわけにはいかない。",
+    "meaning": "Còn 3 ngày nữa là đến buổi diễn chính thức. Dù chỉ một ngày cũng không thể lơ là việc tập luyện mà nghỉ được."
+  },
+  {
+    "id": 4,
+    "part": 1,
+    "prefix": "これだけの",
+    "suffix": "すまされない。",
+    "choices": ["与えたのだから", "「うっかりしていました」", "損害を", "では"],
+    "order": [2, 0, 1, 3],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "これだけの損害を与えたのだから「うっかりしていました」ではすまされない。",
+    "meaning": "Đã gây ra thiệt hại lớn thế này thì không thể cho qua chỉ bằng câu 'Tôi sơ ý quá'."
+  },
+  {
+    "id": 5,
+    "part": 1,
+    "prefix": "どんなに",
+    "suffix": "諦めるわけにはいかない。",
+    "choices": ["途中で", "困難が", "あろうとも", "立ちはだかろうと"],
+    "order": [1, 2, 0, 3],
+    "star": 2,
+    "answer": 3,
+    "full_sentence": "どんなに困難があろうとも途中で立ちはだかろうと諦めるわけにはいかない。",
+    "meaning": "Dù có khó khăn thế nào cản đường đi nữa cũng không thể bỏ cuộc giữa chừng."
+  }
+]

@@ -13,6 +13,7 @@ import {
   RotateCcw,
   Search,
   Shuffle,
+  Star,
   Sun,
   XCircle,
   AlertTriangle,
@@ -24,10 +25,11 @@ import type {
   GrammarQuizItem,
   ProgressRecord,
   ReadingPassage,
+  StarQuestionItem,
   VocabQuizItem,
 } from "@/lib/types";
 
-type TabKey = "grammar" | "quiz" | "reading" | "vocab" | "review" | "admin";
+type TabKey = "star" | "grammar" | "quiz" | "reading" | "vocab" | "review" | "admin";
 
 const MONDAI_LABELS: Record<number, string> = {
   1: "Mondai 1 — Cách đọc Kanji",
@@ -86,7 +88,13 @@ export default function N1MasterApp() {
   const [vIndex, setVIndex] = useState(0);
   const [vSelected, setVSelected] = useState<number | null>(null);
 
-  // Admin quick add state
+  // Star order (Điền sao) state
+  const [starIndex, setStarIndex] = useState(0);
+  const [starSlots, setStarSlots] = useState<(number | null)[]>([null, null, null, null]);
+  const [starChecked, setStarChecked] = useState(false);
+
+  // Admin quick add & 1-click seed state
+  const [seeding, setSeeding] = useState(false);
   const [adminMsg, setAdminMsg] = useState<string | null>(null);
   const [newQ, setNewQ] = useState({
     topic_id: 1,
@@ -305,6 +313,28 @@ export default function N1MasterApp() {
   }, [data, vOrder, vIndex]);
 
   const currentReading: ReadingPassage | undefined = data?.readingPassages[rIndex];
+  const currentStar: StarQuestionItem | undefined = data?.starQuestions?.[starIndex];
+
+  const handleSeedNeon = async () => {
+    setSeeding(true);
+    setAdminMsg("Đang khởi tạo bảng và nạp toàn bộ dữ liệu sạch lên Neon PostgreSQL...");
+    try {
+      const res = await fetch("/api/admin/seed", { method: "POST" });
+      const json = await res.json();
+      if (!res.ok) {
+        setAdminMsg(`Lỗi nạp DB: ${json.error || "Không thể nạp dữ liệu"}`);
+      } else {
+        setAdminMsg(
+          `Đã nạp thành công lên Neon DB: ${json.seeded.grammarPoints} ngữ pháp, ${json.seeded.grammarQuiz} quiz ngữ pháp, ${json.seeded.readingPassages} bài đọc, ${json.seeded.starQuestions} điền sao, ${json.seeded.vocabQuiz} từ vựng!`
+        );
+        await loadData(userKey);
+      }
+    } catch (err) {
+      setAdminMsg(err instanceof Error ? err.message : "Lỗi kết nối");
+    } finally {
+      setSeeding(false);
+    }
+  };
 
   const handleCreateQuestion = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -396,6 +426,7 @@ export default function N1MasterApp() {
         <div className="max-w-5xl mx-auto px-4 pb-2.5 flex gap-1.5 overflow-x-auto">
           {(
             [
+              { key: "star", label: "Điền Sao ★", icon: Star, count: data?.starQuestions?.length },
               { key: "grammar", label: "Ngữ pháp", icon: BookOpen, count: data?.grammarPoints.length },
               { key: "quiz", label: "Luyện Ngữ pháp", icon: GraduationCap, count: data?.grammarQuiz.length },
               { key: "reading", label: "Đọc hiểu", icon: FileText, count: data?.readingPassages.length },
@@ -452,6 +483,165 @@ export default function N1MasterApp() {
 
         {!loading && data && (
           <>
+            {/* TAB 0: ĐIỀN SAO (★) */}
+            {tab === "star" && (
+              <div className="space-y-4">
+                {!currentStar ? (
+                  <div className="p-8 text-center rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-500">
+                    Chưa có dữ liệu câu hỏi Điền sao.
+                  </div>
+                ) : (
+                  <div className="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-5">
+                    <div className="flex items-center justify-between text-xs text-slate-500">
+                      <span>
+                        Câu Điền Sao {starIndex + 1} / {data.starQuestions.length}
+                      </span>
+                      <span className="px-2 py-0.5 rounded bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-300 font-semibold">
+                        Chọn từ đặt vào vị trí ★
+                      </span>
+                    </div>
+
+                    {/* Sentence with 4 slots */}
+                    <div className="font-jp text-lg leading-loose flex flex-wrap items-center gap-2">
+                      <span>{currentStar.prefix}</span>
+                      {[0, 1, 2, 3].map((slotIdx) => {
+                        const isStarSlot = slotIdx === currentStar.star - 1;
+                        const choiceIdx = starSlots[slotIdx];
+                        return (
+                          <button
+                            key={slotIdx}
+                            disabled={starChecked}
+                            onClick={() => {
+                              if (choiceIdx === null) return;
+                              setStarSlots((prev) => {
+                                const next = [...prev];
+                                next[slotIdx] = null;
+                                return next;
+                              });
+                            }}
+                            className={`min-w-[84px] px-3 py-1.5 rounded-lg border-2 text-sm font-bold transition cursor-pointer ${
+                              isStarSlot
+                                ? "border-amber-500 bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200"
+                                : "border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950"
+                            }`}
+                          >
+                            {choiceIdx !== null
+                              ? currentStar.choices[choiceIdx]
+                              : isStarSlot
+                                ? "★"
+                                : `___`}
+                          </button>
+                        );
+                      })}
+                      <span>{currentStar.suffix}</span>
+                    </div>
+
+                    {/* 4 Choices */}
+                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                      {currentStar.choices.map((ch, idx) => {
+                        const used = starSlots.includes(idx);
+                        return (
+                          <button
+                            key={idx}
+                            disabled={used || starChecked}
+                            onClick={() => {
+                              const emptyIdx = starSlots.findIndex((x) => x === null);
+                              if (emptyIdx === -1) return;
+                              setStarSlots((prev) => {
+                                const next = [...prev];
+                                next[emptyIdx] = idx;
+                                return next;
+                              });
+                            }}
+                            className={`p-3 rounded-xl border font-jp text-sm font-semibold transition cursor-pointer ${
+                              used
+                                ? "opacity-35 border-slate-200 dark:border-slate-800"
+                                : "border-slate-200 dark:border-slate-800 hover:border-blue-500 bg-slate-50 dark:bg-slate-950"
+                            }`}
+                          >
+                            {idx + 1}. {ch}
+                          </button>
+                        );
+                      })}
+                    </div>
+
+                    <div className="flex flex-wrap gap-2">
+                      <button
+                        disabled={starChecked || starSlots[currentStar.star - 1] === null}
+                        onClick={() => setStarChecked(true)}
+                        className="px-4 py-2 rounded-lg text-xs font-semibold bg-blue-600 text-white hover:bg-blue-700 disabled:opacity-40 cursor-pointer"
+                      >
+                        Kiểm tra đáp án ★
+                      </button>
+                      <button
+                        onClick={() => {
+                          setStarSlots([null, null, null, null]);
+                          setStarChecked(false);
+                        }}
+                        className="px-4 py-2 rounded-lg text-xs font-semibold border border-slate-200 dark:border-slate-800 cursor-pointer flex items-center gap-1"
+                      >
+                        <RotateCcw className="w-3.5 h-3.5" /> Xếp lại
+                      </button>
+                    </div>
+
+                    {starChecked && (
+                      <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-2 text-sm">
+                        {starSlots[currentStar.star - 1] === currentStar.answer - 1 ? (
+                          <div className="text-emerald-600 dark:text-emerald-400 font-bold flex items-center gap-1.5">
+                            <CheckCircle2 className="w-4 h-4" /> Chính xác! Vị trí ★ là:{" "}
+                            {currentStar.answer}. {currentStar.choices[currentStar.answer - 1]}
+                          </div>
+                        ) : (
+                          <div className="text-rose-600 dark:text-rose-400 font-bold flex items-center gap-1.5">
+                            <XCircle className="w-4 h-4" /> Chưa đúng! Vị trí ★ phải là:{" "}
+                            {currentStar.answer}. {currentStar.choices[currentStar.answer - 1]}
+                          </div>
+                        )}
+                        <div className="font-jp">
+                          <strong>Thứ tự đúng:</strong>{" "}
+                          {currentStar.order.map((c) => currentStar.choices[c]).join(" → ")}
+                        </div>
+                        {currentStar.full_sentence && (
+                          <div className="font-jp text-slate-700 dark:text-slate-300">
+                            <strong>Câu hoàn chỉnh:</strong> {currentStar.full_sentence}
+                          </div>
+                        )}
+                        {currentStar.meaning && (
+                          <div>
+                            <strong>Nghĩa:</strong> {currentStar.meaning}
+                          </div>
+                        )}
+                      </div>
+                    )}
+
+                    <div className="flex items-center justify-between pt-2">
+                      <button
+                        disabled={starIndex === 0}
+                        onClick={() => {
+                          setStarIndex((i) => Math.max(0, i - 1));
+                          setStarSlots([null, null, null, null]);
+                          setStarChecked(false);
+                        }}
+                        className="px-4 py-2 rounded-lg text-xs font-semibold border border-slate-200 dark:border-slate-800 disabled:opacity-40 cursor-pointer"
+                      >
+                        ← Câu trước
+                      </button>
+                      <button
+                        disabled={starIndex >= data.starQuestions.length - 1}
+                        onClick={() => {
+                          setStarIndex((i) => Math.min(data.starQuestions.length - 1, i + 1));
+                          setStarSlots([null, null, null, null]);
+                          setStarChecked(false);
+                        }}
+                        className="px-4 py-2 rounded-lg text-xs font-semibold bg-blue-600 text-white hover:bg-blue-700 disabled:opacity-40 cursor-pointer"
+                      >
+                        Câu tiếp theo →
+                      </button>
+                    </div>
+                  </div>
+                )}
+              </div>
+            )}
             {/* TAB 1: GRAMMAR STUDY */}
             {tab === "grammar" && (
               <div className="space-y-4">
@@ -1081,12 +1271,22 @@ export default function N1MasterApp() {
                         </strong>
                       </p>
                     </div>
-                    <button
-                      onClick={() => loadData(userKey)}
-                      className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 cursor-pointer"
-                    >
-                      <RefreshCw className="w-3.5 h-3.5" /> Tải lại
-                    </button>
+                    <div className="flex flex-wrap gap-2">
+                      <button
+                        disabled={seeding}
+                        onClick={handleSeedNeon}
+                        className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 text-white hover:bg-emerald-700 disabled:opacity-50 cursor-pointer"
+                      >
+                        <Database className="w-3.5 h-3.5" />
+                        {seeding ? "Đang nạp Neon DB..." : "Khởi tạo & Nạp dữ liệu chuẩn lên Neon DB"}
+                      </button>
+                      <button
+                        onClick={() => loadData(userKey)}
+                        className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 cursor-pointer"
+                      >
+                        <RefreshCw className="w-3.5 h-3.5" /> Tải lại
+                      </button>
+                    </div>
                   </div>
 
                   <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-100 dark:border-slate-800">

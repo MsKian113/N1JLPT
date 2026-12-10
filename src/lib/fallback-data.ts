@@ -4,6 +4,7 @@ import type {
   GrammarPoint,
   GrammarQuizItem,
   ReadingPassage,
+  StarQuestionItem,
   VocabQuizItem,
 } from "./types";
 
@@ -14,6 +15,7 @@ function readJsonFile<T>(filename: string): T {
 }
 
 let cachedFallback: {
+  starQuestions: StarQuestionItem[];
   grammarPoints: GrammarPoint[];
   grammarQuiz: GrammarQuizItem[];
   readingPassages: ReadingPassage[];
@@ -23,6 +25,7 @@ let cachedFallback: {
 export function loadFallbackData() {
   if (!cachedFallback) {
     cachedFallback = {
+      starQuestions: readJsonFile<StarQuestionItem[]>("star_n1.json"),
       grammarPoints: readJsonFile<GrammarPoint[]>("grammar_n1.json"),
       grammarQuiz: readJsonFile<GrammarQuizItem[]>("grammar_n1_quiz.json"),
       readingPassages: readJsonFile<ReadingPassage[]>("grammar_n1_reading.json"),

@@ -119,3 +119,18 @@ CREATE TABLE IF NOT EXISTS study_logs (
   total_correct INT NOT NULL DEFAULT 0,
   PRIMARY KEY (user_key, study_date)
 );
+
+-- 9. Câu hỏi Điền sao (★) N1
+CREATE TABLE IF NOT EXISTS star_questions (
+  id INT PRIMARY KEY,
+  part INT NOT NULL DEFAULT 1,
+  prefix TEXT NOT NULL DEFAULT '',
+  suffix TEXT NOT NULL DEFAULT '',
+  choices JSONB NOT NULL,
+  "order" JSONB NOT NULL,
+  star INT NOT NULL CHECK (star BETWEEN 1 AND 4),
+  answer INT NOT NULL CHECK (answer BETWEEN 1 AND 4),
+  full_sentence TEXT,
+  meaning TEXT,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
