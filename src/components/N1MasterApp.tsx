@@ -268,21 +268,22 @@ export default function N1MasterApp() {
     });
   }, [data, gGroup, gSearch, gOnlyUnmastered, masteredGrammar]);
 
-  // Filtered grammar quiz pool
-  const filteredGrammarQuiz = useMemo(() => {
-    if (!data) return [];
-    return data.grammarQuiz.filter((item) => {
+  // Rebuild grammar quiz pool only when dataset or filter controls change
+  useEffect(() => {
+    if (!data) {
+      setQOrder([]);
+      return;
+    }
+    const pool = data.grammarQuiz.filter((item) => {
       if (qGroup !== 0 && item.group_id !== qGroup) return false;
       if (qOnlyWrong && !wrongGrammar.has(item.id)) return false;
       return true;
     });
-  }, [data, qGroup, qOnlyWrong, wrongGrammar]);
-
-  useEffect(() => {
-    setQOrder(filteredGrammarQuiz.map((x) => x.id));
+    setQOrder(pool.map((x) => x.id));
     setQIndex(0);
     setQSelected(null);
-  }, [filteredGrammarQuiz]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [data, qGroup, qOnlyWrong]);
 
   const currentGrammarQuiz: GrammarQuizItem | undefined = useMemo(() => {
     if (!data || qOrder.length === 0) return undefined;
@@ -290,21 +291,22 @@ export default function N1MasterApp() {
     return data.grammarQuiz.find((x) => x.id === id);
   }, [data, qOrder, qIndex]);
 
-  // Filtered vocab quiz pool
-  const filteredVocabQuiz = useMemo(() => {
-    if (!data) return [];
-    return data.vocabQuiz.filter((item) => {
+  // Rebuild vocab quiz pool only when dataset or filter controls change
+  useEffect(() => {
+    if (!data) {
+      setVOrder([]);
+      return;
+    }
+    const pool = data.vocabQuiz.filter((item) => {
       if (vMondai !== 0 && item.mondai !== vMondai) return false;
       if (vOnlyWrong && !wrongVocab.has(item.id)) return false;
       return true;
     });
-  }, [data, vMondai, vOnlyWrong, wrongVocab]);
-
-  useEffect(() => {
-    setVOrder(filteredVocabQuiz.map((x) => x.id));
+    setVOrder(pool.map((x) => x.id));
     setVIndex(0);
     setVSelected(null);
-  }, [filteredVocabQuiz]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [data, vMondai, vOnlyWrong]);
 
   const currentVocabQuiz: VocabQuizItem | undefined = useMemo(() => {
     if (!data || vOrder.length === 0) return undefined;
@@ -1158,6 +1160,18 @@ export default function N1MasterApp() {
 
                     {vSelected !== null && (
                       <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-2 text-sm">
+                        <div className="flex items-center gap-2 font-bold">
+                          {vSelected === currentVocabQuiz.correct_option ? (
+                            <span className="text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5">
+                              <CheckCircle2 className="w-4 h-4" /> Chính xác!
+                            </span>
+                          ) : (
+                            <span className="text-rose-600 dark:text-rose-400 flex items-center gap-1.5">
+                              <XCircle className="w-4 h-4" /> Chưa đúng — Đáp án đúng là số{" "}
+                              {currentVocabQuiz.correct_option}
+                            </span>
+                          )}
+                        </div>
                         {currentVocabQuiz.translation && (
                           <div>
                             <strong>Nghĩa:</strong> {currentVocabQuiz.translation}
