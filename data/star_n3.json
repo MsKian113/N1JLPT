@@ -1,0 +1,6242 @@
+[
+  {
+    "id": 2001,
+    "level": "N3",
+    "part": 1,
+    "prefix": "週末は",
+    "suffix": "行こう。",
+    "choices": [
+      "見",
+      "友達と",
+      "に",
+      "映画でも"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "週末は友達と映画でも見に行こう。",
+    "meaning": "Cuối tuần mình đi xem phim với bạn nhé.",
+    "explanation": "Mẫu: Vます＋に行く（diễn tả mục đích） | BẢN CHẤT: Động từ bỏ ます＋に行く nghĩa là \"đi để làm V\" — hành động V chính là mục đích của chuyến đi. TẠI SAO CHỌN: Cuối câu là 行こう (đi), nên phía trước phải là cụm mục đích 見に行く (đi để xem). Dấu hiệu khóa ★: động từ đứng ngay trước に行く chính là 見, nên 見 rơi vào ô ★. MẸO: thấy 行 く・来る・帰る ở cuối câu, hãy tìm ngay Vます＋に đứng trước nó."
+  },
+  {
+    "id": 2002,
+    "level": "N3",
+    "part": 1,
+    "prefix": "メガネを",
+    "suffix": "見えるようになる。",
+    "choices": [
+      "かけると",
+      "よく",
+      "も",
+      "小さな字"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "メガネをかけると小さな字もよく見えるようになる。",
+    "meaning": "Đeo kính vào thì đến chữ nhỏ cũng nhìn rõ.",
+    "explanation": "Mẫu: 〜ようになる（trở nên có thể） | BẢN CHẤT: Vる＋ようになる diễn tả sự thay đổi trạng thái: từ \"không làm được\" thành \"làm được\". Ở đây là 見えるようになる (trở nên nhìn thấy được). TẠI SAO CHỌN: かけると (nếu đeo kính) là điều kiện mở đầu câu; sau đó cần cụm 小さな字もよく見える. Dấu hiệu khóa ★: も nhấn mạnh luôn đứng ngay sau danh từ nó nhấn mạnh (小さな字も), nên も rơi vào ô ★. LỖI HAY MẮC: đặt も sau よく (×よくも見 える) là sai vị trí nhấn mạnh."
+  },
+  {
+    "id": 2003,
+    "level": "N3",
+    "part": 1,
+    "prefix": "夜はとても",
+    "suffix": "まで聞こえるんだ。",
+    "choices": [
+      "時計の",
+      "針の",
+      "音",
+      "静かで"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "夜はとても静かで時計の針の音まで聞こえるんだ。",
+    "meaning": "Buổi tối rất yên tĩnh, đến mức nghe được cả tiếng tích tắc của kim đồng hồ.",
+    "explanation": "Mẫu: 〜まで（đến mức...） | BẢN CHẤT: まで sau một cụm danh từ diễn tả mức độ cực đoan: \"đến cả... cũng\". TẠI SAO CHỌN: 夜は とても静かで (đêm rất yên tĩnh) nên 時計の針の音まで聞こえる (đến cả tiếng kim đồng hồ cũng nghe thấy). Dấu hiệu khóa ★: cụm danh từ đầy đủ phải là 時計の針の音 (tiếng của kim của đồng hồ) — 針の là mảnh nối 時計の với 音, nên 針の rơi vào ô ★. MẸO: gặp まで, hãy ráp cụm danh từ dài nhất có thể đứng trước nó."
+  },
+  {
+    "id": 2004,
+    "level": "N3",
+    "part": 1,
+    "prefix": "お年寄り",
+    "suffix": "危ない場所だ。",
+    "choices": [
+      "急な",
+      "にとって",
+      "特に",
+      "階段は"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "お年寄りにとって急な階段は特に危ない場所だ。",
+    "meaning": "Đối với người cao tuổi, cầu thang dốc là nơi đặc biệt nguy hiểm.",
+    "explanation": "Mẫu: Nにとって（đối với...） | BẢN CHẤT: N＋にとって nghĩa là \"đối với N, xét từ lập trường của N\". TẠI SAO CHỌN: Mở đầu phải là お 年寄りにとって (đối với người già); tiếp theo cần chủ ngữ 階段は với tính từ bổ nghĩa 急な, rồi 特に＋危 ない場所だ. Dấu hiệu khóa ★: 急な là tính từ な bổ nghĩa trực tiếp cho 階段, nên thứ tự phải là 急な階段 は — 階段は rơi vào ô ★ ngay sau 急な. LỖI HAY MẮC: người Việt hay đặt 特に trước 急な — 特に là phó từ bổ nghĩa cho cả cụm 危ない場所だ nên phải đứng sau chủ ngữ."
+  },
+  {
+    "id": 2005,
+    "level": "N3",
+    "part": 1,
+    "prefix": "このレストラン",
+    "suffix": "そうだ。",
+    "choices": [
+      "では",
+      "しか",
+      "売っていない",
+      "カレー"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "このレストランではカレーしか売っていないそうだ。",
+    "meaning": "Nghe nói nhà hàng này chỉ bán cà ri.",
+    "explanation": "Mẫu: しか〜ない（chỉ...） | BẢN CHẤT: しか luôn đi với phủ định ない, nghĩa là \"chỉ\". Cấu trúc: N＋しか＋Vない. TẠI SAO CHỌN: Câu này là カレーしか売っていない (chỉ bán cà ri)＋そうだ (nghe nói). Dấu hiệu khóa ★: しか bị \"kẹp\" giữa danh từ (カレー) và động từ phủ định (売っていない), nên しか rơi vào ô ★. MẸO: thấy しか là tìm ngay Vない đi cùng nó."
+  },
+  {
+    "id": 2006,
+    "level": "N3",
+    "part": 1,
+    "prefix": "あの",
+    "suffix": "見ていない。",
+    "choices": [
+      "映画",
+      "まだ",
+      "新しい",
+      "は"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "あの新しい映画はまだ見ていない。",
+    "meaning": "Bộ phim mới đó tôi vẫn chưa xem.",
+    "explanation": "Mẫu: まだ〜ていない（vẫn chưa...） | BẢN CHẤT: まだ＋Vていない diễn tả việc \"vẫn chưa làm\". TẠI SAO CHỌN: Thứ tự tự nhiên là あの新しい 映画は (bộ phim mới đó thì) まだ見ていない (vẫn chưa xem). Dấu hiệu khóa ★: は là trợ từ chủ đề, luôn đứng ngay sau cụm danh từ あの新しい映画, nên は rơi vào ô ★. MẸO: tính từ 新しい bổ nghĩa trực tiếp cho 映画 (あの新しい映画) — đừng tách chúng ra."
+  },
+  {
+    "id": 2007,
+    "level": "N3",
+    "part": 1,
+    "prefix": "父は",
+    "suffix": "している。",
+    "choices": [
+      "会社で",
+      "仕事",
+      "まだ",
+      "を"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "父はまだ会社で仕事をしている。",
+    "meaning": "Bố tôi vẫn đang làm việc ở công ty.",
+    "explanation": "Mẫu: まだ＋Vている（vẫn đang...） | BẢN CHẤT: まだ＋Vている nghĩa là \"vẫn đang (làm gì)\". TẠI SAO CHỌN: まだ là phó từ chỉ thời gian, vị trí tự nhiên là đầu mệnh đề: 父はまだ会社で仕事をしている (bố vẫn đang làm việc ở công ty). Dấu hiệu khóa ★: を phải đứng ngay sau tân ngữ 仕事 (仕事をする), nên 仕事 rơi vào ô ★ ngay trước を. LỖI HAY MẮC: người Việt hay để まだ ở cuối theo thói quen tiếng Việt — trong tiếng Nhật まだ thường đứng trước cả cụm động từ."
+  },
+  {
+    "id": 2008,
+    "level": "N3",
+    "part": 1,
+    "prefix": "簡単",
+    "suffix": "みたい。",
+    "choices": [
+      "私も",
+      "やって",
+      "ぜひ",
+      "なら"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "簡単なら私もぜひやってみたい。",
+    "meaning": "Nếu dễ thì tôi cũng rất muốn thử làm.",
+    "explanation": "Mẫu: Nなら＋ぜひVてみたい | BẢN CHẤT: N＋なら nghĩa là \"nếu là N / trong trường hợp N\"; ぜひ＋Vてみたい là \"rất muốn thử làm V\". TẠI SAO CHỌN: 簡単なら (nếu mà dễ thì) 私もぜひやってみたい (tôi cũng rất muốn thử). Dấu hiệu khóa ★: ぜひ là phó từ nhấn mạnh, luôn đứng ngay trước động từ nó bổ nghĩa (やって), nên ぜひ rơi vào ô ★. MẸO: なら mở đầu điều kiện thì mệnh đề sau thường là ý kiến/đề nghị của người nói."
+  },
+  {
+    "id": 2009,
+    "level": "N3",
+    "part": 1,
+    "prefix": "スマホ",
+    "suffix": "性能がいい。",
+    "choices": [
+      "なら",
+      "この機種",
+      "一番",
+      "が"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "スマホならこの機種が一番性能がいい。",
+    "meaning": "Nói về smartphone thì mẫu này có hiệu năng tốt nhất.",
+    "explanation": "Mẫu: Nなら〜が一番＋tính từ（so sánh nhất） | BẢN CHẤT: N＋なら dùng để đưa một chủ đề ra bình luận: \"nói về N thì...\"; Nが一番＋tính từ là so sánh nhất. TẠI SAO CHỌN: スマホなら (nói về điện thoại thì) この機種が一番性能がいい (mẫu này hiệu năng tốt nhất). Dấu hiệu khóa ★: が đánh dấu chủ ngữ của so sánh nhất (この機種が), nên が rơi vào ô ★. MẸO: thấy 一番 là tìm ngay が＋danh từ được so sánh đứng trước nó."
+  },
+  {
+    "id": 2010,
+    "level": "N3",
+    "part": 1,
+    "prefix": "電話は",
+    "suffix": "発明された。",
+    "choices": [
+      "ベル",
+      "発明家",
+      "という",
+      "によって"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "電話はベルという発明家によって発明された。",
+    "meaning": "Điện thoại được phát minh bởi nhà phát minh tên Bell.",
+    "explanation": "Mẫu: Nによって（bởi — câu bị động）＋という | BẢN CHẤT: N＋によって trong câu bị động chỉ tác nhân: \"bởi N\"; という nối tên riêng với danh từ chung (AというB: B tên là A). TẠI SAO CHỌN: 電話はベルという発明家によって発明された (điện thoại được phát minh bởi nhà phát minh Bell). Dấu hiệu khóa ★: という luôn đứng giữa tên riêng và danh từ chung (ベルという発明家), nên 発明家 rơi vào ô ★ ngay sau という. MẸO: thấy V bị động (発明された) ở cuối là tìm ngay によって chỉ tác nhân."
+  },
+  {
+    "id": 2011,
+    "level": "N3",
+    "part": 1,
+    "prefix": "国",
+    "suffix": "異なるものだ。",
+    "choices": [
+      "人々の",
+      "によって",
+      "大きく",
+      "習慣が"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "国によって人々の習慣が大きく異なるものだ。",
+    "meaning": "Tùy theo quốc gia mà thói quen của con người khác nhau rất nhiều.",
+    "explanation": "Mẫu: Nによって（tùy theo...） | BẢN CHẤT: N＋によって ngoài nghĩa \"bởi\" còn có nghĩa \"tùy theo N\". TẠI SAO CHỌN: 国によって (tùy theo quốc gia) 人々の習慣が (thói quen của con người) 大きく異なる (khác nhau rất nhiều). Dấu hiệu khóa ★: が đánh dấu chủ ngữ 人々の習慣, đứng ngay trước động từ 大きく異なる, nên 習慣が rơi vào ô ★. MẸO: によって có 2 nghĩa — khi chủ ngữ là khái niệm trừu tượng như 国・人・場合, thường là \"tùy theo\"."
+  },
+  {
+    "id": 2012,
+    "level": "N3",
+    "part": 1,
+    "prefix": "この料理の",
+    "suffix": "ちょうどいい。",
+    "choices": [
+      "私",
+      "は",
+      "辛さ",
+      "にとって"
+    ],
+    "order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この料理の辛さは私にとってちょうどいい。",
+    "meaning": "Độ cay của món này đối với tôi là vừa phải.",
+    "explanation": "Mẫu: Nにとって＋ちょうどいい | BẢN CHẤT: N＋にとって: \"đối với N\"; ちょうどいい: \"vừa phải, vừa vặn\". TẠI SAO CHỌN: この料理の辛 さは (độ cay của món này thì) 私にとってちょうどいい (đối với tôi là vừa phải). Dấu hiệu khóa ★: に とって luôn đứng ngay sau danh từ chỉ người (私にとって), nên 私 rơi vào ô ★ ngay trước にとって. MẸO: 辛さ (độ cay) là danh từ hóa từ tính từ 辛い bằng さ — mẫu N5 nhưng hay xuất hiện trong đề N3."
+  },
+  {
+    "id": 2013,
+    "level": "N3",
+    "part": 1,
+    "prefix": "この部屋の",
+    "suffix": "驚いた。",
+    "choices": [
+      "きれいさ",
+      "私は",
+      "とても",
+      "に"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この部屋のきれいさに私はとても驚いた。",
+    "meaning": "Tôi đã rất ngạc nhiên trước sự sạch đẹp của căn phòng này.",
+    "explanation": "Mẫu: Nに驚く（ngạc nhiên trước...） | BẢN CHẤT: 驚く đi với に chỉ đối tượng gây ngạc nhiên: N＋に驚く. TẠI SAO CHỌN: この部屋のきれいさ に (trước sự sạch đẹp của căn phòng) 私はとても驚いた (tôi đã rất ngạc nhiên). Dấu hiệu khóa ★: sau cụm nguyên nhân Nに phải đến chủ ngữ 私は rồi mới đến phó từ とても＋động từ, nên 私は rơi vào ô ★. LỖI HAY MẮC: người Việt hay dùng を với 驚く theo quán tính \"làm ai ngạc nhiên\" — 驚く là tự động từ, đối tượng gây ngạc nhiên đi với に."
+  },
+  {
+    "id": 2014,
+    "level": "N3",
+    "part": 1,
+    "prefix": "子供たち",
+    "suffix": "で遊んでいる。",
+    "choices": [
+      "楽し",
+      "は",
+      "公園",
+      "そうに"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "子供たちは公園で楽しそうに遊んでいる。",
+    "meaning": "Bọn trẻ đang chơi đùa vui vẻ ở công viên.",
+    "explanation": "Mẫu: Aな bỏ な＋そうに＋V（làm gì một cách có vẻ...） | BẢN CHẤT: Gốc tính từ な＋そうに＋động từ diễn tả cách thức hành động: \"một cách có vẻ...\". TẠI SAO CHỌN: 子供たちは (bọn trẻ thì) 公園で (ở công viên) 楽しそうに遊んでいる (đang chơi một cách vui vẻ). Dấu hiệu khóa ★: そうに phải đứng ngay trước động từ 遊んでいる, và trước そう là gốc tính từ 楽し, nên 楽し rơi vào ô ★. MẸO: 楽し là tính từ な — đừng nhầm với động từ 楽しむ."
+  },
+  {
+    "id": 2015,
+    "level": "N3",
+    "part": 1,
+    "prefix": "誕生日の",
+    "suffix": "を送った。",
+    "choices": [
+      "に",
+      "本",
+      "プレゼント",
+      "友達に"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "誕生日のプレゼントに本を友達に送った。",
+    "meaning": "Tôi đã gửi sách cho bạn làm quà sinh nhật.",
+    "explanation": "Mẫu: NにV（làm...)＋Nに送る | BẢN CHẤT: プレゼントに本を送る: tặng sách \"làm quà\"; 友達に送る: gửi \"cho bạn\". TẠI SAO CHỌN: 誕 生日のプレゼントに (làm quà sinh nhật) 本を (sách) 友達に送った (đã gửi cho bạn). Dấu hiệu khóa ★: を đứng ngay sau tân ngữ 本, nên 本 rơi vào ô ★ ngay trước を. MẸO: thứ tự tự nhiên là \"cái gì (を) → cho ai (に)\" — đừng đảo ngược."
+  },
+  {
+    "id": 2016,
+    "level": "N3",
+    "part": 1,
+    "prefix": "彼の目",
+    "suffix": "をしている。",
+    "choices": [
+      "は",
+      "きれいな",
+      "とても",
+      "青色"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼の目はとてもきれいな青色をしている。",
+    "meaning": "Mắt anh ấy có màu xanh rất đẹp.",
+    "explanation": "Mẫu: Nをしている（mang màu/trạng thái...） | BẢN CHẤT: をしている dùng với màu sắc, mùi, hình dáng để diễn tả \"mang, có\" (mắt mang màu xanh, người có mùi thơm...). TẠI SAO CHỌN: 彼の目は (mắt anh ấy thì) とてもきれいな青色をしている (có màu xanh rất đẹp). Dấu hiệu khóa ★: きれいな là tính từ な bổ nghĩa trực tiếp cho 青色, nên きれいな rơi vào ô ★ ngay trước 青色. LỖI HAY MẮC: người Việt hay đảo tính từ ra sau danh từ (×青色きれい) — trong tiếng Nhật tính từ bổ nghĩa luôn đứng trước danh từ."
+  },
+  {
+    "id": 2017,
+    "level": "N3",
+    "part": 1,
+    "prefix": "今公園で",
+    "suffix": "声がする。",
+    "choices": [
+      "子供たち",
+      "そうな",
+      "楽し",
+      "の"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "今公園で子供たちの楽しそうな声がする。",
+    "meaning": "Bây giờ ở công viên nghe thấy giọng cười nói vui vẻ của bọn trẻ.",
+    "explanation": "Mẫu: Aな bỏ な＋そうな＋N（N có vẻ...） | BẢN CHẤT: Gốc tính từ な＋そうな＋danh từ: \"N có vẻ...\". TẠI SAO CHỌN: 子供たちの楽しそうな声がす る (nghe thấy giọng có vẻ vui của bọn trẻ). Dấu hiệu khóa ★: そうな phải đứng ngay trước danh từ 声, và trước そう là gốc 楽し, nên 楽し rơi vào ô ★. MẸO PHÂN BIỆT với câu 14: そうに＋động từ (bổ nghĩa cách thức hành động) vs そうな＋danh từ (bổ nghĩa danh từ) — nhìn từ đứng sau そう là biết ngay."
+  },
+  {
+    "id": 2018,
+    "level": "N3",
+    "part": 1,
+    "prefix": "彼はいつも",
+    "suffix": "をつけてあげた。",
+    "choices": [
+      "だから",
+      "寒そう",
+      "暖房",
+      "私は"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼はいつも寒そうだから私は暖房をつけてあげた。",
+    "meaning": "Vì anh ấy lúc nào cũng có vẻ lạnh nên tôi đã bật điều hòa cho anh ấy.",
+    "explanation": "Mẫu: 〜そうだから＋Vてあげる | BẢN CHẤT: V bỏ ます＋そうだ là phỏng đoán từ quan sát bên ngoài: \"có vẻ...\"; Vてあげる là \"làm gì cho ai\". TẠI SAO CHỌN: 彼はいつも寒そうだから (vì anh ấy lúc nào cũng có vẻ lạnh nên) 私は暖房をつけて あげた (tôi đã bật điều hòa cho anh ấy). Dấu hiệu khóa ★: あげる cần chủ ngữ hành động 私は đứng trước cụm 暖房をつけて, nên 私は rơi vào ô ★. MẸO: だから nối nguyên nhân (quan sát được) với hành động đáp lại — cấu trúc rất hay gặp trong đề N3."
+  },
+  {
+    "id": 2019,
+    "level": "N3",
+    "part": 1,
+    "prefix": "来週の会議",
+    "suffix": "ので、時間をください。",
+    "choices": [
+      "話したいこと",
+      "について",
+      "がある",
+      "私は"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "来週の会議について私は話したいことがあるので、時間をください。",
+    "meaning": "Về cuộc họp tuần sau, vì tôi có điều muốn nói nên cho tôi xin ít thời gian.",
+    "explanation": "Mẫu: Nについて＋Vたいことがある | BẢN CHẤT: N＋について: \"về N (chủ đề)\"; Vたいことがある: \"có điều muốn làm\". TẠI SAO CHỌN: 来週 の会議について (về cuộc họp tuần sau) 私は話したいことがあるので (vì tôi có điều muốn nói nên) 時間 をください. Dấu hiệu khóa ★: ことがある luôn đi sau động từ thể たい (話したいことがある), nên 話し たいこと rơi vào ô ★ ngay trước がある. LỖI HAY MẮC: nhầm について với に対して — について là \"về (chủ đề bàn luận)\", に対して là \"đối với (đối tượng của hành động)\"."
+  },
+  {
+    "id": 2020,
+    "level": "N3",
+    "part": 1,
+    "prefix": "この部屋の",
+    "suffix": "デザインだ。",
+    "choices": [
+      "っぽい",
+      "古",
+      "壁紙",
+      "は"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この部屋の壁紙は古っぽいデザインだ。",
+    "meaning": "Giấy dán tường của căn phòng này là thiết kế kiểu cổ.",
+    "explanation": "Mẫu: 〜っぽい（có vẻ/kiểu...） | BẢN CHẤT: Danh từ/gốc tính từ＋っぽい nghĩa là \"có vẻ, mang dáng dấp\" (trẻ con: 子供っぽい, hơi trắng: 白っぽい). TẠI SAO CHỌN: この部屋の壁紙は (giấy dán tường của phòng này thì) 古っぽいデザイ ンだ (là thiết kế kiểu cổ). Dấu hiệu khóa ★: っぽい gắn trực tiếp vào gốc từ 古, nên 古 rơi vào ô ★ ngay trước っぽい. MẸO: っぽい hay đi với màu sắc, chất liệu, phong cách — thấy デザインだ cuối câu là nghĩ ngay đến tính từ＋っぽい."
+  },
+  {
+    "id": 2021,
+    "level": "N3",
+    "part": 1,
+    "prefix": "妹",
+    "suffix": "に着て出かけちゃった。",
+    "choices": [
+      "勝手",
+      "ったら",
+      "を",
+      "私の服"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "妹ったら勝手に私の服を着て出かけちゃった。",
+    "meaning": "Cái con bé em này, tự tiện mặc quần áo của tôi rồi đi mất tiêu.",
+    "explanation": "Mẫu: Nったら＋勝手に＋Vてしまう | BẢN CHẤT: N＋ったら là cách gọi trách yêu: \"cái cậu/con bé... này\"; 勝手に: \"tự tiện\"; Vてしまう→ ちゃった: \"lỡ làm mất rồi\" (tiếc nuối, trách móc). TẠI SAO CHỌN: 妹ったら (cái con bé em này) 勝手に 私の服を着て出かけちゃった (tự tiện mặc quần áo của tôi rồi đi mất). Dấu hiệu khóa ★: を đứng ngay sau tân ngữ 私の服, nên 私の服 rơi vào ô ★ ngay trước を. MẸO: ったら＋勝手に＋ちゃった là combo \"trách móc\" kinh điển trong đề N3."
+  },
+  {
+    "id": 2022,
+    "level": "N3",
+    "part": 1,
+    "prefix": "この雑誌は",
+    "suffix": "たくさん載っている。",
+    "choices": [
+      "特に",
+      "ファッション情報",
+      "が",
+      "女性向けの"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この雑誌は特に女性向けのファッション情報がたくさん載っている。",
+    "meaning": "Tạp chí này đăng rất nhiều thông tin thời trang đặc biệt dành cho phụ nữ.",
+    "explanation": "Mẫu: N向けの（dành cho...） | BẢN CHẤT: N＋向けの nghĩa là \"dành cho N\" (đối tượng). TẠI SAO CHỌN: この雑誌は (tạp chí này thì) 特に女性向けのファッション情報がたくさん載っている (đăng rất nhiều thông tin thời trang đặc biệt dành cho phụ nữ). Dấu hiệu khóa ★: の trong 向けの nối với danh từ ファッション情報 (女性向けの ファッション情報), nên ファッション情報 rơi vào ô ★ ngay sau 向けの. MẸO: 向け đọc là むけ — đừng đọc nhầm thành むき (向き là \"hướng\", xem câu 23)."
+  },
+  {
+    "id": 2023,
+    "level": "N3",
+    "part": 1,
+    "prefix": "その靴は",
+    "suffix": "向きだ。",
+    "choices": [
+      "が",
+      "シンプルで",
+      "デザイン",
+      "ビジネス"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "その靴はデザインがシンプルでビジネス向きだ。",
+    "meaning": "Đôi giày đó có thiết kế đơn giản, phù hợp để đi làm.",
+    "explanation": "Mẫu: N向きだ（phù hợp cho...） | BẢN CHẤT: N＋向きだ nghĩa là \"phù hợp cho N, hợp với N\". TẠI SAO CHỌN: その靴は (đôi giày đó thì) デザインがシンプルでビジネス向きだ (thiết kế đơn giản, phù hợp cho công việc). Dấu hiệu khóa ★: て- form nối hai tính từ (シンプルで＋ビジネス向きだ), nên シンプルで rơi vào ô ★ giữa デザインが và ビジ ネス. PHÂN BIỆT với câu 22: 向けの＋danh từ (bổ nghĩa danh từ) vs 向きだ đứng cuối câu (làm vị ngữ)."
+  },
+  {
+    "id": 2024,
+    "level": "N3",
+    "part": 1,
+    "prefix": "この単語",
+    "suffix": "っけ？",
+    "choices": [
+      "の意味を",
+      "前に",
+      "授業で",
+      "習った"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この単語の意味を前に授業で習ったっけ？",
+    "meaning": "Nghĩa của từ này hình như mình đã học ở lớp trước đây thì phải?",
+    "explanation": "Mẫu: 〜っけ（xác nhận lại trí nhớ） | BẢN CHẤT: っけ cuối câu dùng khi cố nhớ lại điều gì đó: \"...nhỉ? / ...thì phải?\". TẠI SAO CHỌN: この単語 の意味を (nghĩa của từ này) 前に授業で習ったっけ (hình như đã học ở lớp trước đây thì phải?). Dấu hiệu khóa ★: で chỉ nơi diễn ra hành động (授業で習った: học ở lớp), nên 授業で rơi vào ô ★. LỖI HAY MẮC: nhầm っけ với かな — っけ là hỏi lại trí nhớ của chính mình, かな là phân vân chung chung."
+  },
+  {
+    "id": 2025,
+    "level": "N3",
+    "part": 1,
+    "prefix": "応募者",
+    "suffix": "面接に進める。",
+    "choices": [
+      "わずか",
+      "のうち",
+      "が",
+      "5名だけ"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "応募者のうちわずか5名だけが面接に進める。",
+    "meaning": "Trong số người ứng tuyển, chỉ vỏn vẹn 5 người được vào vòng phỏng vấn.",
+    "explanation": "Mẫu: Nのうち＋わずか〜だけ | BẢN CHẤT: N＋のうち: \"trong số N\"; わずか＋số lượng＋だけ: \"chỉ vỏn vẹn...\" (nhấn mạnh số lượng ít ỏi). TẠI SAO CHỌN: 応募者のうち (trong số người ứng tuyển) わずか5名だけが面接に進める (chỉ vỏn vẹn 5 người được vào vòng phỏng vấn). Dấu hiệu khóa ★: だけ gắn trực tiếp sau số lượng (5名だけ), và が đứng sau cả cụm, nên 5名だけ rơi vào ô ★ ngay trước が. MẸO: わずか và だけ luôn đi cặp với nhau khi muốn nhấn mạnh \"ít ỏi\"."
+  },
+  {
+    "id": 2026,
+    "level": "N3",
+    "part": 1,
+    "prefix": "今日",
+    "suffix": "だった。",
+    "choices": [
+      "は",
+      "から",
+      "雨",
+      "朝"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "今日は朝から雨だった。",
+    "meaning": "Hôm nay từ sáng trời đã mưa.",
+    "explanation": "Mẫu: Nから（từ...） | BẢN CHẤT: Mốc thời gian＋から: \"từ (lúc)...\". TẠI SAO CHỌN: 今日は (hôm nay thì) 朝から雨だった (từ sáng đã mưa). Dấu hiệu khóa ★: から đứng ngay sau mốc thời gian 朝, nên から rơi vào ô ★. Câu này dễ nhưng bẫy ở thứ tự: は (chủ đề 今日は) phải đứng đầu, sau đó mới đến cụm thời gian 朝から — đừng để から nhảy lên trước は."
+  },
+  {
+    "id": 2027,
+    "level": "N3",
+    "part": 1,
+    "prefix": "私は",
+    "suffix": "で行く。",
+    "choices": [
+      "代わり",
+      "電車の",
+      "バス",
+      "に"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "私は電車の代わりにバスで行く。",
+    "meaning": "Tôi sẽ đi bằng xe buýt thay vì tàu điện.",
+    "explanation": "Mẫu: Nの代わりに（thay vì...） | BẢN CHẤT: N＋の代わりに: \"thay vì N, thay cho N\". TẠI SAO CHỌN: 私は電車の代わりにバスで行く (tôi đi bằng xe buýt thay vì tàu điện). Dấu hiệu khóa ★: に trong バスで行く chỉ phương tiện (\"bằng\" xe buýt) đứng ngay sau バス, nên に rơi vào ô ★. PHÂN BIỆT: の代わりに (thay vì — câu 27) vs Vる代わりに (đổi lại việc... — câu 28) vs Aい代わりに (tuy... nhưng bù lại — câu 29). Ba câu liên tiếp này là bộ ba \"代 わりに\" kinh điển của N3."
+  },
+  {
+    "id": 2028,
+    "level": "N3",
+    "part": 1,
+    "prefix": "僕が",
+    "suffix": "昼ご飯をおごってくれ。",
+    "choices": [
+      "荷物",
+      "代わりに",
+      "持つ",
+      "を"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "僕が荷物を持つ代わりに昼ご飯をおごってくれ。",
+    "meaning": "Tớ xách hành lý giúp cậu, đổi lại khao tớ bữa trưa nhé.",
+    "explanation": "Mẫu: Vる代わりに（đổi lại việc...） | BẢN CHẤT: Vる＋代わりに: \"đổi lại việc V\" — diễn tả sự trao đổi: tôi làm A, bạn làm B. TẠI SAO CHỌN: 僕が荷物を持つ代わりに (đổi lại việc tớ xách hành lý cho cậu) 昼ご飯をおごってくれ (hãy khao tớ bữa trưa). Dấu hiệu khóa ★: 代わりに phải đứng ngay sau động từ thể る (持つ代わりに), nên 持つ rơi vào ô ★ ngay trước 代わりに. MẸO: thấy câu mệnh lệnh おごってくれ ở cuối là biết ngay đây là \"trao đổi có điều kiện\"."
+  },
+  {
+    "id": 2029,
+    "level": "N3",
+    "part": 1,
+    "prefix": "この部屋は",
+    "suffix": "とても良い。",
+    "choices": [
+      "代わりに",
+      "が",
+      "狭い",
+      "日当たり"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "この部屋は狭い代わりに日当たりがとても良い。",
+    "meaning": "Căn phòng này tuy hơi hẹp nhưng bù lại đón nắng rất tốt.",
+    "explanation": "Mẫu: Aい代わりに（tuy... nhưng bù lại...） | BẢN CHẤT: Tính từ い＋代わりに: \"tuy A nhưng bù lại...\" — vế trước là nhược điểm, vế sau là ưu điểm bù đắp. TẠI SAO CHỌN: この部屋は狭い代わりに日当たりがとても良い (phòng này tuy hẹp nhưng bù lại nắng rất tốt). Dấu hiệu khóa ★: が đánh dấu chủ ngữ của mệnh đề sau (日当たりが良い), nên 日当た り rơi vào ô ★ ngay trước が. PHÂN BIỆT: 代わりに ở đây nối tính từ (nghĩa \"bù lại\"), khác với \"thay vì\" ở câu 27."
+  },
+  {
+    "id": 2030,
+    "level": "N3",
+    "part": 1,
+    "prefix": "ニュース",
+    "suffix": "と伝えている。",
+    "choices": [
+      "台風が",
+      "では",
+      "大型の",
+      "近づいている"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "ニュースでは大型の台風が近づいていると伝えている。",
+    "meaning": "Theo tin tức đang đưa tin cơn bão lớn đang tiến đến gần.",
+    "explanation": "Mẫu: Nでは＋と伝えている（đưa tin rằng...） | BẢN CHẤT: N＋では: \"theo N (nguồn tin)\"; と伝えている: \"đang đưa tin rằng...\". TẠI SAO CHỌN: ニュー スでは (theo tin tức) 大型の台風が近づいていると伝えている (đang đưa tin cơn bão lớn đang tiến đến gần). Dấu hiệu khóa ★: が đánh dấu chủ ngữ 台風が, nên 台風が rơi vào ô ★. MẸO: 大型の là tính từ な bổ nghĩa (大型の台風: cơn bão lớn) — の ở đây thay cho な."
+  },
+  {
+    "id": 2031,
+    "level": "N3",
+    "part": 1,
+    "prefix": "先生は",
+    "suffix": "配る。",
+    "choices": [
+      "生徒に",
+      "を",
+      "1枚ずつ",
+      "プリント"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "先生は生徒にプリントを1枚ずつ配る。",
+    "meaning": "Thầy giáo phát tài liệu cho học sinh, mỗi em một tờ.",
+    "explanation": "Mẫu: 〜ずつ（mỗi...） | BẢN CHẤT: Số lượng＋ずつ: \"mỗi...\" (chia đều). TẠI SAO CHỌN: 先生は生徒にプリントを1枚ずつ配る (thầy giáo phát cho học sinh mỗi em một tờ tài liệu). Dấu hiệu khóa ★: を đứng ngay sau tân ngữ プリ ント, nên を rơi vào ô ★. MẸO thứ tự cố định trong câu cho-nhận: cho ai (生徒に) → cái gì (プリントを) → mỗi bao nhiêu (1枚ずつ) → động từ — ráp theo thứ tự này là không bao giờ sai."
+  },
+  {
+    "id": 2032,
+    "level": "N3",
+    "part": 1,
+    "prefix": "足の傷",
+    "suffix": "きている。",
+    "choices": [
+      "少し",
+      "治って",
+      "が",
+      "ずつ"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "足の傷が少しずつ治ってきている。",
+    "meaning": "Vết thương ở chân đang dần dần lành lại.",
+    "explanation": "Mẫu: 少しずつ＋Vてきている | BẢN CHẤT: 少しずつ: \"dần dần, từng chút một\"; Vてくる→きている diễn tả sự thay đổi dần dần tiến về hiện tại. TẠI SAO CHỌN: 足の傷が少しずつ治ってきている (vết thương ở chân đang dần lành lại). Dấu hiệu khóa ★: ずつ gắn trực tiếp sau 少し tạo thành cụm cố định 少しずつ, nên ずつ rơi vào ô ★. MẸO: 少しずつ không bao giờ tách ra — thấy 少し là tìm ngay ずつ đi cùng."
+  },
+  {
+    "id": 2033,
+    "level": "N3",
+    "part": 1,
+    "prefix": "私は",
+    "suffix": "気をつける。",
+    "choices": [
+      "に",
+      "授業中",
+      "寝ない",
+      "ように"
+    ],
+    "order": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "私は授業中に寝ないように気をつける。",
+    "meaning": "Tôi luôn chú ý để không ngủ gật trong giờ học.",
+    "explanation": "Mẫu: Vないように気をつける | BẢN CHẤT: Vない＋ように気をつける: \"chú ý để không làm V\" (mục đích phòng tránh). TẠI SAO CHỌN: 私は授業中に寝ないように気をつける (tôi chú ý để không ngủ gật trong giờ học). Dấu hiệu khóa ★: よう に phải đứng ngay sau động từ thể ない (寝ないように), nên 寝ない rơi vào ô ★. LỖI HAY MẮC: nhầm よ うに với ために — ように đi với Vない/V可能形 (việc có thể kiểm soát được), ために đi với danh từ hoặc V る (mục đích chung)."
+  },
+  {
+    "id": 2034,
+    "level": "N3",
+    "part": 1,
+    "prefix": "家の中",
+    "suffix": "んだ。",
+    "choices": [
+      "けど",
+      "探した",
+      "を",
+      "見つからない"
+    ],
+    "order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "家の中を探したけど見つからないんだ。",
+    "meaning": "Tôi đã tìm khắp trong nhà rồi mà không thấy đâu.",
+    "explanation": "Mẫu: Vたけど〜ないんだ | BẢN CHẤT: Vた＋けど: \"đã làm V nhưng...\" (hai vế đối lập); んだ cuối câu dùng để giải thích lý do. TẠI SAO CHỌN: 家の中を探したけど見つからないんだ (đã tìm khắp trong nhà rồi mà không thấy). Dấu hiệu khóa ★: けど nối hai mệnh đề đối lập (đã tìm ↔ không thấy), nên けど rơi vào ô ★. MẸO: を trong 家の 中を探した vì 探す là tha động từ — đừng để を lạc sang mệnh đề sau."
+  },
+  {
+    "id": 2035,
+    "level": "N3",
+    "part": 1,
+    "prefix": "この問題",
+    "suffix": "みない？",
+    "choices": [
+      "もう",
+      "について",
+      "考えて",
+      "少し"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "この問題についてもう少し考えてみない？",
+    "meaning": "Về vấn đề này, mình thử suy nghĩ thêm chút nữa xem sao?",
+    "explanation": "Mẫu: Vてみない？＋もう少し | BẢN CHẤT: Vて＋みない?: \"thử làm V xem sao?\" (rủ rê nhẹ nhàng); もう少し: \"thêm một chút nữa\". TẠI SAO CHỌN: この問題についてもう少し考えてみない？ (về vấn đề này, thử suy nghĩ thêm chút nữa xem sao?). Dấu hiệu khóa ★: もう少し là cụm cố định không tách rời, nên 少し rơi vào ô ★. MẸO: について (về vấn đề) luôn đứng ngay sau chủ đề, mở đầu cho mệnh đề chính."
+  },
+  {
+    "id": 2036,
+    "level": "N3",
+    "part": 1,
+    "prefix": "もう",
+    "suffix": "か。",
+    "choices": [
+      "一度",
+      "よう",
+      "み",
+      "確認して"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "もう一度確認してみようか。",
+    "meaning": "Mình kiểm tra lại một lần nữa xem sao nhé?",
+    "explanation": "Mẫu: Vてみようか | BẢN CHẤT: Vて＋みようか: \"thử làm V xem sao nhỉ?\" (rủ người nghe cùng làm, thân mật hơn みない). TẠI SAO CHỌN: もう一度確認してみようか (mình kiểm tra lại một lần nữa xem sao nhé?). Dấu hiệu khóa ★: み trong みる phải đứng ngay sau て-form (確認してみる), nên み rơi vào ô ★. PHÂN BIỆT với câu 35: みようか (cùng làm nhé — quyết tâm chung) vs みない？ (thử xem sao? — gợi ý nhẹ)."
+  },
+  {
+    "id": 2037,
+    "level": "N3",
+    "part": 1,
+    "prefix": "この提案",
+    "suffix": "賛成する。",
+    "choices": [
+      "は",
+      "ので",
+      "と思う",
+      "良い"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この提案は良いと思うので賛成する。",
+    "meaning": "Vì tôi thấy đề xuất này hay nên tôi tán thành.",
+    "explanation": "Mẫu: と思うので | BẢN CHẤT: Mệnh đề＋と思う: \"tôi nghĩ rằng...\"; ので: \"vì...\" (lý do khách quan, lịch sự). TẠI SAO CHỌN: この提案は良いと思うので賛成する (vì tôi thấy đề xuất này tốt nên tôi tán thành). Dấu hiệu khóa ★: と trong と思う luôn đứng ngay sau mệnh đề trích dẫn (良いと思う), nên と思う rơi vào ô ★. LỖI HAY MẮC: người Việt hay đặt と思う trước mệnh đề theo thói quen tiếng Việt (\"tôi nghĩ là...\") — trong tiếng Nhật と思う luôn đứng SAU mệnh đề."
+  },
+  {
+    "id": 2038,
+    "level": "N3",
+    "part": 1,
+    "prefix": "みんな",
+    "suffix": "合おうか。",
+    "choices": [
+      "で",
+      "話し",
+      "について",
+      "この問題"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "みんなでこの問題について話し合おうか。",
+    "meaning": "Mọi người cùng nhau bàn về vấn đề này nhé?",
+    "explanation": "Mẫu: Nについて話し合う＋Vおうか | BẢN CHẤT: N＋について話し合う: \"bàn bạc về N\"; Vおう＋か: rủ rê \"cùng làm V nhé?\". TẠI SAO CHỌN: みんなでこの問題について話し合おうか (mọi người cùng bàn về vấn đề này nhé?). Dấu hiệu khóa ★: に ついて luôn đứng ngay sau danh từ chủ đề (この問題について), nên について rơi vào ô ★. MẸO: みんな で — で ở đây nghĩa là \"cùng với ai\", khác với で chỉ nơi chốn."
+  },
+  {
+    "id": 2039,
+    "level": "N3",
+    "part": 1,
+    "prefix": "道に",
+    "suffix": "か。",
+    "choices": [
+      "地図",
+      "見よう",
+      "を",
+      "迷ったら"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "道に迷ったら地図を見ようか。",
+    "meaning": "Nếu bị lạc thì mình xem bản đồ nhé?",
+    "explanation": "Mẫu: Vたら＋Vようか | BẢN CHẤT: Vた＋ら: \"nếu...\" (điều kiện giả định); Vよう＋か: rủ rê. TẠI SAO CHỌN: 道に迷ったら地図を 見ようか (nếu lạc đường thì mình xem bản đồ nhé?). Dấu hiệu khóa ★: を đứng sau tân ngữ 地図, nên を rơi vào ô ★. MẸO: 道に迷う là cụm cố định (lạc đường) — に không bao giờ thay bằng を, đây là bẫy quen thuộc: đừng để を của 地図を \"nhảy\" sang cho 迷う."
+  },
+  {
+    "id": 2040,
+    "level": "N3",
+    "part": 1,
+    "prefix": "明日の",
+    "suffix": "行こう。",
+    "choices": [
+      "朝",
+      "に",
+      "ジョギング",
+      "公園へ"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "明日の朝公園へジョギングに行こう。",
+    "meaning": "Sáng mai mình ra công viên chạy bộ nhé?",
+    "explanation": "Mẫu: Vに行く（diễn tả mục đích） | BẢN CHẤT: Giống câu 1 — V bỏ ます＋に行く: \"đi để làm V\". TẠI SAO CHỌN: 明日の朝 (sáng mai) 公園へ (đến công viên) ジョギングに行こう (đi để chạy bộ). Dấu hiệu khóa ★: に trong Vに行く đứng ngay sau ジョギング (danh động từ), nên ジョギング rơi vào ô ★ ngay trước に. LỖI HAY MẮC: quên に (×ジョギ ング行こう) — 行く cần に để chỉ mục đích, thiếu là sai ngữ pháp."
+  },
+  {
+    "id": 2041,
+    "level": "N3",
+    "part": 2,
+    "prefix": "給料日",
+    "suffix": "買いたい。",
+    "choices": [
+      "スマホ",
+      "に",
+      "新しい",
+      "を"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "給料日に新しいスマホを買いたい。",
+    "meaning": "Vào ngày lĩnh lương, tôi muốn mua một chiếc điện thoại mới.",
+    "explanation": "Mẫu: Nに＋Vたい | BẢN CHẤT: Mốc thời gian＋に: \"vào (lúc)...\"; Vたい: \"muốn làm V\". TẠI SAO CHỌN: 給料日に新しいスマ ホを買いたい (vào ngày lĩnh lương tôi muốn mua điện thoại mới). Dấu hiệu khóa ★: tính từ 新しい bổ nghĩa trực tiếp cho スマホ (新しいスマホ), nên スマホ rơi vào ô ★ ngay sau 新しい. MẸO: に sau 給料日 không thể bỏ — 給料日買いたい là sai."
+  },
+  {
+    "id": 2042,
+    "level": "N3",
+    "part": 2,
+    "prefix": "危ない",
+    "suffix": "使わないで。",
+    "choices": [
+      "から",
+      "スマホを",
+      "ながら",
+      "歩き"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "危ないから歩きながらスマホを使わないで。",
+    "meaning": "Nguy hiểm lắm, đừng vừa đi vừa bấm điện thoại.",
+    "explanation": "Mẫu: Vながら＋から | BẢN CHẤT: V bỏ ます＋ながら: \"vừa làm V vừa...\" (hai hành động song song); から: \"vì...\". TẠI SAO CHỌN: 危ないから (vì nguy hiểm nên) 歩きながらスマホを使わないで (đừng vừa đi vừa dùng điện thoại). Dấu hiệu khóa ★: ながら gắn trực tiếp vào gốc động từ 歩き, nên ながら rơi vào ô ★. MẸO: なが ら không bao giờ đứng sau danh từ — thấy 歩き là ながら phải dính ngay sau nó."
+  },
+  {
+    "id": 2043,
+    "level": "N3",
+    "part": 2,
+    "prefix": "運動会がある",
+    "suffix": "ように。",
+    "choices": [
+      "から",
+      "は",
+      "晴れます",
+      "明日"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "運動会があるから明日は晴れますように。",
+    "meaning": "Vì ngày mai có hội thao nên cầu mong trời sẽ nắng.",
+    "explanation": "Mẫu: ように（cầu mong） | BẢN CHẤT: Vる/Vます＋ように cuối câu diễn tả lời cầu mong: \"cầu mong cho...\". TẠI SAO CHỌN: 運動会 があるから (vì mai có hội thao nên) 明日は晴れますように (cầu mong mai trời nắng). Dấu hiệu khóa ★: は là trợ từ chủ đề đứng sau 明日 (明日は), nên は rơi vào ô ★. PHÂN BIỆT: ように cầu nguyện (đi với V る/Vます, câu này) vs ように mục đích \"để...\" (đi với Vない/V可能形, câu 33)."
+  },
+  {
+    "id": 2044,
+    "level": "N3",
+    "part": 2,
+    "prefix": "友達の話",
+    "suffix": "そうだ。",
+    "choices": [
+      "あの",
+      "映画が",
+      "面白",
+      "では"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "友達の話ではあの映画が面白そうだ。",
+    "meaning": "Theo lời bạn tôi kể thì bộ phim đó có vẻ hay lắm.",
+    "explanation": "Mẫu: Nでは＋〜そうだ（phỏng đoán） | BẢN CHẤT: N＋では: \"theo N (nguồn tin)\"; A bỏ い＋そうだ: \"có vẻ...\" (phỏng đoán). TẠI SAO CHỌN: 友 達の話では (theo lời bạn tôi kể thì) あの映画が面白そうだ (bộ phim đó có vẻ hay). Dấu hiệu khóa ★: が đánh dấu chủ ngữ あの映画が, nên 映画が rơi vào ô ★. PHÂN BIỆT hai そうだ: そうだ phỏng đoán (đi với gốc tính từ/động từ — câu này, câu 14, 17, 18) vs そうだ truyền đạt \"nghe nói\" (đi sau thể thường — câu 5)."
+  },
+  {
+    "id": 2045,
+    "level": "N3",
+    "part": 2,
+    "prefix": "この部屋",
+    "suffix": "寂しい。",
+    "choices": [
+      "すぎて",
+      "広",
+      "少し",
+      "は"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この部屋は広すぎて少し寂しい。",
+    "meaning": "Căn phòng này rộng quá nên hơi vắng vẻ, buồn.",
+    "explanation": "Mẫu: 〜すぎる (Aい→Aすぎる: quá...) | BẢN CHẤT: 〜すぎる nghĩa là 'quá...', diễn tả mức độ vượt quá giới hạn chịu đựng. TẠI SAO CHỌN: 広い là tính từ đuôi い nên bỏ い rồi gắn すぎる thành 広すぎて ('rộng quá nên...'), て nối nguyên nhân với vế sau 少し寂しい. ★ là すぎて — nó phải dính liền ngay sau 広 để tạo thành từ ghép 広すぎて, vị trí này bị 'khóa' cứng, không mảnh nào chen vào được. MẸO: thấy すぎる/すぎて thì ghép ngay với tính từ hoặc động từ bỏ ます đứng trước nó."
+  },
+  {
+    "id": 2046,
+    "level": "N3",
+    "part": 2,
+    "prefix": "新しい",
+    "suffix": "ね。",
+    "choices": [
+      "使い",
+      "とても",
+      "スマホは",
+      "やすい"
+    ],
+    "order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "新しいスマホはとても使いやすいね。",
+    "meaning": "Điện thoại mới này dùng dễ thật đấy nhỉ.",
+    "explanation": "Mẫu: Vます＋やすい (dễ...) | BẢN CHẤT: やすい gắn sau động từ bỏ ます, nghĩa là 'dễ...'. TẠI SAO CHỌN: 使い＋やすい = 使いやすい ('dễ dùng'); とても là trạng từ mức độ đứng trước cụm tính từ. ★ là 使い — mảnh này bắt buộc phải đứng sát やすい để tạo thành từ ghép, không mảnh nào khác chen vào được."
+  },
+  {
+    "id": 2047,
+    "level": "N3",
+    "part": 2,
+    "prefix": "この",
+    "suffix": "にくい。",
+    "choices": [
+      "ソフト",
+      "は",
+      "新しい",
+      "操作し"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この新しいソフトは操作しにくい。",
+    "meaning": "Phần mềm mới này khó thao tác.",
+    "explanation": "Mẫu: Vます＋にくい (khó...) | BẢN CHẤT: にくい gắn sau động từ bỏ ます, nghĩa là 'khó...'. TẠI SAO CHỌN: 操作し＋にくい = 操作しに くい ('khó thao tác'); この＋新しい＋ソフト tạo cụm danh từ ('phần mềm mới này'), は là trợ từ chủ đề. ★ là は — nó phải đứng ngay sau cụm danh từ chủ ngữ, vị trí 'khóa' cứng."
+  },
+  {
+    "id": 2048,
+    "level": "N3",
+    "part": 2,
+    "prefix": "",
+    "suffix": "づらい。",
+    "choices": [
+      "小さくて",
+      "この",
+      "ボタンは",
+      "本当に押し"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "このボタンは小さくて本当に押しづらい。",
+    "meaning": "Cái nút này nhỏ quá nên thật sự khó bấm.",
+    "explanation": "Mẫu: Vます＋づらい (khó... — sắc thái chủ quan) | BẢN CHẤT: づらい cũng nghĩa 'khó...' nhưng mang sắc thái chủ quan, cảm giác khó chịu hơn にくい. TẠI SAO CHỌN: 押し＋づらい = 押しづらい ('khó bấm'); 小さくて là nguyên nhân nối bằng て. ★ là 小さ くて — nó phải đứng ngay trước 本当に押しづらい để giải thích 'vì sao khó bấm'. MẸO: づらい・にく い・やすい đều gắn chặt vào động từ bỏ ます, cứ ghép chúng lại với nhau trước."
+  },
+  {
+    "id": 2049,
+    "level": "N3",
+    "part": 2,
+    "prefix": "母は早く",
+    "suffix": "言っていた。",
+    "choices": [
+      "宿題を",
+      "と",
+      "なさい",
+      "やり"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "母は早く宿題をやりなさいと言っていた。",
+    "meaning": "Mẹ đã bảo là 'làm bài tập nhanh lên'.",
+    "explanation": "Mẫu: Vなさい (mệnh lệnh lịch sự) | BẢN CHẤT: なさい là dạng mệnh lệnh lịch sự ('hãy...'), thường dùng khi người lớn nói với trẻ nhỏ. TẠI SAO CHỌN: やり＋なさい = やりなさい ('hãy làm đi'); と trích dẫn lời nói gián tiếp (と言っていた = 'đã bảo rằng...'). ★ là なさい — nó phải dính liền sau やり để tạo thành mệnh lệnh hoàn chỉnh, không thể tách rời."
+  },
+  {
+    "id": 2050,
+    "level": "N3",
+    "part": 2,
+    "prefix": "今宿題",
+    "suffix": "してください。",
+    "choices": [
+      "を",
+      "静かに",
+      "している",
+      "から"
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "今宿題をしているから静かにしてください。",
+    "meaning": "Vì đang làm bài tập nên làm ơn giữ yên lặng.",
+    "explanation": "Mẫu: 〜から (chỉ lý do) | BẢN CHẤT: から đứng cuối mệnh đề để nêu lý do ('vì...'). TẠI SAO CHỌN: 宿題をしている ('đang làm bài tập') là mệnh đề lý do, から phải đứng ngay sau nó; 静かにしてください là yêu cầu chính. ★ là から — dấu hiệu 'khóa' vị trí: mệnh đề lý do luôn đứng trước kết luận."
+  },
+  {
+    "id": 2051,
+    "level": "N3",
+    "part": 2,
+    "prefix": "この温泉施設",
+    "suffix": "なんだよ！",
+    "choices": [
+      "24時間",
+      "放題",
+      "は",
+      "入り"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "この温泉施設は24時間入り放題なんだよ！",
+    "meaning": "Khu suối nước nóng này được tắm thỏa thích 24 giờ đấy!",
+    "explanation": "Mẫu: Vます＋放題 (thỏa thích...) | BẢN CHẤT: 放題 gắn sau động từ bỏ ます, nghĩa là '...thỏa thích, bao nhiêu cũng được' (ví dụ 食べ放題 = ăn thả ga). TẠI SAO CHỌN: 入り＋放題 = 入り放題 ('tắm thỏa thích'); 24時間 là cụm thời gian đứng trước. ★ là 入り — phải dính sát 放題 để tạo từ ghép, không mảnh nào chen vào được."
+  },
+  {
+    "id": 2052,
+    "level": "N3",
+    "part": 2,
+    "prefix": "効率的な",
+    "suffix": "研究しているんだ。",
+    "choices": [
+      "やり方",
+      "勉強",
+      "を",
+      "の"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "効率的な勉強のやり方を研究しているんだ。",
+    "meaning": "Tôi đang nghiên cứu cách học hiệu quả.",
+    "explanation": "Mẫu: NのN (bổ nghĩa danh từ) | BẢN CHẤT: の nối hai danh từ khi danh từ trước bổ nghĩa cho danh từ sau. TẠI SAO CHỌN: 勉強のやり 方 ('cách học') — 勉強 bổ nghĩa cho やり方; を đánh dấu tân ngữ của 研究する. ★ là やり方 — nó phải đứng ngay sau 勉強の để hoàn thành cụm danh từ trước khi gặp を."
+  },
+  {
+    "id": 2053,
+    "level": "N3",
+    "part": 2,
+    "prefix": "レストラン",
+    "suffix": "できている。",
+    "choices": [
+      "前に",
+      "行列",
+      "が",
+      "の"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "レストランの前に行列ができている。",
+    "meaning": "Trước nhà hàng đang có hàng người xếp hàng dài.",
+    "explanation": "Mẫu: 〜ができる (hình thành, xuất hiện) | BẢN CHẤT: 行列ができる nghĩa là 'hình thành hàng người xếp hàng'. TẠI SAO CHỌN: レストランの前に ('trước nhà hàng') là cụm địa điểm; 行列が là chủ ngữ của できている. ★ là 行列 — danh từ chính của chủ ngữ phải đứng ngay trước trợ từ が, vị trí 'khóa' cứng."
+  },
+  {
+    "id": 2054,
+    "level": "N3",
+    "part": 2,
+    "prefix": "申し訳",
+    "suffix": "でお待ちください。",
+    "choices": [
+      "が",
+      "ありません",
+      "ここ",
+      "しばらく"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "申し訳ありませんが、しばらくここでお待ちください。",
+    "meaning": "Xin lỗi, xin quý khách vui lòng đợi ở đây một lát.",
+    "explanation": "Mẫu: 申し訳ありませんが (mẫu câu xin lỗi mở đầu) | BẢN CHẤT: 申し訳ありませんが là mẫu câu xin lỗi mở đầu ('xin lỗi nhưng...'), luôn đi nguyên cụm. TẠI SAO CHỌN: 申し訳＋ありません tạo thành cụm xin lỗi cố định; しばらくここで ('ở đây một lát') là cụm trạng ngữ của お待ちください. ★ là しばらく — trạng từ chỉ khoảng thời gian đứng đầu cụm trạng ngữ, vị trí 'khóa' cứng. MẸO: thấy 申し訳 thì ghép ngay với ありません."
+  },
+  {
+    "id": 2055,
+    "level": "N3",
+    "part": 2,
+    "prefix": "",
+    "suffix": "いたします。",
+    "choices": [
+      "について",
+      "ご連絡",
+      "明日の",
+      "スケジュール"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "明日のスケジュールについてご連絡いたします。",
+    "meaning": "Tôi xin liên lạc về lịch trình ngày mai.",
+    "explanation": "Mẫu: 〜について (về...) ＋ ご連絡いたします (khiêm nhường ngữ) | BẢN CHẤT: について nghĩa là 'về...'; ご連絡いたします là khiêm nhường ngữ của 連絡します ('tôi xin liên lạc'). TẠI SAO CHỌN: 明日のスケジュール ('lịch trình ngày mai') là cụm danh từ hoàn chỉnh, について phải đứng ngay sau nó; ご連絡 là tân ngữ. ★ là について — vị trí 'khóa' cứng sau cụm danh từ."
+  },
+  {
+    "id": 2056,
+    "level": "N3",
+    "part": 2,
+    "prefix": "パソコン",
+    "suffix": "返事を書いた。",
+    "choices": [
+      "を",
+      "開いて",
+      "確認して",
+      "メールを"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "パソコンを開いてメールを確認して返事を書いた。",
+    "meaning": "Tôi đã mở máy tính, kiểm tra mail rồi viết thư trả lời.",
+    "explanation": "Mẫu: Vて nối chuỗi hành động liên tiếp | BẢN CHẤT: Vて dùng để nối các hành động xảy ra liên tiếp theo thứ tự thời gian. TẠI SAO CHỌN: パソ コンを開いて → メールを確認して → 返事を書いた — mở máy, kiểm tra mail, rồi viết thư trả lời; trình tự thời gian không thể đảo. ★ là メールを — tân ngữ phải đứng ngay trước 確認して. MẸO: với dạng Vて liên tiếp, hãy sắp xếp theo trình tự thời gian thực tế."
+  },
+  {
+    "id": 2057,
+    "level": "N3",
+    "part": 2,
+    "prefix": "家に",
+    "suffix": "買えなかった。",
+    "choices": [
+      "が",
+      "昼ご飯",
+      "財布",
+      "を忘れて"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "家に財布を忘れて昼ご飯が買えなかった。",
+    "meaning": "Vì để quên ví ở nhà nên tôi đã không mua được cơm trưa.",
+    "explanation": "Mẫu: Vて (chỉ nguyên nhân) ＋ động từ khả năng phủ định | BẢN CHẤT: Vて có thể diễn tả nguyên nhân ('vì...'); 買えなかった là thể khả năng phủ định ('đã không thể mua'). TẠI SAO CHỌN: 財布を忘れて ('vì để quên ví') là nguyên nhân đứng trước kết quả 昼ご飯が 買えなかった. ★ là 昼ご飯 — chủ ngữ của 買えない phải đứng ngay trước が. LỖI HAY MẮC: với động từ khả năng (買える), tân ngữ thường đi với が chứ không phải を."
+  },
+  {
+    "id": 2058,
+    "level": "N3",
+    "part": 2,
+    "prefix": "祖母は",
+    "suffix": "読んでいる。",
+    "choices": [
+      "毎朝",
+      "かけて",
+      "新聞を",
+      "眼鏡を"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "祖母は毎朝眼鏡をかけて新聞を読んでいる。",
+    "meaning": "Bà tôi mỗi sáng đều đeo kính đọc báo.",
+    "explanation": "Mẫu: Vて (trạng thái kèm theo) | BẢN CHẤT: 眼鏡をかけて ('đeo kính mà...') — Vて diễn tả trạng thái kèm theo khi thực hiện hành động chính. TẠI SAO CHỌN: 毎朝 là trạng từ thời gian đứng đầu; 眼鏡をかけて là trạng thái kèm theo, 新聞を 読んでいる là hành động chính. ★ là かけて — Vて diễn tả trạng thái 'đeo kính mà...' phải đứng ngay sau tân ngữ 眼鏡を."
+  },
+  {
+    "id": 2059,
+    "level": "N3",
+    "part": 2,
+    "prefix": "先生は",
+    "suffix": "書いている。",
+    "choices": [
+      "今",
+      "に",
+      "字を",
+      "黒板"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "先生は今黒板に字を書いている。",
+    "meaning": "Thầy giáo đang viết chữ lên bảng.",
+    "explanation": "Mẫu: 〜に〜を書く (viết cái gì lên đâu) | BẢN CHẤT: に chỉ nơi chốn chịu tác động, を chỉ tân ngữ trực tiếp. TẠI SAO CHỌN: 黒板に ('lên bảng') là cụm nơi chốn, 字を ('chữ') là tân ngữ của 書く; 今 là trạng từ thời gian đứng đầu. ★ là に — trợ từ chỉ nơi chốn phải dính sát ngay sau 黒板, vị trí 'khóa' cứng."
+  },
+  {
+    "id": 2060,
+    "level": "N3",
+    "part": 2,
+    "prefix": "父は",
+    "suffix": "をしている。",
+    "choices": [
+      "のために",
+      "健康",
+      "ジョギング",
+      "毎日"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "父は健康のために毎日ジョギングをしている。",
+    "meaning": "Bố tôi chạy bộ mỗi ngày vì sức khỏe.",
+    "explanation": "Mẫu: 〜のために (để... / vì...) | BẢN CHẤT: のために diễn tả mục đích ('để...') hoặc lý do ('vì...'). TẠI SAO CHỌN: 健康のために ('vì sức khỏe') là cụm mục đích đứng đầu vế; 毎日ジョギングをする là hành động chính. ★ là 毎日 — trạng từ tần suất phải đứng ngay trước cụm động từ ジョギングをする."
+  },
+  {
+    "id": 2061,
+    "level": "N3",
+    "part": 2,
+    "prefix": "床に",
+    "suffix": "なっているよ。",
+    "choices": [
+      "が",
+      "ままに",
+      "財布",
+      "落ちた"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "床に財布が落ちたままになっているよ。",
+    "meaning": "Ví đang nằm chỏng chơ trên sàn kìa (bị đánh rơi mà chưa nhặt lên).",
+    "explanation": "Mẫu: Vた＋まま (giữ nguyên trạng thái) | BẢN CHẤT: まま nghĩa là 'cứ để nguyên như vậy'; 落ちたまま = 'cứ nằm đó sau khi bị đánh rơi'. TẠI SAO CHỌN: 財布が落ちた là mệnh đề hoàn chỉnh ('ví bị rơi'), まま phải dính ngay sau động từ thể た. ★ là 落 ちた — nó phải đứng sát まま, không mảnh nào chen vào được. MẸO: thấy まま thì ghép ngay với động từ thể た đứng trước nó."
+  },
+  {
+    "id": 2062,
+    "level": "N3",
+    "part": 2,
+    "prefix": "すみませんが、",
+    "suffix": "いただけませんか？",
+    "choices": [
+      "だけ",
+      "して",
+      "もう少し",
+      "静かに"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "すみませんが、もう少しだけ静かにしていただけませんか？",
+    "meaning": "Xin lỗi, anh/chị có thể giữ yên lặng hơn một chút nữa được không ạ?",
+    "explanation": "Mẫu: 〜ていただけませんか (yêu cầu rất lịch sự) | BẢN CHẤT: 〜ていただけませんか là mẫu yêu cầu rất lịch sự ('xin vui lòng... có được không ạ?'). TẠI SAO CHỌN: もう少しだけ ('thêm một chút nữa thôi') là cụm mức độ; 静かにして là yêu cầu chính. ★ là 静かに — trạng từ phải đứng ngay trước して để bổ nghĩa cho động từ. LỖI HAY MẮC: だけ ở đây bổ nghĩa cho もう少し ('chỉ một chút thôi'), đừng tách nó ra khỏi もう少し."
+  },
+  {
+    "id": 2063,
+    "level": "N3",
+    "part": 2,
+    "prefix": "まず本を",
+    "suffix": "発表の準備をする。",
+    "choices": [
+      "読んで",
+      "に",
+      "まとめて",
+      "ノート"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "まず本を読んでノートにまとめて発表の準備をする。",
+    "meaning": "Trước tiên đọc sách, tổng hợp vào sổ rồi chuẩn bị cho buổi thuyết trình.",
+    "explanation": "Mẫu: Vて nối chuỗi hành động ＋ 〜にまとめる | BẢN CHẤT: Vて nối các hành động theo trình tự: đọc sách → tổng hợp vào sổ → chuẩn bị thuyết trình. TẠI SAO CHỌN: ノートにまとめる ('tổng hợp vào sổ') là cụm cố định; 本を読んで là hành động đầu tiên. ★ là に — trợ từ に phải dính sát ngay sau ノート, không thể tách. MẸO: sắp xếp theo trình tự thời gian thực tế thì không bao giờ sai."
+  },
+  {
+    "id": 2064,
+    "level": "N3",
+    "part": 2,
+    "prefix": "頭がすごく痛かった",
+    "suffix": "にしたんだ。",
+    "choices": [
+      "我慢できなくて",
+      "早く",
+      "ので",
+      "寝ること"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "頭がすごく痛かったので我慢できなくて早く寝ることにしたんだ。",
+    "meaning": "Vì đầu đau quá không chịu nổi nên tôi đã quyết định đi ngủ sớm.",
+    "explanation": "Mẫu: 〜ので (vì...) ＋ 〜ことにする (quyết định) | BẢN CHẤT: ので nêu lý do một cách nhẹ nhàng, khách quan; 〜ことにする diễn tả quyết định của người nói. TẠI SAO CHỌN: 頭がすごく痛かったので ('vì đầu đau quá') là mệnh đề lý do đứng đầu; 我慢 できなくて nối tiếp nguyên nhân thứ hai; 早く寝ること là nội dung quyết định. ★ là 早く — trạng từ phải đứng ngay trước 寝ること. MẸO: ので luôn 'khóa' ở cuối mệnh đề lý do."
+  },
+  {
+    "id": 2065,
+    "level": "N3",
+    "part": 2,
+    "prefix": "リラックスできる音楽",
+    "suffix": "のが好きなんだ。",
+    "choices": [
+      "ながら",
+      "を",
+      "聞き",
+      "勉強する"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "リラックスできる音楽を聞きながら勉強するのが好きなんだ。",
+    "meaning": "Tôi thích vừa nghe nhạc thư giãn vừa học bài.",
+    "explanation": "Mẫu: Vながら (vừa... vừa...) ＋ 〜のが好き | BẢN CHẤT: ながら diễn tả hai hành động diễn ra đồng thời; 〜のが好き là 'thích việc...'. TẠI SAO CHỌN: 音楽を聞きながら ('vừa nghe nhạc') là cụm trạng ngữ; 勉強するのが好きなんだ là mệnh đề chính. ★ là ながら — nó phải dính sát 聞き (động từ bỏ ます), không thể tách. MẸO: ながら luôn đi ngay sau động từ bỏ ます."
+  },
+  {
+    "id": 2066,
+    "level": "N3",
+    "part": 2,
+    "prefix": "日本に",
+    "suffix": "なった。",
+    "choices": [
+      "来て",
+      "好きに",
+      "寿司が",
+      "から"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "日本に来てから寿司が好きになった。",
+    "meaning": "Từ khi đến Nhật, tôi đã trở nên thích sushi.",
+    "explanation": "Mẫu: 〜てから (sau khi...) ＋ 〜になる | BẢN CHẤT: てから nhấn mạnh 'sau khi đã... thì...'; 好きになる = 'trở nên thích'. TẠI SAO CHỌN: 日本に 来てから ('từ sau khi đến Nhật') là cụm thời gian đứng đầu; 寿司が好きに là vị ngữ. ★ là 寿司が — chủ ngữ phải đứng ngay trước 好きに, vị trí 'khóa' cứng."
+  },
+  {
+    "id": 2067,
+    "level": "N3",
+    "part": 2,
+    "prefix": "事務室で",
+    "suffix": "をしてください。",
+    "choices": [
+      "書類",
+      "サイン",
+      "に",
+      "この"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "事務室でこの書類にサインをしてください。",
+    "meaning": "Xin hãy ký vào tài liệu này tại văn phòng.",
+    "explanation": "Mẫu: 〜にサインする (ký vào...) | BẢN CHẤT: に chỉ đối tượng/nơi chịu tác động của hành động ký. TẠI SAO CHỌN: この書類に ('vào tài liệu này') là cụm cố định; 事務室で là địa điểm. ★ là に — trợ từ に phải đứng ngay sau この書類 để hoàn thành cụm 'ký vào đâu'. MẸO: サインする luôn đi với に (ký VÀO cái gì)."
+  },
+  {
+    "id": 2068,
+    "level": "N3",
+    "part": 2,
+    "prefix": "テーブル",
+    "suffix": "飾ってある。",
+    "choices": [
+      "に",
+      "赤い花",
+      "が",
+      "の上"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "テーブルの上に赤い花が飾ってある。",
+    "meaning": "Trên bàn đang trưng hoa đỏ.",
+    "explanation": "Mẫu: 〜てある (trạng thái kết quả của hành động có chủ ý) | BẢN CHẤT: てある diễn tả trạng thái còn lưu lại sau khi ai đó đã cố ý làm gì (飾ってある = 'đang được trưng'). TẠI SAO CHỌN: テーブルの上に ('trên bàn') là cụm địa điểm; 赤い花が là chủ ngữ. ★ là 赤い花 — chủ ngữ phải đứng ngay trước が. LỖI HAY MẮC: đừng nhầm てある với ている — てある nhấn mạnh KẾT QUẢ còn lại, không phải hành động đang diễn ra."
+  },
+  {
+    "id": 2069,
+    "level": "N3",
+    "part": 2,
+    "prefix": "晩ご飯",
+    "suffix": "ある。",
+    "choices": [
+      "の",
+      "買って",
+      "全部",
+      "材料は"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "晩ご飯の材料は全部買ってある。",
+    "meaning": "Nguyên liệu cho bữa tối đã được mua đầy đủ hết rồi.",
+    "explanation": "Mẫu: 〜てある (trạng thái kết quả) | BẢN CHẤT: 買ってある = 'đã mua (và giờ vẫn còn đó)' — nhấn mạnh kết quả còn lưu lại. TẠI SAO CHỌN: 晩ご飯の材料は ('nguyên liệu bữa tối') là chủ đề; 全部 là trạng từ chỉ phạm vi ('tất cả'). ★ là 全部 — nó phải đứng ngay trước 買ってある để bổ nghĩa cho động từ. So sánh với câu 68 để thấy てある dùng rất linh hoạt."
+  },
+  {
+    "id": 2070,
+    "level": "N3",
+    "part": 2,
+    "prefix": "毎日",
+    "suffix": "みる。",
+    "choices": [
+      "で",
+      "日本語",
+      "書いて",
+      "日記を"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "毎日日本語で日記を書いてみる。",
+    "meaning": "Tôi sẽ thử viết nhật ký bằng tiếng Nhật mỗi ngày.",
+    "explanation": "Mẫu: 〜てみる (thử...) | BẢN CHẤT: てみる nghĩa là 'thử làm...' để xem kết quả ra sao. TẠI SAO CHỌN: 日本語で ('bằng tiếng Nhật') là cụm phương tiện; 日記を書いてみる ('thử viết nhật ký') là cụm động từ chính. ★ là 日記を — tân ngữ phải đứng ngay trước động từ, vị trí 'khóa' cứng. MẸO: thấy みる ở cuối thì ghép ngay với Vて đứng trước nó."
+  },
+  {
+    "id": 2071,
+    "level": "N3",
+    "part": 2,
+    "prefix": "友達と",
+    "suffix": "ところだ。",
+    "choices": [
+      "で",
+      "今",
+      "電話",
+      "話している"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "友達と今電話で話しているところだ。",
+    "meaning": "Ngay lúc này tôi đang nói chuyện điện thoại với bạn.",
+    "explanation": "Mẫu: 〜ているところだ (ngay lúc này đang...) | BẢN CHẤT: ところだ gắn sau Vている để nhấn mạnh 'ngay lúc này đang...'. TẠI SAO CHỌN: 友達と今 ('với bạn, bây giờ') là cụm bổ nghĩa; 電話で ('qua điện thoại') là phương tiện. ★ là で — trợ từ phương tiện phải đứng ngay sau 電話. MẸO: ところだ luôn 'khóa' ở cuối câu."
+  },
+  {
+    "id": 2072,
+    "level": "N3",
+    "part": 2,
+    "prefix": "駅",
+    "suffix": "ませんか？",
+    "choices": [
+      "まで",
+      "この荷物",
+      "いただけ",
+      "を運んで"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "駅までこの荷物を運んでいただけませんか？",
+    "meaning": "Bạn có thể mang giúp tôi hành lý này đến ga được không?",
+    "explanation": "Mẫu: 〜ていただけませんか (nhờ vả rất lịch sự) | BẢN CHẤT: 〜ていただけませんか là mẫu nhờ vả rất lịch sự. TẠI SAO CHỌN: 駅まで ('đến ga') là đích đến; この荷物を運んで ('mang hành lý này') là nội dung nhờ vả. ★ là を運んで — cụm tân ngữ + Vて phải đứng ngay trước いただけ để tạo mẫu nhờ vả 〜ていただけませんか. MẸO: いただけませんか luôn đi ngay sau Vて."
+  },
+  {
+    "id": 2073,
+    "level": "N3",
+    "part": 2,
+    "prefix": "確認したら満席でした",
+    "suffix": "本当に良かった。",
+    "choices": [
+      "先に",
+      "おいて",
+      "予約して",
+      "ので"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "確認したら満席でしたので、先に予約しておいて本当に良かった。",
+    "meaning": "Lúc kiểm tra thì đã hết chỗ, nên thật may là tôi đã đặt bàn từ trước.",
+    "explanation": "Mẫu: Vて＋おく (làm sẵn, chuẩn bị trước) | BẢN CHẤT: ておく nghĩa là 'làm sẵn từ trước để chuẩn bị'. TẠI SAO CHỌN: 予約しておく ('đặt trước') là cụm cố định; ので nối lý do (満席でしたので = 'vì đã hết chỗ'); 先に ('từ trước') là trạng từ. ★ là 予約して — nó phải dính sát おいて để tạo ておく. MẸO: thấy おいて/おく ở cuối thì tìm ngay Vて đứng trước nó."
+  },
+  {
+    "id": 2074,
+    "level": "N3",
+    "part": 2,
+    "prefix": "妹は",
+    "suffix": "食べない。",
+    "choices": [
+      "ばかり",
+      "食べて",
+      "お菓子",
+      "ご飯を"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "妹はお菓子ばかり食べてご飯を食べない。",
+    "meaning": "Em gái tôi chỉ toàn ăn bánh kẹo mà không chịu ăn cơm.",
+    "explanation": "Mẫu: 〜ばかり (chỉ toàn...) | BẢN CHẤT: ばかり diễn tả 'chỉ toàn...', thường mang sắc thái chê trách. TẠI SAO CHỌN: お菓子ばかり ('chỉ toàn bánh kẹo') là cụm cố định; 食べて nối với vế sau ご飯を食べない. ★ là 食べて — Vて phải đứng ngay sau ばかり để nối hai vế ('toàn ăn bánh kẹo NÊN không ăn cơm'). MẸO: ばかり luôn dính sát danh từ mà nó nhấn mạnh."
+  },
+  {
+    "id": 2075,
+    "level": "N3",
+    "part": 2,
+    "prefix": "私に",
+    "suffix": "ください。",
+    "choices": [
+      "を",
+      "その",
+      "お菓子",
+      "取って"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "私にそのお菓子を取ってください。",
+    "meaning": "Hãy lấy cho tôi cái bánh kẹo kia.",
+    "explanation": "Mẫu: 〜に〜を取ってください (lấy giúp...) | BẢN CHẤT: 取る nghĩa là 'lấy, cầm lấy'; 〜てください là yêu cầu. TẠI SAO CHỌN: 私に ('cho tôi') là đối tượng nhận; そのお菓子を là tân ngữ hoàn chỉnh. ★ là を — trợ từ tân ngữ phải dính sát ngay sau cụm danh từ そのお菓子, vị trí 'khóa' cứng."
+  },
+  {
+    "id": 2076,
+    "level": "N3",
+    "part": 2,
+    "prefix": "このシャツを",
+    "suffix": "と思うよ。",
+    "choices": [
+      "着て",
+      "みて",
+      "似合う",
+      "一度"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "このシャツを一度着てみて似合うと思うよ。",
+    "meaning": "Mặc thử cái áo này một lần xem, tôi nghĩ là hợp với bạn đấy.",
+    "explanation": "Mẫu: 〜てみる (thử...) | BẢN CHẤT: てみる = 'thử làm... xem sao'. TẠI SAO CHỌN: 一度 ('một lần') là trạng từ số lần đứng đầu cụm động từ; 着てみる ('mặc thử') là cụm cố định; 似合うと思う ('tôi nghĩ là hợp') là nhận định. ★ là み て — phải dính sát 着て để tạo てみる. Trình tự: mặc thử TRƯỚC rồi mới nhận xét."
+  },
+  {
+    "id": 2077,
+    "level": "N3",
+    "part": 2,
+    "prefix": "私の趣味",
+    "suffix": "ことだ。",
+    "choices": [
+      "料理",
+      "は",
+      "作る",
+      "を"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "私の趣味は料理を作ることだ。",
+    "meaning": "Sở thích của tôi là nấu ăn.",
+    "explanation": "Mẫu: Vる＋こと (danh từ hóa) | BẢN CHẤT: こと biến động từ thành danh từ ('việc...'). TẠI SAO CHỌN: 料理を作ること ('việc nấu ăn') là cụm danh từ hoàn chỉnh làm vị ngữ; 私の趣味は là chủ đề. ★ là を — trợ từ tân ngữ phải dính sát ngay sau 料理 để tạo tân ngữ của 作る. MẸO: こと/の danh từ hóa luôn 'khóa' ngay sau động từ thể thường."
+  },
+  {
+    "id": 2078,
+    "level": "N3",
+    "part": 2,
+    "prefix": "留学する",
+    "suffix": "貯めている。",
+    "choices": [
+      "一生懸命",
+      "を",
+      "お金",
+      "ために"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "留学するためにお金を一生懸命貯めている。",
+    "meaning": "Tôi đang cố gắng tiết kiệm tiền để đi du học.",
+    "explanation": "Mẫu: 〜ために (để... — mục đích) | BẢN CHẤT: ために diễn tả mục đích ('để...'). TẠI SAO CHỌN: 留学するために ('để đi du học') là cụm mục đích đứng đầu; お金を一生懸命貯めている là hành động chính. ★ là を — trợ từ tân ngữ phải đứng ngay sau お金. MẸO: ために luôn 'khóa' ở cuối mệnh đề mục đích."
+  },
+  {
+    "id": 2079,
+    "level": "N3",
+    "part": 2,
+    "prefix": "花が",
+    "suffix": "をやる。",
+    "choices": [
+      "ように",
+      "水",
+      "毎日",
+      "枯れない"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "花が枯れないように毎日水をやる。",
+    "meaning": "Tôi tưới nước cho hoa mỗi ngày để hoa không bị héo.",
+    "explanation": "Mẫu: 〜ように (để... — mục đích) | BẢN CHẤT: ように diễn tả mục đích, thường đi với động từ thể phủ định hoặc khả năng. TẠI SAO CHỌN: 花が枯れないように ('để hoa không bị héo') là mệnh đề mục đích; 毎日水をやる là hành động. ★ là 毎日 — trạng từ tần suất phải đứng ngay trước cụm động từ 水をやる. LỖI HAY MẮC: ように khác た めに ở chỗ ように KHÔNG dùng khi vế mục đích là hành động có chủ ý trực tiếp của người nói."
+  },
+  {
+    "id": 2080,
+    "level": "N3",
+    "part": 2,
+    "prefix": "健康の",
+    "suffix": "ようにしている。",
+    "choices": [
+      "夜11時",
+      "ため",
+      "寝る",
+      "前に"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "健康のため夜11時前に寝るようにしている。",
+    "meaning": "Vì sức khỏe, tôi đang cố gắng duy trì thói quen đi ngủ trước 11 giờ đêm.",
+    "explanation": "Mẫu: 〜ようにしている (nỗ lực duy trì thói quen) | BẢN CHẤT: ようにしている diễn tả nỗ lực duy trì một thói quen tốt. TẠI SAO CHỌN: 健康のため ('vì sức khỏe') là lý do; 夜11時前に ('trước 11 giờ đêm') là cụm thời gian; 寝るようにしている là cụm cố định. ★ là 前に — に phải dính sát ngay sau 夜11時前, vị trí 'khóa' cứng. MẸO: ようにしている luôn đi với Vる/V ない."
+  },
+  {
+    "id": 2081,
+    "level": "N3",
+    "part": 3,
+    "prefix": "今朝",
+    "suffix": "忘れた。",
+    "choices": [
+      "飲む",
+      "の",
+      "を",
+      "薬を"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "今朝薬を飲むのを忘れた。",
+    "meaning": "Sáng nay tôi đã quên uống thuốc.",
+    "explanation": "Mẫu: Vるのを忘れる (quên làm...) | BẢN CHẤT: の danh từ hóa mệnh đề để làm tân ngữ của 忘れる ('quên việc...'). TẠI SAO CHỌN: 薬を飲 む ('uống thuốc') là mệnh đề được danh từ hóa bằng の, rồi làm tân ngữ của 忘れた. ★ là の — từ danh từ hóa phải dính sát ngay sau động từ 飲む. LỖI HAY MẮC: phân biệt 飲むのを忘れた ('quên uống' — chưa uống) với 飲んだのを忘れた ('quên mất là mình đã uống rồi')."
+  },
+  {
+    "id": 2082,
+    "level": "N3",
+    "part": 3,
+    "prefix": "健康",
+    "suffix": "運動している。",
+    "choices": [
+      "毎日",
+      "を",
+      "のに",
+      "保つ"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "健康を保つのに毎日運動している。",
+    "meaning": "Tôi tập thể dục mỗi ngày để giữ gìn sức khỏe.",
+    "explanation": "Mẫu: 〜のに (để... / cho việc... — mục đích) | BẢN CHẤT: のに ở đây diễn tả mục đích/công dụng ('để...', 'cho việc...'), khác với のに nghĩa 'thế mà' (ngược nghĩa). TẠI SAO CHỌN: 健康を保つのに ('để giữ gìn sức khỏe') là cụm mục đích; 毎日運動し ている là hành động. ★ là のに — nó phải đứng ngay sau 保つ để hoàn thành cụm mục đích. MẸO: のに sau động từ thể thường + hành động có chủ ý = 'để...'."
+  },
+  {
+    "id": 2083,
+    "level": "N3",
+    "part": 3,
+    "prefix": "今",
+    "suffix": "ところだ。",
+    "choices": [
+      "レポート",
+      "提出する",
+      "を",
+      "から"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "今からレポートを提出するところだ。",
+    "meaning": "Tôi sắp đi nộp báo cáo ngay bây giờ.",
+    "explanation": "Mẫu: 〜ところだ (sắp...) | BẢN CHẤT: ところだ gắn sau Vる diễn tả 'sắp làm...'. TẠI SAO CHỌN: 今から ('ngay từ bây giờ') là cụm thời gian; レポートを提出する ('nộp báo cáo') là hành động sắp làm. ★ là を — tân ngữ phải đứng ngay trước 提出する. MẸO: ところだ luôn 'khóa' ở cuối câu."
+  },
+  {
+    "id": 2084,
+    "level": "N3",
+    "part": 3,
+    "prefix": "疲れている",
+    "suffix": "がある。",
+    "choices": [
+      "電車で",
+      "寝過ごす",
+      "こと",
+      "と"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "疲れていると電車で寝過ごすことがある。",
+    "meaning": "Những lúc mệt, thỉnh thoảng tôi ngủ quên trên tàu điện.",
+    "explanation": "Mẫu: 〜ことがある (thỉnh thoảng...) | BẢN CHẤT: ことがある diễn tả việc thỉnh thoảng xảy ra. TẠI SAO CHỌN: 疲れていると ('khi mệt') là mệnh đề điều kiện; 電車で寝過ごす ('ngủ quên trên tàu') là sự việc. ★ là 寝過ごす — động từ phải dính sát ngay trước こと để danh từ hóa. MẸO: ことがある luôn đi sau Vる/Vない."
+  },
+  {
+    "id": 2085,
+    "level": "N3",
+    "part": 3,
+    "prefix": "彼",
+    "suffix": "言っている。",
+    "choices": [
+      "文句",
+      "は",
+      "ばかり",
+      "いつも"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼はいつも文句ばかり言っている。",
+    "meaning": "Anh ta lúc nào cũng chỉ toàn than phiền.",
+    "explanation": "Mẫu: 〜ばかり (chỉ toàn...) | BẢN CHẤT: ばかり nhấn mạnh 'chỉ toàn...', mang sắc thái chê trách. TẠI SAO CHỌN: 彼はいつも ('anh ta lúc nào cũng') là chủ đề + trạng từ; 文句ばかり ('chỉ toàn lời than phiền') là cụm cố định. ★ là 文句 — danh từ chính phải dính sát ngay trước ばかり, không thể tách."
+  },
+  {
+    "id": 2086,
+    "level": "N3",
+    "part": 3,
+    "prefix": "雨が",
+    "suffix": "干した。",
+    "choices": [
+      "洗濯物",
+      "を",
+      "うちに",
+      "降らない"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "雨が降らないうちに洗濯物を干した。",
+    "meaning": "Tôi đã tranh thủ phơi quần áo trong lúc trời chưa mưa.",
+    "explanation": "Mẫu: 〜うちに (trong lúc còn...) | BẢN CHẤT: うちに nghĩa là 'trong lúc còn...', nhấn mạnh tranh thủ lúc điều kiện còn thuận lợi. TẠI SAO CHỌN: 雨が降らないうちに ('trong lúc trời chưa mưa') là mệnh đề thời gian; 洗濯物を干した là hành động chính. ★ là 洗濯物 — tân ngữ phải đứng ngay trước を, vị trí 'khóa' cứng. MẸO: うちに khác あいだ に ở chỗ nó nhấn mạnh 'tranh thủ lúc còn kịp'."
+  },
+  {
+    "id": 2087,
+    "level": "N3",
+    "part": 3,
+    "prefix": "道が分から",
+    "suffix": "と良いよ。",
+    "choices": [
+      "なくなったら",
+      "スマホで",
+      "見る",
+      "地図を"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "道が分からなくなったらスマホで地図を見ると良いよ。",
+    "meaning": "Nếu không biết đường thì xem bản đồ trên điện thoại là tốt đấy.",
+    "explanation": "Mẫu: 〜たら (nếu...) ＋ 〜と良い (lời khuyên) | BẢN CHẤT: たら diễn tả điều kiện giả định ('nếu...'); 〜と良い là lời khuyên ('...thì tốt'). TẠI SAO CHỌN: 道が分からなくなったら ('nếu không biết đường') là mệnh đề điều kiện; スマホで地図を見る là lời khuyên. ★ là 地図を — tân ngữ phải đứng ngay trước động từ 見る. MẸO: たら luôn 'khóa' ở cuối mệnh đề điều kiện."
+  },
+  {
+    "id": 2088,
+    "level": "N3",
+    "part": 3,
+    "prefix": "今度の",
+    "suffix": "いいなあ。",
+    "choices": [
+      "に",
+      "すれば",
+      "合格",
+      "試験"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "今度の試験に合格すればいいなあ。",
+    "meaning": "Ước gì mình đỗ kỳ thi lần này.",
+    "explanation": "Mẫu: 〜ば (thể điều kiện) ＋ いいなあ (ước muốn) | BẢN CHẤT: ば là thể điều kiện ('nếu...'); いいなあ diễn tả ước muốn ('ước gì...'). TẠI SAO CHỌN: 今度の 試験に ('trong kỳ thi lần này') là cụm bổ nghĩa; 合格すれば ('nếu đỗ') là điều kiện. ★ là 合格 — danh từ phải đứng ngay trước すれば để tạo động từ 合格する thể ば. MẸO: すれば・なれば・できれば là những dạng ば hay gặp nhất."
+  },
+  {
+    "id": 2089,
+    "level": "N3",
+    "part": 3,
+    "prefix": "この薬を",
+    "suffix": "下がらない。",
+    "choices": [
+      "と",
+      "が",
+      "飲まない",
+      "熱"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 4,
+    "answer": 2,
+    "full_sentence": "この薬を飲まないと熱が下がらない。",
+    "meaning": "Nếu không uống thuốc này thì cơn sốt sẽ không hạ đâu.",
+    "explanation": "Mẫu: 〜ないと〜ない（phủ định kép ＝ phải/khẳng định mạnh） | BẢN CHẤT: Mẫu 「Vないと〜ない」 là cách nói phủ định kép, nghĩa là “nếu không… thì không…”, tương đương với “phải… mới…”. TẠI SAO CHỌN: Câu cần cặp 「飲まない」＋「と」 đi liền nhau tạo điều kiện, rồi 「熱が」 làm chủ ngữ cho 「下がらない」 — thứ tự duy nhất cho nghĩa hợp lý. Dấu hiệu khóa ★: sau 「と」 phải là một mệnh đề hoàn chỉnh, nên 「が」 (chủ ngữ của 熱) bắt buộc đứng ở ★. MẸO: Thấy 「〜ないと」 + động từ phủ định ở cuối → nghĩ ngay đến mẫu “phải…”."
+  },
+  {
+    "id": 2090,
+    "level": "N3",
+    "part": 3,
+    "prefix": "彼と",
+    "suffix": "つもりだ。",
+    "choices": [
+      "と",
+      "は",
+      "連絡しない",
+      "二度"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼とは二度と連絡しないつもりだ。",
+    "meaning": "Tôi quyết định sẽ không bao giờ liên lạc với anh ấy nữa.",
+    "explanation": "Mẫu: 二度と〜ない（không bao giờ… nữa） | BẢN CHẤT: 「二度と〜ない」 là mẫu cố định nghĩa “không bao giờ… nữa”, thể hiện quyết tâm đoạn tuyệt. TẠI SAO CHỌN: 「二度」 phải đi với 「と」 tạo thành cụm 「二度と」, rồi mới đến động từ phủ định 「連絡しない」. 「彼とは」 (は phân biệt/nhấn mạnh) đứng đầu. Dấu hiệu khóa ★: 「と」 chỉ có thể đứng sau 「二度」 để tạo cụm cố định, nên ★ = 「と」. LỖI HAY MẮC: Người Việt hay tách 「二度」 ra khỏi 「と」 — nhớ đây là một cụm không tách rời."
+  },
+  {
+    "id": 2091,
+    "level": "N3",
+    "part": 3,
+    "prefix": "昨日",
+    "suffix": "しまった。",
+    "choices": [
+      "寝て",
+      "入らないで",
+      "お風呂",
+      "に"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "昨日お風呂に入らないで寝てしまった。",
+    "meaning": "Hôm qua tôi đã đi ngủ mà quên không tắm.",
+    "explanation": "Mẫu: 〜ないで（mà không làm gì）＋ 〜てしまう（tiếc là đã…） | BẢN CHẤT: 「Vないで」 nghĩa là “mà không làm V”, diễn tả hành động bị bỏ qua. 「〜てしまう」 diễn tả sự việc đáng tiếc đã xảy ra. TẠI SAO CHỌN: 「お風呂に」 là cụm nơi chốn phải đi liền nhau, rồi 「入 らないで」 (không tắm) nối với 「寝てしまった」 (đã đi ngủ mất rồi). Dấu hiệu khóa ★: 「で」 trong 「ないで」 phải đứng ngay sau động từ phủ định, nên ★ = 「入らないで」. MẸO: Thấy 「〜てしまっ た」 ở cuối → tìm hành động “bỏ sót” dạng ないで phía trước."
+  },
+  {
+    "id": 2092,
+    "level": "N3",
+    "part": 3,
+    "prefix": "ここでは",
+    "suffix": "してください。",
+    "choices": [
+      "声を",
+      "大きな",
+      "静かに",
+      "出さないで"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "ここでは大きな声を出さないで静かにしてください。",
+    "meaning": "Ở đây xin đừng nói to, hãy giữ yên lặng.",
+    "explanation": "Mẫu: 〜ないでください（xin đừng…） | BẢN CHẤT: 「Vないでください」 là mẫu yêu cầu lịch sự “xin đừng làm V”. TẠI SAO CHỌN: 「大きな声 を」 là tân ngữ phải đi liền nhau, 「出さないで」 (đừng phát ra) nối trực tiếp với tân ngữ, cuối cùng 「静かにしてください」 bổ sung cách thức. Dấu hiệu khóa ★: 「で」 của 「ないで」 phải đứng ngay sau 「出さない」, nên ★ = 「出さないで」. LỖI HAY MẮC: Đừng nhầm với 「なくてください」 (sai ngữ pháp) — mẫu đúng luôn là ないで."
+  },
+  {
+    "id": 2093,
+    "level": "N3",
+    "part": 3,
+    "prefix": "疲れて",
+    "suffix": "しまった。",
+    "choices": [
+      "宿題を",
+      "に",
+      "寝て",
+      "やらず"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "疲れて宿題をやらずに寝てしまった。",
+    "meaning": "Vì mệt quá nên tôi đã đi ngủ mà chưa làm bài tập.",
+    "explanation": "Mẫu: 〜ずに ＝ 〜ないで（mà không…） | BẢN CHẤT: 「Vずに」 là dạng văn viết/trang trọng của 「Vないで」, nghĩa “mà không làm V”. TẠI SAO CHỌN: 「宿題を」 (tân ngữ) + 「やらず」 (không làm) + 「に」 tạo thành 「やらずに」 = “mà không làm”, rồi nối với 「寝てしまった」. Dấu hiệu khóa ★: 「に」 bắt buộc đứng sau 「やらず」 để hoàn thành mẫu, nên ★ = 「に」. MẸO: 「ず」 luôn đi với 「に」 (ずに) — thấy ず là tìm に ngay sau."
+  },
+  {
+    "id": 2094,
+    "level": "N3",
+    "part": 3,
+    "prefix": "怪我をしない",
+    "suffix": "ストレッチする。",
+    "choices": [
+      "ように",
+      "運動前に",
+      "必ず",
+      "毎回"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "怪我をしないように毎回運動前に必ずストレッチする。",
+    "meaning": "Để không bị chấn thương, lần nào trước khi tập tôi cũng nhất định giãn cơ.",
+    "explanation": "Mẫu: 〜ように（để/mong cho…） | BẢN CHẤT: 「Vないように」 diễn tả mục đích “để không…/để tránh…”. TẠI SAO CHỌN: 「怪我をしな いように」 (để không bị thương) mở đầu chỉ mục đích; 「毎回運動前に」 là cụm thời gian tự nhiên (“trước mỗi buổi tập”); 「必ず」 (nhất định) đứng ngay trước động từ 「ストレッチする」. Dấu hiệu khóa ★: 「運動前に」 là mảnh thời gian duy nhất có thể lấp vào ★ giữa 「毎回」 và 「必ず」. LỖI HAY MẮC: Người Việt hay đặt 必ず sai vị trí — nhớ 必ず thường đứng sát trước động từ."
+  },
+  {
+    "id": 2095,
+    "level": "N3",
+    "part": 3,
+    "prefix": "人の",
+    "suffix": "する。",
+    "choices": [
+      "悪口",
+      "言わない",
+      "を",
+      "ように"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "人の悪口を言わないようにする。",
+    "meaning": "Tôi cố gắng không nói xấu người khác.",
+    "explanation": "Mẫu: 〜ようにする（cố gắng để…） | BẢN CHẤT: 「Vようにする」 nghĩa là “cố gắng/duy trì việc (không) làm V”, diễn tả nỗ lực tạo thói quen. TẠI SAO CHỌN: 「人の悪口を」 (tân ngữ: lời nói xấu người khác) + 「言わない」 (không nói) + 「ように する」 tạo thành mẫu hoàn chỉnh. Dấu hiệu khóa ★: 「ように」 bắt buộc đứng sau động từ thể ない, nên 「言わない」 phải ở ★. MẸO: Phân biệt ようにする (nỗ lực thói quen) với ようになる (trở nên có thể/trở thành)."
+  },
+  {
+    "id": 2096,
+    "level": "N3",
+    "part": 3,
+    "prefix": "三年前、",
+    "suffix": "がある。",
+    "choices": [
+      "刺身を",
+      "食べた",
+      "こと",
+      "日本で"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "三年前、日本で刺身を食べたことがある。",
+    "meaning": "Ba năm trước tôi đã từng ăn sashimi ở Nhật.",
+    "explanation": "Mẫu: 〜たことがある（đã từng…） | BẢN CHẤT: 「Vたことがある」 diễn tả kinh nghiệm “đã từng làm V”. TẠI SAO CHỌN: 「日本で」 (ở Nhật) là nơi chốn, 「刺身を」 là tân ngữ, 「食べた」 (thể た) + 「ことがある」 tạo mẫu kinh nghiệm. Dấu hiệu khóa ★: 「こと」 bắt buộc đứng sau động từ thể た, nên 「食べた」 phải ở ★. LỖI HAY MẮC: Người Việt hay quên thể た trước ことがある — nhớ: kinh nghiệm = quá khứ た."
+  },
+  {
+    "id": 2097,
+    "level": "N3",
+    "part": 3,
+    "prefix": "朝ごはんは",
+    "suffix": "を食べたりする。",
+    "choices": [
+      "パンを",
+      "たり",
+      "ご飯",
+      "食べ"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "朝ごはんはパンを食べたりご飯を食べたりする。",
+    "meaning": "Bữa sáng thì lúc ăn bánh mì, lúc ăn cơm.",
+    "explanation": "Mẫu: 〜たり〜たりする（lúc… lúc…/nào là… nào là…） | BẢN CHẤT: 「VたりVたりする」 liệt kê các hành động tiêu biểu, nghĩa “lúc thì… lúc thì…”. TẠI SAO CHỌN: Vế sau cố định là 「ご飯を食べたりする」 (từ 「を食べたりする」 sau ★), nên vế trước phải là 「パンを食べたり」 — tức 「パンを」(1)＋「食べ」(4)＋「たり」(2)★. Dấu hiệu khóa ★: 「たり」 phải đứng ngay sau 「食べ」 để tạo vế たり đầu tiên. MẸO: Thấy đuôi 「〜たりする」 → đếm ngược tìm た り còn lại."
+  },
+  {
+    "id": 2098,
+    "level": "N3",
+    "part": 3,
+    "prefix": "電車の混み具合は",
+    "suffix": "込んでいたりするのだ。",
+    "choices": [
+      "いたり",
+      "によって",
+      "時間帯",
+      "空いて"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "電車の混み具合は時間帯によって空いていたり込んでいたりするのだ。",
+    "meaning": "Tàu điện lúc đông lúc vắng là tùy theo khung giờ.",
+    "explanation": "Mẫu: 〜によって（tùy theo…）＋ 〜たり〜たりする | BẢN CHẤT: 「Nによって」 nghĩa “tùy theo N”; 「〜たり〜たりする」 liệt kê trạng thái đối lập. TẠI SAO CHỌN: 「時間帯によって」 (tùy khung giờ) là cụm cố định mở đầu; hai vế đối lập 「空いていたり」 (lúc vắng) và 「込んでいたり」 (lúc đông) — đuôi 「込んでいたりするのだ」 cố định sau ★ nên ★ phải là 「空いて」 tạo vế たり đầu. Dấu hiệu khóa ★: sau ★ phải là 「いたり」 để song song với 「込んでいた り」. LỖI HAY MẮC: Đừng tách 「によって」 khỏi danh từ đứng trước nó."
+  },
+  {
+    "id": 2099,
+    "level": "N3",
+    "part": 3,
+    "prefix": "たった",
+    "suffix": "ところだ。",
+    "choices": [
+      "メール",
+      "送った",
+      "今",
+      "を"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "たった今メールを送ったところだ。",
+    "meaning": "Tôi vừa mới gửi email xong.",
+    "explanation": "Mẫu: 〜たところだ（vừa mới… xong） | BẢN CHẤT: 「Vたところだ」 nghĩa “vừa mới làm V xong”, nhấn mạnh hành động vừa hoàn tất. TẠI SAO CHỌN: 「たった今」 (ngay lúc này) là cụm thời gian cố định; 「メールを」 (tân ngữ) + 「送った」 (thể た) + 「ところだ」. Dấu hiệu khóa ★: 「を」 phải đứng sau 「メール」 để tạo tân ngữ, nên ★ = 「を」. MẸO: 「たった今〜たところだ」 là cặp bài trùng — thấy たった今 là tìm ところだ ở cuối."
+  },
+  {
+    "id": 2100,
+    "level": "N3",
+    "part": 3,
+    "prefix": "この会社",
+    "suffix": "ばかりだ。",
+    "choices": [
+      "仕事を",
+      "で",
+      "始めた",
+      "新しい"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この会社で新しい仕事を始めたばかりだ。",
+    "meaning": "Tôi vừa mới bắt đầu công việc mới ở công ty này.",
+    "explanation": "Mẫu: 〜たばかりだ（vừa mới…） | BẢN CHẤT: 「Vたばかりだ」 nghĩa “vừa mới làm V”, nhấn mạnh sự việc mới xảy ra. TẠI SAO CHỌN: 「この会社で」 (ở công ty này) là nơi chốn; 「新しい仕事を」 (tân ngữ: công việc mới) + 「始めた」 (thể た) + 「ばかりだ」. Dấu hiệu khóa ★: 「ばかり」 bắt buộc đứng sau động từ thể た, nên 「仕事を」 (mảnh trước 始めた) phải ở ★. LỖI HAY MẮC: Đừng nhầm ばかり (vừa mới) với ばかりか (không những… mà còn)."
+  },
+  {
+    "id": 2101,
+    "level": "N3",
+    "part": 3,
+    "prefix": "ここから",
+    "suffix": "行けばいいですか？",
+    "choices": [
+      "近い駅",
+      "まで",
+      "どう",
+      "最も"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "ここから最も近い駅までどう行けばいいですか？",
+    "meaning": "Từ đây đến ga gần nhất thì đi như thế nào ạ?",
+    "explanation": "Mẫu: 最も＋ tính từ（nhất）＋ まで（đến）＋ どう〜ばいいですか | BẢN CHẤT: 「最も〜い」 = “nhất” (so sánh nhất); 「まで」 chỉ điểm đến “đến…”; 「どう〜ばいいです か」 = “nên… như thế nào ạ?”. TẠI SAO CHỌN: 「最も近い駅」 (ga gần nhất — cụm danh từ) + 「ま で」 (đến — giới từ điểm đến) + 「どう行けばいいですか」 (nên đi như thế nào). Dấu hiệu khóa ★: 「ま で」 phải đứng ngay sau danh từ chỉ nơi chốn 「近い駅」 để chỉ điểm đến, nên ★ = 「まで」. MẸO: Thấy 「〜ばいいですか」 cuối câu hỏi đường đi → phía trước thường có 「まで」 chỉ đích đến."
+  },
+  {
+    "id": 2102,
+    "level": "N3",
+    "part": 3,
+    "prefix": "傘",
+    "suffix": "のに。",
+    "choices": [
+      "よかった",
+      "を",
+      "来たら",
+      "持って"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "傘を持って来たらよかったのに。",
+    "meaning": "Lẽ ra tôi nên mang ô theo.",
+    "explanation": "Mẫu: 〜たらよかったのに（lẽ ra nên… — tiếc nuối） | BẢN CHẤT: 「Vたらよかったのに」 diễn tả hối tiếc “lẽ ra nên làm V (mà đã không làm)”. TẠI SAO CHỌN: 「傘を」 (tân ngữ) + 「持って来たら」 (nếu đã mang theo — 持ってくる thể たら) + 「よかった のに」. Dấu hiệu khóa ★: 「たら」 phải gắn vào động từ 「持って来」 tạo điều kiện giả định, nên ★ = 「来たら」. LỖI HAY MẮC: Người Việt hay quên のに cuối câu — chính のに mới tạo nghĩa “tiếc là…”."
+  },
+  {
+    "id": 2103,
+    "level": "N3",
+    "part": 3,
+    "prefix": "一緒",
+    "suffix": "よう。",
+    "choices": [
+      "から",
+      "に",
+      "ダイエットし",
+      "明日"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "明日から一緒にダイエットしよう。",
+    "meaning": "Từ ngày mai chúng mình cùng ăn kiêng nhé.",
+    "explanation": "Mẫu: V意向形＋よう（cùng… nhé — rủ rê） | BẢN CHẤT: Động từ thể ý hướng 「〜しよう」 dùng để rủ rê “cùng làm V nhé”. TẠI SAO CHỌN: 「明日 から」 (từ ngày mai — から chỉ điểm bắt đầu) + 「一緒に」 (cùng nhau) + 「ダイエットしよう」. Dấu hiệu khóa ★: 「に」 trong 「一緒に」 là mảnh duy nhất chứa に, bắt buộc ở ★ giữa 「一緒」 (đã có trước ★) và 「ダイエットしよう」. MẸO: 「一緒に」 là cụm cố định — thấy 一緒 là ghép ngay với に."
+  },
+  {
+    "id": 2104,
+    "level": "N3",
+    "part": 3,
+    "prefix": "この",
+    "suffix": "よう。",
+    "choices": [
+      "を",
+      "完成させ",
+      "早く",
+      "プロジェクト"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "このプロジェクトを早く完成させよう。",
+    "meaning": "Chúng ta hãy nhanh chóng hoàn thành dự án này nào.",
+    "explanation": "Mẫu: V（sai khiến）意向形 させよう（cùng làm cho… xong nhé） | BẢN CHẤT: 「完成させる」 là thể sai khiến của 完成する (“làm cho hoàn thành”); 「させよう」 = “cùng làm cho… nhé”. TẠI SAO CHỌN: 「このプロジェクトを」 (tân ngữ) + 「早く」 (trạng từ: nhanh chóng) + 「完成させよう」. Dấu hiệu khóa ★: trạng từ 「早く」 phải đứng trước động từ nó bổ nghĩa, nên ★ = 「早く」. LỖI HAY MẮC: Đừng đặt 早く sau động từ — trạng từ tiếng Nhật thường đứng trước V."
+  },
+  {
+    "id": 2105,
+    "level": "N3",
+    "part": 3,
+    "prefix": "重そうな荷物を",
+    "suffix": "行こう？",
+    "choices": [
+      "から",
+      "送って",
+      "持ってる",
+      "駅まで"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "重そうな荷物を持ってるから駅まで送って行こう？",
+    "meaning": "Cậu đang xách đồ nặng thế kia, để mình đưa ra ga nhé?",
+    "explanation": "Mẫu: 〜て行く（làm V rồi đi/làm giúp rồi đi） | BẢN CHẤT: 「Vて行く」 ở đây là “làm V (cho ai đó) rồi đi”, thường dùng khi đề nghị giúp đỡ rồi cùng đi. TẠI SAO CHỌN: 「重そうな荷物を持ってるから」 (vì đang xách đồ nặng — lý do) + 「駅まで」 (đến ga) + 「送って行こう」 (để tôi đưa đi nhé). Dấu hiệu khóa ★: 「まで」 chỉ điểm đến phải đứng trước 「送っ て行こう」, nên ★ = 「駅まで」. MẸO: Thấy 「〜て行こう？」 cuối câu hỏi → đây là lời đề nghị giúp đỡ."
+  },
+  {
+    "id": 2106,
+    "level": "N3",
+    "part": 3,
+    "prefix": "毎日メモを",
+    "suffix": "ように頑張ってるんだ。",
+    "choices": [
+      "新しい仕事に",
+      "ながら",
+      "早く慣れる",
+      "取り"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "毎日メモを取りながら新しい仕事に早く慣れるように頑張ってるんだ。",
+    "meaning": "Ngày nào tôi cũng vừa ghi chú vừa cố gắng để nhanh quen với công việc mới.",
+    "explanation": "Mẫu: 〜ながら（vừa… vừa…）＋ 〜ように頑張る（cố gắng để…） | BẢN CHẤT: 「Vながら」 = “vừa làm V vừa…”; 「〜ように頑張る」 = “cố gắng để (đạt được)…”. TẠI SAO CHỌN: 「メモを取りながら」 (vừa ghi chú) là cụm cố định; 「新しい仕事に」 (với công việc mới — に chỉ đối tượng) + 「早く慣れる」 (nhanh quen) + 「ように頑張ってる」. Dấu hiệu khóa ★: 「に」 phải đi với 「新しい仕事」 tạo cụm, nên ★ = 「新しい仕事に」. LỖI HAY MẮC: ながら nối hai hành động cùng chủ ngữ, cùng thời điểm — đừng dùng cho hai chủ ngữ khác nhau."
+  },
+  {
+    "id": 2107,
+    "level": "N3",
+    "part": 3,
+    "prefix": "この小説を",
+    "suffix": "くる。",
+    "choices": [
+      "ほど",
+      "なって",
+      "どんどん面白く",
+      "読み進める"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この小説を読み進めるほどどんどん面白くなってくる。",
+    "meaning": "Cuốn tiểu thuyết này càng đọc càng thấy hay.",
+    "explanation": "Mẫu: 〜ほど〜（càng… càng…）＋ 〜てくる（dần dần trở nên…） | BẢN CHẤT: 「Vるほど」 = “càng V càng…”, diễn tả tỉ lệ thuận; 「〜くなってくる」 = “dần dần trở nên…”. TẠI SAO CHỌN: 「読み進めるほど」 (càng đọc tiếp) + 「どんどん面白く」 (càng lúc càng thú vị — どんどん nhấn mạnh mức độ tăng) + 「なってくる」. Dấu hiệu khóa ★: sau 「ほど」 phải là mệnh đề kết quả, mảnh 「どんどん面白く」 là khởi đầu duy nhất hợp lý, nên ★ = 「どんどん面白く」. MẸO: Thấy ほど ở giữa → tìm cặp “càng… càng…” hai bên."
+  },
+  {
+    "id": 2108,
+    "level": "N3",
+    "part": 3,
+    "prefix": "この数学の",
+    "suffix": "全然わからない。",
+    "choices": [
+      "解いたら",
+      "どうやって",
+      "問題は",
+      "いいか"
+    ],
+    "order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この数学の問題はどうやって解いたらいいか全然わからない。",
+    "meaning": "Tôi hoàn toàn không biết phải giải bài toán này như thế nào.",
+    "explanation": "Mẫu: 疑問詞＋〜たらいいか（nên… thế nào — câu hỏi gián tiếp） | BẢN CHẤT: 「どうやって〜たらいいか」 là câu hỏi gián tiếp “nên làm thế nào để…”. TẠI SAO CHỌN: 「この数学の問題は」 (chủ đề) + 「どうやって」 (bằng cách nào) + 「解いたら」 (nếu giải — thể たら) + 「いいか」 + 「全然わからない」. Dấu hiệu khóa ★: 「たら」 phải gắn vào động từ 「解い」 tạo điều kiện, nên ★ = 「解いたら」. LỖI HAY MẮC: Người Việt hay bỏ か trong câu hỏi gián tiếp — nhớ cấu trúc đầy đủ là 〜たらいいかわからない."
+  },
+  {
+    "id": 2109,
+    "level": "N3",
+    "part": 3,
+    "prefix": "雨の日に",
+    "suffix": "てしまった。",
+    "choices": [
+      "ので",
+      "服が",
+      "走った",
+      "汚れ"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "雨の日に走ったので服が汚れてしまった。",
+    "meaning": "Vì chạy dưới trời mưa nên quần áo bị bẩn mất rồi.",
+    "explanation": "Mẫu: 〜ので（vì…）＋ 〜てしまう（…mất rồi — kết quả đáng tiếc） | BẢN CHẤT: 「〜ので」 nêu lý do một cách nhẹ nhàng, khách quan; 「〜てしまう」 diễn tả kết quả đáng tiếc ngoài ý muốn. TẠI SAO CHỌN: 「走ったので」 (vì đã chạy — lý do) + 「服が」 (chủ ngữ: quần áo) + 「汚れてしまった」 (bị bẩn mất rồi). Dấu hiệu khóa ★: sau 「ので」 phải là mệnh đề chính với chủ ngữ 「服が」, nên ★ = 「服が」. MẸO: Thấy 「〜てしまった」 cuối câu → phía trước thường có lý do ので/から."
+  },
+  {
+    "id": 2110,
+    "level": "N3",
+    "part": 3,
+    "prefix": "子供の",
+    "suffix": "感じられた。",
+    "choices": [
+      "嬉しさ",
+      "が",
+      "見て",
+      "成長を"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "子供の成長を見て嬉しさが感じられた。",
+    "meaning": "Nhìn con khôn lớn, tôi cảm nhận được niềm hạnh phúc.",
+    "explanation": "Mẫu: 〜を〜て＋ が感じられる（cảm nhận được… — bị động cảm xúc） | BẢN CHẤT: 「〜が感じられる」 là dạng bị động/tự phát của 感じる, nghĩa “cảm nhận được…”, dùng khi cảm xúc tự đến. TẠI SAO CHỌN: 「子供の成長を」 (tân ngữ: sự trưởng thành của con) + 「見て」 (nhìn thấy rồi) + 「嬉しさが」 (niềm vui — chủ ngữ) + 「感じられた」. Dấu hiệu khóa ★: 「が」 của chủ ngữ 嬉しさ phải đứng trước 感じられた, nên mảnh 「嬉しさ」 ở ★. LỖI HAY MẮC: Đừng dùng を với 感 じられる — cảm xúc được cảm nhận là chủ ngữ が."
+  },
+  {
+    "id": 2111,
+    "level": "N3",
+    "part": 3,
+    "prefix": "部長は絶対",
+    "suffix": "ない。",
+    "choices": [
+      "社員",
+      "残業させ",
+      "に",
+      "を"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "star": 2,
+    "answer": 2,
+    "full_sentence": "部長は絶対社員に残業させない。",
+    "meaning": "Trưởng phòng tuyệt đối không bắt nhân viên làm thêm giờ. 検品注記 — Câu này trong file gốc có dấu hiệu lỗi đánh máy, xem phần 本質.",
+    "explanation": "Mẫu: 〜に〜（を）Vさせる（sai khiến: bắt ai làm gì） | BẢN CHẤT: Thể sai khiến 「Vさせる」 = “bắt/ép ai làm V”; người bị ép đi với 「に」. Ý định của câu này rõ ràng là “trưởng phòng tuyệt đối không bắt nhân viên làm thêm giờ”. TẠI SAO CHỌN: 「社員に」 (bắt nhân viên) + 「残業させ」 (làm thêm — sai khiến) + 「ない」. Dấu hiệu khóa ★: 「させ」 phải đứng ngay sau việc bị ép 「残業」, nên ★ = 「残業させ」. LƯU Ý QUAN TRỌNG: File gốc có đáp án 4.「を」 nhưng KHÔNG có vị trí nào đặt được を mà câu vẫn đúng ngữ pháp (を không đi được với させない ở đây) — nhiều khả năng đây là lỗi đánh máy của bản tổng hợp (có lẽ đáp án 2 gốc là 「残業を」 và đuôi câu là 「させない」). Câu này được đánh dấu cần kiểm tra lại."
+  },
+  {
+    "id": 2112,
+    "level": "N3",
+    "part": 3,
+    "prefix": "部長は",
+    "suffix": "書かせた。",
+    "choices": [
+      "社員",
+      "報告書",
+      "にすぐに",
+      "を"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "部長は社員にすぐに報告書を書かせた。",
+    "meaning": "Trưởng phòng đã bắt nhân viên viết báo cáo ngay lập tức.",
+    "explanation": "Mẫu: 〜に〜を Vさせる（bắt ai làm gì — sai khiến） | BẢN CHẤT: Cấu trúc sai khiến đầy đủ: 「人＋に」 (người bị bắt) ＋ 「物＋を」 (việc bị bắt làm) ＋ Vさせ る. TẠI SAO CHỌN: 「社員に」 (bắt nhân viên) + 「すぐに」 (ngay lập tức — trạng từ) + 「報告書を」 (báo cáo) + 「書かせた」 (bắt viết). Dấu hiệu khóa ★: 「を」 của tân ngữ 報告書 phải đứng trước 書かせ た, nên mảnh 「報告書」 ở ★. LỖI HAY MẮC: Người Việt hay nhầm に/を trong câu sai khiến — nhớ: người bị ép đi với に, việc bị ép đi với を."
+  },
+  {
+    "id": 2113,
+    "level": "N3",
+    "part": 3,
+    "prefix": "昨日の",
+    "suffix": "どんどん増えた。",
+    "choices": [
+      "大雨で",
+      "が",
+      "水",
+      "川の"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "昨日の大雨で川の水がどんどん増えた。",
+    "meaning": "Do trận mưa lớn hôm qua mà nước sông dâng lên nhanh chóng.",
+    "explanation": "Mẫu: 〜で（chỉ nguyên nhân）＋ NのN（sở hữu nối tiếp） | BẢN CHẤT: 「〜で」 chỉ nguyên nhân (“do…”); 「川の水」 = “nước của sông” (sở hữu). TẠI SAO CHỌN: 「昨日の大雨で」 (do trận mưa lớn hôm qua — nguyên nhân) + 「川の水が」 (nước sông — chủ ngữ) + 「どんどん増えた」 (dâng nhanh). Dấu hiệu khóa ★: 「が」 là chủ ngữ của 増えた, mảnh ngay trước が phải là danh từ 「水」, nên ★ = 「水」. MẸO: Thấy で sau danh từ chỉ hiện tượng tự nhiên (雨で、地震 で) → đó là nguyên nhân."
+  },
+  {
+    "id": 2114,
+    "level": "N3",
+    "part": 3,
+    "prefix": "熱っぽくてつらいん",
+    "suffix": "もらえませんか？",
+    "choices": [
+      "今日だけ",
+      "だけど",
+      "30分",
+      "早退させて"
+    ],
+    "order": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "熱っぽくてつらいんだけど今日だけ30分早退させてもらえませんか？",
+    "meaning": "Tôi hơi sốt và mệt quá, hôm nay cho tôi về sớm 30 phút được không ạ?",
+    "explanation": "Mẫu: 〜させてもらえませんか（xin phép được cho… — nhờ vả lịch sự） | BẢN CHẤT: 「Vさせてもらえませんか」 = “cho tôi được V có được không ạ?”, cách xin phép rất lịch sự (sai khiến ＋ もらう). TẠI SAO CHỌN: 「熱っぽくてつらいんだけど」 (tôi hơi sốt và mệt — mở đầu) + 「今日だけ」 (chỉ hôm nay) + 「30分」 (30 phút — lượng thời gian) + 「早退させてもらえませんか」. Dấu hiệu khóa ★: lượng từ 「30分」 phải đứng ngay trước động từ xin phép, nên ★ = 「30分」. LỖI HAY MẮC: Đừng nhầm させてもらう (xin được làm) với させてあげる (làm cho ai)."
+  },
+  {
+    "id": 2115,
+    "level": "N3",
+    "part": 3,
+    "prefix": "国語の先生に",
+    "suffix": "書かされたよ。",
+    "choices": [
+      "すごく長い作文",
+      "「原稿用紙5枚分」",
+      "を",
+      "って"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "国語の先生に「原稿用紙5枚分」ってすごく長い作文を書かされたよ。",
+    "meaning": "Tôi đã bị thầy giáo ngữ văn bắt viết một bài văn rất dài, những 5 tờ giấy cơ.",
+    "explanation": "Mẫu: V（sai khiến bị động）られる： 〜書かされた（bị bắt viết）＋ って（trích dẫn） | BẢN CHẤT: 「書かされた」 là sai khiến bị động = “bị bắt viết” (không muốn mà phải làm). 「〜って」 trích dẫn lời nói. TẠI SAO CHỌN: 「先生に」 (bị thầy — に chỉ người ép) + 「「原稿用紙5枚分」って」 (những 5 tờ giấy — trích dẫn mức độ) + 「すごく長い作文を」 (bài văn rất dài) + 「書かされた」. Dấu hiệu khóa ★: 「を」 là tân ngữ của 書かされた, mảnh trước を phải là 「すごく長い作文」, nên ★ = 「すごく長い作文」. MẸO: Thấy 先生に＋V（a)せられた → dịch “bị thầy bắt…”."
+  },
+  {
+    "id": 2116,
+    "level": "N3",
+    "part": 3,
+    "prefix": "宿題をサボって",
+    "suffix": "怒鳴られるんだ。",
+    "choices": [
+      "必ず",
+      "「勉強しなさい！」って",
+      "ゲームしてると",
+      "母に"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "宿題をサボってゲームしてると必ず母に「勉強しなさい！」って怒鳴られるんだ。",
+    "meaning": "Hễ trốn học mà chơi game là y như rằng bị mẹ quát “Học bài đi!”.",
+    "explanation": "Mẫu: 〜と必ず〜（hễ… là y như rằng…）＋ Vられる（bị động） | BẢN CHẤT: 「〜と必ず〜」 = “hễ… là y như rằng…”, diễn tả quy luật lặp lại. 「怒鳴られる」 là bị động = “bị quát”. TẠI SAO CHỌN: 「ゲームしてると」 (hễ chơi game — と điều kiện) + 「必ず」 (y như rằng) + 「母に」 (bị mẹ — に chỉ người gây ra trong bị động) + 「「勉強しなさい！」って怒鳴られる」. Dấu hiệu khóa ★: 「に」 của bị động phải đi với 母, nên ★ = 「母に」. LỖI HAY MẮC: Trong bị động, người gây hành động đi với に (母に怒鳴られる = bị mẹ quát)."
+  },
+  {
+    "id": 2117,
+    "level": "N3",
+    "part": 3,
+    "prefix": "もし熱が38度",
+    "suffix": "ほうがいい。",
+    "choices": [
+      "あるなら",
+      "休んだ",
+      "以上",
+      "学校を"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "もし熱が38度以上あるなら学校を休んだほうがいい。",
+    "meaning": "Nếu sốt từ 38 độ trở lên thì nên nghỉ học.",
+    "explanation": "Mẫu: 〜たほうがいい（nên… thì hơn）＋ 以上（trở lên） | BẢN CHẤT: 「Vたほうがいい」 = “nên làm V thì hơn” (lời khuyên); 「38度以上」 = “từ 38 độ trở lên”. TẠI SAO CHỌN: 「38度以上」 (cụm số lượng cố định) + 「あるなら」 (nếu có — なら điều kiện) + 「学校 を」 (tân ngữ: trường học) + 「休んだほうがいい」. Dấu hiệu khóa ★: 「を」 là tân ngữ của 休む, nên mảnh trước nó 「学校を」 ở ★. MẸO: もし〜なら luôn đi cặp — thấy もし đầu câu là tìm なら."
+  },
+  {
+    "id": 2118,
+    "level": "N3",
+    "part": 3,
+    "prefix": "彼は今朝",
+    "suffix": "はずだ。",
+    "choices": [
+      "早かったので",
+      "山に着いた",
+      "出発が",
+      "もう"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼は今朝出発が早かったのでもう山に着いたはずだ。",
+    "meaning": "Sáng nay cậu ấy xuất phát sớm nên chắc giờ này đã đến núi rồi.",
+    "explanation": "Mẫu: 〜はずだ（chắc là… — suy luận logic） | BẢN CHẤT: 「〜はずだ」 diễn tả suy luận chắc chắn dựa trên căn cứ logic (“chắc là…”). TẠI SAO CHỌN: 「出発が早かったので」 (vì xuất phát sớm — căn cứ) + 「もう」 (đã — phó từ) + 「山に着いた」 (đến núi) + 「はずだ」 (chắc là). Dấu hiệu khóa ★: 「もう」 là phó từ bổ nghĩa cho 着いた, vị trí tự nhiên là ngay trước cụm động từ, nên ★ = 「もう」. LỖI HAY MẮC: はずだ (suy luận có căn cứ) khác だろ う (phỏng đoán) và かもしれない (có thể)."
+  },
+  {
+    "id": 2119,
+    "level": "N3",
+    "part": 3,
+    "prefix": "急いで",
+    "suffix": "まま出かけた。",
+    "choices": [
+      "から",
+      "窓を",
+      "いた",
+      "開けた"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "急いでいたから窓を開けたまま出かけた。",
+    "meaning": "Vì vội quá nên tôi đã ra ngoài mà để nguyên cửa sổ mở.",
+    "explanation": "Mẫu: Vたまま（để nguyên… mà…） | BẢN CHẤT: 「Vたまま」 = “để nguyên trạng thái V mà…”, diễn tả giữ nguyên hiện trạng khi làm việc khác. TẠI SAO CHỌN: 「急いでいたから」 (vì đang vội — lý do) + 「窓を」 (tân ngữ: cửa sổ) + 「開けた まま」 (để nguyên mở) + 「出かけた」. Dấu hiệu khóa ★: 「を」 là tân ngữ của 開けた, nên mảnh 「窓 を」 ở ★. MẸO: Thấy まま → tìm động từ thể た ngay trước nó (開けたまま、閉めたまま)."
+  },
+  {
+    "id": 2120,
+    "level": "N3",
+    "part": 3,
+    "prefix": "新しい薬の",
+    "suffix": "が治った。",
+    "choices": [
+      "ずっと",
+      "頭痛",
+      "おかげで",
+      "悩んでいた"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "新しい薬のおかげでずっと悩んでいた頭痛が治った。",
+    "meaning": "Nhờ thuốc mới mà chứng đau đầu dai dẳng của tôi đã khỏi.",
+    "explanation": "Mẫu: 〜のおかげで（nhờ…） | BẢN CHẤT: 「Nのおかげで」 = “nhờ N mà…”, dùng cho nguyên nhân tích cực đem lại kết quả tốt. TẠI SAO CHỌN: 「新しい薬のおかげで」 (nhờ thuốc mới) + 「ずっと悩んでいた」 (mệnh đề bổ nghĩa: chứng đau đầu dai dẳng) + 「頭痛が」 (chủ ngữ) + 「治った」. Dấu hiệu khóa ★: mệnh đề 「ずっと悩 んでいた」 bổ nghĩa cho 「頭痛」, phải đứng ngay trước nó, nên ★ = 「悩んでいた」. LỖI HAY MẮC: お かげで (nhờ — tích cực) khác せいで (tại — tiêu cực); đừng dùng おかげで cho chuyện xấu."
+  },
+  {
+    "id": 2121,
+    "level": "N3",
+    "part": 4,
+    "prefix": "さっき「疲れた」って",
+    "suffix": "と思う。",
+    "choices": [
+      "言っていた",
+      "もう家に帰ってる",
+      "彼は",
+      "から"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "さっき「疲れた」って言っていたから彼はもう家に帰ってると思う。",
+    "meaning": "Vì lúc nãy cậu ấy than mệt nên tôi nghĩ giờ cậu ấy đã về nhà rồi.",
+    "explanation": "Mẫu: 〜って（trích dẫn）＋ 〜から（vì… — nêu căn cứ suy đoán） | BẢN CHẤT: 「〜って」 trích dẫn lời nói thân mật; 「〜から〜と思う」 = “vì… nên tôi nghĩ rằng…”. TẠI SAO CHỌN: 「「疲れた」って言っていたから」 (vì lúc nãy nói là mệt — căn cứ) + 「彼は」 (chủ ngữ của suy đoán) + 「もう家に帰ってる」 + 「と思う」. Dấu hiệu khóa ★: sau から phải là mệnh đề chính bắt đầu bằng chủ ngữ 「彼は」, nên ★ = 「彼は」. MẸO: Cấu trúc “căn cứ から + suy đoán と思う” rất hay gặp trong điền sao."
+  },
+  {
+    "id": 2122,
+    "level": "N3",
+    "part": 4,
+    "prefix": "友達が",
+    "suffix": "言っている。",
+    "choices": [
+      "映画を",
+      "一緒に",
+      "と",
+      "見に行こう"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "友達が一緒に映画を見に行こうと言っている。",
+    "meaning": "Bạn tôi đang rủ cùng đi xem phim.",
+    "explanation": "Mẫu: V意向形＋と（言っている）（rủ… rằng cùng… nhé） | BẢN CHẤT: 「〜ようと言っている」 trích dẫn lời rủ rê “rủ rằng cùng… nhé”. TẠI SAO CHỌN: 「一緒 に」 (cùng nhau) + 「映画を」 (tân ngữ) + 「見に行こう」 (cùng đi xem nhé — Vに行く thể ý hướng) + 「と言っている」. Dấu hiệu khóa ★: 「と」 trích dẫn phải đứng ngay sau nội dung lời rủ 「見に行こ う」, nên ★ = 「見に行こう」. LỖI HAY MẮC: Đừng tách 「見に行こう」 — đây là mẫu V bỏ ます＋に行く (đi để làm gì) ở thể rủ rê."
+  },
+  {
+    "id": 2123,
+    "level": "N3",
+    "part": 4,
+    "prefix": "箱に「割れ物注意」",
+    "suffix": "つけてください。",
+    "choices": [
+      "気を",
+      "ある",
+      "と書いて",
+      "から"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "箱に「割れ物注意」と書いてあるから気をつけてください。",
+    "meaning": "Vì trên thùng có ghi “Hàng dễ vỡ” nên xin hãy cẩn thận.",
+    "explanation": "Mẫu: 〜と書いてある（có ghi rằng…）＋ 〜から（vì…） | BẢN CHẤT: 「〜と書いてある」 = “có ghi rằng…”, diễn tả trạng thái chữ viết còn lưu lại; 「〜から」 nêu lý do. TẠI SAO CHỌN: 「「割れ物注意」と書いてある」 (trên thùng có ghi “hàng dễ vỡ”) + 「から」 (vì) + 「気をつけてください」 (xin hãy cẩn thận). Dấu hiệu khóa ★: 「から」 phải đứng sau mệnh đề lý do hoàn chỉnh, nên ★ = 「から」. MẸO: Thấy てください cuối câu xin ai cẩn thận → phía trước thường có lý do から."
+  },
+  {
+    "id": 2124,
+    "level": "N3",
+    "part": 4,
+    "prefix": "友達が",
+    "suffix": "と言っていた。",
+    "choices": [
+      "カフェ",
+      "新しい",
+      "オープンした",
+      "が"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "友達が新しいカフェがオープンしたと言っていた。",
+    "meaning": "Bạn tôi bảo là có quán cà phê mới khai trương.",
+    "explanation": "Mẫu: 〜と言っていた（nghe nói rằng… — thuật lại） | BẢN CHẤT: 「〜と言っていた」 = “(ai đó) đã nói rằng…”, thuật lại lời người khác. TẠI SAO CHỌN: 「新 しいカフェが」 (quán cà phê mới — chủ ngữ với が) + 「オープンした」 (đã khai trương) + 「と言ってい た」. Dấu hiệu khóa ★: 「と」 trích dẫn phải đứng ngay sau mệnh đề 「オープンした」, nên mảnh 「が」 (chủ ngữ của カフェ) ở ★. LỖI HAY MẮC: Trong mệnh đề trích dẫn, chủ ngữ thường dùng が chứ không phải は."
+  },
+  {
+    "id": 2125,
+    "level": "N3",
+    "part": 4,
+    "prefix": "今日は天気も",
+    "suffix": "し、散歩に行こう。",
+    "choices": [
+      "し",
+      "ある",
+      "時間も",
+      "いい"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "今日は天気もいいし時間もあるし、散歩に行こう。",
+    "meaning": "Hôm nay trời đẹp lại có thời gian, mình đi dạo đi.",
+    "explanation": "Mẫu: 〜し〜し（vừa… vừa… — liệt kê lý do） | BẢN CHẤT: 「AしBし」 liệt kê nhiều lý do cùng dẫn đến một kết luận (“vừa… vừa… nên…”). TẠI SAO CHỌN: 「天気もいいし」 (trời cũng đẹp) + 「時間もあるし」 (cũng có thời gian) + 「散歩に行こう」 (mình đi dạo đi). Dấu hiệu khóa ★: mỗi vế し cần một chủ ngữ với も (天気も…時間も…), nên ★ = 「時 間も」. MẸO: Thấy し cuối hai vế → đếm cặp も…も… phía trước."
+  },
+  {
+    "id": 2126,
+    "level": "N3",
+    "part": 4,
+    "prefix": "先生の話では",
+    "suffix": "そうだ。",
+    "choices": [
+      "来週",
+      "重要な",
+      "ある",
+      "テストが"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "先生の話では来週重要なテストがあるそうだ。",
+    "meaning": "Theo lời thầy thì tuần sau có bài kiểm tra quan trọng.",
+    "explanation": "Mẫu: 〜そうだ（nghe nói rằng… — truyền đạt） | BẢN CHẤT: 「〜そうだ」 (thể thường ＋ そうだ) = “nghe nói rằng…”, truyền đạt thông tin nghe được. TẠI SAO CHỌN: 「先生の話では」 (theo lời thầy — nguồn tin) + 「来週」 (tuần sau) + 「重要なテスト が」 (bài kiểm tra quan trọng — chủ ngữ) + 「あるそうだ」. Dấu hiệu khóa ★: 「そうだ」 phải đứng sau động từ 「ある」, nên mảnh chủ ngữ 「テストが」 ở ★. LỖI HAY MẮC: Đừng nhầm そうだ (nghe nói) với そうに/そうな (trông có vẻ) — そうだ truyền đạt luôn đi với thể thường."
+  },
+  {
+    "id": 2127,
+    "level": "N3",
+    "part": 4,
+    "prefix": "この薬は強い副作用",
+    "suffix": "ください。",
+    "choices": [
+      "がある",
+      "気をつけて",
+      "ことに",
+      "という"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この薬は強い副作用があるということに気をつけてください。",
+    "meaning": "Xin hãy lưu ý rằng thuốc này có tác dụng phụ mạnh.",
+    "explanation": "Mẫu: 〜ということ（danh từ hóa mệnh đề）＋ に気をつける | BẢN CHẤT: 「〜ということ」 danh từ hóa cả mệnh đề (“việc rằng…”); 「〜に気をつける」 = “lưu ý về…”. TẠI SAO CHỌN: 「強い副作用がある」 (có tác dụng phụ mạnh — mệnh đề) + 「ということに」 (về việc rằng) + 「気をつけてください」. Dấu hiệu khóa ★: 「に」 của 「〜に気をつける」 phải đứng sau 「ということ」, nên ★ = 「ことに」. MẸO: Thấy 気をつけてください → tìm 〜ことに/〜のに phía trước."
+  },
+  {
+    "id": 2128,
+    "level": "N3",
+    "part": 4,
+    "prefix": "この問題は",
+    "suffix": "困っているだろう。",
+    "choices": [
+      "から",
+      "難しい",
+      "みんなが",
+      "とても"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この問題はとても難しいからみんなが困っているだろう。",
+    "meaning": "Bài này khó quá nên chắc mọi người đang bí.",
+    "explanation": "Mẫu: 〜から〜だろう（vì… nên chắc là… — suy đoán） | BẢN CHẤT: 「〜から」 nêu lý do; 「〜だろう」 phỏng đoán “chắc là…”. TẠI SAO CHỌN: 「とても難しい から」 (vì rất khó — lý do) + 「みんなが」 (mọi người — chủ ngữ) + 「困っているだろう」 (chắc đang bí). Dấu hiệu khóa ★: 「から」 phải đứng sau tính từ 「難しい」 để tạo mệnh đề lý do, nên ★ = 「か ら」. LỖI HAY MẮC: だろう phỏng đoán về người khác (みんなが困っているだろう), đừng dùng だろう cho hành động chắc chắn của bản thân."
+  },
+  {
+    "id": 2129,
+    "level": "N3",
+    "part": 4,
+    "prefix": "この新しいワンピース、",
+    "suffix": "んだけど。",
+    "choices": [
+      "着よう",
+      "と思ってる",
+      "に",
+      "卒業式"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この新しいワンピース、卒業式に着ようと思ってるんだけど。",
+    "meaning": "Chiếc váy mới này, mình định mặc trong lễ tốt nghiệp đấy.",
+    "explanation": "Mẫu: V意向形＋と思っている（định…）＋ んだけど（mà… — mở lời） | BẢN CHẤT: 「Vようと思っている」 = “định làm V” (ý định); 「〜んだけど」 mở lời, gợi chuyện. TẠI SAO CHỌN: 「卒業式に」 (trong lễ tốt nghiệp — に chỉ dịp) + 「着よう」 (định mặc — thể ý hướng) + 「と 思ってるんだけど」. Dấu hiệu khóa ★: 「と」 trích dẫn ý nghĩ phải đứng sau thể ý hướng 「着よう」, nên ★ = 「着よう」. MẸO: Thấy と思ってる → phía trước luôn là thể ý hướng よう/おう."
+  },
+  {
+    "id": 2130,
+    "level": "N3",
+    "part": 4,
+    "prefix": "この漢字",
+    "suffix": "を先生に聞いた。",
+    "choices": [
+      "読む",
+      "どう",
+      "か",
+      "は"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この漢字はどう読むかを先生に聞いた。",
+    "meaning": "Tôi đã hỏi thầy chữ Hán này đọc như thế nào.",
+    "explanation": "Mẫu: 疑問詞＋か（câu hỏi gián tiếp làm tân ngữ） | BẢN CHẤT: 「どう読むか」 là câu hỏi gián tiếp (“đọc như thế nào”), đóng vai trò tân ngữ của 聞いた. TẠI SAO CHỌN: 「この漢字は」 (chủ đề) + 「どう」 (như thế nào) + 「読む」 (đọc) + 「か」 (kết thúc câu hỏi gián tiếp) + 「を先生に聞いた」. Dấu hiệu khóa ★: 「か」 phải đứng sau động từ 「読む」 để đóng câu hỏi, nên ★ = 「読む」. LỖI HAY MẮC: Câu hỏi gián tiếp làm tân ngữ dùng を (〜かを聞いた), đừng nhầm với に."
+  },
+  {
+    "id": 2131,
+    "level": "N3",
+    "part": 4,
+    "prefix": "このレストランは",
+    "suffix": "かどうかわからない。",
+    "choices": [
+      "みないと",
+      "食べて",
+      "美味しい",
+      "実際に"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "このレストランは実際に食べてみないと美味しいかどうかわからない。",
+    "meaning": "Nhà hàng này có ngon không thì phải ăn thử mới biết được.",
+    "explanation": "Mẫu: 〜てみる（thử…）＋ 〜ないと〜ない＋ かどうか（có… không） | BẢN CHẤT: Câu gộp 3 mẫu: 「食べてみる」 (ăn thử), 「〜ないと〜ない」 (nếu không… thì không…), 「かどうか」 (có… hay không). TẠI SAO CHỌN: 「実際に」 (thực tế) + 「食べて」 + 「みないと」 (nếu không ăn thử — みる thể ない＋と) + 「美味しいかどうかわからない」. Dấu hiệu khóa ★: 「と」 của mẫu ないと phải đứng sau 「みない」, nên ★ = 「みないと」. MẸO: Thấy かどうかわからない cuối câu → phía trước thường là ないと."
+  },
+  {
+    "id": 2132,
+    "level": "N3",
+    "part": 4,
+    "prefix": "この",
+    "suffix": "いい？",
+    "choices": [
+      "ちょっと",
+      "を",
+      "ペン",
+      "使っても"
+    ],
+    "order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "このペンをちょっと使ってもいい？",
+    "meaning": "Cho mình mượn cây bút này một chút được không?",
+    "explanation": "Mẫu: 〜てもいい？（…có được không? — xin phép） | BẢN CHẤT: 「Vてもいい」 = “làm V cũng được”, dạng câu hỏi 「〜てもいい？」 dùng để xin phép. TẠI SAO CHỌN: 「このペンを」 (tân ngữ: cây bút này) + 「ちょっと」 (một chút — trạng từ) + 「使ってもい い」 (mượn dùng có được không). Dấu hiệu khóa ★: trạng từ 「ちょっと」 đứng giữa tân ngữ và động từ, nên ★ = 「ちょっと」. LỖI HAY MẮC: Người Việt hay nói “mượn bút được không” thiếu ちょっと — thêm ちょっと (“một chút”) nghe lịch sự, tự nhiên hơn hẳn."
+  },
+  {
+    "id": 2133,
+    "level": "N3",
+    "part": 4,
+    "prefix": "公園",
+    "suffix": "いけない。",
+    "choices": [
+      "サッカーボール",
+      "で",
+      "投げては",
+      "を"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "公園でサッカーボールを投げてはいけない。",
+    "meaning": "Ở công viên không được ném bóng đá.",
+    "explanation": "Mẫu: Vてはいけない（mẫu cấm đoán N3） | BẢN CHẤT: Vて + はいけない nghĩa là \"không được làm...\", dùng để cấm đoán. TẠI SAO CHỌN: いけない đứng cuối câu \"khóa\" vị trí ★ — mảnh ghép ngay trước いけない bắt buộc phải là Vては, tức 投げては. サッカーボールを là tân ngữ nên を phải đứng ngay trước động từ, còn 公園で chỉ nơi chốn đứng đầu. MẸO: thấy いけない/いけません cuối câu → tìm ngay mảnh Vては."
+  },
+  {
+    "id": 2134,
+    "level": "N3",
+    "part": 4,
+    "prefix": "父は",
+    "suffix": "続けている。",
+    "choices": [
+      "毎日",
+      "を",
+      "疲れても",
+      "ジョギング"
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "父は毎日疲れてもジョギングを続けている。",
+    "meaning": "Bố tôi ngày nào cũng chạy bộ, dù mệt vẫn kiên trì.",
+    "explanation": "Mẫu: 〜ても（nhượng bộ: dù... vẫn...） | BẢN CHẤT: Vても nghĩa là \"dù... vẫn...\", diễn tả sự việc xảy ra bất chấp điều kiện ngược lại. TẠI SAO CHỌN: ジョギングを続けている là mệnh đề chính (tiếp tục việc chạy bộ), còn 疲れても là mệnh đề nhượng bộ phải đứng trước mệnh đề chính. Thứ tự tự nhiên: thời gian (毎日) → nhượng bộ (疲れても) → hành động chính (ジョギングを続けている). MẸO: ても hay đi cùng 毎日/いつも để nhấn mạnh thói quen không bỏ dở."
+  },
+  {
+    "id": 2135,
+    "level": "N3",
+    "part": 4,
+    "prefix": "この",
+    "suffix": "と思う。",
+    "choices": [
+      "は",
+      "文房具",
+      "高い",
+      "100円でも"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "この文房具は100円でも高いと思う。",
+    "meaning": "Tôi thấy món đồ văn phòng phẩm này đắt, dù chỉ 100 yên.",
+    "explanation": "Mẫu: N + でも（dù là... cũng...） | BẢN CHẤT: danh từ + でも nghĩa là \"dù là... cũng...\", nhấn mạnh mức độ bất ngờ. TẠI SAO CHỌN: この 文房具は là chủ đề của câu; 高いと思う là nhận định ở cuối; 100円でも phải đứng ngay trước 高い để tạo nghĩa \"dù chỉ 100 yên mà cũng đắt\". MẸO: でも đứng sau số lượng/giá tiền thường mang nghĩa \"chỉ/dù chỉ\" — đừng nhầm với ても (nhượng bộ sau động từ)."
+  },
+  {
+    "id": 2136,
+    "level": "N3",
+    "part": 4,
+    "prefix": "どんなに",
+    "suffix": "出ない。",
+    "choices": [
+      "頑張っても",
+      "が",
+      "結果",
+      "一生懸命"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "どんなに一生懸命頑張っても結果が出ない。",
+    "meaning": "Dù có cố gắng hết mình đến đâu cũng chẳng có kết quả gì.",
+    "explanation": "Mẫu: どんなに〜ても（dù... đến đâu cũng...） | BẢN CHẤT: どんなに + Vても nghĩa là \"dù... đến đâu cũng...\", nhấn mạnh mức độ cực đoan mà kết quả vẫn không đổi. TẠI SAO CHỌN: どんなに mở đầu câu và \"khóa\" với Vても → 頑張っても; 一生懸命 là trạng ngữ bổ nghĩa cho 頑張る nên đứng ngay trước nó; vế kết quả 結果が出ない đứng cuối, trong đó 結 果が là chủ ngữ của 出ない. MẸO: thấy どんなに ở đầu câu → tìm ngay mảnh có ても."
+  },
+  {
+    "id": 2137,
+    "level": "N3",
+    "part": 4,
+    "prefix": "",
+    "suffix": "寿司でもいいよ。",
+    "choices": [
+      "パスタ",
+      "は",
+      "でも",
+      "夕食"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "夕食はパスタでも寿司でもいいよ。",
+    "meaning": "Bữa tối ăn mì Ý cũng được, sushi cũng được.",
+    "explanation": "Mẫu: NでもNでもいい（cái nào cũng được） | BẢN CHẤT: N1でもN2でもいい nghĩa là \"N1 cũng được, N2 cũng được\" — chấp nhận mọi lựa chọn. TẠI SAO CHỌN: 夕食は là chủ đề; hai lựa chọn パスタ và 寿司 mỗi cái đi kèm một でも; ★ nằm ở lựa chọn thứ nhất nên đáp án là パスタ. LỖI HAY MẮC: đừng nhầm でも này (liệt kê lựa chọn) với Vても (nhượng bộ \"dù...\")."
+  },
+  {
+    "id": 2138,
+    "level": "N3",
+    "part": 4,
+    "prefix": "コンビニ",
+    "suffix": "くる。",
+    "choices": [
+      "へ",
+      "を",
+      "買って",
+      "サンドイッチ"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "コンビニへサンドイッチを買ってくる。",
+    "meaning": "Tôi ghé cửa hàng tiện lợi mua sandwich rồi về.",
+    "explanation": "Mẫu: Vてくる（đi làm gì rồi quay về） | BẢN CHẤT: Vてくる nghĩa là \"đi làm việc gì đó rồi quay trở về (phía người nói)\". TẠI SAO CHỌN: コンビ ニへ chỉ nơi đến; サンドイッチを là tân ngữ của 買って nên を phải đứng ngay trước 買って; 買ってくる là cụm động từ hoàn chỉnh đứng cuối. MẸO: phân biệt いく (đi xa khỏi người nói) với くる (quay về phía người nói)."
+  },
+  {
+    "id": 2139,
+    "level": "N3",
+    "part": 4,
+    "prefix": "大きな",
+    "suffix": "くる。",
+    "choices": [
+      "急に",
+      "犬が",
+      "向かって",
+      "こっちへ"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "大きな犬が急にこっちへ向かってくる。",
+    "meaning": "Con chó to bỗng dưng lao về phía tôi.",
+    "explanation": "Mẫu: Nへ向かってくる（lao/tiến về phía...） | BẢN CHẤT: Nへ向かってくる nghĩa là \"tiến/lao về phía N\". TẠI SAO CHỌN: 大きな犬が là chủ ngữ; 急に là trạng ngữ chỉ cách thức; こっちへ向かってくる là cụm động từ hoàn chỉnh nên こっちへ (đích đến) phải đứng ngay trước 向かって. Dịch nghĩa: con chó to đột ngột lao về phía người nói."
+  },
+  {
+    "id": 2140,
+    "level": "N3",
+    "part": 4,
+    "prefix": "外",
+    "suffix": "くる。",
+    "choices": [
+      "が",
+      "暗く",
+      "なって",
+      "だんだん"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "外がだんだん暗くなってくる。",
+    "meaning": "Bên ngoài trời tối dần.",
+    "explanation": "Mẫu: Aい→Aく + なってくる（dần trở nên...） | BẢN CHẤT: なってくる nghĩa là \"dần dần trở nên...\", diễn tả sự thay đổi đang diễn ra. TẠI SAO CHỌN: 外が là chủ ngữ; だんだん (dần dần) luôn đi cùng なってくる; tính từ đuôi い (暗い) phải chuyển thành 暗く trước なる — đây là \"khóa\" ngữ pháp quyết định 暗く vào ★. MẸO: Aい → bỏ い + く + なる/なって くる."
+  },
+  {
+    "id": 2141,
+    "level": "N3",
+    "part": 4,
+    "prefix": "うちに帰る",
+    "suffix": "いく。",
+    "choices": [
+      "友達の",
+      "前に",
+      "遊んで",
+      "家で"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "うちに帰る前に友達の家で遊んでいく。",
+    "meaning": "Trước khi về nhà, tôi ghé nhà bạn chơi một lát rồi mới đi.",
+    "explanation": "Mẫu: Vる前に（trước khi...）+ Vていく | BẢN CHẤT: Vる前に nghĩa là \"trước khi...\", mệnh đề trước 前に là việc chưa xảy ra. TẠI SAO CHỌN: うち に帰る前に là cụm thời gian đứng đầu; 友達の家で chỉ nơi chốn (làm gì ở đâu → で); 遊んでいく (chơi rồi đi tiếp) là hành động chính đứng cuối. LỖI HAY MẮC: đừng nhầm 前に (trước khi) với 後で (sau khi)."
+  },
+  {
+    "id": 2142,
+    "level": "N3",
+    "part": 4,
+    "prefix": "友達が",
+    "suffix": "いく。",
+    "choices": [
+      "駅の",
+      "へ",
+      "向こう",
+      "歩いて"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "友達が駅の向こうへ歩いていく。",
+    "meaning": "Bạn tôi đang đi bộ về phía bên kia nhà ga.",
+    "explanation": "Mẫu: Nへ + Vていく（di chuyển xa dần người nói） | BẢN CHẤT: Vていく diễn tả chuyển động xa dần khỏi người nói. TẠI SAO CHỌN: 駅の向こうへ là đích đến hoàn chỉnh (Nの向こう = phía bên kia của N, đi với へ); 歩いていく là động từ chuyển động đứng cuối. Dịch nghĩa: bạn đi bộ về phía bên kia nhà ga, xa dần người nói."
+  },
+  {
+    "id": 2143,
+    "level": "N3",
+    "part": 4,
+    "prefix": "夕方になる",
+    "suffix": "いく。",
+    "choices": [
+      "だんだん",
+      "と",
+      "なって",
+      "暗く"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "夕方になるとだんだん暗くなっていく。",
+    "meaning": "Cứ chiều xuống là trời lại tối dần.",
+    "explanation": "Mẫu: Vると（hễ/cứ... là...）+ だんだん〜なっていく | BẢN CHẤT: Vると diễn tả quan hệ \"hễ... là...\" mang tính quy luật tự nhiên, vế sau không chứa ý chí. TẠI SAO CHỌN: 夕方になると là điều kiện (cứ chiều xuống); だんだん暗くなっていく là kết quả (trời tối dần); 暗く phải đứng ngay trước なって (tính từ い → く). MẸO: と chỉ dùng cho quy luật tự nhiên, vế sau không được là mệnh lệnh hay ý định."
+  },
+  {
+    "id": 2144,
+    "level": "N3",
+    "part": 4,
+    "prefix": "家族で",
+    "suffix": "はどう？",
+    "choices": [
+      "ドライブに",
+      "週末に",
+      "みて",
+      "行って"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "週末に家族でドライブに行ってみてはどう？",
+    "meaning": "Cuối tuần cả gia đình đi lái xe dạo chơi thì thế nào?",
+    "explanation": "Mẫu: Vてみてはどうですか（gợi ý: thử... thì sao?） | BẢN CHẤT: Vてみてはどうですか là mẫu gợi ý rủ rê lịch sự: \"thử... thì sao?\". TẠI SAO CHỌN: はどう? cuối câu \"khóa\" với Vてみて → 行ってみて; 週末に家族で là thời gian + cùng ai đứng đầu; ドライブに行 く (đi lái xe chơi) là hành động được gợi ý. MẸO: thấy はどう/いかが ở cuối câu → tìm ngay mảnh Vてみ て."
+  },
+  {
+    "id": 2145,
+    "level": "N3",
+    "part": 4,
+    "prefix": "午後の",
+    "suffix": "かまわない。",
+    "choices": [
+      "遅れても",
+      "少し",
+      "に",
+      "会議"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "午後の会議に少し遅れてもかまわない。",
+    "meaning": "Cuộc họp buổi chiều, đến muộn một chút cũng không sao.",
+    "explanation": "Mẫu: 〜てもかまわない（dù... cũng không sao） | BẢN CHẤT: Vてもかまわない nghĩa là \"dù... cũng không sao\", dùng để cho phép. TẠI SAO CHỌN: かまわ ない cuối câu \"khóa\" với Vても → 遅れても; 午後の会議に là đối tượng (đến muộn *cuộc họp* → に); 少 し là trạng ngữ bổ nghĩa cho 遅れる nên đứng ngay trước 遅れても."
+  },
+  {
+    "id": 2146,
+    "level": "N3",
+    "part": 4,
+    "prefix": "絶対に料理",
+    "suffix": "なってみせる。",
+    "choices": [
+      "作れる",
+      "ように",
+      "上手に",
+      "が"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "絶対に料理が上手に作れるようになってみせる。",
+    "meaning": "Tôi nhất định sẽ luyện để nấu ăn thật giỏi cho mà xem.",
+    "explanation": "Mẫu: V可能形 + ようになる（trở nên có thể...） | BẢN CHẤT: thể khả năng + ようになる nghĩa là \"trở nên có thể làm...\", diễn tả sự thay đổi năng lực. TẠI SAO CHỌN: ようになってみせる cuối câu \"khóa\" với thể khả năng → 作れる; 料理が上手に là cụm \"nấu ăn một cách giỏi giang\" (が với khả năng, 上手に là trạng ngữ). LỖI HAY MẮC: đừng nhầm ようになる (trở nên) với ようにする (cố gắng duy trì)."
+  },
+  {
+    "id": 2147,
+    "level": "N3",
+    "part": 4,
+    "prefix": "学生は",
+    "suffix": "ができる。",
+    "choices": [
+      "本を",
+      "こと",
+      "無料で",
+      "借りる"
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "学生は本を無料で借りることができる。",
+    "meaning": "Học sinh được mượn sách miễn phí.",
+    "explanation": "Mẫu: Vることができる（có thể...） | BẢN CHẤT: Vる + ことができる nghĩa là \"có thể...\", cách nói khả năng trang trọng. TẠI SAO CHỌN: こと ができる cuối câu \"khóa\" với Vる → 借りる; 学生は là chủ ngữ; 本を無料で là tân ngữ + cách thức (mượn *miễn phí* → で). Dịch nghĩa: học sinh có thể mượn sách mà không mất tiền."
+  },
+  {
+    "id": 2148,
+    "level": "N3",
+    "part": 4,
+    "prefix": "海外旅行",
+    "suffix": "を予約する。",
+    "choices": [
+      "前に",
+      "行く",
+      "に",
+      "ホテル"
+    ],
+    "order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "海外旅行に行く前にホテルを予約する。",
+    "meaning": "Trước khi đi du lịch nước ngoài, hãy đặt khách sạn trước.",
+    "explanation": "Mẫu: Vる前に（trước khi...） | BẢN CHẤT: Vる前に nghĩa là \"trước khi...\", mệnh đề trước 前に là việc chưa xảy ra. TẠI SAO CHỌN: 海外 旅行に行く前に là cụm thời gian hoàn chỉnh (đi du lịch *đến* nước ngoài → に); ホテルを予約する là hành động chính. MẸO: 前に luôn đi với thể る (việc chưa làm), khác với 後で đi với thể た."
+  },
+  {
+    "id": 2149,
+    "level": "N3",
+    "part": 4,
+    "prefix": "夏休み",
+    "suffix": "つもりだ。",
+    "choices": [
+      "北海道",
+      "旅行する",
+      "へ",
+      "に"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "夏休みに北海道へ旅行するつもりだ。",
+    "meaning": "Nghỉ hè này tôi dự định đi du lịch Hokkaido.",
+    "explanation": "Mẫu: Vるつもりだ（dự định...） | BẢN CHẤT: Vるつもりだ diễn tả dự định, kế hoạch của người nói. TẠI SAO CHỌN: つもりだ cuối câu \"khóa\" với Vる → 旅行する; 夏休みに là thời gian; 北海道へ旅行する là nội dung dự định (đi *đến* Hokkaido → へ). LỖI HAY MẮC: つもり chỉ dùng cho ý định của chính người nói (ngôi thứ nhất), không dùng để đoán ý định người khác."
+  },
+  {
+    "id": 2150,
+    "level": "N3",
+    "part": 4,
+    "prefix": "この道を",
+    "suffix": "駅がある。",
+    "choices": [
+      "まっすぐ",
+      "500メートル",
+      "と",
+      "行く"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "この道をまっすぐ500メートル行くと駅がある。",
+    "meaning": "Đi thẳng đường này 500m là tới ga.",
+    "explanation": "Mẫu: Vると（nếu... thì... — điều kiện hiển nhiên） | BẢN CHẤT: Vると nghĩa là \"nếu... thì...\", dùng cho kết quả hiển nhiên, quy luật. TẠI SAO CHỌN: と đứng ngay sau 行く tạo thành mệnh đề điều kiện \"nếu đi...\"; この道をまっすぐ500メートル行く là điều kiện (đi *dọc* đường → を); 駅がある là kết quả. MẸO: vế sau と không được là mệnh lệnh, rủ rê hay ý chí."
+  },
+  {
+    "id": 2151,
+    "level": "N3",
+    "part": 4,
+    "prefix": "教室で",
+    "suffix": "怒られた。",
+    "choices": [
+      "静かに",
+      "と",
+      "しない",
+      "先生に"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "教室で先生に静かにしないと怒られた。",
+    "meaning": "Trong lớp vì không ngồi yên nên tôi đã bị thầy mắng.",
+    "explanation": "Mẫu: Vないと（nếu không... thì...） | BẢN CHẤT: Vないと nghĩa là \"nếu không... thì...\", vế sau thường là hậu quả xấu. TẠI SAO CHỌN: と đứng ngay sau しない tạo điều kiện \"nếu không yên lặng\"; 静かにしない là cụm phủ định hoàn chỉnh (静かにする → しない); 先生に怒られた là kết quả bị động (bị thầy mắng). MẸO: ないと hầu như luôn dẫn đến hậu quả tiêu cực — đây là dấu hiệu nhận diện nhanh."
+  },
+  {
+    "id": 2152,
+    "level": "N3",
+    "part": 4,
+    "prefix": "家を",
+    "suffix": "降っていた。",
+    "choices": [
+      "と",
+      "雨が",
+      "出る",
+      "激しい"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "家を出ると激しい雨が降っていた。",
+    "meaning": "Vừa bước ra khỏi nhà thì trời đang mưa như trút nước.",
+    "explanation": "Mẫu: Vると（vừa... thì... — phát hiện） | BẢN CHẤT: Vると còn diễn tả \"vừa... thì...\" — phát hiện sự việc bất ngờ ngay sau hành động. TẠI SAO CHỌN: 家を出ると là mốc thời gian (ra *khỏi* nhà → を); 激しい雨が降っていた là cảnh tượng được phát hiện (thể tiếp diễn quá khứ); 激しい là tính từ bổ nghĩa cho 雨 nên đứng ngay trước 雨が. MẸO: と diễn tả sự việc xảy ra ngoài ý muốn, mang tính bất ngờ."
+  },
+  {
+    "id": 2153,
+    "level": "N3",
+    "part": 4,
+    "prefix": "授業が",
+    "suffix": "図書館に行く。",
+    "choices": [
+      "と",
+      "終わる",
+      "すぐ",
+      "いつも"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "授業が終わるといつもすぐ図書館に行く。",
+    "meaning": "Cứ hết giờ học là tôi lại đến thư viện ngay.",
+    "explanation": "Mẫu: Vると（hễ... là... — thói quen） | BẢN CHẤT: Vると + いつも diễn tả thói quen: \"hễ... là luôn...\". TẠI SAO CHỌN: 授業が終わると là điều kiện lặp lại (hết giờ học); いつもすぐ図書館に行く là hành động thói quen; いつも đứng trước すぐ (trạng từ chỉ tần suất đứng trước trạng từ chỉ cách thức). MẸO: と + いつも/毎回 là công thức của câu thói quen."
+  },
+  {
+    "id": 2154,
+    "level": "N3",
+    "part": 4,
+    "prefix": "仕事で",
+    "suffix": "なるよ。",
+    "choices": [
+      "する",
+      "と",
+      "無理を",
+      "病気に"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "仕事で無理をすると病気になるよ。",
+    "meaning": "Cố quá trong công việc là đổ bệnh đấy.",
+    "explanation": "Mẫu: Vると（nếu... thì... — cảnh báo） | BẢN CHẤT: Vると nghĩa là \"nếu... thì...\", hay dùng để cảnh báo hậu quả. TẠI SAO CHỌN: と đứng ngay sau する tạo điều kiện \"nếu làm quá sức\"; 無理をする (làm quá sức) là cụm cố định; 病気になるよ là lời cảnh báo ở cuối. Dịch nghĩa: cố quá trong công việc thì sẽ đổ bệnh."
+  },
+  {
+    "id": 2155,
+    "level": "N3",
+    "part": 4,
+    "prefix": "健康の",
+    "suffix": "ようにしている。",
+    "choices": [
+      "ために",
+      "野菜を",
+      "たくさん食べる",
+      "毎日"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "健康のために毎日野菜をたくさん食べるようにしている。",
+    "meaning": "Để giữ sức khỏe, tôi duy trì thói quen ăn nhiều rau mỗi ngày.",
+    "explanation": "Mẫu: Vるようにしている（duy trì việc cố gắng...）+ 〜ために | BẢN CHẤT: Vるようにしている nghĩa là \"duy trì việc cố gắng...\", diễn tả nỗ lực thành thói quen; Nのため に = \"vì...\". TẠI SAO CHỌN: ようにしている cuối câu \"khóa\" với Vる → たくさん食べる; 健康のために là mục đích đứng đầu; 毎日野菜を là tân ngữ + tần suất của 食べる. LỖI HAY MẮC: đừng nhầm ようにする (cố gắng làm) với ようになる (trở nên)."
+  },
+  {
+    "id": 2156,
+    "level": "N3",
+    "part": 4,
+    "prefix": "授業中は",
+    "suffix": "してください。",
+    "choices": [
+      "携帯電話を",
+      "使わない",
+      "ように",
+      "絶対に"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "授業中は絶対に携帯電話を使わないようにしてください。",
+    "meaning": "Trong giờ học, xin tuyệt đối không sử dụng điện thoại di động.",
+    "explanation": "Mẫu: Vないようにしてください（xin hãy đừng...） | BẢN CHẤT: Vない + ようにしてください là mẫu yêu cầu \"xin hãy đừng...\", lịch sự hơn なでください. TẠI SAO CHỌN: ようにしてください cuối câu \"khóa\" với thể phủ định → 使わない; 携帯電話を là tân ngữ của 使う; 絶対に nhấn mạnh mức độ, đứng đầu cụm. MẸO: ように sau thể phủ định luôn mang nghĩa yêu cầu \"đừng\"."
+  },
+  {
+    "id": 2157,
+    "level": "N3",
+    "part": 4,
+    "prefix": "やっと",
+    "suffix": "なった。",
+    "choices": [
+      "ピアノ曲が",
+      "弾ける",
+      "簡単な",
+      "ように"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "やっと簡単なピアノ曲が弾けるようになった。",
+    "meaning": "Cuối cùng tôi cũng đã chơi được những bản piano đơn giản.",
+    "explanation": "Mẫu: V可能形 + ようになった（đã trở nên có thể...） | BẢN CHẤT: thể khả năng + ようになった nghĩa là \"đã trở nên có thể...\", diễn tả năng lực mới đạt được. TẠI SAO CHỌN: ようになった cuối câu \"khóa\" với thể khả năng → 弾ける; 簡単なピアノ曲が là chủ ngữ (với khả năng dùng が); やっと (cuối cùng) nhấn mạnh sự khó khăn trước đó. Dịch nghĩa: sau bao cố gắng, giờ đã chơi được nhạc piano đơn giản."
+  },
+  {
+    "id": 2158,
+    "level": "N3",
+    "part": 4,
+    "prefix": "最近は",
+    "suffix": "なった。",
+    "choices": [
+      "全然",
+      "夜更かし",
+      "ように",
+      "しない"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "最近は全然夜更かししないようになった。",
+    "meaning": "Gần đây tôi đã bỏ hẳn thói quen thức khuya.",
+    "explanation": "Mẫu: Vないようになった（đã trở nên không còn...） | BẢN CHẤT: thể phủ định + ようになった nghĩa là \"đã trở nên không còn...\", diễn tả thói quen xấu đã bỏ được. TẠI SAO CHỌN: ようになった cuối câu \"khóa\" với thể phủ định → しない; 全然 + phủ định = \"hoàn toàn không\"; 夜更かししない là cụm \"không thức khuya\". MẸO: 全然 luôn đi với phủ định."
+  },
+  {
+    "id": 2159,
+    "level": "N3",
+    "part": 4,
+    "prefix": "この町",
+    "suffix": "捨てる。",
+    "choices": [
+      "厳しく",
+      "ゴミを",
+      "では",
+      "分別して"
+    ],
+    "order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この町ではゴミを厳しく分別して捨てる。",
+    "meaning": "Ở khu này, rác phải được phân loại nghiêm ngặt trước khi vứt.",
+    "explanation": "Mẫu: Aい→Aく + Vて〜する（làm... một cách...） | BẢN CHẤT: tính từ đuôi い chuyển thành Aく + động từ để diễn tả cách thức: \"một cách...\". TẠI SAO CHỌN: 厳しく phải đứng ngay trước 分別して (phân loại *một cách nghiêm ngặt*); この町では là phạm vi (ở *tại* nơi này → では); ゴミを分別して捨てる là hành động chính (phân loại rồi vứt). MẸO: Aい → bỏ い + く là quy tắc bất di bất dịch trước động từ."
+  },
+  {
+    "id": 2160,
+    "level": "N3",
+    "part": 4,
+    "prefix": "昨日、会社",
+    "suffix": "寄った。",
+    "choices": [
+      "帰る",
+      "途中で",
+      "から",
+      "カフェに"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "昨日、会社から帰る途中でカフェに寄った。",
+    "meaning": "Hôm qua, trên đường từ công ty về nhà, tôi đã ghé quán cà phê.",
+    "explanation": "Mẫu: N途中で（giữa đường...）+ Nに寄る（ghé） | BẢN CHẤT: 〜途中で nghĩa là \"giữa đường...\", chỉ hành động xen vào hành trình; Nに寄る = \"ghé vào...\". TẠI SAO CHỌN: 会社から帰る途中で là cụm thời gian-nơi chốn hoàn chỉnh (từ công ty *về* → から...帰 る); カフェに寄った là hành động chính (ghé *vào* quán → に). MẸO: 途中で luôn đi với hành động xen giữa hai điểm đến."
+  },
+  {
+    "id": 2161,
+    "level": "N3",
+    "part": 5,
+    "prefix": "この",
+    "suffix": "断るか考えているんだ。",
+    "choices": [
+      "か",
+      "を",
+      "引き受ける",
+      "仕事"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この仕事を引き受けるか断るか考えているんだ。",
+    "meaning": "Tôi đang phân vân không biết nên nhận hay từ chối công việc này.",
+    "explanation": "Mẫu: VるかVるか（liệu... hay...） | BẢN CHẤT: V1るかV2るか nghĩa là \"liệu... hay...\", diễn tả sự phân vân giữa hai lựa chọn. TẠI SAO CHỌN: か lặp lại sau mỗi động từ — 引き受けるか...断るか; この仕事を là tân ngữ chung cho cả hai động từ; 考 えているんだ (đang phân vân) khóa cuối câu. MẸO: thấy か...か với hai động từ đối nghĩa → đây là mẫu phân vân."
+  },
+  {
+    "id": 2162,
+    "level": "N3",
+    "part": 5,
+    "prefix": "",
+    "suffix": "絶対に触らないで。",
+    "choices": [
+      "この機械",
+      "を",
+      "から",
+      "危ない"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "危ないからこの機械を絶対に触らないで。",
+    "meaning": "Vì nguy hiểm nên tuyệt đối đừng chạm vào cái máy này.",
+    "explanation": "Mẫu: 〜から + Vないで（vì... nên đừng...） | BẢN CHẤT: から nêu lý do, Vないで là cấm đoán \"đừng...\". TẠI SAO CHỌN: 危ないから là mệnh đề lý do đứng đầu câu; この機械を là tân ngữ của 触る; 絶対に触らないで là lời cấm ở cuối. LỖI HAY MẮC: đừng nhầm ないで (đừng — cấm đoán) với なくて (vì không — nêu lý do)."
+  },
+  {
+    "id": 2163,
+    "level": "N3",
+    "part": 5,
+    "prefix": "会議に",
+    "suffix": "しなければならない。",
+    "choices": [
+      "には",
+      "ネクタイ",
+      "を",
+      "出席する"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "会議に出席するにはネクタイをしなければならない。",
+    "meaning": "Muốn dự họp thì phải thắt cà vạt.",
+    "explanation": "Mẫu: Vるには（để... thì phải...） | BẢN CHẤT: Vる + には nghĩa là \"để... thì phải...\", diễn tả điều kiện cần. TẠI SAO CHỌN: 出席するには là mệnh đề điều kiện hoàn chỉnh (để *tham dự* → 出席する + には); ネクタイをしなければならない là nghĩa vụ ở vế sau. MẸO: には sau thể る luôn mang nghĩa điều kiện \"để mà...\", khác với に chỉ nơi chốn."
+  },
+  {
+    "id": 2164,
+    "level": "N3",
+    "part": 5,
+    "prefix": "この服は",
+    "suffix": "いい。",
+    "choices": [
+      "洗濯",
+      "ても",
+      "しなく",
+      "毎日"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この服は毎日洗濯しなくてもいい。",
+    "meaning": "Bộ đồ này không giặt mỗi ngày cũng không sao.",
+    "explanation": "Mẫu: Vなくてもいい（không... cũng được） | BẢN CHẤT: Vなくてもいい nghĩa là \"không... cũng được/không sao\", diễn tả sự không cần thiết. TẠI SAO CHỌN: てもいい cuối câu \"khóa\" với thể phủ định なく → しなく; 洗濯する → 洗濯しなく; 毎日 là trạng ngữ chỉ tần suất đứng đầu. LỖI HAY MẮC: đừng nhầm なくてもいい (không cần) với なければなら ない (bắt buộc phải)."
+  },
+  {
+    "id": 2165,
+    "level": "N3",
+    "part": 5,
+    "prefix": "雨の日は",
+    "suffix": "いい。",
+    "choices": [
+      "出ない",
+      "ほうが",
+      "外に",
+      "絶対"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "雨の日は絶対外に出ないほうがいい。",
+    "meaning": "Ngày mưa thì tốt nhất là tuyệt đối đừng ra ngoài.",
+    "explanation": "Mẫu: Vないほうがいい（không nên... / tốt nhất là đừng...） | BẢN CHẤT: Vないほうがいい là mẫu khuyên nhủ phủ định: \"tốt nhất là đừng.../không nên...\". TẠI SAO CHỌN: ほうがいい cuối câu \"khóa\" với thể phủ định → 出ない; 雨の日は là chủ đề; 絶対外に là mức độ + nơi chốn (tuyệt đối *ra ngoài* → 外に). MẸO: ほうがいい sau phủ định luôn là lời khuyên \"đừng\", sau khẳng định là \"nên\"."
+  },
+  {
+    "id": 2166,
+    "level": "N3",
+    "part": 5,
+    "prefix": "昨日",
+    "suffix": "しまった。",
+    "choices": [
+      "寝て",
+      "宿題",
+      "を",
+      "せずに"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "昨日宿題をせずに寝てしまった。",
+    "meaning": "Hôm qua tôi trót ngủ quên mà chưa làm bài tập.",
+    "explanation": "Mẫu: Vずに = Vないで（mà không...）+ 〜てしまった | BẢN CHẤT: Vずに tương đương Vないで, nghĩa là \"mà không...\", cách nói trang trọng hơn; Vてしまった diễn tả hành động đáng tiếc \"trót/lỡ...\". TẠI SAO CHỌN: 宿題をせずに là trạng ngữ (mà *chưa làm* bài tập → せずに bổ nghĩa cho 寝る); 寝てしまった là hành động chính đáng tiếc ở cuối. MẸO: ずに = ない で, gặp trong văn viết trang trọng."
+  },
+  {
+    "id": 2167,
+    "level": "N3",
+    "part": 5,
+    "prefix": "時間",
+    "suffix": "なかった。",
+    "choices": [
+      "準備",
+      "が",
+      "でき",
+      "全然足りず"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "時間が全然足りず準備できなかった。",
+    "meaning": "Vì thời gian hoàn toàn không đủ nên tôi đã không chuẩn bị xong được.",
+    "explanation": "Mẫu: Vず（= Vないで: không... mà...） | BẢN CHẤT: Vず tương đương Vないで, ở đây nối hai vế: \"vì (thời gian) không đủ nên...\". TẠI SAO CHỌN: 時間が全然足りず là nguyên nhân (thời gian hoàn toàn không đủ); 準備(が)できなかった là kết quả; ★ là 準備 — chủ ngữ của vế kết quả, đứng ngay trước できなかった. LƯU Ý HAY GẶP: trong văn nói/văn viết tự nhiên, が sau danh từ thường được lược bỏ trước できる (準備できなかった vẫn hoàn toàn tự nhiên). MẸO: thấy ず → hiểu ngay là dạng phủ định nối hai vế như ないで."
+  },
+  {
+    "id": 2168,
+    "level": "N3",
+    "part": 5,
+    "prefix": "練習",
+    "suffix": "なくなる。",
+    "choices": [
+      "英語",
+      "話せ",
+      "が",
+      "しないと"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "練習しないと英語が話せなくなる。",
+    "meaning": "Không luyện tập là sẽ không nói được tiếng Anh đâu.",
+    "explanation": "Mẫu: Vないと（nếu không... thì...）+ 〜なくなる | BẢN CHẤT: Vないと nghĩa là \"nếu không... thì...\", vế sau là hậu quả; 〜なくなる = \"trở nên không...\". TẠI SAO CHỌN: 練習しないと là điều kiện (nếu không luyện tập); 英語が話せなくなる là hậu quả (sẽ trở nên không nói được); が đánh dấu chủ ngữ của khả năng (英語が話せる). MẸO: ないと hầu như luôn dẫn đến hậu quả xấu — dấu hiệu nhận diện nhanh."
+  },
+  {
+    "id": 2169,
+    "level": "N3",
+    "part": 5,
+    "prefix": "年取ると、体が",
+    "suffix": "なったなあ。",
+    "choices": [
+      "昔みたいに",
+      "踊れなく",
+      "いかなくて",
+      "ついて"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "年取ると、体が昔みたいについていかなくて踊れなくなったなあ。",
+    "meaning": "Có tuổi rồi, cơ thể chẳng theo kịp như xưa nên nhảy cũng không nổi nữa.",
+    "explanation": "Mẫu: ついていく（theo kịp）+ Vなくなる（trở nên không...） | BẢN CHẤT: ついていく nghĩa là \"theo kịp\"; Vなくなる = \"trở nên không thể...\". TẠI SAO CHỌN: 昔みたい についていかなくて là nguyên nhân (cơ thể không theo kịp như xưa — ついていく→いかなくて); て nối với kết quả 踊れなくなった (trở nên không nhảy nổi); 年取ると mở đầu chỉ nguyên nhân tuổi tác. Dịch nghĩa: có tuổi rồi nên cơ thể không theo kịp, nhảy cũng chẳng nổi."
+  },
+  {
+    "id": 2170,
+    "level": "N3",
+    "part": 5,
+    "prefix": "空が暗く",
+    "suffix": "ほうがいい。",
+    "choices": [
+      "傘を",
+      "なってきた",
+      "持った",
+      "から"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "空が暗くなってきたから傘を持ったほうがいい。",
+    "meaning": "Trời đã tối sầm lại rồi, nên mang ô theo thì hơn.",
+    "explanation": "Mẫu: Vたほうがいい（nên... thì hơn） | BẢN CHẤT: Vたほうがいい là mẫu khuyên nhủ: \"nên... thì hơn\". TẠI SAO CHỌN: ほうがいい cuối câu \"khóa\" với thể た → 持った; 空が暗くなってきたから là lý do (trời *đã* tối sầm lại → なってきた); 傘を là tân ngữ của 持つ. MẸO: ほうがいい sau thể た luôn là lời khuyên \"nên\"."
+  },
+  {
+    "id": 2171,
+    "level": "N3",
+    "part": 5,
+    "prefix": "仕事が",
+    "suffix": "行った。",
+    "choices": [
+      "と",
+      "に",
+      "終わる",
+      "飲み"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "仕事が終わると飲みに行った。",
+    "meaning": "Cứ tan làm là đi nhậu.",
+    "explanation": "Mẫu: Vると（hễ... là...）+ Nに行く（đi để...） | BẢN CHẤT: Vると diễn tả \"hễ... là...\"; N(danh động từ) + に行く = \"đi để...\". TẠI SAO CHỌN: 仕事が終わ ると là mốc thời gian lặp lại (hễ tan làm); 飲みに行った là hành động (đi *để* nhậu → 飲み + に行く). Dịch nghĩa: cứ xong việc là đi nhậu — thói quen."
+  },
+  {
+    "id": 2172,
+    "level": "N3",
+    "part": 5,
+    "prefix": "もしお金",
+    "suffix": "したい。",
+    "choices": [
+      "あったら",
+      "が",
+      "世界旅行",
+      "たくさん"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "もしお金がたくさんあったら世界旅行したい。",
+    "meaning": "Nếu có thật nhiều tiền, tôi muốn đi du lịch vòng quanh thế giới.",
+    "explanation": "Mẫu: 〜たら（giả định: nếu...）+ もし | BẢN CHẤT: たら diễn tả giả định \"nếu...\"; もし nhấn mạnh tính giả định. TẠI SAO CHỌN: もし...あった ら \"khóa\" cặp với nhau; お金がたくさん là chủ ngữ + mức độ (có *nhiều* tiền); 世界旅行したい là mong muốn ở vế sau. MẸO: thấy もし ở đầu câu → tìm ngay たら/ば/なら."
+  },
+  {
+    "id": 2173,
+    "level": "N3",
+    "part": 5,
+    "prefix": "宿題を",
+    "suffix": "寝る。",
+    "choices": [
+      "たら",
+      "終わらせ",
+      "すぐ",
+      "全部"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "宿題を全部終わらせたらすぐ寝る。",
+    "meaning": "Làm xong hết bài tập là đi ngủ ngay.",
+    "explanation": "Mẫu: Vさせたら（sau khi làm cho xong... thì...） | BẢN CHẤT: thể sai khiến Vさせる + たら nghĩa là \"sau khi (tự mình) làm cho xong... thì...\". TẠI SAO CHỌN: たら \"khóa\" với 終わらせる (làm cho xong — thể sai khiến của 終わる); 宿題を全部 là tân ngữ + phạm vi (làm *hết* bài tập); すぐ寝る là hành động tiếp theo. LỖI HAY MẮC: đừng nhầm 終わらせる (làm cho xong, tha động từ) với 終わる (tự xong, tự động từ)."
+  },
+  {
+    "id": 2174,
+    "level": "N3",
+    "part": 5,
+    "prefix": "ドア",
+    "suffix": "いなかった。",
+    "choices": [
+      "が",
+      "誰も",
+      "を",
+      "ノックした"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "ドアをノックしたが誰もいなかった。",
+    "meaning": "Tôi đã gõ cửa nhưng chẳng có ai ở nhà.",
+    "explanation": "Mẫu: 〜が（nhưng）+ 誰も〜ない（không ai...） | BẢN CHẤT: が nối hai vế mang nghĩa đối lập \"nhưng\"; 誰も + phủ định = \"không ai...\". TẠI SAO CHỌN: ドアをノックしたが là vế 1 (đã gõ cửa *nhưng*); 誰もいなかった là vế 2 (chẳng có ai); が đứng giữa hai vế. MẸO: 誰も/何も/どこも luôn đi với phủ định — thấy 誰も → tìm ない ở cuối."
+  },
+  {
+    "id": 2175,
+    "level": "N3",
+    "part": 5,
+    "prefix": "彼は今",
+    "suffix": "としている。",
+    "choices": [
+      "を",
+      "辞めよう",
+      "この",
+      "仕事"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼は今この仕事を辞めようとしている。",
+    "meaning": "Anh ấy hiện đang tính nghỉ công việc này.",
+    "explanation": "Mẫu: Vようとしている（đang định...） | BẢN CHẤT: thể ý chí Vよう + としている nghĩa là \"đang định/sắp...\", diễn tả ý định ngay trước hành động. TẠI SAO CHỌN: としている cuối câu \"khóa\" với thể ý chí → 辞めよう; この仕事を là tân ngữ của 辞める; 彼は今 là chủ ngữ + thời gian. MẸO: ようとしている diễn tả ý định mạnh hơn つもりだ, gần như sắp làm ngay."
+  },
+  {
+    "id": 2176,
+    "level": "N3",
+    "part": 5,
+    "prefix": "庭",
+    "suffix": "としている。",
+    "choices": [
+      "が",
+      "の",
+      "咲こう",
+      "桜"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "庭の桜が咲こうとしている。",
+    "meaning": "Hoa anh đào trong vườn đang chực nở.",
+    "explanation": "Mẫu: Vようとしている（sắp... — chủ ngữ vô tri） | BẢN CHẤT: khi chủ ngữ không phải người, Vようとしている nghĩa là \"sắp...\" (sự việc sắp xảy ra). TẠI SAO CHỌN: としている cuối câu \"khóa\" với 咲こう (thể ý chí của 咲く); 庭の桜が là chủ ngữ (hoa anh đào *của* vườn → の, *hoa* nở → が). LƯU Ý: cùng một mẫu nhưng chủ ngữ là người (câu 175) thì nghĩa \"đang định\", chủ ngữ là vật/thiên nhiên thì nghĩa \"sắp\" — đây là điểm hay thi."
+  },
+  {
+    "id": 2177,
+    "level": "N3",
+    "part": 5,
+    "prefix": "健康",
+    "suffix": "と思う。",
+    "choices": [
+      "明日から",
+      "通おう",
+      "ジムに",
+      "のために"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "健康のために明日からジムに通おうと思う。",
+    "meaning": "Vì sức khỏe, tôi định từ ngày mai sẽ đi tập gym.",
+    "explanation": "Mẫu: 〜ために ＋ V意向形〜と思う | BẢN CHẤT: ために chỉ mục đích (\"để/vì\"), còn V意向形（通おう）＋と思う diễn tả dự định/quyết tâm của người nói. TẠI SAO CHỌN: 健康のために mở đầu nêu mục đích; 明日からジムに通おう là dự định cụ thể — に chỉ nơi đến của 通う nên ジムに phải kẹp giữa 明日から và 通おう, đó chính là vị trí ★. MẸO: thấy と思う ở cuối câu + động từ ý chí (〜おう) thì tìm cụm mục đích ために ở đầu câu."
+  },
+  {
+    "id": 2178,
+    "level": "N3",
+    "part": 5,
+    "prefix": "来年",
+    "suffix": "と思っている。",
+    "choices": [
+      "N3",
+      "合格しよう",
+      "に",
+      "までに"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "来年までにN3に合格しようと思っている。",
+    "meaning": "Tôi đang dự định sẽ đỗ N3 trước năm sau.",
+    "explanation": "Mẫu: 〜までに ＋ V意向形〜と思っている | BẢN CHẤT: までに = \"trước thời điểm...\" (hạn chót), V意向形＋と思っている = đang ấp ủ dự định. TẠI SAO CHỌN: 来年までに nêu hạn chót; N3に合格する (đỗ N3 — に chỉ đối tượng của 合格する) nên に kẹp giữa N3 và 合格しよう, đó là ★. LỖI HAY MẮC: nhầm までに với まで — までに nhấn mạnh \"phải xong TRƯỚC lúc đó\", còn まで chỉ là \"đến lúc đó\"."
+  },
+  {
+    "id": 2179,
+    "level": "N3",
+    "part": 5,
+    "prefix": "ピアノを毎日練習",
+    "suffix": "なってきた。",
+    "choices": [
+      "する",
+      "すれば",
+      "上手に",
+      "ほど"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "ピアノを毎日練習すればするほど上手になってきた。",
+    "meaning": "Càng luyện piano mỗi ngày, tôi càng chơi giỏi hơn.",
+    "explanation": "Mẫu: 〜ば〜ほど (càng... càng...) | BẢN CHẤT: すればするほど = \"càng... càng...\" — mẫu diễn tả quan hệ tỉ lệ thuận. TẠI SAO CHỌN: cặp ば・ほど luôn đi đôi với nhau: 練習すればするほど上手に — ほど nối cụm động từ lặp (すればする) với kết quả (上手になる) nên ほど là ★, không thể là đáp án nào khác. MẸO: thấy ば ở đầu vế là tìm ngay ほ ど ở sau."
+  },
+  {
+    "id": 2180,
+    "level": "N3",
+    "part": 5,
+    "prefix": "野良猫が",
+    "suffix": "られた。",
+    "choices": [
+      "に",
+      "追いかけ",
+      "子供",
+      "公園で"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "野良猫が公園で子供に追いかけられた。",
+    "meaning": "Con mèo hoang bị lũ trẻ đuổi trong công viên.",
+    "explanation": "Mẫu: 受身形 〜に〜られる (thể bị động) | BẢN CHẤT: AはBにVられる = \"A bị B làm V\". TẠI SAO CHỌN: tác nhân gây hành động là 子供 nên 子供に phải đứng sát trước 追いかけられた; 公園で chỉ nơi xảy ra hành động nên đứng trước nữa. に là \"chìa khóa\" của câu bị động → ★. MẸO: に chỉ tác nhân trong câu bị động luôn đứng sát động từ bị động."
+  },
+  {
+    "id": 2181,
+    "level": "N3",
+    "part": 5,
+    "prefix": "この有名な",
+    "suffix": "翻訳された。",
+    "choices": [
+      "世界の",
+      "小説が",
+      "言語に",
+      "多くの"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "この有名な小説が世界の多くの言語に翻訳された。",
+    "meaning": "Cuốn tiểu thuyết nổi tiếng này đã được dịch sang nhiều ngôn ngữ trên thế giới.",
+    "explanation": "Mẫu: 受身形 〜に翻訳される | BẢN CHẤT: 翻訳される = \"được dịch\" (thể bị động của 翻訳する). TẠI SAO CHỌN: 世界の多くの言語に — 多くの là định ngữ bổ nghĩa trực tiếp cho 言語 (\"nhiều ngôn ngữ\"), に chỉ đích đến của 翻訳される. Thứ tự đúng: 小説が → 世界の → 多くの → 言語に, nên ★ là 多くの. LỖI HAY MẮC: đặt 世界の sau 多くの (世界の多くの mới đúng: \"nhiều ngôn ngữ CỦA thế giới\")."
+  },
+  {
+    "id": 2182,
+    "level": "N3",
+    "part": 5,
+    "prefix": "彼女は大切な手紙",
+    "suffix": "。",
+    "choices": [
+      "友達に",
+      "しまった",
+      "読まれて",
+      "を"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼女は大切な手紙を友達に読まれてしまった。",
+    "meaning": "Cô ấy đã lỡ để bạn đọc mất lá thư quan trọng. (Thật đáng tiếc)",
+    "explanation": "Mẫu: 迷惑の受身 ＋ 〜てしまう | BẢN CHẤT: 迷惑受身 — \"bị ai đó làm gì\" gây phiền toái cho mình; てしまう diễn tả sự tiếc nuối (\"lỡ... mất rồi\"). TẠI SAO CHỌN: 友達に読まれて (bị bạn đọc trộm) + しまった — 読まれて phải nối với しまっ た để tạo てしまう nên là ★. LỖI HAY MẮC: quên を sau 手紙 — 手紙 là tân ngữ của 読む nên bắt buộc có を."
+  },
+  {
+    "id": 2183,
+    "level": "N3",
+    "part": 5,
+    "prefix": "この緑茶",
+    "suffix": "と言われている。",
+    "choices": [
+      "体",
+      "に",
+      "良い",
+      "は"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この緑茶は体に良いと言われている。",
+    "meaning": "Trà xanh này được cho là tốt cho sức khỏe.",
+    "explanation": "Mẫu: 〜と言われている (được cho là...) | BẢN CHẤT: 〜と言われている = \"được cho là/người ta nói là...\" (thông tin được lan truyền). TẠI SAO CHỌN: 体に良い (tốt cho cơ thể) — に chỉ đối tượng chịu tác động của 良い nên kẹp giữa 体 và 良い, đó là ★. MẸO: cụm 体に良い/体にいい là cụm cố định N3, gặp là khoanh ngay."
+  },
+  {
+    "id": 2184,
+    "level": "N3",
+    "part": 5,
+    "prefix": "社長は",
+    "suffix": "を考えさせた。",
+    "choices": [
+      "に",
+      "企画",
+      "社員",
+      "新しい"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "社長は社員に新しい企画を考えさせた。",
+    "meaning": "Giám đốc đã yêu cầu nhân viên nghĩ ra một kế hoạch mới.",
+    "explanation": "Mẫu: 使役形 〜に〜を〜させる (thể sai khiến) | BẢN CHẤT: AはBにCをVさせる = \"A bắt/nhờ B làm C\". TẠI SAO CHỌN: 社員に (người bị sai khiến) + 新し い企画を (việc phải làm) — 新しい là định ngữ của 企画 nên phải đứng sát 企画, đó là ★. MẸO: trong câu sai khiến, に (người) và を (việc) luôn đi cặp trước させる."
+  },
+  {
+    "id": 2185,
+    "level": "N3",
+    "part": 5,
+    "prefix": "昨日の突然の",
+    "suffix": "困らせた。",
+    "choices": [
+      "私たち",
+      "を",
+      "本当に",
+      "雨が"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "昨日の突然の雨が私たちを本当に困らせた。",
+    "meaning": "Cơn mưa rào đột ngột hôm qua đã thực sự làm chúng tôi khốn đốn.",
+    "explanation": "Mẫu: Nの＋S (danh từ hóa bằng の) ＋ を (tân ngữ của tha động từ) | BẢN CHẤT: 昨日の突然の雨が — の nối các định ngữ (\"hôm qua\", \"đột ngột\") với danh từ 雨. TẠI SAO CHỌN: 雨が là chủ ngữ; 私たちを là tân ngữ của 困らせる (tha động từ \"làm cho khốn đốn\"); 本当に là trạng từ bổ nghĩa cho 困らせた. を là \"chìa khóa\" nối tân ngữ với tha động từ → ★."
+  },
+  {
+    "id": 2186,
+    "level": "N3",
+    "part": 5,
+    "prefix": "この",
+    "suffix": "ください。",
+    "choices": [
+      "を",
+      "仕事",
+      "手伝わせて",
+      "ぜひ"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "この仕事をぜひ手伝わせてください。",
+    "meaning": "Xin hãy cho tôi được giúp việc này.",
+    "explanation": "Mẫu: 〜させてください (xin phép được làm) | BẢN CHẤT: Vさせてください = \"xin cho tôi được làm V\" — cách nói khiêm nhường khi xin phép. TẠI SAO CHỌN: この仕事を (tân ngữ) + ぜひ (nhấn mạnh mong muốn \"nhất định\") + 手伝わせてください — ぜひ là trạng từ, phải đứng ngay trước động từ → ★. LỖI HAY MẮC: nhầm với てください thường — させ てください là XIN PHÉP được làm, lịch sự và khiêm nhường hơn."
+  },
+  {
+    "id": 2187,
+    "level": "N3",
+    "part": 5,
+    "prefix": "春の",
+    "suffix": "させられた。",
+    "choices": [
+      "とても",
+      "眠く",
+      "に",
+      "暖かさ"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "春の暖かさにとても眠くさせられた。",
+    "meaning": "Tôi đã bị cái ấm áp của mùa xuân làm cho buồn ngủ díp mắt.",
+    "explanation": "Mẫu: 使役受身 〜に〜させられる | BẢN CHẤT: 使役受身 — \"bị (cái gì) làm cho phải chịu trạng thái...\": 春の暖かさに眠くさせられた = \"bị cái ấm áp mùa xuân làm cho buồn ngủ\". TẠI SAO CHỌN: 春の暖かさに (tác nhân) + とても眠く (trạng thái) — とても là trạng từ bổ nghĩa cho 眠く nên phải đứng sát trước nó, đó là ★."
+  },
+  {
+    "id": 2188,
+    "level": "N3",
+    "part": 5,
+    "prefix": "夏休みに",
+    "suffix": "予定だ。",
+    "choices": [
+      "旅行する",
+      "へ",
+      "北海道",
+      "家族と"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "夏休みに家族と北海道へ旅行する予定だ。",
+    "meaning": "Tôi dự định đi du lịch Hokkaido cùng gia đình vào kỳ nghỉ hè.",
+    "explanation": "Mẫu: Nへ＋V (hướng di chuyển) ＋ 〜する予定だ | BẢN CHẤT: 北海道へ旅行する = \"đi du lịch tới Hokkaido\"; 〜する予定だ = \"dự định làm...\". TẠI SAO CHỌN: へ chỉ hướng của 旅行する nên phải kẹp giữa 北海道 và 旅行する → ★. 家族と (cùng gia đình) đứng đầu nêu bạn đồng hành."
+  },
+  {
+    "id": 2189,
+    "level": "N3",
+    "part": 5,
+    "prefix": "このマニュアル",
+    "suffix": "入力してください。",
+    "choices": [
+      "とおりに",
+      "パソコン",
+      "で",
+      "の"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "このマニュアルのとおりにパソコンで入力してください。",
+    "meaning": "Xin hãy nhập liệu trên máy tính theo đúng cuốn hướng dẫn này.",
+    "explanation": "Mẫu: Nのとおりに ＋ で (phương tiện) | BẢN CHẤT: 〜のとおりに = \"theo đúng như...\"; で chỉ phương tiện/công cụ. TẠI SAO CHỌN: このマニュ アルのとおりに (theo cuốn manual) + パソコンで (bằng máy tính) — で chỉ phương tiện phải đi ngay sau danh từ chỉ công cụ パソコン → ★."
+  },
+  {
+    "id": 2190,
+    "level": "N3",
+    "part": 5,
+    "prefix": "父はよく",
+    "suffix": "せいにする。",
+    "choices": [
+      "ストレス",
+      "家族の",
+      "を",
+      "仕事の"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "父はよく仕事のストレスを家族のせいにする。",
+    "meaning": "Bố tôi hay đổ căng thẳng công việc lên đầu gia đình.",
+    "explanation": "Mẫu: Nのせいにする (đổ lỗi cho...) | BẢN CHẤT: 〜のせいにする = \"đổ lỗi cho.../tại...\". TẠI SAO CHỌN: 仕事のストレスを (cái bị đổ lỗi — tân ngữ) + 家族のせいにする (đổ cho gia đình) — を nối tân ngữ với せいにする → ★. MẸO: thấy せいにする ở cuối là tìm ngay を ở trước nó."
+  },
+  {
+    "id": 2191,
+    "level": "N3",
+    "part": 5,
+    "prefix": "この",
+    "suffix": "読む。",
+    "choices": [
+      "と",
+      "「しんおおさか」",
+      "は",
+      "駅名"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この駅名は「しんおおさか」と読む。",
+    "meaning": "Tên ga này đọc là \"Shin-Osaka\".",
+    "explanation": "Mẫu: 〜と読む (đọc là...) | BẢN CHẤT: 〜と読む = \"đọc là...\" (と trích dẫn nội dung được đọc). TẠI SAO CHỌN: この駅名は (chủ đề) + 「しんおおさか」と (nội dung cách đọc) — と trích dẫn phải đi ngay sau phần được đọc nên ★ là đáp án trích dẫn 「しんおおさか」."
+  },
+  {
+    "id": 2192,
+    "level": "N3",
+    "part": 5,
+    "prefix": "「お疲れ様」は",
+    "suffix": "意味だ。",
+    "choices": [
+      "で",
+      "という",
+      "「辛苦了」",
+      "中国語"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "「お疲れ様」は中国語で「辛苦了」という意味だ。",
+    "meaning": "\"Otsukaresama\" trong tiếng Trung có nghĩa là \"vất vả rồi\" (辛苦了).",
+    "explanation": "Mẫu: 〜という意味だ (có nghĩa là...) | BẢN CHẤT: 〜という意味だ = \"có nghĩa là...\". TẠI SAO CHỌN: 中国語で (bằng tiếng Trung — で chỉ phạm vi/ngôn ngữ) + 「辛苦了」という (nội dung nghĩa) — という phải đi ngay sau phần được định nghĩa nên ★ là 「辛苦了」."
+  },
+  {
+    "id": 2193,
+    "level": "N3",
+    "part": 5,
+    "prefix": "課長に",
+    "suffix": "伝えてください。",
+    "choices": [
+      "を",
+      "会議の資料",
+      "と",
+      "用意した"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "課長に会議の資料を用意したと伝えてください。",
+    "meaning": "Xin hãy báo lại với trưởng phòng rằng tôi đã chuẩn bị tài liệu cuộc họp.",
+    "explanation": "Mẫu: 〜と伝える (truyền đạt rằng...) | BẢN CHẤT: 〜と伝える = \"truyền đạt/báo lại rằng...\". TẠI SAO CHỌN: 課長に (người nhận tin) + 会議の資 料を用意した (nội dung cần báo) — と trích dẫn nội dung phải đi ngay sau mệnh đề 用意した nên ★ là 用意した."
+  },
+  {
+    "id": 2194,
+    "level": "N3",
+    "part": 5,
+    "prefix": "明日は台風のため",
+    "suffix": "けど、知ってた？",
+    "choices": [
+      "休校",
+      "職員室の掲示板に",
+      "になると",
+      "書いてあった"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "明日は台風のため休校になると職員室の掲示板に書いてあったけど、知ってた？",
+    "meaning": "Trên bảng tin phòng giáo viên có viết là mai nghỉ học vì bão đấy, cậu biết chưa?",
+    "explanation": "Mẫu: 〜と書いてある (được viết rằng...) | BẢN CHẤT: 〜と書いてある = \"được viết rằng...\" (thông tin niêm yết sẵn). TẠI SAO CHỌN: 休校になると (nội dung thông báo) + 職員室の掲示板に (nơi có thông báo) — に chỉ nơi tồn tại của thông tin, phải nối với 書いてあった → ★."
+  },
+  {
+    "id": 2195,
+    "level": "N3",
+    "part": 5,
+    "prefix": "彼は",
+    "suffix": "と思う。",
+    "choices": [
+      "を",
+      "かもしれない",
+      "忘れている",
+      "大事な約束"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼は大事な約束を忘れているかもしれないと思う。",
+    "meaning": "Tôi nghĩ có lẽ anh ấy đã quên mất lời hẹn quan trọng.",
+    "explanation": "Mẫu: 〜かもしれない (có lẽ/có thể) | BẢN CHẤT: 〜かもしれない = \"có lẽ/có thể...\" (phỏng đoán). TẠI SAO CHỌN: 大事な約束を (tân ngữ) + 忘れている (động từ) + かもしれない — かもしれない phải đi SAU động từ nên ★ là 忘れている, không thể đứng trước を."
+  },
+  {
+    "id": 2196,
+    "level": "N3",
+    "part": 5,
+    "prefix": "新しい先生",
+    "suffix": "らしい。",
+    "choices": [
+      "とても",
+      "生徒に",
+      "優しい",
+      "は"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "新しい先生は生徒にとても優しいらしい。",
+    "meaning": "Nghe nói thầy giáo mới rất tốt với học sinh.",
+    "explanation": "Mẫu: 〜らしい ＋ とても (trạng từ mức độ) | BẢN CHẤT: 〜らしい = \"hình như/nghe nói là...\"; とても bổ nghĩa cho tính từ. TẠI SAO CHỌN: 新しい先 生は (chủ đề) + 生徒に (đối tượng) + とても優しい (rất tốt bụng) — とても là trạng từ mức độ, phải đứng sát trước tính từ 優しい → ★."
+  },
+  {
+    "id": 2197,
+    "level": "N3",
+    "part": 5,
+    "prefix": "どうして顔が",
+    "suffix": "いるの？",
+    "choices": [
+      "になる",
+      "真っ赤",
+      "泣いて",
+      "ほど"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "どうして顔が真っ赤になるほど泣いているの？",
+    "meaning": "Sao cậu khóc đến mức mặt đỏ bừng thế?",
+    "explanation": "Mẫu: 〜ほど (đến mức mà...) | BẢN CHẤT: ほど = \"đến mức mà...\" (chỉ mức độ). TẠI SAO CHỌN: 真っ赤になるほど (đến mức mặt đỏ bừng) + 泣いている (đang khóc) — ほど nối KẾT QUẢ (mặt đỏ) với HÀNH ĐỘNG gây ra nó (khóc) nên ほ ど là ★."
+  },
+  {
+    "id": 2198,
+    "level": "N3",
+    "part": 5,
+    "prefix": "明日は",
+    "suffix": "でくださいね。",
+    "choices": [
+      "会議があった",
+      "大事な",
+      "遅刻しない",
+      "ので"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "明日は大事な会議があったので遅刻しないでくださいね。",
+    "meaning": "Ngày mai có cuộc họp quan trọng nên đừng đến muộn nhé.",
+    "explanation": "Mẫu: 〜ので ＋ 〜ないでください | BẢN CHẤT: ので = \"vì...\" (nêu lý do); 〜ないでください = \"xin đừng...\". TẠI SAO CHỌN: 大事な会議があっ たので (lý do) + 遅刻しないでください (yêu cầu) — ので nối mệnh đề lý do với yêu cầu/kết quả → ★. MẸO: ので luôn đứng giữa \"lý do\" và \"kết quả/yêu cầu\"."
+  },
+  {
+    "id": 2199,
+    "level": "N3",
+    "part": 5,
+    "prefix": "このケーキは",
+    "suffix": "ので、もう一度食べたい！",
+    "choices": [
+      "で",
+      "美味しかった",
+      "ふわふわ",
+      "すごく"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "このケーキはすごくふわふわで美味しかったので、もう一度食べたい！",
+    "meaning": "Bánh này xốp mịn và ngon tuyệt nên tôi muốn ăn nữa!",
+    "explanation": "Mẫu: Tính từ な＋で ＋ 〜ので (lý do) | BẢN CHẤT: ふわふわ là tính từ đuôi な (ふわふわだ) nên khi nối câu phải dùng で: ふわふわで美味しかっ た; ので chỉ lý do. TẠI SAO CHỌN: すごくふわふわで (rất xốp mịn và) + 美味しかったので — で nối hai tính từ → ★. LỖI HAY MẮC: dùng くて cho tính từ な — ふわふわだ → ふわふわで mới đúng, ふわふわく て là sai."
+  },
+  {
+    "id": 2200,
+    "level": "N3",
+    "part": 5,
+    "prefix": "あの料理は",
+    "suffix": "忘れられないんだ。",
+    "choices": [
+      "味がして",
+      "イタリアらしい",
+      "経ても",
+      "長く時間を"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "あの料理は長く時間を経てもイタリアらしい味がして忘れられないんだ。",
+    "meaning": "Món ăn đó, dù đã qua bao lâu, cái vị đậm chất Ý vẫn khiến tôi không thể quên.",
+    "explanation": "Mẫu: 〜ても ＋ らしい (mang nét/đậm chất) | BẢN CHẤT: 〜ても = \"dù...\"; らしい = \"mang nét/đậm chất...\" (bổ nghĩa danh từ). TẠI SAO CHỌN: 長く 時間を経ても (dù thời gian đã trôi qua lâu) + イタリアらしい味がして (vị đậm chất Ý) — らしい là định ngữ bổ nghĩa TRỰC TIẾP cho 味 nên phải đứng sát trước 味, đó là ★."
+  },
+  {
+    "id": 2201,
+    "level": "N3",
+    "part": 6,
+    "prefix": "大学を卒業",
+    "suffix": "就職した。",
+    "choices": [
+      "すぐに",
+      "して",
+      "に",
+      "大手企業"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "大学を卒業してすぐに大手企業に就職した。",
+    "meaning": "Vừa tốt nghiệp đại học là tôi vào làm ngay ở một công ty lớn.",
+    "explanation": "Mẫu: Vて＋すぐに ＋ Nに就職する | BẢN CHẤT: 〜てすぐに = \"ngay sau khi...\"; Nに就職する = \"vào làm ở N\". TẠI SAO CHỌN: 大学を卒業し てすぐに (ngay sau khi tốt nghiệp) + 大手企業に就職した — に chỉ nơi đến/đối tượng của 就職する nên phải đi sau danh từ công ty 大手企業 → ★."
+  },
+  {
+    "id": 2202,
+    "level": "N3",
+    "part": 6,
+    "prefix": "昨日弟",
+    "suffix": "、負けた。",
+    "choices": [
+      "と",
+      "テレビゲーム",
+      "対戦して",
+      "で"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "昨日弟とテレビゲームで対戦して、負けた。",
+    "meaning": "Hôm qua đấu game điện tử với em trai, tôi đã thua.",
+    "explanation": "Mẫu: Nと ＋ で (phạm vi/phương tiện) | BẢN CHẤT: 弟と = \"cùng với em trai\"; テレビゲームで = \"bằng/với game điện tử\" (で chỉ lĩnh vực, phương tiện). TẠI SAO CHỌN: で chỉ phạm vi của 対戦する nên phải nối テレビゲーム với 対戦して → ★. LỖI HAY MẮC: nhầm で/に — chơi CÁI GÌ thì dùng で (テレビゲームで), không phải に."
+  },
+  {
+    "id": 2203,
+    "level": "N3",
+    "part": 6,
+    "prefix": "海外旅行の",
+    "suffix": "航空券だ。",
+    "choices": [
+      "は",
+      "必要なもの",
+      "と",
+      "パスポート"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "海外旅行の必要なものはパスポートと航空券だ。",
+    "meaning": "Những thứ cần cho du lịch nước ngoài là hộ chiếu và vé máy bay.",
+    "explanation": "Mẫu: NとN (liệt kê) | BẢN CHẤT: AとB = \"A và B\" (liệt kê). TẠI SAO CHỌN: 海外旅行の必要なものは (chủ đề) + パスポートと航 空券だ — と nối hai danh từ trong liệt kê nên ★ là パスポート, kẹp giữa は và 航空券."
+  },
+  {
+    "id": 2204,
+    "level": "N3",
+    "part": 6,
+    "prefix": "今日の天気予報",
+    "suffix": "と言っている。",
+    "choices": [
+      "では",
+      "から",
+      "午後",
+      "雨だ"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "今日の天気予報では午後から雨だと言っている。",
+    "meaning": "Dự báo thời tiết hôm nay nói từ chiều trời sẽ mưa.",
+    "explanation": "Mẫu: 〜から ＋ 〜と言っている | BẢN CHẤT: 〜から = \"từ...\" (điểm bắt đầu); 〜と言っている = \"(bản tin) nói rằng...\". TẠI SAO CHỌN: 今日 の天気予報では (theo dự báo) + 午後から雨だ (từ chiều trời mưa) — から đi với 午後 tạo cụm \"từ chiều\" → ★."
+  },
+  {
+    "id": 2205,
+    "level": "N3",
+    "part": 6,
+    "prefix": "彼の意見と",
+    "suffix": "違う。",
+    "choices": [
+      "は",
+      "私の",
+      "考え",
+      "まったく"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼の意見と私の考えはまったく違う。",
+    "meaning": "Ý kiến của anh ấy và suy nghĩ của tôi hoàn toàn khác nhau.",
+    "explanation": "Mẫu: AとBは違う ＋ まったく | BẢN CHẤT: AとBは違う = \"A và B khác nhau\"; まったく nhấn mạnh \"hoàn toàn\". TẠI SAO CHỌN: 彼の意 見と私の考えは (cụm chủ đề so sánh) + まったく違う — は là trợ từ chủ đề, phải nối cụm so sánh với vị ngữ → ★."
+  },
+  {
+    "id": 2206,
+    "level": "N3",
+    "part": 6,
+    "prefix": "あの人とは",
+    "suffix": "つもりだ。",
+    "choices": [
+      "会わない",
+      "もう",
+      "と",
+      "二度"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "あの人とはもう二度と会わないつもりだ。",
+    "meaning": "Tôi định sẽ không bao giờ gặp lại người đó nữa.",
+    "explanation": "Mẫu: 二度と〜ない (không bao giờ... nữa) | BẢN CHẤT: 二度と〜ない là mẫu cố định = \"không bao giờ... nữa\". TẠI SAO CHỌN: もう二度と会わない — と là mảnh cố định của 二度と, phải kẹp giữa 二度 và 会わない → ★. MẸO: thấy 二度 là tìm ngay と — thiếu と là sai. 〜つもりだ diễn tả dự định."
+  },
+  {
+    "id": 2207,
+    "level": "N3",
+    "part": 6,
+    "prefix": "この問題を",
+    "suffix": "考えてください。",
+    "choices": [
+      "と",
+      "明日",
+      "しっかり",
+      "までに"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この問題を明日までにしっかりと考えてください。",
+    "meaning": "Xin hãy suy nghĩ kỹ về vấn đề này trước ngày mai.",
+    "explanation": "Mẫu: 〜までに ＋ しっかりと | BẢN CHẤT: 〜までに = \"trước (hạn)...\"; しっかりと考える = \"suy nghĩ kỹ càng\" (と biến tính từ thành trạng từ). TẠI SAO CHỌN: 明日までに (hạn chót) + しっかりと考えてください — と phải nối しっかり với 考える → ★ là しっかり."
+  },
+  {
+    "id": 2208,
+    "level": "N3",
+    "part": 6,
+    "prefix": "彼は将来",
+    "suffix": "決意した。",
+    "choices": [
+      "となる",
+      "医者",
+      "こと",
+      "を"
+    ],
+    "order": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼は将来医者となることを決意した。",
+    "meaning": "Anh ấy đã quyết tâm sau này sẽ trở thành bác sĩ.",
+    "explanation": "Mẫu: Nとなること (danh từ hóa bằng こと) | BẢN CHẤT: 医者となること = \"việc trở thành bác sĩ\" — こと biến cả mệnh đề thành danh từ. TẠI SAO CHỌN: 将来医者となることを決意した — こと làm cho cụm 医者となる thành tân ngữ của 決意する (đi với を) → ★. MẸO: を luôn đi sau DANH TỪ — muốn を thì trước nó phải có こと."
+  },
+  {
+    "id": 2209,
+    "level": "N3",
+    "part": 6,
+    "prefix": "子供の頃、",
+    "suffix": "感じた。",
+    "choices": [
+      "時間が",
+      "いく",
+      "と",
+      "過ぎ去って"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "子供の頃、時間が過ぎ去っていくと感じた。",
+    "meaning": "Hồi nhỏ, tôi cảm thấy thời gian cứ dần trôi qua.",
+    "explanation": "Mẫu: Vて＋いく ＋ 〜と感じる | BẢN CHẤT: 〜ていく = hành động tiếp diễn dần về phía tương lai (thời gian trôi đi); 〜と感じる = \"cảm thấy rằng...\". TẠI SAO CHỌN: 時間が過ぎ去っていく (thời gian dần trôi qua) — いく phải nối với 過ぎ 去って tạo ていく → ★. LỖI HAY MẮC: nhầm ていく/てくる — ていく là \"dần đi xa/dần tới\", てくる là \"dần lại gần/dần trở thành\"."
+  },
+  {
+    "id": 2210,
+    "level": "N3",
+    "part": 6,
+    "prefix": "姉と",
+    "suffix": "行った。",
+    "choices": [
+      "買い物",
+      "一緒に",
+      "デパートへ",
+      "に"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "姉と一緒にデパートへ買い物に行った。",
+    "meaning": "Tôi đã đi mua sắm ở trung tâm thương mại cùng chị gái.",
+    "explanation": "Mẫu: NにV (mục đích di chuyển: 買い物に行く) | BẢN CHẤT: 買い物に行く = \"đi mua sắm\" — mẫu Nに行く chỉ mục đích di chuyển. TẠI SAO CHỌN: 姉と 一緒に (cùng chị) + デパートへ (tới TTTM) + 買い物に行った — に chỉ mục đích phải đi ngay sau danh động từ 買い物 → ★."
+  },
+  {
+    "id": 2211,
+    "level": "N3",
+    "part": 6,
+    "prefix": "彼女",
+    "suffix": "と言われる。",
+    "choices": [
+      "日本語",
+      "は",
+      "英語が話せる",
+      "と"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼女は日本語と英語が話せると言われる。",
+    "meaning": "Cô ấy được cho là nói được cả tiếng Nhật và tiếng Anh.",
+    "explanation": "Mẫu: NとN ＋ 〜と言われる | BẢN CHẤT: 〜と言われる = \"được nói là/được cho là...\"; と liệt kê. TẠI SAO CHỌN: 彼女は (chủ đề) + 日 本語と英語が話せる (nói được tiếng Nhật và tiếng Anh) — と nối hai ngôn ngữ trong liệt kê → ★."
+  },
+  {
+    "id": 2212,
+    "level": "N3",
+    "part": 6,
+    "prefix": "コンサート会場",
+    "suffix": "洪水のようだった。",
+    "choices": [
+      "殺到して",
+      "観客が",
+      "に",
+      "まるで"
+    ],
+    "order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "コンサート会場に観客が殺到してまるで洪水のようだった。",
+    "meaning": "Khán giả đổ xô đến hội trường hòa nhạc, đông như vỡ đê vậy.",
+    "explanation": "Mẫu: まるで〜ようだ (giống hệt như...) | BẢN CHẤT: まるで〜ようだ = \"giống hệt như...\" (so sánh). TẠI SAO CHỌN: コンサート会場に観客が殺到 して (khán giả đổ xô tới hội trường) + まるで洪水のようだった — 殺到して nối hai vế bằng て → ★; まる で phải đứng trước ようだ."
+  },
+  {
+    "id": 2213,
+    "level": "N3",
+    "part": 6,
+    "prefix": "近所の",
+    "suffix": "を買った。",
+    "choices": [
+      "で",
+      "スーパー",
+      "卵や",
+      "牛乳"
+    ],
+    "order": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "近所のスーパーで卵や牛乳を買った。",
+    "meaning": "Tôi đã mua nào trứng nào sữa ở siêu thị gần nhà.",
+    "explanation": "Mẫu: NやN (liệt kê không đầy đủ) | BẢN CHẤT: AやB = \"nào là A, nào là B...\" (liệt kê VD, còn nữa). TẠI SAO CHỌN: 近所のスーパーで (ở siêu thị gần nhà — で chỉ nơi hành động) + 卵や牛乳を買った — や nối hai món trong liệt kê → ★. PHÂN BIỆT: と = liệt kê đầy đủ (chỉ có thế), や = còn nhiều thứ khác nữa."
+  },
+  {
+    "id": 2214,
+    "level": "N3",
+    "part": 6,
+    "prefix": "たとえ",
+    "suffix": "ぜひ買いたい。",
+    "choices": [
+      "ても",
+      "高く",
+      "この本",
+      "は"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "たとえこの本は高くてもぜひ買いたい。",
+    "meaning": "Cho dù cuốn sách này có đắt, tôi cũng nhất định muốn mua.",
+    "explanation": "Mẫu: たとえ〜ても (cho dù... đi nữa) | BẢN CHẤT: たとえ〜ても = \"cho dù... đi nữa\" (nhượng bộ mạnh). TẠI SAO CHỌN: たとえこの本は高くて も (dù sách này có đắt) + ぜひ買いたい — ても phải đi sau dạng て của tính từ (高い→高くて) nên ★ là 高く. MẸO: thấy たとえ ở đầu câu là tìm ngay ても ở cuối vế."
+  },
+  {
+    "id": 2215,
+    "level": "N3",
+    "part": 6,
+    "prefix": "お腹が空いて、",
+    "suffix": "食べたい。",
+    "choices": [
+      "何でも",
+      "から",
+      "いい",
+      "早く"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "お腹が空いて、何でもいいから早く食べたい。",
+    "meaning": "Đói quá, món gì cũng được, tôi muốn ăn nhanh lên.",
+    "explanation": "Mẫu: 〜から (lý do) ＋ 何でもいい | BẢN CHẤT: 何でもいい = \"cái gì cũng được\"; 〜から nêu lý do. TẠI SAO CHỌN: 何でもいいから (vì món gì cũng được) + 早く食べたい (muốn ăn nhanh) — から nối mệnh đề lý do với mong muốn → ★."
+  },
+  {
+    "id": 2216,
+    "level": "N3",
+    "part": 6,
+    "prefix": "午後",
+    "suffix": "ない?",
+    "choices": [
+      "公園",
+      "でも",
+      "散歩し",
+      "一緒に"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "午後公園でも一緒に散歩しない？",
+    "meaning": "Buổi chiều mình cùng nhau đi dạo công viên nhé?",
+    "explanation": "Mẫu: 〜でも ＋ Vない？ (gợi ý, rủ rê) | BẢN CHẤT: Mẫu rủ rê 「〜でも〜しない？」= “hay là mình… nhé?”; でも đứng sau địa điểm để gợi ý nhẹ nhàng, 一緒に là trạng từ bổ nghĩa cho động từ nên đứng ngay trước động từ. TẠI SAO CHỌN: 午後 (buổi chiều) ＋ 公園でも (hay là ở công viên) ＋ 一緒に (cùng nhau) ＋ 散歩しない？ (đi dạo nhé?) — ★ rơi vào 一緒に → đáp án 4. MẸO: Thấy 「でも＋ない？」 ở cuối câu thì nghĩ ngay đến câu rủ rê; 一緒に luôn đứng sát động từ mà nó bổ nghĩa."
+  },
+  {
+    "id": 2217,
+    "level": "N3",
+    "part": 6,
+    "prefix": "この",
+    "suffix": "危ない。",
+    "choices": [
+      "機械は",
+      "少し",
+      "でも",
+      "間違えたら"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この機械は少しでも間違えたら危ない。",
+    "meaning": "Cái máy này, chỉ cần sai một chút thôi là nguy hiểm.",
+    "explanation": "Mẫu: 少しでも〜たら (dù chỉ... một chút) | BẢN CHẤT: 少しでも = \"dù chỉ một chút\"; 〜たら = \"nếu...\". TẠI SAO CHỌN: この機械は少しでも間違え たら危ない — でも tạo cụm cố định 少しでも → ★. MẸO: 少しでも luôn đi với mẫu giả định (たら・て も・ば)."
+  },
+  {
+    "id": 2218,
+    "level": "N3",
+    "part": 6,
+    "prefix": "和食でも",
+    "suffix": "いい。",
+    "choices": [
+      "美味しければ",
+      "洋食",
+      "でも",
+      "何でも"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "和食でも洋食でも何でも美味しければいい。",
+    "meaning": "Món Nhật cũng được, món Tây cũng được, món gì cũng được, miễn là ngon.",
+    "explanation": "Mẫu: NでもNでも ＋ 〜ばいい | BẢN CHẤT: 〜でも〜でも = \"dù là... hay...\"; 〜ばいい = \"chỉ cần... là được\". TẠI SAO CHỌN: 和食でも洋食 でも何でも (món Nhật hay món Tây, món gì cũng) + 美味しければいい — 何でも hoàn tất chuỗi liệt kê \"cái gì cũng được\" ngay trước điều kiện 美味しければ → ★."
+  },
+  {
+    "id": 2219,
+    "level": "N3",
+    "part": 6,
+    "prefix": "昨日、新幹線",
+    "suffix": "向かった。",
+    "choices": [
+      "で",
+      "から",
+      "東京へ",
+      "大阪"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "昨日、新幹線で大阪から東京へ向かった。",
+    "meaning": "Hôm qua tôi đi Shinkansen từ Osaka tới Tokyo.",
+    "explanation": "Mẫu: NからNへ ＋ で (phương tiện) | BẢN CHẤT: 大阪から東京へ = \"từ Osaka đến Tokyo\"; で chỉ phương tiện. TẠI SAO CHỌN: 新幹線で (bằng Shinkansen) + 大阪から東京へ向かった — から tạo cặp với 大阪 chỉ điểm xuất phát → ★. MẸO: か ら・へ luôn đi cặp \"từ đâu → đến đâu\"."
+  },
+  {
+    "id": 2220,
+    "level": "N3",
+    "part": 6,
+    "prefix": "明日",
+    "suffix": "寝る。",
+    "choices": [
+      "テスト",
+      "から",
+      "がある",
+      "早く"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "明日テストがあるから早く寝る。",
+    "meaning": "Vì ngày mai có bài kiểm tra nên tôi đi ngủ sớm.",
+    "explanation": "Mẫu: 〜から (lý do) | BẢN CHẤT: 〜から nêu lý do trực tiếp, dẫn đến hành động ở vế sau. TẠI SAO CHỌN: 明日テストがある から (vì mai có bài kiểm tra) + 早く寝る (đi ngủ sớm) — から nối mệnh đề lý do với hành động → ★."
+  },
+  {
+    "id": 2221,
+    "level": "N3",
+    "part": 6,
+    "prefix": "この机",
+    "suffix": "できている。",
+    "choices": [
+      "は",
+      "再生材",
+      "から",
+      "主に"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この机は主に再生材からできている。",
+    "meaning": "Chiếc bàn này chủ yếu được làm từ vật liệu tái chế.",
+    "explanation": "Mẫu: N＋から＋できている（được làm từ nguyên liệu gì） | BẢN CHẤT: Mẫu 「Nからできている」 diễn tả vật được làm từ nguyên liệu nào (nguyên liệu đã biến đổi, không còn hình dạng ban đầu). TẠI SAO CHỌN: 「から」 phải đứng ngay trước 「できている」 (ô 4) — đây là khối cố định khóa cứng; nguyên liệu 「再生材」 đứng trước 「から」 nên rơi vào ô ★. 「主 に」(chủ yếu) là phó từ đứng trước cụm nguyên liệu. MẸO: Phân biệt 「から」(nguyên liệu biến đổi: giấy làm từ gỗ) với 「で」(nguyên liệu giữ nguyên hình: tượng làm bằng đá)."
+  },
+  {
+    "id": 2222,
+    "level": "N3",
+    "part": 6,
+    "prefix": "私は",
+    "suffix": "は不便だと思う。",
+    "choices": [
+      "駅",
+      "から",
+      "遠い",
+      "アパート"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "私は駅から遠いアパートは不便だと思う。",
+    "meaning": "Tôi thấy bất tiện vì đang ở căn hộ xa ga.",
+    "explanation": "Mẫu: N＋から＋遠い／近い＋N（mệnh đề quan hệ bổ nghĩa danh từ） | BẢN CHẤT: Cụm 「駅から遠い」(xa ga) là mệnh đề quan hệ bổ nghĩa cho danh từ 「アパート」. TẠI SAO CHỌN: Tính từ 「遠い」 phải đứng ngay trước danh từ được bổ nghĩa — đó là vị trí ★. Cụm 「駅か ら」 hoàn chỉnh trước rồi mới đến tính từ. MẸO/LỖI HAY MẮC: Người Việt hay tách cụm dài ra sai vị trí; hãy nhớ cả cụm 「駅から遠い」 đi liền nhau như một khối."
+  },
+  {
+    "id": 2223,
+    "level": "N3",
+    "part": 6,
+    "prefix": "この指輪は大切な",
+    "suffix": "だ。",
+    "choices": [
+      "もの",
+      "祖母",
+      "受け継いだ",
+      "から"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この指輪は大切な祖母から受け継いだものだ。",
+    "meaning": "Chiếc nhẫn này là vật quý giá tôi được thừa hưởng từ bà.",
+    "explanation": "Mẫu: N＋から＋受け継ぐ（được thừa hưởng từ ai）＋ mệnh đề quan hệ | BẢN CHẤT: 「受け継ぐ」(kế thừa) đi với 「から」 chỉ nguồn gốc — nhận/thừa hưởng từ ai. TẠI SAO CHỌN: Cụm 「大切な」＋ mệnh đề 「祖母から受け継いだ」 cùng bổ nghĩa cho 「もの」, nên động từ 「受け継いだ」 phải đứng ngay trước 「もの」 — vị trí ★. LỖI HAY MẮC: Đừng nhầm 「から」(nguồn gốc) với 「に」(người nhận) trong mẫu cho-nhận."
+  },
+  {
+    "id": 2224,
+    "level": "N3",
+    "part": 6,
+    "prefix": "彼の最後",
+    "suffix": "が感じられる。",
+    "choices": [
+      "の",
+      "から",
+      "強い決意",
+      "言葉"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼の最後の言葉から強い決意が感じられる。",
+    "meaning": "Từ những lời cuối cùng của anh ấy, tôi cảm nhận được quyết tâm mạnh mẽ.",
+    "explanation": "Mẫu: N＋から＋感じられる（cảm nhận được điều gì từ…） | BẢN CHẤT: Mẫu 「Nから〜が感じられる」 diễn tả cảm nhận được điều gì đó từ một nguồn (lời nói, ánh mắt…). TẠI SAO CHỌN: 「から」 là mảnh khóa — nó nối cụm nguồn 「最後の言葉」 với phần còn lại 「強い決意が感じられる」; sau 「から」 phải là đối tượng được cảm nhận nên 「から」 rơi vào ô ★. MẸO: 「最後の言葉」 là cụm NのN đi liền nhau, không được tách."
+  },
+  {
+    "id": 2225,
+    "level": "N3",
+    "part": 6,
+    "prefix": "専門家の",
+    "suffix": "政策は有効だ。",
+    "choices": [
+      "客観的に",
+      "見れば",
+      "立場から",
+      "この"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "専門家の立場から客観的に見ればこの政策は有効だ。",
+    "meaning": "Xét từ lập trường của chuyên gia một cách khách quan thì chính sách này là hiệu quả.",
+    "explanation": "Mẫu: 〜の立場から＋客観的に＋見れば（xét từ lập trường… một cách khách quan） | BẢN CHẤT: 「〜の立場から」(từ lập trường của…) kết hợp với 「客観的に見れば」(nếu nhìn một cách khách quan) để đưa ra nhận định. TẠI SAO CHỌN: 「見れば」 là động từ điều kiện (ば-form), bắt buộc đứng cuối mệnh đề phụ để nối với mệnh đề chính 「この政策は有効だ」 — chính là vị trí ★. MẸO: Thấy 「立場から」 thì phía trước luôn có 「Nの」."
+  },
+  {
+    "id": 2226,
+    "level": "N3",
+    "part": 6,
+    "prefix": "うっかり",
+    "suffix": "発生した。",
+    "choices": [
+      "から",
+      "消し忘れた",
+      "電気を",
+      "火事が"
+    ],
+    "order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "うっかり電気を消し忘れたから火事が発生した。",
+    "meaning": "Vì sơ ý quên tắt điện nên đã xảy ra hỏa hoạn.",
+    "explanation": "Mẫu: Vます＋忘れる（quên làm gì）＋〜から（nguyên nhân） | BẢN CHẤT: 「消し忘れた」(quên tắt) là mẫu Vます＋忘れる; 「から」 nối mệnh đề nguyên nhân với kết quả. TẠI SAO CHỌN: 「から」 phải đứng giữa mệnh đề nguyên nhân (quên tắt điện) và mệnh đề kết quả (hỏa hoạn xảy ra) — vị trí ★. MẸO: 「うっかり」(sơ ý, đãng trí) gần như luôn đi kèm các mẫu 「〜 忘れる」「〜間違える」."
+  },
+  {
+    "id": 2227,
+    "level": "N3",
+    "part": 6,
+    "prefix": "学生時代の",
+    "suffix": "が本業になった。",
+    "choices": [
+      "趣味",
+      "から",
+      "始めた",
+      "仕事"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "学生時代の趣味から始めた仕事が本業になった。",
+    "meaning": "Công việc bắt đầu từ sở thích thời sinh viên đã trở thành nghề chính của tôi.",
+    "explanation": "Mẫu: N＋から＋始めた＋N（mệnh đề quan hệ: công việc bắt đầu từ…） | BẢN CHẤT: Cụm 「学生時代の趣味から始めた」 là mệnh đề quan hệ bổ nghĩa cho 「仕事」 — công việc có xuất phát điểm từ sở thích. TẠI SAO CHỌN: Động từ của mệnh đề quan hệ 「始めた」 phải đứng ngay trước danh từ chính 「仕事」 — vị trí ★. MẸO: 「から始めた」 là khối cố định, không tách 「から」 ra khỏi 「始めた」."
+  },
+  {
+    "id": 2228,
+    "level": "N3",
+    "part": 6,
+    "prefix": "会場には",
+    "suffix": "が集まった。",
+    "choices": [
+      "からの",
+      "少なくとも",
+      "100人",
+      "参加者"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "会場には少なくとも100人からの参加者が集まった。",
+    "meaning": "Đã có ít nhất khoảng 100 người tham gia tụ họp tại hội trường.",
+    "explanation": "Mẫu: 少なくとも＋số lượng＋からの＋N | BẢN CHẤT: 「少なくとも」(ít nhất) bổ nghĩa cho số lượng; 「NからのN」 diễn tả nhóm người/vật có quy mô từ mức đó. TẠI SAO CHỌN: 「からの」 là cầu nối bắt buộc giữa 「100人」 và 「参加者」 — không có nó câu rời rạc, nên đây là vị trí ★. MẸO: Số lượng ＋からの＋ danh từ người là mẫu cố định trong văn bản trang trọng."
+  },
+  {
+    "id": 2229,
+    "level": "N3",
+    "part": 6,
+    "prefix": "あの",
+    "suffix": "脱出できた。",
+    "choices": [
+      "から",
+      "危険な",
+      "無事に",
+      "状況"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "あの危険な状況から無事に脱出できた。",
+    "meaning": "Tôi đã thoát khỏi tình huống nguy hiểm đó một cách an toàn.",
+    "explanation": "Mẫu: N＋から＋脱出する（thoát khỏi…）＋無事に | BẢN CHẤT: 「〜から脱出する」 diễn tả thoát ra khỏi nơi/tình huống nào; 「無事に」(một cách an toàn) là phó từ bổ nghĩa cho động từ. TẠI SAO CHỌN: 「から」 là mảnh khóa nối cụm nơi chốn 「危険 な状況」 với động từ — vị trí ★; sau đó 「無事に」＋「脱出できた」 hoàn chỉnh câu. LỖI HAY MẮC: Đừng đặt phó từ sau động từ như tiếng Việt."
+  },
+  {
+    "id": 2230,
+    "level": "N3",
+    "part": 6,
+    "prefix": "この市立図書館は",
+    "suffix": "開いている。",
+    "choices": [
+      "毎日午前",
+      "9時から",
+      "午後9時",
+      "まで"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この市立図書館は毎日午前9時から午後9時まで開いている。",
+    "meaning": "Thư viện thành phố này mở cửa hằng ngày từ 9 giờ sáng đến 9 giờ tối.",
+    "explanation": "Mẫu: 〜から〜まで（từ… đến…） | BẢN CHẤT: Cặp 「から〜まで」 khóa chặt khoảng thời gian bắt đầu–kết thúc. TẠI SAO CHỌN: 「午後9 時」 là mốc kết thúc, bắt buộc đứng ngay trước 「まで」 — vị trí ★. MẸO: Trong dạng điền sao, cứ thấy 「から」 và 「まで」 trong đáp án thì ghép chúng thành khung trước, các mảnh còn lại tự vào chỗ."
+  },
+  {
+    "id": 2231,
+    "level": "N3",
+    "part": 6,
+    "prefix": "彼女は昨日",
+    "suffix": "書き続けていた。",
+    "choices": [
+      "深夜3時まで",
+      "レポート",
+      "課題の",
+      "を"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼女は昨日深夜3時まで課題のレポートを書き続けていた。",
+    "meaning": "Hôm qua cô ấy đã miệt mài viết báo cáo bài tập đến tận 3 giờ sáng.",
+    "explanation": "Mẫu: N＋の＋N（bổ nghĩa）＋〜まで | BẢN CHẤT: 「課題のレポート」(báo cáo của bài tập) là cụm NのN — cả cụm đi liền nhau làm tân ngữ của 「書く」. TẠI SAO CHỌN: Danh từ chính 「レポート」 phải đứng ngay trước trợ từ 「を」 — vị trí ★. MẸO: Khi có NのN, hãy coi cả cụm là một khối không tách rời khi sắp xếp."
+  },
+  {
+    "id": 2232,
+    "level": "N3",
+    "part": 6,
+    "prefix": "彼の最新作品は",
+    "suffix": "の完成度だった。",
+    "choices": [
+      "ほど",
+      "でも",
+      "驚かせる",
+      "専門家"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼の最新作品は専門家でも驚かせるほどの完成度だった。",
+    "meaning": "Tác phẩm mới nhất của anh ấy có độ hoàn thiện đến mức ngay cả chuyên gia cũng phải kinh ngạc.",
+    "explanation": "Mẫu: 〜ほど（の）＋N（đến mức…） | BẢN CHẤT: 「〜ほどのN」 diễn tả mức độ cao đến mức… (ở đây: độ hoàn thiện cao đến mức…). 「〜 でも」(ngay cả…) nhấn mạnh mức độ. TẠI SAO CHỌN: 「ほど」 luôn đứng ngay sau động từ thể thường, nên 「驚かせる」 phải đứng trước 「ほど」 — vị trí ★. MẸO: Thấy 「ほど」 trong đáp án thì mảnh đứng trước nó chắc chắn là động từ/tính từ thể thường."
+  },
+  {
+    "id": 2233,
+    "level": "N3",
+    "part": 6,
+    "prefix": "冬の",
+    "suffix": "が観光客が多いと思う。",
+    "choices": [
+      "北海道",
+      "夏の沖縄",
+      "の方",
+      "より"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "冬の北海道より夏の沖縄の方が観光客が多いと思う。",
+    "meaning": "Tôi nghĩ Okinawa mùa hè đông khách du lịch hơn Hokkaido mùa đông.",
+    "explanation": "Mẫu: A＋より＋B＋の方が〜（B hơn A） | BẢN CHẤT: Cấu trúc so sánh hơn 「AよりBの方が〜」 — B được so là hơn A. TẠI SAO CHỌN: Đối tượng B 「夏の沖縄」 phải nằm giữa 「より」 và 「の方」 — vị trí ★. Đây là khung cứng: Aより (ô 1–2), B (ô ★), の方 (ô 4). LỖI HAY MẮC: Người Việt hay quên 「の方」 hoặc đặt 「より」 sai chỗ; nhớ 「より」 luôn đi sau A (đối tượng bị so)."
+  },
+  {
+    "id": 2234,
+    "level": "N3",
+    "part": 6,
+    "prefix": "この特別切符",
+    "suffix": "有効だ。",
+    "choices": [
+      "は",
+      "発売日",
+      "より",
+      "1ヶ月間"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この特別切符は発売日より1ヶ月間有効だ。",
+    "meaning": "Vé đặc biệt này có hiệu lực 1 tháng kể từ ngày phát hành.",
+    "explanation": "Mẫu: N（thời điểm）＋より＋khoảng thời gian＋有効だ | BẢN CHẤT: 「より」 ở đây nghĩa là \"kể từ\" (mốc bắt đầu tính), khác với 「より」 so sánh. TẠI SAO CHỌN: 「より」 nối mốc thời gian 「発売日」 với khoảng thời gian hiệu lực 「1ヶ月間」 — vị trí ★, không thể đảo. MẸO: 「より」＋ thời điểm = \"kể từ\"; 「より」＋ danh từ so sánh = \"hơn\"."
+  },
+  {
+    "id": 2235,
+    "level": "N3",
+    "part": 6,
+    "prefix": "今から約束を",
+    "suffix": "方法はない。",
+    "choices": [
+      "守る",
+      "信用を回復する",
+      "ほかに",
+      "より"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "今から約束を守るよりほかに信用を回復する方法はない。",
+    "meaning": "Từ giờ trở đi, không còn cách nào khôi phục lòng tin ngoài việc giữ lời hứa.",
+    "explanation": "Mẫu: 〜よりほかに〜ない（không còn cách nào khác ngoài…） | BẢN CHẤT: Cấu trúc 「〜よりほかに〜ない」 diễn tả \"không còn cách nào khác ngoài việc…\". TẠI SAO CHỌN: 「ほかに」 là bản lề đứng giữa 「より」 và mệnh đề chính — thiếu nó cấu trúc sụp đổ, nên đây là vị trí ★. MẸO: Thấy 「ほかに」＋「ない」 cuối câu thì tìm ngay 「より」 ở phía trước để ghép cặp."
+  },
+  {
+    "id": 2236,
+    "level": "N3",
+    "part": 6,
+    "prefix": "この伝統的な",
+    "suffix": "粘土で成形する。",
+    "choices": [
+      "採れる",
+      "陶器は",
+      "地元で",
+      "特殊な"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この伝統的な陶器は地元で採れる特殊な粘土で成形する。",
+    "meaning": "Đồ gốm truyền thống này được tạo hình từ loại đất sét đặc biệt khai thác tại địa phương.",
+    "explanation": "Mẫu: mệnh đề quan hệ（N＋で＋Vる＋N） | BẢN CHẤT: 「地元で採れる」(khai thác được tại địa phương) là mệnh đề quan hệ bổ nghĩa cho 「特殊 な粘土」; 「で」 chỉ nơi diễn ra hành động. TẠI SAO CHỌN: Động từ của mệnh đề quan hệ 「採れる」 phải đứng ngay trước cụm danh từ 「特殊な粘土」 — vị trí ★. MẸO: 「この伝統的な」 bổ nghĩa cho 「陶器は」, đừng để nó lạc sang cụm sau."
+  },
+  {
+    "id": 2237,
+    "level": "N3",
+    "part": 6,
+    "prefix": "この新しい政策により",
+    "suffix": "ようになった。",
+    "choices": [
+      "送れる",
+      "市民は",
+      "より",
+      "安全な生活を"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "この新しい政策により市民はより安全な生活を送れるようになった。",
+    "meaning": "Nhờ chính sách mới này, người dân đã có thể tận hưởng cuộc sống an toàn hơn.",
+    "explanation": "Mẫu: より＋（Aな／Aい）＋N（hơn）＋〜ようになった | BẢN CHẤT: 「より」 ở đây là phó từ nghĩa \"hơn\", bổ nghĩa cho tính từ 「安全な」; 「〜ようになった」 diễn tả sự thay đổi (đã trở nên có thể…). TẠI SAO CHỌN: Sau 「より」 phải là cụm tính từ ＋ danh từ ＋ 「を」 (tân ngữ của 「送れる」), nên 「安全な生活を」 rơi vào vị trí ★. LỖI HAY MẮC: Nhầm 「より」 này (phó từ \"hơn\") với 「より」 so sánh AよりB."
+  },
+  {
+    "id": 2238,
+    "level": "N3",
+    "part": 6,
+    "prefix": "関東地方から",
+    "suffix": "降り始める。",
+    "choices": [
+      "雪",
+      "北では",
+      "11月には",
+      "が"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "関東地方から北では11月には雪が降り始める。",
+    "meaning": "Từ vùng Kanto trở lên phía bắc, tuyết bắt đầu rơi vào tháng 11.",
+    "explanation": "Mẫu: N＋には（nhấn mạnh thời điểm）＋N＋が＋V | BẢN CHẤT: 「11月には」 — 「には」 sau thời gian để nhấn mạnh \"riêng vào tháng 11\" (khác với 「に」 đơn thuần). TẠI SAO CHỌN: Chủ ngữ 「雪」 phải đứng ngay trước 「が」 — vị trí ★. MẸO: Cụm thời gian 「11月には」 đi liền nhau, sau đó mới đến chủ ngữ–động từ."
+  },
+  {
+    "id": 2239,
+    "level": "N3",
+    "part": 6,
+    "prefix": "来週の",
+    "suffix": "いい?",
+    "choices": [
+      "会議室の",
+      "どう",
+      "予約は",
+      "すれば"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "来週の会議室の予約はどうすればいい?",
+    "meaning": "Tôi nên đặt phòng họp cho tuần sau như thế nào đây?",
+    "explanation": "Mẫu: どうすればいい（nên làm thế nào） | BẢN CHẤT: 「どうすればいい」 là mẫu cố định dùng khi hỏi cách làm/lời khuyên (\"nên… thế nào?\"). TẠI SAO CHỌN: 「どう」 luôn đi cặp dính liền với 「すれば」 trong mẫu này — vị trí ★, không thể tách. MẸO: Thấy 「すればいい」 trong đáp án thì mảnh đứng trước nó gần như chắc chắn là 「どう」."
+  },
+  {
+    "id": 2240,
+    "level": "N3",
+    "part": 6,
+    "prefix": "このビルの",
+    "suffix": "ある。",
+    "choices": [
+      "近くに",
+      "コンビニ",
+      "確か",
+      "が"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "このビルの近くに確かコンビニがある。",
+    "meaning": "Gần tòa nhà này hình như có một cửa hàng tiện lợi.",
+    "explanation": "Mẫu: 確か（hình như, nếu nhớ không nhầm）＋N＋がある | BẢN CHẤT: 「確か」 là phó từ diễn tả sự không chắc chắn (\"hình như\"), bổ nghĩa cho cả mệnh đề. TẠI SAO CHỌN: Phó từ 「確か」 đứng trước cụm danh từ, sau đó danh từ 「コンビニ」 phải đứng ngay trước 「が」 — vị trí ★. MẸO: 「確か」 không bao giờ đứng cuối câu."
+  },
+  {
+    "id": 2241,
+    "level": "N3",
+    "part": 7,
+    "prefix": "いつか必ず",
+    "suffix": "みせる。",
+    "choices": [
+      "この",
+      "技術を",
+      "完成させて",
+      "革新的な"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "いつか必ずこの革新的な技術を完成させてみせる。",
+    "meaning": "Nhất định một ngày nào đó tôi sẽ hoàn thiện công nghệ mang tính đột phá này cho mọi người xem.",
+    "explanation": "Mẫu: V＋てみせる（quyết làm cho xem） | BẢN CHẤT: 「〜てみせる」 diễn tả quyết tâm mạnh mẽ \"sẽ làm cho mọi người thấy\". TẠI SAO CHỌN: Tân ngữ 「技術を」 phải đứng ngay trước động từ 「完成させて」 — vị trí ★; cụm 「この革新的な」 bổ nghĩa cho 「技術」 nên đi liền trước nó. MẸO: 「てみせる」 khác 「てみる」(thử làm) ở sắc thái quyết tâm."
+  },
+  {
+    "id": 2242,
+    "level": "N3",
+    "part": 7,
+    "prefix": "新しい薬の効果か、",
+    "suffix": "治まった。",
+    "choices": [
+      "ひどかった",
+      "頭痛",
+      "が",
+      "すっかり"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "新しい薬の効果か、ひどかった頭痛がすっかり治まった。",
+    "meaning": "Có lẽ nhờ tác dụng của thuốc mới mà cơn đau đầu dữ dội đã dứt hẳn.",
+    "explanation": "Mẫu: mệnh đề quan hệ（Aかった＋N）＋すっかり | BẢN CHẤT: Tính từ quá khứ 「ひどかった」 vẫn bổ nghĩa cho danh từ bình thường: 「ひどかった頭痛」 (cơn đau đầu dữ dội). 「すっかり」(hoàn toàn) là phó từ. TẠI SAO CHỌN: Sau cụm chủ ngữ hoàn chỉnh phải có trợ từ 「が」 — vị trí ★. MẸO: Đừng ngại tính từ chia quá khứ đứng trước danh từ — hoàn toàn đúng ngữ pháp."
+  },
+  {
+    "id": 2243,
+    "level": "N3",
+    "part": 7,
+    "prefix": "何年か前に家族",
+    "suffix": "記憶がある。",
+    "choices": [
+      "この町",
+      "引っ越してきた",
+      "に",
+      "と"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "何年か前に家族とこの町に引っ越してきた記憶がある。",
+    "meaning": "Tôi vẫn còn nhớ mấy năm trước đã cùng gia đình chuyển đến thị trấn này.",
+    "explanation": "Mẫu: N＋と＋N＋に＋V＋記憶がある | BẢN CHẤT: 「家族と」(cùng với gia đình) chỉ người đồng hành; 「この町に」 chỉ nơi chuyển đến; 「〜 記憶がある」 (còn nhớ việc đã…). TẠI SAO CHỌN: Trợ từ nơi chốn 「に」 phải đứng ngay sau 「この 町」 — vị trí ★. LỖI HAY MẮC: Nhầm 「に」(đích đến) với 「へ」 — ở đây 「引っ越す」 thường đi với 「に」."
+  },
+  {
+    "id": 2244,
+    "level": "N3",
+    "part": 7,
+    "prefix": "明日の重要な",
+    "suffix": "午後2時から始める。",
+    "choices": [
+      "午前10時",
+      "打ち合わせ",
+      "は",
+      "か"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "明日の重要な打ち合わせは午前10時か午後2時から始める。",
+    "meaning": "Cuộc họp quan trọng ngày mai sẽ bắt đầu lúc 10 giờ sáng hoặc 2 giờ chiều.",
+    "explanation": "Mẫu: A＋か＋B（hoặc A hoặc B） | BẢN CHẤT: 「か」 nối hai lựa chọn: \"A hoặc B\". TẠI SAO CHỌN: Lựa chọn thứ nhất 「午前10時」 phải đứng ngay trước 「か」 — vị trí ★. MẸO: Phân biệt 「か」 liệt kê lựa chọn (đứng giữa) với 「か」 nghi vấn (đứng cuối câu)."
+  },
+  {
+    "id": 2245,
+    "level": "N3",
+    "part": 7,
+    "prefix": "彼がなぜ",
+    "suffix": "知らない。",
+    "choices": [
+      "実は",
+      "か",
+      "遅刻した",
+      "誰も"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼がなぜ遅刻したか誰も実は知らない。",
+    "meaning": "Thực ra chẳng ai biết vì sao anh ấy đến muộn.",
+    "explanation": "Mẫu: なぜ〜か（mệnh đề danh từ）＋誰も〜ない | BẢN CHẤT: 「なぜ遅刻したか」 là mệnh đề danh từ (\"vì sao đến muộn\") làm tân ngữ của 「知らない\"; 「誰も〜ない\" (không một ai). TẠI SAO CHỌN: Chủ ngữ phủ định 「誰も」 phải đứng trước cụm phó từ ＋động từ 「実は知らない\" — vị trí ★. LỖI HAY MẮC: Đặt 「か」 sai chỗ sẽ làm vỡ mệnh đề danh từ; 「か」 phải đóng ngay sau động từ."
+  },
+  {
+    "id": 2246,
+    "level": "N3",
+    "part": 7,
+    "prefix": "会議の準備で資料は",
+    "suffix": "、本当に足りるか心配だ。",
+    "choices": [
+      "これ",
+      "用意していない",
+      "しか",
+      "ので"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "会議の準備で資料はこれしか用意していないので、本当に足りるか心配だ。",
+    "meaning": "Vì chuẩn bị họp mà chỉ soạn được ngần này tài liệu nên tôi lo không biết có đủ không.",
+    "explanation": "Mẫu: N＋しか〜ない（chỉ…）＋ので | BẢN CHẤT: 「しか」 luôn đi với phủ định, nghĩa \"chỉ…\" (nhấn mạnh sự ít ỏi). 「ので」 nối nguyên nhân–kết quả. TẠI SAO CHỌN: Động từ phủ định 「用意していない\" phải đứng ngay sau 「しか\" — vị trí ★, đây là quy tắc sắt. MẸO: Trong dạng điền sao, thấy 「しか\" thì mảnh ★ gần như luôn là động từ phủ định đứng liền sau nó."
+  },
+  {
+    "id": 2247,
+    "level": "N3",
+    "part": 7,
+    "prefix": "健康のために毎日ヨガ",
+    "suffix": "心がけてる。",
+    "choices": [
+      "とか",
+      "適度な",
+      "ウォーキングとか",
+      "運動を"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "健康のために毎日ヨガとかウォーキングとか適度な運動を心がけてる。",
+    "meaning": "Vì sức khỏe, tôi cố gắng mỗi ngày vận động vừa sức như yoga hay đi bộ.",
+    "explanation": "Mẫu: A＋とか＋B＋とか（liệt kê ví dụ） | BẢN CHẤT: 「〜とか〜とか」 liệt kê ví dụ không đầy đủ (\"như là… hay…\"). TẠI SAO CHỌN: Tính từ 「適度な\" (vừa sức) bổ nghĩa cho 「運動\" nên phải đứng ngay trước 「運動を\" — vị trí ★. MẸO: Phân biệt 「とか\" (liệt kê ví dụ, không hết) với 「と\" (liệt kê đầy đủ)."
+  },
+  {
+    "id": 2248,
+    "level": "N3",
+    "part": 7,
+    "prefix": "誕生日に親しい",
+    "suffix": "もらった。",
+    "choices": [
+      "友達",
+      "素敵な",
+      "から",
+      "プレゼントを"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "誕生日に親しい友達から素敵なプレゼントをもらった。",
+    "meaning": "Vào sinh nhật, tôi đã nhận được món quà tuyệt vời từ người bạn thân.",
+    "explanation": "Mẫu: N＋から＋もらう（nhận từ ai） | BẢN CHẤT: Trong mẫu cho–nhận, 「から\" chỉ người cho (nguồn gốc). TẠI SAO CHỌN: Tính từ 「素敵 な\" bổ nghĩa cho 「プレゼント\" nên phải đứng ngay trước 「プレゼントを\" — vị trí ★. MẸO: Cụm 「Nか ら\" và cụm tính từ＋danh từ là hai khối riêng — đừng để 「から\" lạc vào giữa cụm tính từ."
+  },
+  {
+    "id": 2249,
+    "level": "N3",
+    "part": 7,
+    "prefix": "新しくて",
+    "suffix": "。",
+    "choices": [
+      "広い",
+      "マンション",
+      "引っ越した",
+      "に"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "新しくて広いマンションに引っ越した。",
+    "meaning": "Tôi đã chuyển đến căn hộ mới và rộng rãi.",
+    "explanation": "Mẫu: Aくて＋Aい＋N＋に＋V（Nに引っ越す） | BẢN CHẤT: 「新しくて\" nối hai tính từ cùng bổ nghĩa cho 「マンション\"; 「に\" chỉ đích đến của 「引っ 越す\". TẠI SAO CHỌN: Trợ từ đích đến 「に\" phải đứng ngay trước động từ 「引っ越した\" — vị trí ★. LỖI HAY MẮC: 「引っ越す\" đi với 「に\" (đích đến), không phải 「を\"."
+  },
+  {
+    "id": 2250,
+    "level": "N3",
+    "part": 7,
+    "prefix": "先生",
+    "suffix": "いい?",
+    "choices": [
+      "に",
+      "質問し",
+      "今すぐ",
+      "ても"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "先生に今すぐ質問してもいい?",
+    "meaning": "Thưa thầy/cô, em hỏi ngay bây giờ có được không ạ?",
+    "explanation": "Mẫu: Vて＋もいい（xin phép） | BẢN CHẤT: 「〜てもいい\" diễn tả xin phép (\"…có được không?\"). TẠI SAO CHỌN: Thể て của động từ — 「質問し\"＋「て\" — phải dính liền với 「も\", nên 「質問し\" rơi vào vị trí ★. MẸO: Trong dạng điền sao, 「ても\" luôn \"dính\" với Vて đứng ngay trước nó; hãy tìm Vて trước."
+  },
+  {
+    "id": 2251,
+    "level": "N3",
+    "part": 7,
+    "prefix": "私の",
+    "suffix": "にある。",
+    "choices": [
+      "財布",
+      "カバン",
+      "が",
+      "の奥"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "私の財布がカバンの奥にある。",
+    "meaning": "Ví của tôi nằm ở phía trong cùng của chiếc cặp.",
+    "explanation": "Mẫu: N＋の＋奥（phía trong cùng của…） | BẢN CHẤT: 「〜の奥\" (おく) chỉ phía trong cùng/sâu nhất của vật gì. TẠI SAO CHỌN: 「の\" phải nối hai danh từ 「カバン\" và 「奥\", nên 「カバン\" đứng ngay trước 「の奥\" — vị trí ★. MẸO: 「奥\" đọc là 「お く\", đừng nhầm với 「奥さん\" (おくさん, vợ)."
+  },
+  {
+    "id": 2252,
+    "level": "N3",
+    "part": 7,
+    "prefix": "会議資料を",
+    "suffix": "配布して。",
+    "choices": [
+      "参加者一人",
+      "3部ずつ",
+      "に",
+      "丁寧に"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "会議資料を参加者一人に3部ずつ丁寧に配布して。",
+    "meaning": "Hãy phát tài liệu cuộc họp cho mỗi người tham gia 3 bản một cách cẩn thận nhé.",
+    "explanation": "Mẫu: N＋に＋số lượng＋ずつ（mỗi…） | BẢN CHẤT: 「〜ずつ\" đi sau số lượng, nghĩa \"mỗi…\" (mỗi người 3 bản). 「参加者一人に\" (cho mỗi người tham gia). TẠI SAO CHỌN: Cụm số lượng 「3部ずつ\" phải đứng sau 「に\" (đối tượng nhận) — vị trí ★. MẸO: Chú ý chính tả 「ずつ\" (không phải 「づつ\"); phó từ 「丁寧に\" đứng trước động từ."
+  },
+  {
+    "id": 2253,
+    "level": "N3",
+    "part": 7,
+    "prefix": "新しい",
+    "suffix": "思っている。",
+    "choices": [
+      "ショッピングモールへ",
+      "洋服を",
+      "行こうと",
+      "買いに"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "新しい洋服を買いにショッピングモールへ行こうと思っている。",
+    "meaning": "Tôi đang định đi trung tâm mua sắm để mua quần áo mới.",
+    "explanation": "Mẫu: Vます＋に＋行く（đi để làm gì）＋Volitional＋と思う | BẢN CHẤT: 「買いに\" (Vます＋に) chỉ mục đích của việc đi; 「行こうと思っている\" diễn tả dự định. TẠI SAO CHỌN: Đích đến 「ショッピングモールへ\" phải đứng ngay trước 「行こうと\" — vị trí ★. MẸO: Phân biệt 「に\" mục đích (đi ĐỂ làm gì) với 「に\" nơi chốn (đi Ở đâu)."
+  },
+  {
+    "id": 2254,
+    "level": "N3",
+    "part": 7,
+    "prefix": "来月から中心街",
+    "suffix": "ことになった。",
+    "choices": [
+      "の",
+      "オフィスビルに",
+      "移転する",
+      "新しい"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "来月から中心街の新しいオフィスビルに移転することになった。",
+    "meaning": "Từ tháng sau, công ty sẽ chuyển đến tòa nhà văn phòng mới ở khu trung tâm.",
+    "explanation": "Mẫu: N＋に＋移転する（chuyển đến…）＋ことになった | BẢN CHẤT: 「〜に移転する\" (chuyển văn phòng đến…); 「〜ことになった\" (đã được quyết định). TẠI SAO CHỌN: Đích đến 「オフィスビルに\" phải đứng ngay trước 「移転する\" — vị trí ★; cụm 「中心街の 新しい\" bổ nghĩa cho nó nên đi liền trước. MẸO: 「移転\" là danh động từ, luôn đi với 「する\"."
+  },
+  {
+    "id": 2255,
+    "level": "N3",
+    "part": 7,
+    "prefix": "この古い倉庫",
+    "suffix": "プロジェクトが進行中。",
+    "choices": [
+      "を",
+      "改装する",
+      "美術ギャラリー",
+      "に"
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "この古い倉庫を美術ギャラリーに改装するプロジェクトが進行中。",
+    "meaning": "Dự án cải tạo nhà kho cũ này thành phòng trưng bày nghệ thuật đang được tiến hành.",
+    "explanation": "Mẫu: N＋を＋N＋に＋する（biến A thành B） | BẢN CHẤT: Mẫu 「AをBにする\" diễn tả biến A thành B (ở đây: cải tạo kho thành phòng trưng bày). TẠI SAO CHỌN: 「に\" nối kết quả 「美術ギャラリー\" với động từ 「改装する\" — vị trí ★; cả cụm là mệnh đề quan hệ bổ nghĩa cho 「プロジェクト\". MẸO: 「を\" = đối tượng bị biến đổi, 「に\" = kết quả — nhớ cặp đôi này."
+  },
+  {
+    "id": 2256,
+    "level": "N3",
+    "part": 7,
+    "prefix": "新しい冷蔵庫は",
+    "suffix": "十分な広い容量がある。",
+    "choices": [
+      "食材を",
+      "保存するの",
+      "に",
+      "大きな"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "新しい冷蔵庫は大きな食材を保存するのに十分な広い容量がある。",
+    "meaning": "Chiếc tủ lạnh mới có dung tích rộng rãi, đủ để bảo quản thực phẩm cỡ lớn.",
+    "explanation": "Mẫu: V＋のに＋十分な＋N（đủ để làm gì） | BẢN CHẤT: 「〜のに十分な\" diễn tả \"đủ để làm gì\" (đủ dung tích để bảo quản…); 「の\" danh từ hóa động từ. TẠI SAO CHỌN: 「のに\" là khối cố định — 「保存するの\" phải đứng ngay trước 「に\" — vị trí ★. 「大きな\" bổ nghĩa cho 「食材\" nên đi đầu cụm. MẸO: Đừng tách 「の\" khỏi 「に\" trong mẫu này."
+  },
+  {
+    "id": 2257,
+    "level": "N3",
+    "part": 7,
+    "prefix": "受付カウンター",
+    "suffix": "置いてある。",
+    "choices": [
+      "新しい",
+      "案内パンフレット",
+      "に",
+      "が"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "受付カウンターに新しい案内パンフレットが置いてある。",
+    "meaning": "Trên quầy lễ tân có đặt sẵn những tờ rơi hướng dẫn mới.",
+    "explanation": "Mẫu: N＋に＋N＋が＋置いてある（được đặt sẵn ở…） | BẢN CHẤT: 「〜てある\" diễn tả trạng thái kết quả của hành động có chủ ý (được đặt sẵn, khác với 「〜 ている\" chỉ hành động tiếp diễn). TẠI SAO CHỌN: Chủ ngữ 「案内パンフレット\" (được 「新しい\" bổ nghĩa) phải đứng ngay trước 「が\" — vị trí ★. MẸO: Thấy 「てある\" thì phía trước luôn là 「Nが\"."
+  },
+  {
+    "id": 2258,
+    "level": "N3",
+    "part": 7,
+    "prefix": "この問題は",
+    "suffix": "経営問題だ。",
+    "choices": [
+      "技術的な",
+      "単なる",
+      "課題ではなく",
+      "重大な"
+    ],
+    "order": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この問題は単なる技術的な課題ではなく重大な経営問題だ。",
+    "meaning": "Vấn đề này không phải là thách thức kỹ thuật đơn thuần mà là vấn đề quản trị nghiêm trọng.",
+    "explanation": "Mẫu: A＋ではなく＋B＋だ（không phải A mà là B） | BẢN CHẤT: 「〜ではなく〜だ\" diễn tả đối lập \"không phải A mà là B\"; 「単なる\" (chỉ là, đơn thuần) nhấn mạnh vế phủ định. TẠI SAO CHỌN: 「課題ではなく\" là bản lề nối hai vế — thiếu nó cấu trúc sụp đổ — nên đây là vị trí ★ chắc chắn nhất. MẸO: Thấy 「ではなく\" thì vế sau luôn là khẳng định đối lập."
+  },
+  {
+    "id": 2259,
+    "level": "N3",
+    "part": 7,
+    "prefix": "来週の学会で",
+    "suffix": "準備してる。",
+    "choices": [
+      "発表する",
+      "を",
+      "研究資料",
+      "急いで"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "来週の学会で発表する研究資料を急いで準備してる。",
+    "meaning": "Tôi đang vội chuẩn bị tài liệu nghiên cứu sẽ trình bày tại hội thảo tuần sau.",
+    "explanation": "Mẫu: mệnh đề quan hệ（Vる＋N＋を） | BẢN CHẤT: 「発表する」 là mệnh đề quan hệ bổ nghĩa cho 「研究資料」 (tài liệu sẽ trình bày); cả cụm này làm tân ngữ của 「準備してる」. TẠI SAO CHỌN: Trợ từ tân ngữ 「を」 phải đứng ngay sau 「研究 資料」 và trước phó từ 「急いで」 — vị trí ★. MẸO: Danh từ ＋ を ＋ phó từ ＋ động từ là trật tự chuẩn của tân ngữ."
+  },
+  {
+    "id": 2260,
+    "level": "N3",
+    "part": 7,
+    "prefix": "新入社員に重要な",
+    "suffix": "、意外に正確だった。",
+    "choices": [
+      "契約書類",
+      "作成させて",
+      "みたら",
+      "を"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "新入社員に重要な契約書類を作成させてみたら、意外に正確だった。",
+    "meaning": "Thử giao cho nhân viên mới soạn thảo hồ sơ hợp đồng quan trọng thì thấy làm chính xác đến bất ngờ.",
+    "explanation": "Mẫu: Vさせて＋みたら（thử bắt/yêu cầu ai làm gì → kết quả） | BẢN CHẤT: 「させてみる\" = thể sai khiến ＋ てみる (thử cho ai làm gì xem sao); 「〜たら\" nối điều kiện–kết quả. TẠI SAO CHỌN: Thể sai khiến 「作成させて\" phải dính liền với 「みたら\" — vị trí ★. MẸO: Trong dạng điền sao, 「させて\" và 「みたら\" luôn đi cặp dính nhau; tân ngữ 「契約書類を\" đứng trước cả cụm."
+  }
+]

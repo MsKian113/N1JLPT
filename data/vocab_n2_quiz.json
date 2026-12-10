@@ -1,0 +1,4397 @@
+[
+  {
+    "id": 1001,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 01",
+    "q_num": 1,
+    "question": "時代とともに社会のシステムが複雑になってきた。",
+    "options": [
+      "仕上げ",
+      "仕組み",
+      "組み立て",
+      "積み立て"
+    ],
+    "correct_option": 2,
+    "translation": "Hệ thống",
+    "explanation": "Nghĩa từ gốc: Hệ thống → đồng nghĩa với 「仕組み」."
+  },
+  {
+    "id": 1002,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 01",
+    "q_num": 2,
+    "question": "急用で行けなくなったので、友人にことづけを頼んだ。",
+    "options": [
+      "告白",
+      "申請",
+      "通話",
+      "伝言"
+    ],
+    "correct_option": 4,
+    "translation": "Nhắn nhủ",
+    "explanation": "Nghĩa từ gốc: Nhắn nhủ → đồng nghĩa với 「伝言」."
+  },
+  {
+    "id": 1003,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 01",
+    "q_num": 3,
+    "question": "今日はゆかいな一日だった。",
+    "options": [
+      "楽しい",
+      "疲れる",
+      "にぎやかな",
+      "のんびりした"
+    ],
+    "correct_option": 1,
+    "translation": "愉快Hài lòng, thỏa mãn, vui vẻ",
+    "explanation": "Nghĩa từ gốc: 愉快Hài lòng, thỏa mãn, vui vẻ → đồng nghĩa với 「楽しい」."
+  },
+  {
+    "id": 1004,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 02",
+    "q_num": 4,
+    "question": "レポートに必要な本を図書館で検索した。",
+    "options": [
+      "読んだ",
+      "借りた",
+      "探した",
+      "見つけた"
+    ],
+    "correct_option": 3,
+    "translation": "Tìm kiếm",
+    "explanation": "Nghĩa từ gốc: Tìm kiếm → đồng nghĩa với 「探した」."
+  },
+  {
+    "id": 1005,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 02",
+    "q_num": 5,
+    "question": "彼はコンピューターの知識がとぼしい。",
+    "options": [
+      "必要だ",
+      "増えた",
+      "少しある",
+      "ほとんどない"
+    ],
+    "correct_option": 4,
+    "translation": "乏しいNghèo nàn ( về kiến thức, tài năng, thiếu căn cứ...)",
+    "explanation": "Nghĩa từ gốc: 乏しいNghèo nàn ( về kiến thức, tài năng, thiếu căn cứ...) → đồng nghĩa với 「ほとんどない」."
+  },
+  {
+    "id": 1006,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 02",
+    "q_num": 6,
+    "question": "この実験では多くの薬物を用いる。",
+    "options": [
+      "買う",
+      "試す",
+      "使う",
+      "取る"
+    ],
+    "correct_option": 3,
+    "translation": "Sử dụng",
+    "explanation": "Nghĩa từ gốc: Sử dụng → đồng nghĩa với 「使う」."
+  },
+  {
+    "id": 1007,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 03",
+    "q_num": 7,
+    "question": "私は10年前、今とは違ってとてもまずしかった。",
+    "options": [
+      "お金があった",
+      "お金がなかった",
+      "成績がよかった",
+      "成績が悪かった"
+    ],
+    "correct_option": 2,
+    "translation": "貧しいNghèo khổ, nghèo nàn",
+    "explanation": "Nghĩa từ gốc: 貧しいNghèo khổ, nghèo nàn → đồng nghĩa với 「お金がなかった」."
+  },
+  {
+    "id": 1008,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 03",
+    "q_num": 8,
+    "question": "隣の部屋がそうぞうしい。何かあったのだろうか。",
+    "options": [
+      "くさい",
+      "うるさい",
+      "きたない",
+      "楽しそうだ"
+    ],
+    "correct_option": 2,
+    "translation": "Ồn ào, inh ỏi",
+    "explanation": "Nghĩa từ gốc: Ồn ào, inh ỏi → đồng nghĩa với 「うるさい」."
+  },
+  {
+    "id": 1009,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 03",
+    "q_num": 9,
+    "question": "6時までに商品をオーダーしてください。",
+    "options": [
+      "変えて",
+      "捨てて",
+      "説明して",
+      "注文して"
+    ],
+    "correct_option": 4,
+    "translation": "Oder, đặt hàng",
+    "explanation": "Nghĩa từ gốc: Oder, đặt hàng → đồng nghĩa với 「注文して」."
+  },
+  {
+    "id": 1010,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 04",
+    "q_num": 10,
+    "question": "私は旅行が趣味で、海外にもたびたび出かけています。",
+    "options": [
+      "たまに",
+      "何度も",
+      "最近",
+      "近いうちに"
+    ],
+    "correct_option": 2,
+    "translation": "Thường xuyên, nhiều lần",
+    "explanation": "Nghĩa từ gốc: Thường xuyên, nhiều lần → đồng nghĩa với 「何度も」."
+  },
+  {
+    "id": 1011,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 04",
+    "q_num": 11,
+    "question": "年上の人はうやまうべきだ。",
+    "options": [
+      "感動する",
+      "尊敬する",
+      "保護する",
+      "世話をする"
+    ],
+    "correct_option": 2,
+    "translation": "敬うKính trọng, tôn kính",
+    "explanation": "Nghĩa từ gốc: 敬うKính trọng, tôn kính → đồng nghĩa với 「尊敬する」."
+  },
+  {
+    "id": 1012,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 04",
+    "q_num": 12,
+    "question": "両親の家をリフォームすることにした。",
+    "options": [
+      "作り直す",
+      "取り壊す",
+      "買いかえる",
+      "取りかえる"
+    ],
+    "correct_option": 1,
+    "translation": "Làm lại, sửa sang lại",
+    "explanation": "Nghĩa từ gốc: Làm lại, sửa sang lại → đồng nghĩa với 「作り直す」."
+  },
+  {
+    "id": 1013,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 05",
+    "q_num": 13,
+    "question": "すみませんが、至急、書類を送ってください。",
+    "options": [
+      "急に",
+      "すぐに",
+      "今にも",
+      "もうすぐ"
+    ],
+    "correct_option": 2,
+    "translation": "至急Nhanh chóng, ngay lập tức （しきゅう）",
+    "explanation": "Nghĩa từ gốc: 至急Nhanh chóng, ngay lập tức （しきゅう） → đồng nghĩa với 「すぐに」."
+  },
+  {
+    "id": 1014,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 05",
+    "q_num": 14,
+    "question": "医者の話によると、これはただの風邪ではないようだ。",
+    "options": [
+      "普通の",
+      "流行の",
+      "治りやすい",
+      "一回だけの"
+    ],
+    "correct_option": 1,
+    "translation": "Chỉ là",
+    "explanation": "Nghĩa từ gốc: Chỉ là → đồng nghĩa với 「普通の」."
+  },
+  {
+    "id": 1015,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 05",
+    "q_num": 15,
+    "question": "空がぱっと明るくなった。",
+    "options": [
+      "急に",
+      "少し",
+      "だんだん",
+      "ゆっくり"
+    ],
+    "correct_option": 1,
+    "translation": "Đột nhiên",
+    "explanation": "Nghĩa từ gốc: Đột nhiên → đồng nghĩa với 「急に」."
+  },
+  {
+    "id": 1016,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 06",
+    "q_num": 16,
+    "question": "明け方、母から電話があった。",
+    "options": [
+      "夕方",
+      "朝早く",
+      "午前中",
+      "夜遅く"
+    ],
+    "correct_option": 2,
+    "translation": "bình minh, sáng sớm",
+    "explanation": "Nghĩa từ gốc: bình minh, sáng sớm → đồng nghĩa với 「朝早く」."
+  },
+  {
+    "id": 1017,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 06",
+    "q_num": 17,
+    "question": "パーティーにそんな服で行くのはみっともないよ。",
+    "options": [
+      "わるい",
+      "きたない",
+      "はずかしい",
+      "かわいそうだ"
+    ],
+    "correct_option": 3,
+    "translation": "Bôi bác, đáng hổ thẹn",
+    "explanation": "Nghĩa từ gốc: Bôi bác, đáng hổ thẹn → đồng nghĩa với 「はずかしい」."
+  },
+  {
+    "id": 1018,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 06",
+    "q_num": 18,
+    "question": "あの時のことは水に流して、これから一緒にがんばりましょう。",
+    "options": [
+      "忘れて",
+      "反省して",
+      "思い出にして",
+      "みんなに知らせて"
+    ],
+    "correct_option": 1,
+    "translation": "quên đi, bỏ qua, cho vào dĩ vãng ( Cách nhớ: thả vào dòng nước cho chảy đi luôn)",
+    "explanation": "Nghĩa từ gốc: quên đi, bỏ qua, cho vào dĩ vãng ( Cách nhớ: thả vào dòng nước cho chảy đi luôn) → đồng nghĩa với 「忘れて」."
+  },
+  {
+    "id": 1019,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 07",
+    "q_num": 19,
+    "question": "この会社では、先端技術を使った研究が進められている。",
+    "options": [
+      "進んだ",
+      "尖った",
+      "特別な",
+      "有名な"
+    ],
+    "correct_option": 1,
+    "translation": "Kỹ thuật tiên tiến, công nghệ cao",
+    "explanation": "Nghĩa từ gốc: Kỹ thuật tiên tiến, công nghệ cao → đồng nghĩa với 「進んだ」."
+  },
+  {
+    "id": 1020,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 07",
+    "q_num": 20,
+    "question": "家族旅行にまでついてくるなんて、ずうずうしい人ですね。",
+    "options": [
+      "意欲がある",
+      "親しみやすい",
+      "することがない",
+      "迷惑を考えない"
+    ],
+    "correct_option": 4,
+    "translation": "trơ tráo, mặt dày",
+    "explanation": "Nghĩa từ gốc: trơ tráo, mặt dày → đồng nghĩa với 「迷惑を考えない」."
+  },
+  {
+    "id": 1021,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 07",
+    "q_num": 21,
+    "question": "パーティーのためにたくさんごちそうをこしらえた。",
+    "options": [
+      "作った",
+      "並べた",
+      "準備した",
+      "注文した"
+    ],
+    "correct_option": 1,
+    "translation": "Tạo ra",
+    "explanation": "Nghĩa từ gốc: Tạo ra → đồng nghĩa với 「作った」."
+  },
+  {
+    "id": 1022,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 08",
+    "q_num": 22,
+    "question": "彼女のピアノの演奏はみごとだった。",
+    "options": [
+      "丁寧だった",
+      "乱暴だった",
+      "すばらしかった",
+      "つまらなかった"
+    ],
+    "correct_option": 3,
+    "translation": "見事Hấp dẫn, tuyệt vời",
+    "explanation": "Nghĩa từ gốc: 見事Hấp dẫn, tuyệt vời → đồng nghĩa với 「すばらしかった」."
+  },
+  {
+    "id": 1023,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 08",
+    "q_num": 23,
+    "question": "要するに、今日は参加できないということですね。",
+    "options": [
+      "つまり",
+      "むしろ",
+      "やはり",
+      "たとえば"
+    ],
+    "correct_option": 1,
+    "translation": "Tóm lại là...",
+    "explanation": "Nghĩa từ gốc: Tóm lại là... → đồng nghĩa với 「つまり」."
+  },
+  {
+    "id": 1024,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 08",
+    "q_num": 24,
+    "question": "昨日から姉が何だかそわそわしている。",
+    "options": [
+      "落ち着いている",
+      "落ち着きがない",
+      "自信を持っている",
+      "自信を失っている"
+    ],
+    "correct_option": 2,
+    "translation": "Bồn chồn, hoang mang, thấp thỏm",
+    "explanation": "Nghĩa từ gốc: Bồn chồn, hoang mang, thấp thỏm → đồng nghĩa với 「落ち着きがない」."
+  },
+  {
+    "id": 1025,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 09",
+    "q_num": 25,
+    "question": "彼はあの会社に入ることをためらっているようだ。",
+    "options": [
+      "決めて",
+      "喜んで",
+      "迷って",
+      "不満に思って"
+    ],
+    "correct_option": 3,
+    "translation": "lưỡng lự, phân vân, chần chừ",
+    "explanation": "Nghĩa từ gốc: lưỡng lự, phân vân, chần chừ → đồng nghĩa với 「迷って」."
+  },
+  {
+    "id": 1026,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 09",
+    "q_num": 26,
+    "question": "時計を見たら、とっくに約束の時間を過ぎていた。",
+    "options": [
+      "少し前に",
+      "たったいま",
+      "だいぶ前に",
+      "知らないうちに"
+    ],
+    "correct_option": 3,
+    "translation": "Đã rất lâu rồi",
+    "explanation": "Nghĩa từ gốc: Đã rất lâu rồi → đồng nghĩa với 「だいぶ前に」."
+  },
+  {
+    "id": 1027,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 09",
+    "q_num": 27,
+    "question": "彼はこの仕事を引き受けると言った。",
+    "options": [
+      "やる",
+      "あげる",
+      "やめる",
+      "たすける"
+    ],
+    "correct_option": 1,
+    "translation": "Chấp nhận, đồng ý làm, làm",
+    "explanation": "Nghĩa từ gốc: Chấp nhận, đồng ý làm, làm → đồng nghĩa với 「やる」."
+  },
+  {
+    "id": 1028,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 10",
+    "q_num": 28,
+    "question": "はたしてその考えは正しいのだろうか。",
+    "options": [
+      "本当に",
+      "やはり",
+      "どうして",
+      "もしかして"
+    ],
+    "correct_option": 1,
+    "translation": "Quả đúng thực là...",
+    "explanation": "Nghĩa từ gốc: Quả đúng thực là... → đồng nghĩa với 「本当に」."
+  },
+  {
+    "id": 1029,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 10",
+    "q_num": 29,
+    "question": "あの二人が手を組めば、新しい店は成功するだろう。",
+    "options": [
+      "競争すれば",
+      "協力すれば",
+      "工夫すれば",
+      "相談すれば"
+    ],
+    "correct_option": 2,
+    "translation": "Bắt tay hợp tác, hỗ trợ, hiệp lực",
+    "explanation": "Nghĩa từ gốc: Bắt tay hợp tác, hỗ trợ, hiệp lực → đồng nghĩa với 「協力すれば」."
+  },
+  {
+    "id": 1030,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 10",
+    "q_num": 30,
+    "question": "このパソコンは性能が優れている。",
+    "options": [
+      "他より上である",
+      "他と同じくらいだ",
+      "他と同じようにいい",
+      "他と同じように悪い"
+    ],
+    "correct_option": 1,
+    "translation": "Giỏi giang, xuất chúng, xuất sắc, vượt trội",
+    "explanation": "Nghĩa từ gốc: Giỏi giang, xuất chúng, xuất sắc, vượt trội → đồng nghĩa với 「他より上である」."
+  },
+  {
+    "id": 1031,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 11",
+    "q_num": 31,
+    "question": "約束は守るよう、つねに子どもに言い聞かせている。",
+    "options": [
+      "強く",
+      "いつも",
+      "何度も",
+      "非常に"
+    ],
+    "correct_option": 2,
+    "translation": "Thường xuyên, liên tục",
+    "explanation": "Nghĩa từ gốc: Thường xuyên, liên tục → đồng nghĩa với 「いつも」."
+  },
+  {
+    "id": 1032,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 11",
+    "q_num": 32,
+    "question": "財布の中のお金はわずかだ。",
+    "options": [
+      "全然ない",
+      "余裕がある",
+      "少ししかない",
+      "まだ残っている"
+    ],
+    "correct_option": 3,
+    "translation": "Chút ít, ít ỏi",
+    "explanation": "Nghĩa từ gốc: Chút ít, ít ỏi → đồng nghĩa với 「少ししかない」."
+  },
+  {
+    "id": 1033,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 11",
+    "q_num": 33,
+    "question": "一人でこの仕事をするのは気が進まない。",
+    "options": [
+      "心配だ",
+      "気分が悪い",
+      "やりたくない",
+      "なっとくできない"
+    ],
+    "correct_option": 3,
+    "translation": "Không muốn làm, không hứng làm",
+    "explanation": "Nghĩa từ gốc: Không muốn làm, không hứng làm → đồng nghĩa với 「やりたくない」."
+  },
+  {
+    "id": 1034,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 12",
+    "q_num": 34,
+    "question": "教室の中が急にさわがしくなった。",
+    "options": [
+      "暗く",
+      "明るく",
+      "静かに",
+      "うるさく"
+    ],
+    "correct_option": 4,
+    "translation": "ồn ào, ầm ĩ",
+    "explanation": "Nghĩa từ gốc: ồn ào, ầm ĩ → đồng nghĩa với 「うるさく」."
+  },
+  {
+    "id": 1035,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 12",
+    "q_num": 35,
+    "question": "新しい家に住んで1カ月だが、まだこれといった問題はない。",
+    "options": [
+      "特に",
+      "まったく",
+      "少ししか",
+      "予想どおり"
+    ],
+    "correct_option": 1,
+    "translation": "Không có gì đặc biệt / Thường đi với dạng phủ định",
+    "explanation": "Nghĩa từ gốc: Không có gì đặc biệt / Thường đi với dạng phủ định → đồng nghĩa với 「特に」."
+  },
+  {
+    "id": 1036,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 12",
+    "q_num": 36,
+    "question": "祖父の人生はとても平凡なものだった。",
+    "options": [
+      "幸せな",
+      "普通の",
+      "めずらしい",
+      "かわいそうな"
+    ],
+    "correct_option": 2,
+    "translation": "Bình thường （へいぼん）",
+    "explanation": "Nghĩa từ gốc: Bình thường （へいぼん） → đồng nghĩa với 「普通の」."
+  },
+  {
+    "id": 1037,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 13",
+    "q_num": 37,
+    "question": "実力がぐんぐんついてきた。",
+    "options": [
+      "少しずつ",
+      "しっかりと",
+      "とても速く",
+      "時間をかけて"
+    ],
+    "correct_option": 3,
+    "translation": "Nhanh chóng, vèo vèo",
+    "explanation": "Nghĩa từ gốc: Nhanh chóng, vèo vèo → đồng nghĩa với 「とても速く」."
+  },
+  {
+    "id": 1038,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 13",
+    "q_num": 38,
+    "question": "彼は自分の仕事をこなして、1時間前に会社を出た。",
+    "options": [
+      "終わらせて",
+      "途中でやめて",
+      "持って帰って",
+      "他の人に渡して"
+    ],
+    "correct_option": 1,
+    "translation": "Nắm vững, thành thạo, xong xuôi",
+    "explanation": "Nghĩa từ gốc: Nắm vững, thành thạo, xong xuôi → đồng nghĩa với 「終わらせて」."
+  },
+  {
+    "id": 1039,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 13",
+    "q_num": 39,
+    "question": "インターネットで調べたデータをプリントアウトしてください。",
+    "options": [
+      "印刷",
+      "複写",
+      "提出",
+      "保存"
+    ],
+    "correct_option": 1,
+    "translation": "In ra",
+    "explanation": "Nghĩa từ gốc: In ra → đồng nghĩa với 「印刷」."
+  },
+  {
+    "id": 1040,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 14",
+    "q_num": 40,
+    "question": "彼のひきょうなやり方にみんな驚いた。",
+    "options": [
+      "冷たい",
+      "真剣な",
+      "親切な",
+      "ずるい"
+    ],
+    "correct_option": 4,
+    "translation": "卑怯Cách làm xảo quyệt, ranh ma, đê tiện, lươn lẹo",
+    "explanation": "Nghĩa từ gốc: 卑怯Cách làm xảo quyệt, ranh ma, đê tiện, lươn lẹo → đồng nghĩa với 「ずるい」."
+  },
+  {
+    "id": 1041,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 14",
+    "q_num": 41,
+    "question": "3年ぶりに会った彼女は一段ときれいになっていた。",
+    "options": [
+      "やや",
+      "まあまあ",
+      "だんだん",
+      "ますます"
+    ],
+    "correct_option": 4,
+    "translation": "Ngày càng...hơn nữa",
+    "explanation": "Nghĩa từ gốc: Ngày càng...hơn nữa → đồng nghĩa với 「ますます」."
+  },
+  {
+    "id": 1042,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 14",
+    "q_num": 42,
+    "question": "今日はとてもあわただしい一日だった。",
+    "options": [
+      "忙しい",
+      "ひまな",
+      "落ち着いた",
+      "思いどおりにならない"
+    ],
+    "correct_option": 1,
+    "translation": "Tối mắt tối mũi, quay cuồng bận rộn",
+    "explanation": "Nghĩa từ gốc: Tối mắt tối mũi, quay cuồng bận rộn → đồng nghĩa với 「忙しい」."
+  },
+  {
+    "id": 1043,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 15",
+    "q_num": 43,
+    "question": "やがて人間が他の星に住む時代が来るだろう。",
+    "options": [
+      "たぶん",
+      "かならず",
+      "時間が経てば",
+      "場合によっては"
+    ],
+    "correct_option": 3,
+    "translation": "Chẳng mấy chốc, thời gian trôi qua thì...",
+    "explanation": "Nghĩa từ gốc: Chẳng mấy chốc, thời gian trôi qua thì... → đồng nghĩa với 「時間が経てば」."
+  },
+  {
+    "id": 1044,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 15",
+    "q_num": 44,
+    "question": "暗い道の先にぼんやりと光が見えた。",
+    "options": [
+      "明るい",
+      "とても小さい",
+      "ぴかぴかした",
+      "はっきりしない"
+    ],
+    "correct_option": 4,
+    "translation": "mờ ảo, không rõ ràng",
+    "explanation": "Nghĩa từ gốc: mờ ảo, không rõ ràng → đồng nghĩa với 「はっきりしない」."
+  },
+  {
+    "id": 1045,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 15",
+    "q_num": 45,
+    "question": "古いおもちゃをコレクションしている。",
+    "options": [
+      "集めて",
+      "飾って",
+      "捨てて",
+      "直して"
+    ],
+    "correct_option": 1,
+    "translation": "Collection -sưu tầm, sưu tập",
+    "explanation": "Nghĩa từ gốc: Collection -sưu tầm, sưu tập → đồng nghĩa với 「集めて」."
+  },
+  {
+    "id": 1046,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 16",
+    "q_num": 46,
+    "question": "今日はなるべく早く帰るよ。",
+    "options": [
+      "少し",
+      "いつもより",
+      "ぜったいに",
+      "できるだけ"
+    ],
+    "correct_option": 4,
+    "translation": "Cố gắng hết sức có thể",
+    "explanation": "Nghĩa từ gốc: Cố gắng hết sức có thể → đồng nghĩa với 「できるだけ」."
+  },
+  {
+    "id": 1047,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 16",
+    "q_num": 47,
+    "question": "先輩に昨晩のことをおわびした。",
+    "options": [
+      "感謝した",
+      "説明した",
+      "謝った",
+      "断った"
+    ],
+    "correct_option": 3,
+    "translation": "お詫びするXin lỗi",
+    "explanation": "Nghĩa từ gốc: お詫びするXin lỗi → đồng nghĩa với 「謝った」."
+  },
+  {
+    "id": 1048,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 16",
+    "q_num": 48,
+    "question": "お客さんが多かったので、はりきって働いた。",
+    "options": [
+      "緊張して",
+      "疲れるほど",
+      "とても忙しく",
+      "やる気をもって"
+    ],
+    "correct_option": 4,
+    "translation": "張り切るHào hứng, hăm hở",
+    "explanation": "Nghĩa từ gốc: 張り切るHào hứng, hăm hở → đồng nghĩa với 「やる気をもって」."
+  },
+  {
+    "id": 1049,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 17",
+    "q_num": 49,
+    "question": "彼女はいつも動きがにぶい。",
+    "options": [
+      "おそい",
+      "あやしい",
+      "すばやい",
+      "うつくしい"
+    ],
+    "correct_option": 1,
+    "translation": "chậm chạp, lù đù",
+    "explanation": "Nghĩa từ gốc: chậm chạp, lù đù → đồng nghĩa với 「おそい」."
+  },
+  {
+    "id": 1050,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 17",
+    "q_num": 50,
+    "question": "このレポートは今日中にしあげてしまおう。",
+    "options": [
+      "送って",
+      "確認して",
+      "印刷して",
+      "終わらせて"
+    ],
+    "correct_option": 4,
+    "translation": "Làm cho xong, hoàn thành",
+    "explanation": "Nghĩa từ gốc: Làm cho xong, hoàn thành → đồng nghĩa với 「終わらせて」."
+  },
+  {
+    "id": 1051,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 17",
+    "q_num": 51,
+    "question": "彼は仕事中、しょっちゅう携帯電話を見ている。",
+    "options": [
+      "たまに",
+      "何度も",
+      "ときどき",
+      "いつまでも"
+    ],
+    "correct_option": 2,
+    "translation": "hay, thường xuyên, nhiều lần",
+    "explanation": "Nghĩa từ gốc: hay, thường xuyên, nhiều lần → đồng nghĩa với 「何度も」."
+  },
+  {
+    "id": 1052,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 18",
+    "q_num": 52,
+    "question": "この薬は、あらゆる病気に効くと言われている。",
+    "options": [
+      "重い",
+      "新しい",
+      "難しい",
+      "すべての"
+    ],
+    "correct_option": 4,
+    "translation": "mọi cái; tất cả",
+    "explanation": "Nghĩa từ gốc: mọi cái; tất cả → đồng nghĩa với 「すべての」."
+  },
+  {
+    "id": 1053,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 18",
+    "q_num": 53,
+    "question": "ふと外を見たら雪が降っていた。",
+    "options": [
+      "さっき",
+      "急いで",
+      "なんとなく",
+      "気になって"
+    ],
+    "correct_option": 3,
+    "translation": "bất giác, không hiểu sao lại làm thế",
+    "explanation": "Nghĩa từ gốc: bất giác, không hiểu sao lại làm thế → đồng nghĩa với 「なんとなく」."
+  },
+  {
+    "id": 1054,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 18",
+    "q_num": 54,
+    "question": "病気でもないのに欠席が多い彼に、先生方は手を焼いている。",
+    "options": [
+      "心配している",
+      "困っている",
+      "無視している",
+      "注意をしている"
+    ],
+    "correct_option": 2,
+    "translation": "Bó tay, không trị nổi",
+    "explanation": "Nghĩa từ gốc: Bó tay, không trị nổi → đồng nghĩa với 「困っている」."
+  },
+  {
+    "id": 1055,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 19",
+    "q_num": 55,
+    "question": "その時、たまたま彼の隣に座っていたのが私でした。",
+    "options": [
+      "偶然",
+      "当然",
+      "つねに",
+      "たまに"
+    ],
+    "correct_option": 1,
+    "translation": "Tình cờ, ngẫu nhiên",
+    "explanation": "Nghĩa từ gốc: Tình cờ, ngẫu nhiên → đồng nghĩa với 「偶然」."
+  },
+  {
+    "id": 1056,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 19",
+    "q_num": 56,
+    "question": "今、若い女性の間で温泉旅行がブームだそうだ。",
+    "options": [
+      "必要だ",
+      "一般的だ",
+      "流行している",
+      "習慣化している"
+    ],
+    "correct_option": 3,
+    "translation": "Boom - trào lưu, bùng nổ, thịnh hành",
+    "explanation": "Nghĩa từ gốc: Boom - trào lưu, bùng nổ, thịnh hành → đồng nghĩa với 「流行している」."
+  },
+  {
+    "id": 1057,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 19",
+    "q_num": 57,
+    "question": "彼女は私の近くに来て、「静かにしてください」とささやいた。",
+    "options": [
+      "怒って言った",
+      "はっきりと言った",
+      "悲しそうに言った",
+      "小さな声で言った"
+    ],
+    "correct_option": 4,
+    "translation": "囁くThì thầm",
+    "explanation": "Nghĩa từ gốc: 囁くThì thầm → đồng nghĩa với 「小さな声で言った」."
+  },
+  {
+    "id": 1058,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 20",
+    "q_num": 58,
+    "question": "この学校には、バイクで通学してはいけないというきまりがある。",
+    "options": [
+      "法則",
+      "法律",
+      "規則",
+      "形式"
+    ],
+    "correct_option": 3,
+    "translation": "quy tắc, quy định",
+    "explanation": "Nghĩa từ gốc: quy tắc, quy định → đồng nghĩa với 「規則」."
+  },
+  {
+    "id": 1059,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 20",
+    "q_num": 59,
+    "question": "あの時、先生が学生たちを注意したのはもっともだと思った。",
+    "options": [
+      "意外だ",
+      "当然だ",
+      "不思議だ",
+      "間違っている"
+    ],
+    "correct_option": 2,
+    "translation": "尤もĐương nhiên, tất nhiên",
+    "explanation": "Nghĩa từ gốc: 尤もĐương nhiên, tất nhiên → đồng nghĩa với 「当然だ」."
+  },
+  {
+    "id": 1060,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 20",
+    "q_num": 60,
+    "question": "花瓶の花がしぼんでしまった。",
+    "options": [
+      "われて",
+      "ふくらんで",
+      "なくなって",
+      "小さくなって"
+    ],
+    "correct_option": 4,
+    "translation": "Héo, úa",
+    "explanation": "Nghĩa từ gốc: Héo, úa → đồng nghĩa với 「小さくなって」."
+  },
+  {
+    "id": 1061,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 21",
+    "q_num": 61,
+    "question": "そのニュースはたちまち世界中に広まった。",
+    "options": [
+      "すぐに",
+      "ついに",
+      "だんだん",
+      "ようやく"
+    ],
+    "correct_option": 1,
+    "translation": "Ngay lập tức",
+    "explanation": "Nghĩa từ gốc: Ngay lập tức → đồng nghĩa với 「すぐに」."
+  },
+  {
+    "id": 1062,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 21",
+    "q_num": 62,
+    "question": "彼はノートにせっせと何かを書いていた。",
+    "options": [
+      "速く",
+      "熱心に",
+      "上手に",
+      "楽しそうに"
+    ],
+    "correct_option": 2,
+    "translation": "Chăm chú, nhiệt tình (ghi gì đó vào vở)",
+    "explanation": "Nghĩa từ gốc: Chăm chú, nhiệt tình (ghi gì đó vào vở) → đồng nghĩa với 「熱心に」."
+  },
+  {
+    "id": 1063,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 21",
+    "q_num": 63,
+    "question": "課長は今ミーティング中で、ここにはおりません。",
+    "options": [
+      "会議",
+      "出張",
+      "研修",
+      "休暇"
+    ],
+    "correct_option": 1,
+    "translation": "Cuộc họp",
+    "explanation": "Nghĩa từ gốc: Cuộc họp → đồng nghĩa với 「会議」."
+  },
+  {
+    "id": 1064,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 22",
+    "q_num": 64,
+    "question": "彼は遅刻が多いので再三注意をしたが、まだ直らない。",
+    "options": [
+      "毎日",
+      "いつも",
+      "何度も",
+      "何度か"
+    ],
+    "correct_option": 3,
+    "translation": "Năm lần, bảy lượt, nhiều lần",
+    "explanation": "Nghĩa từ gốc: Năm lần, bảy lượt, nhiều lần → đồng nghĩa với 「何度も」."
+  },
+  {
+    "id": 1065,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 22",
+    "q_num": 65,
+    "question": "この夏の暑さは本当にたまらない。",
+    "options": [
+      "とても短い",
+      "とても長い",
+      "いつもと違う",
+      "がまんできない"
+    ],
+    "correct_option": 4,
+    "translation": "cực kỳ, kinh khủng, dã man, ko chịu nổi. Có mẫu câu: 〜てたまらない",
+    "explanation": "Nghĩa từ gốc: cực kỳ, kinh khủng, dã man, ko chịu nổi. Có mẫu câu: 〜てたまらない → đồng nghĩa với 「がまんできない」."
+  },
+  {
+    "id": 1066,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 22",
+    "q_num": 66,
+    "question": "その考えは、ちょっと虫がいいんじゃないかと思う。",
+    "options": [
+      "危険な",
+      "簡単な",
+      "自分勝手な",
+      "わかりにくい"
+    ],
+    "correct_option": 3,
+    "translation": "Ích kỷ, hẹp hòi, chỉ biết đến mình, không nghĩ đến người khác",
+    "explanation": "Nghĩa từ gốc: Ích kỷ, hẹp hòi, chỉ biết đến mình, không nghĩ đến người khác → đồng nghĩa với 「自分勝手な」."
+  },
+  {
+    "id": 1067,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 23",
+    "q_num": 67,
+    "question": "彼の返事はいつもあいまいだ。",
+    "options": [
+      "反対だ",
+      "賛成だ",
+      "はっきりしない",
+      "はっきりしている"
+    ],
+    "correct_option": 3,
+    "translation": "Mơ hồ, không rõ ràng",
+    "explanation": "Nghĩa từ gốc: Mơ hồ, không rõ ràng → đồng nghĩa với 「はっきりしない」."
+  },
+  {
+    "id": 1068,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 23",
+    "q_num": 68,
+    "question": "コンサートが始まる時間になり、続々と人が集まってきた。",
+    "options": [
+      "がんがん",
+      "ぐんぐん",
+      "ずんずん",
+      "どんどん"
+    ],
+    "correct_option": 4,
+    "translation": "Liên tục, liên tiếp",
+    "explanation": "Nghĩa từ gốc: Liên tục, liên tiếp → đồng nghĩa với 「どんどん」."
+  },
+  {
+    "id": 1069,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 23",
+    "q_num": 69,
+    "question": "昨日のことはもういいですから、気にしないでください。",
+    "options": [
+      "怒らないで",
+      "心配しないで",
+      "何もしないで",
+      "何も言わないで"
+    ],
+    "correct_option": 2,
+    "translation": "Bận tâm",
+    "explanation": "Nghĩa từ gốc: Bận tâm → đồng nghĩa với 「心配しないで」."
+  },
+  {
+    "id": 1070,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 24",
+    "q_num": 70,
+    "question": "夜になるとこの通りはぶっそうだ。",
+    "options": [
+      "暗い",
+      "危ない",
+      "うるさい",
+      "歩きにくい"
+    ],
+    "correct_option": 2,
+    "translation": "Loạn lạc, bạo động",
+    "explanation": "Nghĩa từ gốc: Loạn lạc, bạo động → đồng nghĩa với 「危ない」."
+  },
+  {
+    "id": 1071,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 24",
+    "q_num": 71,
+    "question": "最近よく奇妙な夢を見る。",
+    "options": [
+      "こわい",
+      "ふしぎな",
+      "おもしろい",
+      "めずらしい"
+    ],
+    "correct_option": 2,
+    "translation": "奇妙Kỳ diệu, lạ lùng （きみょう）",
+    "explanation": "Nghĩa từ gốc: 奇妙Kỳ diệu, lạ lùng （きみょう） → đồng nghĩa với 「ふしぎな」."
+  },
+  {
+    "id": 1072,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 24",
+    "q_num": 72,
+    "question": "A:これでいかがでしょうか。B:まずまずですね。",
+    "options": [
+      "とてもいい",
+      "とても悪い",
+      "まあまあいい",
+      "あまりよくない"
+    ],
+    "correct_option": 3,
+    "translation": "tạm được, tạm ổn, chấp nhận được",
+    "explanation": "Nghĩa từ gốc: tạm được, tạm ổn, chấp nhận được → đồng nghĩa với 「まあまあいい」."
+  },
+  {
+    "id": 1073,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 25",
+    "q_num": 73,
+    "question": "これは素人の意見だからあまり役に立たないだろう。",
+    "options": [
+      "興味がない人",
+      "知識がない人",
+      "やる気がない人",
+      "何も持っていない人"
+    ],
+    "correct_option": 2,
+    "translation": "Nghiệp dư, trái nghĩa với: 玄人（しろうと）",
+    "explanation": "Nghĩa từ gốc: Nghiệp dư, trái nghĩa với: 玄人（しろうと） → đồng nghĩa với 「知識がない人」."
+  },
+  {
+    "id": 1074,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 25",
+    "q_num": 74,
+    "question": "この子はとてもかしこいから、将来が楽しみだ。",
+    "options": [
+      "かわいい",
+      "頭がいい",
+      "おとなしい",
+      "性格がいい"
+    ],
+    "correct_option": 2,
+    "translation": "賢いThông minh",
+    "explanation": "Nghĩa từ gốc: 賢いThông minh → đồng nghĩa với 「頭がいい」."
+  },
+  {
+    "id": 1075,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 25",
+    "q_num": 75,
+    "question": "まず基本をよく練習してから、次のステップに進みましょう。",
+    "options": [
+      "階段",
+      "手段",
+      "段階",
+      "段落"
+    ],
+    "correct_option": 3,
+    "translation": "Giai đoạn, bước",
+    "explanation": "Nghĩa từ gốc: Giai đoạn, bước → đồng nghĩa với 「段階」."
+  },
+  {
+    "id": 1076,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 26",
+    "q_num": 76,
+    "question": "この寒さだとおそらく明日は雪が降るだろう。",
+    "options": [
+      "たぶん",
+      "絶対に",
+      "次第に",
+      "たしかに"
+    ],
+    "correct_option": 1,
+    "translation": "Có lẽ là...",
+    "explanation": "Nghĩa từ gốc: Có lẽ là... → đồng nghĩa với 「たぶん」."
+  },
+  {
+    "id": 1077,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 26",
+    "q_num": 77,
+    "question": "やむをえない事情で大学をやめることになった。",
+    "options": [
+      "くやしい",
+      "はずかしい",
+      "しかたがない",
+      "もったいない"
+    ],
+    "correct_option": 3,
+    "translation": "Bó tay, đành chịu",
+    "explanation": "Nghĩa từ gốc: Bó tay, đành chịu → đồng nghĩa với 「しかたがない」."
+  },
+  {
+    "id": 1078,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 26",
+    "q_num": 78,
+    "question": "デパートで小学校の同級生にばったり会った。",
+    "options": [
+      "偶然",
+      "自然に",
+      "都合よく",
+      "久しぶりに"
+    ],
+    "correct_option": 1,
+    "translation": "偶然Tình cờ, ngẫu nhiên （ぐうぜん）",
+    "explanation": "Nghĩa từ gốc: 偶然Tình cờ, ngẫu nhiên （ぐうぜん） → đồng nghĩa với 「偶然」."
+  },
+  {
+    "id": 1079,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 27",
+    "q_num": 79,
+    "question": "父は仕事で年中家を留守にしている。",
+    "options": [
+      "いつも",
+      "たまに",
+      "一年間",
+      "半年間"
+    ],
+    "correct_option": 1,
+    "translation": "Suốt cả năm, lúc nào cũng vậy （ねんじゅう）",
+    "explanation": "Nghĩa từ gốc: Suốt cả năm, lúc nào cũng vậy （ねんじゅう） → đồng nghĩa với 「いつも」."
+  },
+  {
+    "id": 1080,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 27",
+    "q_num": 80,
+    "question": "彼は何事にも冷静に対応する。",
+    "options": [
+      "冷たく",
+      "丁寧に",
+      "いじわるに",
+      "落ち着いて"
+    ],
+    "correct_option": 4,
+    "translation": "Bình tĩnh",
+    "explanation": "Nghĩa từ gốc: Bình tĩnh → đồng nghĩa với 「落ち着いて」."
+  },
+  {
+    "id": 1081,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 27",
+    "q_num": 81,
+    "question": "約束の時間に遅れてしまって、本当にすまないと思っています。",
+    "options": [
+      "かなしい",
+      "くやしい",
+      "だらしない",
+      "申しわけない"
+    ],
+    "correct_option": 4,
+    "translation": "Xin lỗi",
+    "explanation": "Nghĩa từ gốc: Xin lỗi → đồng nghĩa với 「申しわけない」."
+  },
+  {
+    "id": 1082,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 28",
+    "q_num": 82,
+    "question": "外の様子を見ると、どうも風がおさまったようだ。",
+    "options": [
+      "吹いた",
+      "やんだ",
+      "出てきた",
+      "強くなった"
+    ],
+    "correct_option": 2,
+    "translation": "収まるNgừng lại",
+    "explanation": "Nghĩa từ gốc: 収まるNgừng lại → đồng nghĩa với 「やんだ」."
+  },
+  {
+    "id": 1083,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 28",
+    "q_num": 83,
+    "question": "過去のことをいつまでもくよくよするな。",
+    "options": [
+      "悩む",
+      "悲しむ",
+      "自慢する",
+      "懐かしがる"
+    ],
+    "correct_option": 1,
+    "translation": "Bồn chồn, lo lắng không yên",
+    "explanation": "Nghĩa từ gốc: Bồn chồn, lo lắng không yên → đồng nghĩa với 「悩む」."
+  },
+  {
+    "id": 1084,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 28",
+    "q_num": 84,
+    "question": "この店も、今月はついに黒字になりそうだ。",
+    "options": [
+      "損をしそうだ",
+      "利益が出そうだ",
+      "借金をしそうだ",
+      "売り切れそうだ"
+    ],
+    "correct_option": 2,
+    "translation": "lãi, lời",
+    "explanation": "Nghĩa từ gốc: lãi, lời → đồng nghĩa với 「利益が出そうだ」."
+  },
+  {
+    "id": 1085,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 29",
+    "q_num": 85,
+    "question": "先輩に「仕事がのろい」と叱られた。",
+    "options": [
+      "遅い",
+      "丁寧でない",
+      "間違いが多い",
+      "やる気がない"
+    ],
+    "correct_option": 1,
+    "translation": "Chậm chạp",
+    "explanation": "Nghĩa từ gốc: Chậm chạp → đồng nghĩa với 「遅い」."
+  },
+  {
+    "id": 1086,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 29",
+    "q_num": 86,
+    "question": "この辺りはひっそりしている。",
+    "options": [
+      "きたない",
+      "きれいだ",
+      "しずかだ",
+      "にぎやかだ"
+    ],
+    "correct_option": 3,
+    "translation": "tĩnh mịch, yên ắng",
+    "explanation": "Nghĩa từ gốc: tĩnh mịch, yên ắng → đồng nghĩa với 「しずかだ」."
+  },
+  {
+    "id": 1087,
+    "level": "N2",
+    "mondai": 5,
+    "exam_period": "87 Đồng nghĩa N2 · Đề 29",
+    "q_num": 87,
+    "question": "かなり時間がかかるので、覚悟しておいてください。",
+    "options": [
+      "記録して",
+      "起きていて",
+      "心の準備をして",
+      "時間をはかって"
+    ],
+    "correct_option": 3,
+    "translation": "Chuẩn bị về mặt tinh thần, hiểu rõ （かくご）",
+    "explanation": "Nghĩa từ gốc: Chuẩn bị về mặt tinh thần, hiểu rõ （かくご） → đồng nghĩa với 「心の準備をして」."
+  },
+  {
+    "id": 1101,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 1,
+    "target_word": "考慮",
+    "question": "Cách dùng đúng của từ 「考慮」:",
+    "options": [
+      "くれぐれも、みなさま方の考慮ある行動をお願い致します。",
+      "あの社員にはしっかりした考慮があるので仕事をまかせられる。",
+      "参加者の年齢や体力を考慮して、旅行プランを立てた。",
+      "どうも今回の事件にはあの人物が考慮しているようだ。"
+    ],
+    "correct_option": 3,
+    "translation": "Xét đến độ tuổi và thể lực của người tham gia, chúng tôi đã lập kế hoạch du lịch.",
+    "explanation": "考慮（こうりょ） [KHẢO LỰ]: Suy nghĩ đến, cân nhắc đến | 考慮 là động từ (考慮する) mang nghĩa “xem xét, cân nhắc đến” một vấn đề, đi với を (〜を 考慮して). Câu 3 dùng đúng dạng này. | Câu sai: 1 考慮 không đi với ある để khen hành động (đó là cách dùng của 配慮). 2 考慮 không phải phẩm chất mà ai đó “có” (〜がある). 4 考慮する cần tân ngữ là vấn đề cần cân nhắc, không dùng để nói ai đó “dính líu” đến vụ việc (phải dùng 関与している)."
+  },
+  {
+    "id": 1102,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 2,
+    "target_word": "考慮",
+    "question": "Cách dùng đúng của từ 「考慮」:",
+    "options": [
+      "当社では経験や年齢を考慮して給料を計算します。",
+      "考慮しないで好きなだけめし上がってください。",
+      "彼は女性の気持ちに対する考慮が欠けている。",
+      "考慮深い人にいろいろな可能性を教えてもらった。"
+    ],
+    "correct_option": 1,
+    "translation": "Công ty chúng tôi xem xét kinh nghiệm và tuổi tác để tính lương.",
+    "explanation": "考慮（こうりょ） [KHẢO LỰ]: Suy nghĩ đến, cân nhắc đến | 考慮する đi với を: xem xét yếu tố nào đó rồi mới quyết định. Câu 1 dùng đúng dạng 〜を 考慮して. | Câu sai: 2 遠慮しないで mới là “cứ tự nhiên”; 考慮しないで vô nghĩa trong ngữ cảnh mời ăn. 3 “Thiếu sự quan tâm” phải nói 配慮が欠けている, không nói 考慮が欠けている. 4 Không có từ 考慮深い; từ đúng là 配慮深い (chu đáo)."
+  },
+  {
+    "id": 1103,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 3,
+    "target_word": "催促",
+    "question": "Cách dùng đúng của từ 「催促」:",
+    "options": [
+      "外国への興味は言葉を学ぶ催促の一つになります。",
+      "商品がなかなか届かないので、催促の電話をかけた。",
+      "山下先生にパーティーへの催促の手紙を書きました。",
+      "次の会議の催促の日をもっと早くしましょう。"
+    ],
+    "correct_option": 2,
+    "translation": "Hàng mãi không giao tới nên tôi đã gọi điện thoại hối thúc.",
+    "explanation": "催促（さいそく） [THÔI XÚC]: Sự thúc giục, hối thúc | 催促 là “hối thúc, giục” (đòi hàng, đòi nợ, đòi trả lời). 催促の電話 là cụm cố định: điện thoại gọi để hối. | Câu sai: 1 Hứng thú học ngoại ngữ không phải đối tượng để “hối thúc” (phải dùng きっかけ). 3 Thư mời dự tiệc là 招待, không phải 催促. 4 Ngày họp tiếp theo là 開催の日, không phải 催促の日. Tip: Câu có chứa: なかなか"
+  },
+  {
+    "id": 1104,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 4,
+    "target_word": "催促",
+    "question": "Cách dùng đúng của từ 「催促」:",
+    "options": [
+      "夜遅くまで勉強していたら、睡眠が催促されて、眠くなった。",
+      "この薬を使うと、植物の成長を催促させます。",
+      "デパートではバーゲンセールを催促中です。",
+      "家賃を払うように催促しても、なかなか払ってくれない。"
+    ],
+    "correct_option": 4,
+    "translation": "Dù đã hối thúc trả tiền nhà mà mãi vẫn không chịu trả.",
+    "explanation": "催促（さいそく） [THÔI XÚC]: Sự thúc giục, hối thúc | 催促する là giục ai đó làm việc họ phải làm (trả tiền, giao hàng…). Câu 4 dùng đúng: giục trả tiền nhà. | Câu sai: 1 Giấc ngủ không bị “hối thúc” (phải dùng 誘われる/襲われる). 2 Thúc đẩy cây lớn là 促進する, không phải 催促する. 3 Đợt giảm giá đang diễn ra là 開催中, không phải 催促中. Tip: Câu có chứa: なかなか"
+  },
+  {
+    "id": 1105,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 5,
+    "target_word": "差別",
+    "question": "Cách dùng đúng của từ 「差別」:",
+    "options": [
+      "そんなことで人を差別してはいけない。",
+      "たまごを割ったら、黄身と白身に差別してください。",
+      "先に来た人から10人ずつ差別してすわってもらいました。",
+      "彼は、「ひ」と「し」の音をきれいに差別して発音できる。"
+    ],
+    "correct_option": 1,
+    "translation": "Không được phân biệt đối xử với người khác vì những chuyện như thế.",
+    "explanation": "差別（さべつ） [SAI BIỆT]: Phân biệt đối xử (với người) | 差別 là phân biệt ĐỐI XỬ với người (mang nghĩa tiêu cực), khác 区別 là phân loại trung tính. Câu 1 dùng đúng nghĩa này. | Câu sai: 2 Tách lòng đỏ với lòng trắng là 分ける (hoặc 区別), không phải 差別. 3 Xếp người thành từng nhóm 10 người là 分ける, không phải 差別. 4 Phân biệt âm “hi” và “shi” là 区別 (phân biệt trung tính), không phải 差別. ※区別: Sự phân biệt, phân loại"
+  },
+  {
+    "id": 1106,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 6,
+    "target_word": "差別",
+    "question": "Cách dùng đúng của từ 「差別」:",
+    "options": [
+      "一人ひとりに差別があるのは当たり前のことだ。",
+      "ゴミはルールを守って正しく差別してください。",
+      "人種による差別は今もどこの国でも残っている。",
+      "鳥はなき声でおたがいを差別し合っているという。"
+    ],
+    "correct_option": 3,
+    "translation": "Phân biệt chủng tộc đến nay vẫn còn tồn tại ở bất kỳ quốc gia nào.",
+    "explanation": "差別（さべつ） [SAI BIỆT]: Phân biệt đối xử (với người) | 差別 chỉ dùng cho phân biệt đối xử giữa người với người (chủng tộc, giới tính…). Câu 3 là ví dụ chuẩn: 人種による差別. | Câu sai: 1 Mỗi người khác nhau là 個性/違い, không phải 差別. 2 Phân loại rác đúng quy định là 分別, không phải 差別. 4 Chim nhận ra nhau qua tiếng hót là 区別/見分ける, không phải 差別. ※区別: Sự phân biệt, phân loại Tip: Câu có chứa: 人種、人類"
+  },
+  {
+    "id": 1107,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 7,
+    "target_word": "夢中",
+    "question": "Cách dùng đúng của từ 「夢中」:",
+    "options": [
+      "あの子は、今サッカーに夢中している。",
+      "寝不足で頭がまだ夢中になっている。",
+      "彫刻家の彼は、今夢中で新しい作品に取り組んでいる。",
+      "彼女のピアノ演奏えんそうは２千人の聴衆ちょうしゅうを夢中した。"
+    ],
+    "correct_option": 3,
+    "translation": "Là một nhà điêu khắc, anh ấy đang say sưa làm tác phẩm mới.",
+    "explanation": "夢中（むちゅう） [MỘNG TRUNG]: Say sưa; mê mải (không để ý xung quanh) | 夢中 là danh từ chỉ trạng thái say sưa, mê mải; dùng dạng 夢中だ・夢中になる hoặc phó từ 夢中で〜する. Câu 3 dùng đúng 夢中で. | Câu sai: 1 Phải nói 夢中になっている, không nói 夢中している (夢中 không phải động từ). 2 Đầu óc không “say sưa” được (phải dùng ぼんやりしている). 4 Làm khán giả say mê phải nói 夢中にさせた, không nói 夢中した."
+  },
+  {
+    "id": 1108,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 8,
+    "target_word": "夢中",
+    "question": "Cách dùng đúng của từ 「夢中」:",
+    "options": [
+      "彼は新しいアイデアに夢中している。",
+      "弟はテレビゲームに夢中だ。",
+      "私はそのとき、夢中に悩んでいた。",
+      "今日本では若い人の間で何が夢中ですか。"
+    ],
+    "correct_option": 2,
+    "translation": "Em trai tôi đang say sưa chơi game truyền hình.",
+    "explanation": "夢中（むちゅう） [MỘNG TRUNG]: Say sưa; mê mải (không để ý xung quanh) | 夢中だ đi với に: 〜に夢中だ = mê mải với cái gì. Câu 2 dùng đúng dạng này. | Câu sai: 1 Phải nói 夢中になっている, không nói 夢中している. 3 夢中に悩む vô nghĩa (悩む không đi với 夢中に). 4 Hỏi giới trẻ đang mê cái gì phải dùng 流行っている/人気, không dùng 夢中."
+  },
+  {
+    "id": 1109,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 9,
+    "target_word": "姿勢",
+    "question": "Cách dùng đúng của từ 「姿勢」:",
+    "options": [
+      "彼女は笑うととてもかわい姿勢になる。",
+      "このいすを使うと、正しい姿勢で座ることができる。",
+      "大きな鏡で全身の姿勢を映してみた。",
+      "今この会社は、IT業界の中で姿勢を伸ばしている。"
+    ],
+    "correct_option": 2,
+    "translation": "Dùng chiếc ghế này thì có thể ngồi với tư thế đúng.",
+    "explanation": "姿勢（しせい） [TƯ THẾ]: Tư thế; thái độ | 姿勢 là tư thế (ngồi, đứng) và cả thái độ. 正しい姿勢で座る là cụm cố định. Câu 2 dùng đúng. | Câu sai: 1 Cười trở nên đáng yêu thì nói 表情/顔, không nói 姿勢. 3 Soi toàn thân trong gương thì nói 姿, không nói 姿勢. 4 Mở rộng vị thế trong ngành thì nói 地位/シェアを伸ばす, không nói 姿勢."
+  },
+  {
+    "id": 1110,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 10,
+    "target_word": "足元",
+    "question": "Cách dùng đúng của từ 「足元」:",
+    "options": [
+      "お互いこんな足元に住んでいるとは知らなかった。",
+      "親の足元を離れてからもうだいぶたった。",
+      "買い物は足元の店で済ますことが多い。",
+      "お酒を飲みすぎて足元がふらつき、一人で歩けない。"
+    ],
+    "correct_option": 4,
+    "translation": "Vì uống quá chén nên chân loạng choạng, một mình không đi được.",
+    "explanation": "足元（あしもと） [TÚC NGUYÊN]: Chỗ dưới chân; bước chân | 足元 là chỗ dưới chân, bước chân; 足元がふらつく là cụm cố định chỉ chân loạng choạng khi say. Câu 4 dùng đúng. | Câu sai: 1 Sống ở “chỗ chân như thế” vô nghĩa (phải nói 近所に住んでいる). 2 Rời khỏi cha mẹ phải nói 親元を離れる, không nói 親の足元. 3 Cửa hàng gần nhà phải nói 近くの店; 足元の店 không tự nhiên trong ngữ cảnh này."
+  },
+  {
+    "id": 1111,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 11,
+    "target_word": "突き当たり",
+    "question": "Cách dùng đúng của từ 「突き当たり」:",
+    "options": [
+      "狭い部屋の突き当りにベッドを置いた。",
+      "兄弟で意見を突き当りが起きて、けんかになった。",
+      "高速道路でトラックの突き当り事故があった。",
+      "この道をまっすぐ行くと、突き当りが木村さんの家です。"
+    ],
+    "correct_option": 4,
+    "translation": "Đi thẳng con đường này, đến cuối đường là nhà của Kimura.",
+    "explanation": "突き当たり（つきあたり） [ĐỘT ĐƯƠNG]: Cuối đường (chỗ đường cụt) | 突き当たり là chỗ cuối đường, nơi đường cụt. Câu 4 dùng đúng: đi thẳng thì cuối đường là nhà Kimura. | Câu sai: 1 Trong phòng thì nói 奥, 突き当たり dùng cho đường/hành lang cụt. 2 Bất đồng ý kiến là 対立/衝突, không phải 突き当り. 3 Tai nạn xe tải đâm từ phía sau là 追突事故, không phải 突き当り事故."
+  },
+  {
+    "id": 1112,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 12,
+    "target_word": "地味",
+    "question": "Cách dùng đúng của từ 「地味」:",
+    "options": [
+      "その映画で、彼女の役はとても地味で目立たなかった。",
+      "昨日の地震はとても地味だった。",
+      "このスープは、塩が薄くて地味だ。",
+      "高い山に登ると空気が地味になってくる。"
+    ],
+    "correct_option": 1,
+    "translation": "Trong bộ phim đó, vai diễn của cô ấy rất mờ nhạt, không nổi bật.",
+    "explanation": "地味（じみ） [ĐỊA VỊ]: Không nổi bật; giản dị, trầm | 地味 là giản dị, không nổi bật (vai diễn, màu sắc, tính cách…). Câu 1 dùng đúng: vai diễn mờ nhạt, không nổi bật. | Câu sai: 2 Trận động đất thì nói 規模が小さい/弱い, không nói 地味. 3 Súp nhạt muối thì nói 味が薄い/あっさりしている, không nói 地味. 4 Không khí loãng thì nói 薄くなる, không nói 地味になる."
+  },
+  {
+    "id": 1113,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 13,
+    "target_word": "長引く",
+    "question": "Cách dùng đúng của từ 「長引く」:",
+    "options": [
+      "電車に乗り遅れて、待ち合わせに長引いてしまった。",
+      "彼のメールは、文章が長引いて読みにくい。",
+      "家から会社まで遠いので、毎日通勤時間が 長引いています。",
+      "打ち合わせの時間が長引いて、次に約束に遅れてしまいました。"
+    ],
+    "correct_option": 4,
+    "translation": "Cuộc họp kéo dài nên tôi bị trễ cuộc hẹn tiếp theo.",
+    "explanation": "長引く（ながびく） [TRƯỜNG DẪN]: Kéo dài (hơn dự kiến) | 長引く là việc gì đó kéo dài hơn dự kiến (cuộc họp, bệnh, công trình…). 打ち合わせの時間 が長引く là cụm chuẩn. | Câu sai: 1 Đến muộn buổi hẹn phải nói 遅れてしまった, không nói 長引いてしまった. 2 Câu văn dài khó đọc phải nói 文章が長くて, không nói 長引いて. 3 Thời gian đi làm dài thì nói 通勤時間が長くなっている; 長引く dùng cho sự việc kéo dài, không dùng cho khoảng thời gian."
+  },
+  {
+    "id": 1114,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 14,
+    "target_word": "特徴",
+    "question": "Cách dùng đúng của từ 「特徴」:",
+    "options": [
+      "最新の冷蔵庫は、省エネの特徴がある。",
+      "キリンは首が長いのが特徴です。",
+      "東京の人口が特徴に多い。",
+      "彼を特徴にあつかってはいけません。"
+    ],
+    "correct_option": 2,
+    "translation": "Hươu cao cổ có đặc trưng là cái cổ dài.",
+    "explanation": "特徴（とくちょう） [ĐẶC TRƯNG]: Đặc trưng, điểm đặc biệt | 特徴 là điểm đặc trưng; dạng chuẩn là 〜のが特徴だ/〜という特徴がある. Câu 2 dùng đúng dạng のが特徴. | Câu sai: 1 Phải nói 省エネという特徴がある; 省エネの特徴がある không tự nhiên. 3 Dân số đông thì nói 人口が多い, không nói 特徴に多い. 4 Đối xử đặc biệt với ai thì nói 特別に扱う, không nói 特徴に扱う."
+  },
+  {
+    "id": 1115,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 15,
+    "target_word": "余分",
+    "question": "Cách dùng đúng của từ 「余分」:",
+    "options": [
+      "そう言われると、余分に聞きたくなる。",
+      "もう少し時間に余分がほしいところだ。",
+      "余分に用意しておいた方がいいだろう。",
+      "親切なんていらない、余分なお世話だ。"
+    ],
+    "correct_option": 3,
+    "translation": "Tốt hơn là nên chuẩn bị dư thêm một chút.",
+    "explanation": "余分（よぶん） [DƯ PHÂN]: Phần thừa; thêm | 余分に là “thêm, thừa ra” về lượng. 余分に用意する = chuẩn bị dư thêm. Câu 3 dùng đúng. | Câu sai: 1 Muốn hỏi thêm thì nói もっと聞きたくなる, không nói 余分に聞きたくなる. 2 Muốn có thêm thời gian rảnh thì nói 余裕がほしい, không nói 余分がほしい. 4 “Lo chuyện bao đồng” là thành ngữ 余計なお世話; 余分な chỉ “thừa về lượng”, không mang nghĩa “không cần thiết”."
+  },
+  {
+    "id": 1116,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 16,
+    "target_word": "上達",
+    "question": "Cách dùng đúng của từ 「上達」:",
+    "options": [
+      "その国はまだ上達の段階にあると言えるだろう。",
+      "この料理、初めてにしては上達にできているよ。",
+      "才能がある人は何でも上達が早いものだ。",
+      "社員が社長に仕事の状況を上達するのは常識ですよ。"
+    ],
+    "correct_option": 3,
+    "translation": "Người có tài năng thì làm gì cũng tiến bộ nhanh.",
+    "explanation": "上達（じょうたつ） [THƯỢNG ĐẠT]: Sự tiến bộ (về kỹ năng) ≒上手になる | 上達 là sự tiến bộ về kỹ năng; dạng chuẩn là 上達する/上達が早い. Câu 3 dùng đúng. | Câu sai: 1 Đất nước đang phát triển thì nói 発展/成長の段階, không nói 上達の段階. 2 Nấu ăn giỏi thì nói 上手にできている, không nói 上達にできている. 4 Báo cáo tình hình công việc thì nói 報告する, không nói 上達する."
+  },
+  {
+    "id": 1117,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 17,
+    "target_word": "確認",
+    "question": "Cách dùng đúng của từ 「確認」:",
+    "options": [
+      "出かけるときには戸締りを確認してください。",
+      "あのチームが優勝するのはおそらく確認だ。",
+      "この部屋に事務局の確認なく、入ることを禁止する。",
+      "立候補者が 1 人だったため無投票で確認された。"
+    ],
+    "correct_option": 1,
+    "translation": "Khi ra ngoài, xin hãy kiểm tra khóa cửa.",
+    "explanation": "確認（かくにん） [XÁC NHẬN]: Sự xác nhận; kiểm tra lại cho chính xác | 確認 là xác nhận, kiểm tra lại cho chắc. 戸締りを確認する là cụm chuẩn. Câu 1 dùng đúng. | Câu sai: 2 Đội chắc chắn vô địch thì nói 確実だ, không nói 確認だ. 3 Vào phòng mà không có sự cho phép thì nói 許可なく, không nói 確認なく. 4 Đắc cử mà không cần bầu thì nói 当選した, không nói 確認された."
+  },
+  {
+    "id": 1118,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 18,
+    "target_word": "緊張",
+    "question": "Cách dùng đúng của từ 「緊張」:",
+    "options": [
+      "部長はとても、厳しく、緊張な人だ。",
+      "試験の前日は、緊張して眠れなかった。",
+      "緊張な場面では、きちんとあいさつしましょう。",
+      "資料に間違いがあって緊張に謝った。"
+    ],
+    "correct_option": 2,
+    "translation": "Ngày trước kỳ thi, tôi hồi hộp đến mức không ngủ được.",
+    "explanation": "緊張（きんちょう） [KHẨN TRƯƠNG]: Hồi hộp; căng thẳng | 緊張 là trạng thái hồi hộp, căng thẳng; dùng dạng 緊張する/緊張した, không phải tính từ な. Câu 2 dùng đúng. | Câu sai: 1 緊張 không phải tính từ な (phải nói 神経質な/厳しい人). 3 緊張な場面 là sai ngữ pháp (phải nói 緊張する場面). 4 Xin lỗi thì nói 丁寧に謝った; 緊張に謝った vô nghĩa."
+  },
+  {
+    "id": 1119,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 19,
+    "target_word": "合計",
+    "question": "Cách dùng đúng của từ 「合計」:",
+    "options": [
+      "新しい仕事の合計をした。",
+      "勉強の合計におやつを食べた。",
+      "他校のチームと合計で練習をした。",
+      "お買い物の金額は合計で 3 万円になります。"
+    ],
+    "correct_option": 4,
+    "translation": "Tổng số tiền mua sắm là 30.000 yên.",
+    "explanation": "合計（ごうけい） [HỢP KẾ]: Tổng cộng; tổng số | 合計 là tổng cộng (cộng các số lại); 合計で〜円 là dạng chuẩn. Câu 4 dùng đúng. | Câu sai: 1 Tính toán công việc mới thì nói 計算/見積もりをした, không nói 合計をした. 2 Ăn vặt lúc học thì không liên quan đến 合計. 3 Luyện tập chung với đội trường khác thì nói 合同で, không nói 合計で."
+  },
+  {
+    "id": 1120,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 20,
+    "target_word": "名人",
+    "question": "Cách dùng đúng của từ 「名人」:",
+    "options": [
+      "この話は古典的名人です。",
+      "彼はオムレツづくりの名人だ。",
+      "申込書に名人を書いた。",
+      "最近職場での名人関係がうまくいっていない。"
+    ],
+    "correct_option": 2,
+    "translation": "Anh ấy là bậc thầy làm món trứng tráng.",
+    "explanation": "名人（めいじん） [DANH NHÂN]: Bậc thầy, chuyên gia (giỏi một nghề) | 名人 là bậc thầy, người cực giỏi một nghề nào đó. 〜づくりの名人 là dạng chuẩn. Câu 2 dùng đúng. | Câu sai: 1 Câu chuyện kinh điển thì nói 名作, không nói 名人. 3 Viết vào đơn đăng ký thì nói 氏名, không nói 名人. 4 Quan hệ ở nơi làm việc thì nói 人間関係, không nói 名人関係."
+  },
+  {
+    "id": 1121,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 21,
+    "target_word": "目下",
+    "question": "Cách dùng đúng của từ 「目下」:",
+    "options": [
+      "彼女は部下など目下の人に対してはとても厳しい人です。",
+      "彼女は目下に大きなほくろがあります。",
+      "高層ビルの最上階から目下を見るとくらくらする。",
+      "デパートの目下で買い物をした。"
+    ],
+    "correct_option": 1,
+    "translation": "Đối với cấp dưới như cấp dưới trực tiếp, cô ấy là người rất nghiêm khắc.",
+    "explanation": "目下（めした） [MỤC HẠ]: Người dưới, cấp dưới (trái nghĩa 目上: người trên) | 目下 là người dưới, cấp dưới (trái nghĩa 目上: người trên). 目下の人 là dạng chuẩn. Câu 1 dùng đúng. | Câu sai: 2 Nốt ruồi dưới mắt thì nói 目の下, không nói 目下. 3 Nhìn xuống từ tầng cao nhất thì nói 下/真下を見る, không nói 目下を見る. 4 Mua sắm ở tầng hầm thì nói 地下で, không nói 目下で."
+  },
+  {
+    "id": 1122,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 22,
+    "target_word": "物事",
+    "question": "Cách dùng đúng của từ 「物事」:",
+    "options": [
+      "家が狭くて、物事があふれている。",
+      "物事のために、一生懸命勉強した。",
+      "その物事の作者は、いまや人気作家です。",
+      "物事には必ず裏と表があります。"
+    ],
+    "correct_option": 4,
+    "translation": "Sự vật, sự việc nào cũng nhất định có hai mặt: mặt trái và mặt phải.",
+    "explanation": "物事（ものごと） [VẬT SỰ]: Sự vật, sự việc | 物事 là sự vật, sự việc nói chung (trừu tượng). 物事には裏と表がある là cách nói chuẩn. Câu 4 dùng đúng. | Câu sai: 1 Đồ đạc chất đầy nhà thì nói 物/荷物, không nói 物事. 2 Học hành chăm chỉ “vì sự việc” vô nghĩa (phải nói 将来のために). 3 Tác giả của tác phẩm thì nói 作品の作者, không nói 物事の作者."
+  },
+  {
+    "id": 1123,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 23,
+    "target_word": "行方",
+    "question": "Cách dùng đúng của từ 「行方」:",
+    "options": [
+      "台風は、行方を東に変えました。",
+      "図書館への行方をご存知ですか。",
+      "現場から逃げた男の行方はまだ分かっていない。",
+      "今度の旅行、行方をどこにしようか迷っています。"
+    ],
+    "correct_option": 3,
+    "translation": "Vẫn chưa biết hành tung của người đàn ông đã trốn khỏi hiện trường.",
+    "explanation": "行方（ゆくえ） [HÀNH PHƯƠNG]: Hành tung, tung tích (của một người) | 行方 là hành tung, tung tích (của người mất tích, của vụ việc). 行方が分からない là cụm chuẩn. Câu 3 dùng đúng. | Câu sai: 1 Bão đổi hướng đi thì nói 進路を変えた, không nói 行方を変えた. 2 Hỏi đường đến thư viện thì nói 行き方/場所, không nói 行方. 4 Chọn điểm đến du lịch thì nói 行き先, không nói 行方."
+  },
+  {
+    "id": 1124,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 24,
+    "target_word": "不安",
+    "question": "Cách dùng đúng của từ 「不安」:",
+    "options": [
+      "あの頃はやりたいことも仕事もみつからず、毎日が不安だった。",
+      "親を不安させないように、病気のことは言わないでおこう。",
+      "一人で会場まで行けるか不安の人は手を挙げてください。",
+      "昨日は夫の帰りが遅くて不安した。"
+    ],
+    "correct_option": 1,
+    "translation": "Hồi đó, việc muốn làm cũng không tìm được, công việc cũng không, mỗi ngày đều bất an.",
+    "explanation": "不安（ふあん） [BẤT AN]: Không yên tâm; bất an | 不安 là trạng thái bất an; dùng dạng 不安だ/不安になる. Câu 1 dùng đúng dạng 不安だった. | Câu sai: 2 Làm ai lo lắng phải nói 不安にさせる; 不安させる không phải cách nói chuẩn. 3 Người đang lo lắng phải nói 不安な人, không nói 不安の人. 4 不安 không dùng như động từ (phải nói 不安になった/不安だった)."
+  },
+  {
+    "id": 1125,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 25,
+    "target_word": "高尚",
+    "question": "Cách dùng đúng của từ 「高尚」:",
+    "options": [
+      "彼女の高尚な振る舞いを見習いたい。",
+      "バイオリンは高尚な趣味ですね。",
+      "このあたりは高尚な住宅街だ。",
+      "この時計はとても高尚だったんです。"
+    ],
+    "correct_option": 2,
+    "translation": "Violin là thú chơi tao nhã.",
+    "explanation": "高尚（こうしょう） [CAO THƯỢNG]: Tao nhã; cao thượng | 高尚 là tao nhã, cao thượng (phẩm vị tinh thần); đi với 趣味・文章・精神・理想. 高尚な趣味 là cụm chuẩn. Câu 2 dùng đúng. | Câu sai: 1 Cách cư xử thì nói 上品な/立派な振る舞い; 高尚 gắn với thú chơi, văn chương, tinh thần hơn là hành vi. 3 Khu dân cư cao cấp thì nói 高級な住宅街, không nói 高尚な住宅街. 4 Đồng hồ đắt tiền thì nói 高級だった, không nói 高尚だった."
+  },
+  {
+    "id": 1126,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 26,
+    "target_word": "相応",
+    "question": "Cách dùng đúng của từ 「相応」:",
+    "options": [
+      "月の引力は地球の 6 分の 1 に相応する。",
+      "この条件に相応する人は少ないだろう。",
+      "砂糖に相応のしょうゆを入れてください。",
+      "会社に貢献した人には相応の待遇を考えるべきだ。"
+    ],
+    "correct_option": 4,
+    "translation": "Nên suy nghĩ chế độ đãi ngộ tương xứng cho người có cống hiến cho công ty.",
+    "explanation": "相応（そうおう） [TƯƠNG ỨNG]: Tương xứng; phù hợp | 相応 là tương xứng, phù hợp; dạng chuẩn là 〜に相応の〜 (cái gì tương xứng với cái gì). Câu 4 dùng đúng: đãi ngộ tương xứng với cống hiến. | Câu sai: 1 “Tương đương 1/6” thì nói 相当する; 相応する mang nghĩa “phù hợp, xứng đáng”, không dùng cho tỉ lệ. 2 Người khớp với điều kiện thì nói 条件に合う/当てはまる人, không nói 相応する人. 3 Lượng xì dầu vừa phải thì nói 適量のしょうゆ, không nói 相応のしょうゆ."
+  },
+  {
+    "id": 1127,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 27,
+    "target_word": "該当",
+    "question": "Cách dùng đúng của từ 「該当」:",
+    "options": [
+      "よくわからないが、該当に返事をしておいた。",
+      "その計画は該当的だ。",
+      "中山氏の言ったことは該当性に欠ける。",
+      "この単語に該当する外国語が見つからない。"
+    ],
+    "correct_option": 4,
+    "translation": "Không tìm được từ nước ngoài nào tương ứng với từ này.",
+    "explanation": "該当（がいとう） [CAI ĐƯƠNG]: Tương ứng; thuộc diện áp dụng | 該当 là tương ứng, thuộc diện áp dụng; dạng chuẩn là 〜に該当する. Câu 4 dùng đúng. | Câu sai: 1 Trả lời qua loa thì nói 適当に返事をした, không nói 該当に返事をした. 2 Không có từ 該当的. 3 Thiếu tính xác thực thì nói 信憑性/妥当性に欠ける, không nói 該当性に欠ける."
+  },
+  {
+    "id": 1128,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 28,
+    "target_word": "中断",
+    "question": "Cách dùng đúng của từ 「中断」:",
+    "options": [
+      "明日は忙しいので、友だちとの約束を中断した。",
+      "先週は台風のために遠足が中断になった。",
+      "かみなりが落ちて、大きな木が中断した。",
+      "急に雨が降ってきたので、試合が一時中断した。"
+    ],
+    "correct_option": 4,
+    "translation": "Trời đột nhiên đổ mưa nên trận đấu tạm dừng một lúc.",
+    "explanation": "中断（ちゅうだん） [TRUNG ĐOẠN]: Tạm dừng, gián đoạn (việc đang diễn ra) | 中断 là tạm dừng, gián đoạn việc đang diễn ra; dạng chuẩn là 一時中断する/中断になる. Câu 4 dùng đúng. | Câu sai: 1 Hủy hẹn với bạn thì nói キャンセルした/断った; 中断 dùng cho việc đang diễn ra bị ngắt quãng. 2 Chuyến dã ngoại bị hủy vì bão thì nói 中止になった, không nói 中断になった. 3 Cây lớn đổ thì nói 倒れた; 中断 không dùng cho cây cối."
+  },
+  {
+    "id": 1129,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 29,
+    "target_word": "気候",
+    "question": "Cách dùng đúng của từ 「気候」:",
+    "options": [
+      "この島は気候がおだやかで、すごしやすい。",
+      "夜になると気候が下がります。セーターを持っていくと良いでしょう。",
+      "この国では 3 月は卒業の気候だ。",
+      "運動会をするかどうかは、明日の気候を見て決めます。"
+    ],
+    "correct_option": 1,
+    "translation": "Hòn đảo này có khí hậu ôn hòa, dễ sống.",
+    "explanation": "気候（きこう） [KHÍ HẬU]: Khí hậu (dài hạn; khác 天気: thời tiết từng ngày) | 気候 là khí hậu dài hạn của một vùng (khác 天気: thời tiết từng ngày, và 気温: nhiệt độ). Câu 1 dùng đúng. | Câu sai: 2 Nhiệt độ hạ xuống ban đêm thì nói 気温が下がる, không nói 気候が下がる. 3 Tháng 3 là mùa tốt nghiệp thì nói 卒業のシーズン, không nói 卒業の気候. 4 Xem thời tiết ngày mai thì nói 明日の天気を見る, không nói 明日の気候."
+  },
+  {
+    "id": 1130,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 30,
+    "target_word": "微妙",
+    "question": "Cách dùng đúng của từ 「微妙」:",
+    "options": [
+      "微妙な品物を見つけたら、交番に届けてください。",
+      "きのうと比べると、今日は川の水の色が微妙に違っている。",
+      "門の外に微妙な人が立っていたので、こわくなった。",
+      "中山さんのほうが私より微妙に年上だ。"
+    ],
+    "correct_option": 2,
+    "translation": "So với hôm qua, màu nước sông hôm nay khác nhau một cách tinh tế.",
+    "explanation": "微妙（びみょう） [VI DIỆU]: Tinh tế, khó diễn tả | 微妙 là tinh tế, khó diễn tả; dạng chuẩn là 微妙に違う (khác nhau một cách tinh tế). Câu 2 dùng đúng. | Câu sai: 1 Đồ nhặt được thì nói 落し物, không nói 微妙な品物. 3 Người đáng ngờ đứng ngoài cổng thì nói 不審な/怪しい人, không nói 微妙な人. 4 Hơn tuổi một chút thì nói 少し年上; 微妙に dùng cho sự khác biệt tinh tế khó diễn tả (màu sắc, vị…), không dùng cho tuổi tác."
+  },
+  {
+    "id": 1131,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 31,
+    "target_word": "欠如",
+    "question": "Cách dùng đúng của từ 「欠如」:",
+    "options": [
+      "お金が欠如してきたので、銀行へ行った。",
+      "いつのまにか本が欠如してしまった。",
+      "中村さんは親としての自覚が欠如している。",
+      "林さんが欠如したので、佐藤さんが試合に出た。"
+    ],
+    "correct_option": 3,
+    "translation": "Anh Nakamura thiếu ý thức về vai trò làm cha mẹ.",
+    "explanation": "欠如（けつじょ） [KHIẾM NHƯ]: Sự thiếu (phẩm chất, ý thức…) | 欠如 là sự thiếu (phẩm chất, ý thức, sự hợp tác…); dạng chuẩn là 〜の欠如/〜が欠如してい る. Câu 3 dùng đúng. | Câu sai: 1 Hết tiền thì nói お金が足りなくなってきた/不足してきた, không nói 欠如してきた. 2 Sách biến mất thì nói なくなってしまった, không nói 欠如してしまった. 4 Ai đó vắng mặt thì nói 欠席した/休んだ, không nói 欠如した."
+  },
+  {
+    "id": 1132,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 32,
+    "target_word": "案の定",
+    "question": "Cách dùng đúng của từ 「案の定」:",
+    "options": [
+      "今回の結論は彼の案の定だ。",
+      "空が曇ってきたなと思っていたら、案の定雨が降り出した。",
+      "夢が案の定になってうれしい。",
+      "代表チームの案の定な優勝に、国中が沸いた。"
+    ],
+    "correct_option": 2,
+    "translation": "Trời kéo mây như thế này thì mưa là cái chắc.",
+    "explanation": "案の定（あんのじょう） [ÁN ĐỊNH]: Quả nhiên; đúng như đã dự tính | 案の定 là phó từ nghĩa “quả nhiên, đúng như dự đoán” (＝予想通り), đứng đầu hoặc giữa câu, không làm vị ngữ hay bổ nghĩa bằng な. Câu 2 dùng đúng. | Câu sai: 1 案の定 không làm vị ngữ (phải nói 予想通りだ). 3 Giấc mơ thành hiện thực thì nói 現実になった, không nói 案の定になった. 4 案の定 không đi với な để bổ nghĩa danh từ (phải nói 予想通りの優勝). ＝予想通り"
+  },
+  {
+    "id": 1133,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 33,
+    "target_word": "安易",
+    "question": "Cách dùng đúng của từ 「安易」:",
+    "options": [
+      "駅の近くに住んでいるので、生活が安易です。",
+      "私はそんな安易な感じの洋服は着たくない。",
+      "彼女のそばにいると、それだけで安易できる。",
+      "安易に何でも始める人は、何一つ長続きしない。"
+    ],
+    "correct_option": 4,
+    "translation": "Người cái gì cũng dễ dàng bắt đầu thì không có việc nào kéo dài được lâu.",
+    "explanation": "安易（あんい） [AN DỊCH]: Dễ dàng một cách dễ dãi (thường mang nghĩa tiêu cực) | 安易 là dễ dàng một cách dễ dãi (thường mang nghĩa tiêu cực); dạng chuẩn là 安易に〜す る. Câu 4 dùng đúng. | Câu sai: 1 Cuộc sống thoải mái thì nói 生活が楽です, không nói 安易です. 2 Quần áo kiểu thoải mái thì nói カジュアルな/シンプルな感じ, không nói 安易な感じ. 3 Cảm thấy yên tâm thì nói 安心できる; 安易できる không phải cách nói chuẩn."
+  },
+  {
+    "id": 1134,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 34,
+    "target_word": "案外",
+    "question": "Cách dùng đúng của từ 「案外」:",
+    "options": [
+      "今日の日本語の試験は、案外かんたんだった。",
+      "こんなところで君に会うとは、案外だった。",
+      "よく勉強したので、案外ひどい成績だった。",
+      "彼女があんな人と結婚するなんて、案外だった。"
+    ],
+    "correct_option": 1,
+    "translation": "Bài thi tiếng Nhật hôm nay không ngờ lại dễ.",
+    "explanation": "案外（あんがい） [ÁN NGOẠI]: Không ngờ, ngoài dự đoán | 案外 là phó từ nghĩa “không ngờ, ngoài dự đoán”, bổ nghĩa cho tính từ/động từ (案外〜 だった). Câu 1 dùng đúng. | Câu sai: 2 “Không ngờ lại gặp” đứng một mình làm vị ngữ thì nói 意外だった, không nói 案外 だった. 3 Học kỹ mà điểm kém là quan hệ trái ngược, phải dùng のに; 案外 không sửa được logic nhân quả này. 4 “Không ngờ cô ấy cưới người như thế” thì nói 意外だった, không nói 案外だった."
+  },
+  {
+    "id": 1135,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 35,
+    "target_word": "感心",
+    "question": "Cách dùng đúng của từ 「感心」:",
+    "options": [
+      "このクラスの学生たちの能力の高さに感心した。",
+      "あの人の上手な英語を感心した。",
+      "子供たちの素晴らしいダンスに感心になった。",
+      "立派なお寺を感心になった。"
+    ],
+    "correct_option": 1,
+    "translation": "Tôi khâm phục năng lực cao của học sinh lớp này.",
+    "explanation": "感心（かんしん） [CẢM TÂM]: Sự khâm phục, thán phục | 感心 là khâm phục; dạng chuẩn duy nhất là 〜に感心する. Câu 1 dùng đúng. | Câu sai: 2 Khâm phục tiếng Anh giỏi thì nói 英語に感心した; 感心 không đi với を. 3 感心になる không phải cách nói chuẩn (phải nói 感心した). 4 Khâm phục ngôi chùa thì nói お寺に感心した; 感心になった là sai."
+  },
+  {
+    "id": 1136,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 36,
+    "target_word": "妥当",
+    "question": "Cách dùng đúng của từ 「妥当」:",
+    "options": [
+      "結婚するなら、ならべく気持ちの妥当な人がいいです。",
+      "あまり変わったものじゃなくて、妥当なものが食べたいですね。",
+      "これは妥当な集まりなので、スーツでご出席ください。",
+      "この仕事に対して 1 万円は妥当な金額だと思いますよ。"
+    ],
+    "correct_option": 4,
+    "translation": "Tôi nghĩ 10.000 yên là số tiền hợp lý cho công việc này.",
+    "explanation": "妥当（だとう） [THỎA ĐƯƠNG]: Hợp lý, thỏa đáng | 妥当 là hợp lý, thỏa đáng; dạng chuẩn là 妥当な金額/妥当だ (đánh giá giá cả, phương án…). Câu 4 dùng đúng. | Câu sai: 1 Người hợp tính thì nói 気の合う人, không nói 気持ちの妥当な人. 2 Muốn ăn món bình thường thì nói 普通のもの, không nói 妥当なもの. 3 Buổi gặp gỡ trang trọng thì nói 公式な/フォーマルな集まり, không nói 妥当な集まり."
+  },
+  {
+    "id": 1137,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 37,
+    "target_word": "実施",
+    "question": "Cách dùng đúng của từ 「実施」:",
+    "options": [
+      "長い間の夢が実施した。",
+      "理想と実施は違う。",
+      "理論的には可能だ が、実施的には難しい。",
+      "新制度はいよいよ来年から実施される。"
+    ],
+    "correct_option": 4,
+    "translation": "Cuối cùng thì chế độ mới sẽ được thực hiện từ năm sau.",
+    "explanation": "実施（じっし） [THỰC THI]: Thực thi, thi hành | 実施 là thực thi, thi hành (chế độ, kế hoạch…); dạng chuẩn là 実施する/実施される. Câu 4 dùng đúng. | Câu sai: 1 Giấc mơ thành hiện thực thì nói 実現した, không nói 実施した. 2 Đối lập với lý tưởng là 現実, không phải 実施. 3 Về mặt thực tế thì nói 実際的には, không nói 実施的には."
+  },
+  {
+    "id": 1138,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 38,
+    "target_word": "延期",
+    "question": "Cách dùng đúng của từ 「延期」:",
+    "options": [
+      "病気が延期して、なかなか治らない。",
+      "もう少し長い延期コードを買ってきてください。",
+      "台風のため、運動会は延期になった。",
+      "電車が延期していて、授業に遅刻した。"
+    ],
+    "correct_option": 3,
+    "translation": "Do bão nên hội thao bị hoãn lại.",
+    "explanation": "延期（えんき） [DUYÊN KÌ]: Sự trì hoãn; hoãn (sự kiện) | 延期 là hoãn một sự kiện sang lúc khác; dạng chuẩn là 延期する/延期になる. Câu 3 dùng đúng. | Câu sai: 1 Bệnh kéo dài không khỏi thì nói 長引いて, không nói 延期して. 2 Dây nối dài thì nói 延長コード, không nói 延期コード. 4 Tàu điện bị chậm thì nói 遅延していて, không nói 延期していて."
+  },
+  {
+    "id": 1139,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 39,
+    "target_word": "摩擦",
+    "question": "Cách dùng đúng của từ 「摩擦」:",
+    "options": [
+      "政府に対する摩擦が高まっている。",
+      "両国の間で、貿易摩擦が起きている。",
+      "そんな摩擦に付き合わされてはたまらない。",
+      "ここが、あの有名な摩擦があった場所です。"
+    ],
+    "correct_option": 2,
+    "translation": "Giữa hai nước đang xảy ra ma sát thương mại.",
+    "explanation": "摩擦（まさつ） [MA SÁT]: Ma sát; mâu thuẫn, xung đột (lợi ích) | 摩擦 có nghĩa đen là ma sát và nghĩa bóng là mâu thuẫn, xung đột lợi ích; 貿易摩擦 là cụm cố định. Câu 2 dùng đúng. | Câu sai: 1 Bất mãn với chính phủ thì nói 不満/批判が高まっている, không nói 摩擦が高まってい る. 3 Bị lôi vào chuyện rắc rối thì nói 面倒/トラブルに付き合わされる, không nói 摩擦に付 き合わされる. 4 Nơi từng xảy ra sự việc nổi tiếng thì nói 事件/事故があった場所, không nói 摩擦があっ た場所."
+  },
+  {
+    "id": 1140,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 40,
+    "target_word": "能率",
+    "question": "Cách dùng đúng của từ 「能率」:",
+    "options": [
+      "小学生だけで移動するときは、能率する人が必要です。",
+      "静かな場所で作業すると、能率が上がる。",
+      "くじにあたる能率は 3 分の１である。",
+      "このレポートは明日までに能率しなければなりません。"
+    ],
+    "correct_option": 2,
+    "translation": "Làm việc ở nơi yên tĩnh thì năng suất sẽ tăng lên.",
+    "explanation": "能率（のうりつ） [NĂNG SUẤT]: Hiệu quả; năng suất | 能率 là năng suất, hiệu suất; dạng chuẩn là 能率が上がる/能率的だ. Câu 2 dùng đúng. | Câu sai: 1 Người dẫn dắt nhóm thì nói まとめ役/リーダー; 能率 không dùng để chỉ người. 3 Xác suất trúng xổ số thì nói 確率, không nói 能率. 4 Hoàn thành báo cáo thì nói 仕上げなければならない; 能率 không phải động từ như vậy."
+  },
+  {
+    "id": 1141,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 41,
+    "target_word": "重役",
+    "question": "Cách dùng đúng của từ 「重役」:",
+    "options": [
+      "高いビルを建てるのには重役な機会が必要です。",
+      "この戦争は 5 年も続いた重役だった。",
+      "山田さんは父親の会社で重役をしています。",
+      "田中さんは毎日１０時間以上の貨物の重役作業をしています。"
+    ],
+    "correct_option": 3,
+    "translation": "Anh Yamada làm giám đốc cho công ty của cha anh ấy.",
+    "explanation": "重役（じゅうやく） [TRỌNG DỊCH]: Giám đốc, lãnh đạo cấp cao của công ty | 重役 là giám đốc, lãnh đạo cấp cao của công ty; dạng chuẩn là 重役をしている. Câu 3 dùng đúng. | Câu sai: 1 Cơ hội quan trọng thì nói 重要な機会, không nói 重役な機会. 2 Chiến tranh kéo dài 5 năm thì nói 長期にわたる戦争, không nói 重役だった. 4 Công việc nặng nhọc thì nói 重労働; 重役 chỉ chức vụ lãnh đạo, không mang nghĩa “nặng”."
+  },
+  {
+    "id": 1142,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 42,
+    "target_word": "過剰",
+    "question": "Cách dùng đúng của từ 「過剰」:",
+    "options": [
+      "その計画を実現すると予算が過剰してしまいます。",
+      "前回の試験の結果がよくなかったので過剰に勉強した。",
+      "部屋がいっぱいなので、過剰なものは捨てることにした。",
+      "塩分を過剰に取ると心臓の病気を引き起こすことがある。"
+    ],
+    "correct_option": 4,
+    "translation": "Dùng quá nhiều muối có thể gây bệnh tim.",
+    "explanation": "過剰（かじょう） [QUÁ THẶNG]: Quá mức, thừa (vượt quá mức cần thiết) | 過剰 là danh từ/tính từ na chỉ \"vượt quá mức cần thiết\", dùng với lượng cụ thể: 過剰な＋ danh từ, 過剰に＋động từ chỉ lượng (摂取する). Câu 4 đúng vì muối là lượng nạp vào cơ thể. | Câu sai: 1 過剰 không phải động từ nên không nói 過剰する (phải nói 超過する・オーバーする). 2 過剰に không đi với 勉強する (học không phải lượng đo được; phải nói 勉強しすぎた). 3 過剰な không bổ nghĩa cho đồ vật cụ thể như もの (phải nói 余分なもの・いらないも の)."
+  },
+  {
+    "id": 1143,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 43,
+    "target_word": "活気",
+    "question": "Cách dùng đúng của từ 「活気」:",
+    "options": [
+      "入院した彼を活気づけようと、友人たちが次々と見舞いに行った。",
+      "この町はたくさんの若い人が集まり、いつ来ても 活気がある。",
+      "この魚はけさ取れたばかりなので、新鮮でとても 活気がある。",
+      "山田さんは仕事ができて、はっきり意見を言うので 活気を感じる。"
+    ],
+    "correct_option": 2,
+    "translation": "Khu phố này tập trung nhiều người trẻ nên lúc nào đến cũng náo nhiệt.",
+    "explanation": "活気（かっき） [HOẠT KHÍ]: Sự náo nhiệt, sức sống (của nơi chốn, bầu không khí) | 活気 chỉ sự náo nhiệt, sức sống của một nơi chốn, khu phố, bầu không khí: 活気がある・ 活気づける. Câu 2 đúng vì phố xá đông người trẻ nên lúc nào cũng náo nhiệt. | Câu sai: 1 活気づける chỉ làm sôi động nơi chốn/bầu không khí, không dùng để động viên một người bệnh (phải nói 元気づける・励ます). 3 活気 không dùng cho một con cá riêng lẻ (cá tươi phải nói 新鮮でぴちぴちしている). 4 活気を感じる chỉ cảm nhận từ nơi chốn/bầu không khí, không dùng để nói về một người (phải nói 活力・エネルギーを感じる)."
+  },
+  {
+    "id": 1144,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 44,
+    "target_word": "苦心",
+    "question": "Cách dùng đúng của từ 「苦心」:",
+    "options": [
+      "慣れないので、苦心してパソコンで書類を作成した。",
+      "そんなに親切にしていただいたら、本当に苦心です。",
+      "自分が親になると、初めて自分の親の苦心がわかる。",
+      "理由ははっきりわからないが、私はどうもあの人が 苦心だ。"
+    ],
+    "correct_option": 1,
+    "translation": "Vì chưa quen nên tôi đã vất vả xoay xở để làm tài liệu trên máy tính.",
+    "explanation": "苦心（くしん） [KHỔ TÂM]: Sự vất vả dốc sức xoay xở, nghĩ cách làm cho được việc | 苦心する là dốc sức, vất vả nghĩ cách để làm cho được việc: 苦心して〜する・苦心の末. Câu 1 đúng vì chưa quen nên phải vất vả xoay xở mới làm xong tài liệu. | Câu sai: 2 苦心 không phải lời đáp lễ khi được giúp đỡ (phải nói 恐縮です・ありがたいです). 3 Vất vả chung chung của cha mẹ là 苦労, không phải 苦心 (苦心 chỉ sự dốc sức nghĩ cách làm việc cụ thể). 4 苦心 không làm vị ngữ miêu tả một người (phải nói 苦労している・大変だ)."
+  },
+  {
+    "id": 1145,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 45,
+    "target_word": "契機",
+    "question": "Cách dùng đúng của từ 「契機」:",
+    "options": [
+      "私が就職した会社では、休日でもアルバイトはできない 契機だ。",
+      "飛行機が着陸した契機に上のたなから荷物が落ちてきた。",
+      "外出した契機は最近では必ずマスクをするようにしている。",
+      "就職できなかったことが自分で事業を始める契機になった。"
+    ],
+    "correct_option": 4,
+    "translation": "Việc không xin được việc lại trở thành động lực để tôi tự khởi nghiệp.",
+    "explanation": "契機（けいき） [KHẾ KI]: Cơ hội, động lực khởi đầu cho một sự thay đổi | 契機 là sự kiện làm khởi đầu cho thay đổi: 〜が契機になる・〜を契機に. Câu 4 đúng vì thất nghiệp trở thành động lực để tự khởi nghiệp. | Câu sai: 1 契機 không chỉ nội quy, quy định (phải nói 決まり・規則). 2 契機に chỉ sự kiện mở đầu thay đổi, không dùng cho việc đồ rơi ngay lúc hạ cánh (phải nói 〜と同時に・〜た瞬間に). 3 契機は không làm chủ đề cho thói quen khi ra ngoài (phải nói 外出するときは・外出 する際は)."
+  },
+  {
+    "id": 1146,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 46,
+    "target_word": "効力",
+    "question": "Cách dùng đúng của từ 「効力」:",
+    "options": [
+      "運転晩許証の効力は違反がなければ 5 年だ。",
+      "その法律は日本以外の国では効力がない。",
+      "仕事の効力を考えて機械を使うことにした。",
+      "彼は経営より営業の仕事に効力があるようだ。"
+    ],
+    "correct_option": 2,
+    "translation": "Luật đó không có hiệu lực ở các nước ngoài Nhật Bản.",
+    "explanation": "効力（こうりょく） [HIỆU LỰC]: Hiệu lực (của pháp luật); tác dụng (của thuốc) | 効力 chỉ hiệu lực pháp lý của luật, quy định hoặc tác dụng của thuốc: 効力がある・効力が ない. Câu 2 đúng vì luật đó không có hiệu lực ngoài Nhật Bản. | Câu sai: 1 Thời hạn của bằng lái phải nói 有効期限, không phải 効力. 3 Hiệu quả công việc phải nói 効率・効果, không phải 効力. 4 Có năng khiếu với công việc phải nói 才能・適性がある, không phải 効力がある."
+  },
+  {
+    "id": 1147,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 47,
+    "target_word": "作法",
+    "question": "Cách dùng đúng của từ 「作法」:",
+    "options": [
+      "新しいパソコンの作法がわからない。",
+      "おいしいパンの作法を習いたい。",
+      "祖母は礼儀や作法にきびしい。",
+      "日本語を教える作法を勉強している。"
+    ],
+    "correct_option": 3,
+    "translation": "Bà tôi rất nghiêm khắc về lễ nghi và phép tắc.",
+    "explanation": "作法（さほう） [TÁC PHÁP]: Lễ tiết, phép xã giao, cách ứng xử đúng mực | 作法 là lễ nghi, phép tắc ứng xử (trà đạo, lễ nghi, cách cư xử): 作法にきびしい・作法を身に つける. Câu 3 đúng vì bà nghiêm khắc về lễ nghi và phép tắc. | Câu sai: 1 Cách dùng máy tính phải nói 使い方, không phải 作法. 2 Cách làm bánh phải nói 作り方, không phải 作法. 4 Cách dạy tiếng Nhật phải nói 教え方, không phải 作法."
+  },
+  {
+    "id": 1148,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 48,
+    "target_word": "楽",
+    "question": "Cách dùng đúng của từ 「楽」:",
+    "options": [
+      "楽そうに遊ぶ子供たちの声が聞こえてくる。",
+      "では、こちらに楽な姿勢でこし(腰: lưng)かけてください。",
+      "昨日は、久しぶりにお目にかかれて本当に 楽でした。",
+      "どうぞ楽にいらっしゃってくださいね。お待ちしています。"
+    ],
+    "correct_option": 2,
+    "translation": "Xin mời ngồi đây với tư thế thoải mái.",
+    "explanation": "楽（らく） [LẠC]: Thoải mái, dễ chịu; nhẹ nhàng, không vất vả | 楽な＋danh từ chỉ tư thế, trạng thái thoải mái, không gò bó: 楽な姿勢・楽な服装. Câu 2 đúng vì mời ngồi với tư thế thoải mái. | Câu sai: 1 Trẻ con chơi vui vẻ phải nói 楽しそうに遊ぶ, không phải 楽そうに. 3 Gặp lại sau lâu ngày mà vui phải nói うれしかった・楽しかった, không phải 楽でした (楽でした chỉ \"dễ, nhàn\"). 4 Mời ai đến chơi một cách tự nhiên phải nói 気軽にいらっしゃってください, không phải 楽に."
+  },
+  {
+    "id": 1149,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 49,
+    "target_word": "想像",
+    "question": "Cách dùng đúng của từ 「想像」:",
+    "options": [
+      "彼は、一人で新しいゲームを想像した。",
+      "実際の生活は、想像していたのとは違った。",
+      "彼女の想像的な絵は、コンクールで賞を取った。",
+      "想像を立てて生活する。"
+    ],
+    "correct_option": 2,
+    "translation": "Cuộc sống thực tế khác với những gì tôi đã tưởng tượng.",
+    "explanation": "想像（そうぞう） [TƯỞNG TƯỢNG]: Sự tưởng tượng, hình dung trong đầu | 想像する là hình dung, tưởng tượng ra trong đầu điều chưa thấy: 想像していたのとは違 う・想像がつく. Câu 2 đúng vì cuộc sống thực khác với những gì đã tưởng tượng. | Câu sai: 1 Nghĩ ra, sáng tạo trò chơi mới phải nói 考案した・作った, không phải 想像した. 3 想像的な không phải từ tiếng Nhật (phải nói 想像力豊かな・独創的な). 4 Lập kế hoạch phải nói 計画を立てる; 想像を立てる không kết hợp được."
+  },
+  {
+    "id": 1150,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 50,
+    "target_word": "当たり前",
+    "question": "Cách dùng đúng của từ 「当たり前」:",
+    "options": [
+      "10 人で 6 万円だと、当たり前はいくらですか。",
+      "困っている人を見たら助けるのが当たり前だ。",
+      "この交差点では当たり前に事故が起きている。",
+      "たしかこの当たり前に花屋さんがあった。"
+    ],
+    "correct_option": 2,
+    "translation": "Thấy người gặp khó khăn mà giúp đỡ là điều đương nhiên.",
+    "explanation": "当たり前（あたりまえ） [ĐƯƠNG NHIÊN]: Điều đương nhiên, hiển nhiên | 当たり前だ là \"đương nhiên, hiển nhiên\" khi nói về đạo lý, lẽ thường: 〜のが当たり前だ. Câu 2 đúng vì giúp người gặp khó khăn là điều đương nhiên. | Câu sai: 1 Chia tiền cho mỗi người phải nói 一人当たりはいくら, không phải 当たり前は. 3 Tai nạn xảy ra thường xuyên phải nói しょっちゅう・頻繁に; 当たり前に chỉ tính đương nhiên, không chỉ tần suất. 4 Ở khu vực này phải nói この辺に・この辺りに, không phải この当たり前に."
+  },
+  {
+    "id": 1151,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 51,
+    "target_word": "拡充",
+    "question": "Cách dùng đúng của từ 「拡充」:",
+    "options": [
+      "私の大学は最近、図書館の設備を 拡 充 した。",
+      "家の前の道路はとても狭いので 拡 充 してほしい。",
+      "拡 充 機能を使うとパソコンでテレビが見られます。",
+      "人生を 拡 充 させるには今を大切に生きることだ。"
+    ],
+    "correct_option": 1,
+    "translation": "Trường đại học của tôi gần đây đã mở rộng cơ sở vật chất của thư viện.",
+    "explanation": "拡充（かくじゅう） [KHUẾCH SUNG]: Sự mở rộng, tăng cường (cơ sở, thiết bị, chế độ, tổ chức) | 拡充する là mở rộng, tăng cường quy mô của cơ sở, thiết bị, chế độ: 設備を拡充する・制度 の拡充. Câu 1 đúng vì trường mở rộng cơ sở vật chất thư viện. | Câu sai: 2 Mở rộng đường (làm rộng ra) phải nói 道路を拡幅する, không phải 拡充する. 3 Tính năng mở rộng của phần mềm phải nói 拡張機能, không phải 拡充機能. 4 Làm cuộc sống phong phú phải nói 人生を充実させる, không phải 拡充させる."
+  },
+  {
+    "id": 1152,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 52,
+    "target_word": "工夫",
+    "question": "Cách dùng đúng của từ 「工夫」:",
+    "options": [
+      "ドレスを自分で作るなんて、彼女は工夫していますね。",
+      "工夫すれば、その大学も夢ではありません。",
+      "私は友達と工夫して付き合っています。",
+      "狭い部屋を工夫して使っています。"
+    ],
+    "correct_option": 4,
+    "translation": "Tôi xoay xở để sống trong căn phòng chật hẹp.",
+    "explanation": "工夫（こうふ） [CÔNG PHU]: Sự nghĩ cách, xoay xở khéo léo; bỏ công sức tìm cách hay | 工夫する là nghĩ cách, xoay xở khéo léo để dùng/vượt qua hạn chế: 工夫して使う・工夫を 凝らす. Câu 4 đúng vì xoay xở để sống trong phòng chật. | Câu sai: 1 Tự may váy thể hiện sự khéo tay, phải nói 器用ですね, không phải 工夫していますね. 2 Muốn đỗ đại học phải nói 努力すれば・頑張れば; 工夫すれば không tạo ra khả năng đỗ. 3 Quan hệ bạn bè không dùng 工夫して付き合う (phải nói 仲良く・うまく付き合う)."
+  },
+  {
+    "id": 1153,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 53,
+    "target_word": "平等",
+    "question": "Cách dùng đúng của từ 「平等」:",
+    "options": [
+      "このビルと隣のビルは高さが平等です。",
+      "このクラスのテストの点数はみんな平等以上でした。",
+      "この場所は山や丘があるので平等にするのは大変だ。",
+      "支援の食料は市民に平等に配られた。"
+    ],
+    "correct_option": 4,
+    "translation": "Lương thực cứu trợ được phân phát công bằng cho người dân.",
+    "explanation": "平等（びょうどう） [BÌNH ĐẲNG]: Sự bình đẳng, công bằng (về quyền lợi, đối xử) | 平等 chỉ sự bình đẳng về quyền lợi, đối xử: 平等に配る・男女平等. Câu 4 đúng vì lương thực cứu trợ được phân phát công bằng cho người dân. | Câu sai: 1 Hai tòa nhà cao bằng nhau phải nói 高さが同じです; 平等 không chỉ độ cao vật lý. 2 Điểm thi đều tốt phải nói 点数はみんなよかった; 平等以上 không có nghĩa. 3 San phẳng đất phải nói 地面を平らにする・ならす; 平等にする không có nghĩa làm phẳng."
+  },
+  {
+    "id": 1154,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 54,
+    "target_word": "節約",
+    "question": "Cách dùng đúng của từ 「節約」:",
+    "options": [
+      "父に「うるさい」と言われたので、ステレオの音を 節約した。",
+      "「スーパー」というのは、「スーパーマーケット」を 節約した言葉。",
+      "いつか自分の家が持ってるよう、毎月いくらかずつ銀行に 節約している。",
+      "使っていない部屋のエアコンは止めるようにして、電気代を 節約しましょう。"
+    ],
+    "correct_option": 4,
+    "translation": "Hãy tắt điều hòa ở phòng không dùng để tiết kiệm tiền điện.",
+    "explanation": "節約（せつやく） [TIẾT ƯỚC]: Sự tiết kiệm (tiền, điện, thời gian) | 節約する là tiết kiệm tiền bạc, điện, thời gian: 電気代を節約する・時間の節約. Câu 4 đúng vì tắt điều hòa phòng không dùng để tiết kiệm tiền điện. | Câu sai: 1 Vặn nhỏ tiếng nhạc phải nói 音を小さくした・下げた, không phải 節約した. 2 Rút gọn từ phải nói 略した・短縮した, không phải 節約した. 3 Gửi tiền ngân hàng phải nói 貯金している・預けている, không phải 節約している."
+  },
+  {
+    "id": 1155,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 55,
+    "target_word": "礼儀",
+    "question": "Cách dùng đúng của từ 「礼儀」:",
+    "options": [
+      "彼は言葉遣いもていねいだし、とても礼儀な人だ。",
+      "体育館は入学式の会場に使われるので、すっかり 礼儀に飾られている。",
+      "恥ずかしい思いをしないように、きちんとした 礼儀を身につけたい。",
+      "先生と話すときは、きっと礼儀したらどうですか。"
+    ],
+    "correct_option": 3,
+    "translation": "Tôi muốn rèn luyện lễ phép cho chắc chắn để khỏi phải xấu hổ.",
+    "explanation": "礼儀（れいぎ） [LỄ NGHI]: Lễ phép, lễ nghĩa, phép lịch sự | 礼儀 là danh từ chỉ lễ phép, lễ nghĩa: 礼儀を身につける・礼儀正しい. Câu 3 đúng vì muốn rèn luyện lễ phép cho chắc để khỏi xấu hổ. | Câu sai: 1 礼儀 là danh từ, không phải tính từ na nên không nói 礼儀な人だ (phải nói 礼儀正し い人だ). 2 Trang trí hội trường phải nói きれいに飾られている; 礼儀に飾る không có nghĩa. 4 礼儀する không phải động từ (phải nói 礼儀正しくする・礼儀を守る)."
+  },
+  {
+    "id": 1156,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 56,
+    "target_word": "引き返す",
+    "question": "Cách dùng đúng của từ 「引き返す」:",
+    "options": [
+      "友達と 10 年ぶりに会って、昔のことを引き返した。",
+      "知人に貸していたお金が結局引き返した。",
+      "強風のため、船が港に引き返した。",
+      "朝揚げた旗を夕方引き返した。"
+    ],
+    "correct_option": 3,
+    "translation": "Vì gió mạnh nên tàu đã quay trở lại cảng.",
+    "explanation": "引き返す（ひきかえす） [DẪN PHẢN]: Quay trở lại, quay ngược lại (nơi đã đi qua) | 引き返す là quay trở lại nơi xuất phát hoặc nơi đã đi qua: 港に引き返す・途中で引き返す. Câu 3 đúng vì gió mạnh nên tàu quay trở lại cảng. | Câu sai: 1 Nhớ lại chuyện xưa phải nói 思い出した・振り返った, không phải 引き返した. 2 Tiền cho vay trở lại phải nói 返ってきた・戻ってきた, không phải 引き返した. 4 Hạ cờ xuống phải nói 旗を降ろした, không phải 引き返した."
+  },
+  {
+    "id": 1157,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 57,
+    "target_word": "乗り越す",
+    "question": "Cách dùng đúng của từ 「乗り越す」:",
+    "options": [
+      "ぼんやりしていて、駅を 1 つ乗り越してしまった。",
+      "急いでいたので、スピードを上げて前の車を 乗り越した。",
+      "終点で降りて、そこから別のバスに乗り越した。",
+      "空港までの道が込んでいたため、飛行機に 乗り越してしまった。"
+    ],
+    "correct_option": 1,
+    "translation": "Vì lơ đãng nên tôi đã đi lố qua một ga.",
+    "explanation": "乗り越す（のりこす） [THỪA VIỆT]: Đi quá, đi lố qua (ga, trạm dừng) | 乗り越す là đi tàu xe quá ga cần xuống: 駅を乗り越す・一つ乗り越す. Câu 1 đúng vì lơ đãng nên đi lố qua một ga. | Câu sai: 2 Vượt xe phía trước phải nói 追い越した, không phải 乗り越した. 3 Đổi sang xe buýt khác phải nói 乗り換えた, không phải 乗り越した. 4 Lỡ chuyến bay phải nói 乗り遅れた, không phải 乗り越した."
+  },
+  {
+    "id": 1158,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 58,
+    "target_word": "高くつく",
+    "question": "Cách dùng đúng của từ 「高くつく」:",
+    "options": [
+      "あのビル、36 階建てですが、とても高くつきますね。",
+      "チラシを見て遠くのスーパーへ行ったが、交通費がかかってかえって高くついた。",
+      "富士山は日本で一番高くつく山です。",
+      "オークションで古いテレビが高くついて売れた。"
+    ],
+    "correct_option": 2,
+    "translation": "Thấy tờ rơi nên đi siêu thị xa, nhưng tốn tiền đi lại nên rốt cuộc lại đắt hơn.",
+    "explanation": "高くつく（たかくつく） [CAO]: Tốn kém, bị đội giá (tưởng rẻ hóa đắt) | 高くつく là tổng chi phí cuối cùng hóa ra đắt (thường ngoài dự tính): かえって高くついた. Câu 2 đúng vì tốn tiền đi lại nên rốt cuộc lại đắt hơn. | Câu sai: 1 Tòa nhà đắt phải nói 高価だ・高額だ; 高くつく chỉ chi phí phát sinh, không miêu tả tòa nhà. 3 Núi cao phải nói 高い山です; 高くつく không chỉ độ cao. 4 Bán được giá cao phải nói 高く売れた; 高くつく chỉ phía chi phí bỏ ra, không chỉ giá bán."
+  },
+  {
+    "id": 1159,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 59,
+    "target_word": "添付する",
+    "question": "Cách dùng đúng của từ 「添付する」:",
+    "options": [
+      "カーソルを一番右に添付した。",
+      "履歴書に写真を添付して送ってください。",
+      "余分な画像をパソコンから添付した。",
+      "プリンターのインクが添付した。"
+    ],
+    "correct_option": 2,
+    "translation": "Vui lòng đính kèm ảnh vào hồ sơ rồi gửi.",
+    "explanation": "添付する（てんぷする） [THIÊM PHÓ]: Đính kèm (tài liệu, ảnh, file) | 添付する là đính kèm tài liệu, ảnh vào thư/hồ sơ: 履歴書に写真を添付する・ファイルを添付 する. Câu 2 đúng vì đính kèm ảnh vào hồ sơ rồi gửi. | Câu sai: 1 Di chuyển con trỏ phải nói カーソルを移動させた, không phải 添付した. 3 Gỡ ảnh khỏi máy tính phải nói 削除した, không phải 添付した (添付 là thêm vào, không phải gỡ ra). 4 Mực máy in bị rò/tắc phải nói インクが漏れた・詰まった, không phải 添付した."
+  },
+  {
+    "id": 1160,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 60,
+    "target_word": "似合う",
+    "question": "Cách dùng đúng của từ 「似合う」:",
+    "options": [
+      "この料理は、口によく似合う。",
+      "あの親子は顔がよく似合っている。",
+      "その黒い帽子は、彼によく似合っている。",
+      "最近のドラマは、どれもよく似合っている話ばかりで、つまらない。"
+    ],
+    "correct_option": 3,
+    "translation": "Chiếc mũ đen đó rất hợp với anh ấy.",
+    "explanation": "似合う（にあう） [DĨ HỢP]: Hợp (với người, trang phục, ngoại hình) | 似合う là hợp với người (quần áo, mũ, kiểu tóc): 〜によく似合う・似合っている. Câu 3 đúng vì chiếc mũ đen rất hợp với anh ấy. | Câu sai: 1 Món ăn hợp khẩu vị phải nói 口に合う, không phải 口に似合う. 2 Hai cha con mặt giống nhau phải nói 顔が似ている, không phải 似合っている. 4 Các phim có nội dung giống nhau phải nói 似ている話, không phải 似合っている話."
+  },
+  {
+    "id": 1161,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 61,
+    "target_word": "済む",
+    "question": "Cách dùng đúng của từ 「済む」:",
+    "options": [
+      "雨は昼になったら済むだろう。",
+      "このニュース番組は12に済む。",
+      "この検査が済んだら、隣の部屋に行ってください。",
+      "会社が済んだあとで映画を見に行った。"
+    ],
+    "correct_option": 3,
+    "translation": "Sau khi kiểm tra xong, hãy sang phòng bên cạnh.",
+    "explanation": "済む（すむ） [TẾ]: Xong, hoàn thành, kết thúc (công việc, thủ tục) | 済む là xong việc, hoàn tất thủ tục, kiểm tra: 検査が済む・手続きが済む. Câu 3 đúng vì sau khi kiểm tra xong thì sang phòng bên. | Câu sai: 1 Mưa tạnh phải nói 雨がやむ, không phải 済む. 2 Chương trình kết thúc phải nói 番組が終わる, không phải 済む. 4 Tan làm phải nói 仕事が済んだ・会社が終わった; 会社が済む không tự nhiên."
+  },
+  {
+    "id": 1162,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 62,
+    "target_word": "貯まる",
+    "question": "Cách dùng đúng của từ 「貯まる」:",
+    "options": [
+      "仕事が忙しくて、ストレスがたまっている。",
+      "昨日の集会には３千人を超える人がたまっている。",
+      "最近たばこを吸わない人がたまっている。",
+      "予算は、あとどれぐらいたまっていますか。"
+    ],
+    "correct_option": 1,
+    "translation": "Vì công việc bận rộn nên stress cứ tích tụ dần.",
+    "explanation": "貯まる（たまる） [TRỮ]: Tích lũy dần (stress, điểm thưởng, tiền tiết kiệm) | たまる là tích tụ dần lên (stress, điểm, bụi, tiền): ストレスがたまる・ポイントがたまる. Câu 1 đúng vì bận việc nên stress tích tụ dần. | Câu sai: 2 Đám đông tụ tập phải nói 人が集まっている, không phải たまっている. 3 Số người không hút thuốc tăng lên phải nói 増えている, không phải たまっている. 4 Ngân sách còn lại bao nhiêu phải nói あとどれぐらい残っていますか, không phải た まっていますか."
+  },
+  {
+    "id": 1163,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 63,
+    "target_word": "薄める",
+    "question": "Cách dùng đúng của từ 「薄める」:",
+    "options": [
+      "夏に暑いので、着るものを薄めます。",
+      "この薬品は、使うとき水で薄めます。",
+      "今度車を買うなら、色を薄めます。",
+      "猫は、太陽の光が強いところでは目を薄めます。"
+    ],
+    "correct_option": 2,
+    "translation": "Khi dùng thuốc này, hãy pha loãng bằng nước.",
+    "explanation": "薄める（うすめる） [BẠC]: Làm loãng, pha loãng (dung dịch, thuốc) | 薄める là pha loãng chất lỏng, dung dịch: 水で薄める・薬を薄める. Câu 2 đúng vì khi dùng thuốc này thì pha loãng bằng nước. | Câu sai: 1 Mặc đồ mỏng nhẹ phải nói 薄くする・薄着にする, không phải 薄める. 3 Làm màu nhạt đi phải nói 色を薄くする, không phải 薄める. 4 Nheo mắt phải nói 目を細める, không phải 薄める."
+  },
+  {
+    "id": 1164,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 64,
+    "target_word": "甘やかす",
+    "question": "Cách dùng đúng của từ 「甘やかす」:",
+    "options": [
+      "コーヒーに砂糖をいれて甘やかします。",
+      "その子犬は甘やかされた声で母犬を呼んでいました。",
+      "今日会社で課長に「よくやった」と甘やかしてもらった。",
+      "彼は小さい頃から甘やかされて育ったらしい。"
+    ],
+    "correct_option": 4,
+    "translation": "Anh ấy dường như được nuôi lớn trong sự nuông chiều từ nhỏ.",
+    "explanation": "甘やかす（あまやかす） [CAM]: Nuông chiều, chiều chuộng (trẻ con) | 甘やかす là nuông chiều ai (thường là trẻ) đến mức hư: 甘やかされて育つ. Câu 4 đúng vì anh ấy lớn lên trong sự nuông chiều từ nhỏ. | Câu sai: 1 Cho đường vào cà phê cho ngọt phải nói 甘くする, không phải 甘やかす. 2 Giọng nũng nịu phải nói 甘えた声, không phải 甘やかされた声. 3 Được khen \"làm tốt lắm\" phải nói ほめてもらった, không phải 甘やかしてもらった."
+  },
+  {
+    "id": 1165,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 65,
+    "target_word": "味わう",
+    "question": "Cách dùng đúng của từ 「味わう」:",
+    "options": [
+      "たくさん料理がありますね。さあ、みんなで 味わいましょう。",
+      "帰国して、久しぶりに母の料理を味わった。",
+      "海の水を味わったら、しょっぱかった。",
+      "昨日は、なつかしい友達と会って楽しい時間を味わった。"
+    ],
+    "correct_option": 2,
+    "translation": "Về nước rồi, lâu lắm tôi mới được thưởng thức cơm mẹ nấu.",
+    "explanation": "味わう（あじわう） [VỊ]: Thưởng thức, tận hưởng (món ăn, cảm giác, trải nghiệm sâu sắc) | 味わう là thưởng thức một cách chậm rãi, cảm nhận sâu sắc (món ăn, cảm giác, trải nghiệm): 母の料理を味わう・解放感を味わう. Câu 2 đúng vì lâu ngày về nước mới được thưởng thức cơm mẹ nấu. | Câu sai: 1 味わう là thưởng thức chậm rãi, không dùng làm lời mời ăn chung chung (phải nói みんなで食べましょう). 3 Nếm nước biển để biết mặn không phải \"thưởng thức\" (phải nói なめてみたら・飲ん でみたら). 4 Khoảng thời gian vui vẻ nhẹ nhàng phải nói 楽しんだ・過ごした; 味わう dành cho trải nghiệm sâu sắc (解放感・喜び・苦しみ)."
+  },
+  {
+    "id": 1166,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 66,
+    "target_word": "逆らう",
+    "question": "Cách dùng đúng của từ 「逆らう」:",
+    "options": [
+      "ボタンを押すと、回転の方向が今までと逆らうようになりました。",
+      "この魚は流れに逆らって川を泳ぎます。",
+      "何か間違いで、彼と私の順番が逆らってしまった。",
+      "この絵は上と下が逆らってもまったく同じように見えます。"
+    ],
+    "correct_option": 2,
+    "translation": "Con cá này bơi ngược dòng sông.",
+    "explanation": "逆らう（さからう） [NGHỊCH]: Đi ngược, chống lại (dòng chảy, ý người khác, quy luật) | 逆らう là đi ngược, chống lại sức mạnh hay ý chí nào đó: 流れに逆らう・親に逆らう. Câu 2 đúng vì cá bơi ngược dòng sông. | Câu sai: 1 Hướng quay đổi ngược phải nói 方向が逆になる・変わる, không phải 逆らう. 3 Thứ tự bị đảo ngược phải nói 順番が逆になった, không phải 逆らった. 4 Tranh bị lộn ngược phải nói 上下が逆になる, không phải 逆らう."
+  },
+  {
+    "id": 1167,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 67,
+    "target_word": "単なる",
+    "question": "Cách dùng đúng của từ 「単なる」:",
+    "options": [
+      "あなたはわたしにとって単なる存在です。",
+      "祖母は単なる話を何度もくりかえす。",
+      "昨日のインタビューは単なる 30 分で終わった。",
+      "それは単なるうわさだから、気にしないほうがいいよ。"
+    ],
+    "correct_option": 4,
+    "translation": "Đó chỉ là tin đồn thôi nên đừng bận tâm thì hơn.",
+    "explanation": "単なる（たんなる） [ĐƠN]: Chỉ là, đơn thuần là (mang sắc thái coi nhẹ) | 単なる＋danh từ mang sắc thái \"chỉ là, chẳng qua là\" để coi nhẹ: 単なるうわさ・単なる言 い訳. Câu 4 đúng vì đó chỉ là tin đồn nên đừng bận tâm. | Câu sai: 1 単なる存在 không tự nhiên (nói về người phải nói ただの人・普通の人). 2 単なる話をくりかえす không tự nhiên (phải nói 同じ話をくりかえす). 3 単なる không bổ nghĩa cho số lượng thời gian (phải nói たった30分)."
+  },
+  {
+    "id": 1168,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 68,
+    "target_word": "支配する",
+    "question": "Cách dùng đúng của từ 「支配する」:",
+    "options": [
+      "このサルのグループを支配しているのは、あの大きいなサルらしい。",
+      "お土産りんごをたくさんもらったので、近所の人に 支配した。",
+      "上から押す力と下から支配する力のバランスがうまくとれている。",
+      "クラスの友人たちに支配してもらって、すばらしい留学生活を送ることができ た。"
+    ],
+    "correct_option": 1,
+    "translation": "Có vẻ con khỉ to kia thống trị nhóm khỉ này.",
+    "explanation": "支配する（しはいする） [CHI PHỐI]: Chi phối, thống trị, nắm quyền (nhóm, tổ chức, thị trường) | 支配する là thống trị, nắm quyền chi phối một nhóm, tổ chức: グループを支配する. Câu 1 đúng vì con khỉ to kia là đầu đàn thống trị cả nhóm. | Câu sai: 2 Chia táo cho hàng xóm phải nói 配った・分けた, không phải 支配した. 3 Lực từ dưới lên phải nói 下から引く力・支える力, không phải 支配する力. 4 Được bạn giúp đỡ phải nói 助けてもらって・支えてもらって, không phải 支配しても らって."
+  },
+  {
+    "id": 1169,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 69,
+    "target_word": "見下ろす",
+    "question": "Cách dùng đúng của từ 「見下ろす」:",
+    "options": [
+      "荷物がたくさんあるので、早くトラックから見おろしてしまいましょう。",
+      "夕方、スーパーで、トムさんに偶然に見おろした。",
+      "昨日、先生を空港まで見おろしに行った。",
+      "山の上から景色を見おろしたら、海がきれいに見えた。"
+    ],
+    "correct_option": 4,
+    "translation": "Từ trên núi nhìn xuống phong cảnh, biển trông thật đẹp.",
+    "explanation": "見下ろす（みおろす） [KIẾN]: Nhìn xuống (từ nơi cao) | 見下ろす là nhìn xuống từ nơi cao: 山の上から見下ろす・窓から見下ろす. Câu 4 đúng vì từ trên núi nhìn xuống thấy biển rất đẹp. | Câu sai: 1 Dỡ hành lý khỏi xe tải phải nói トラックから降ろす, không phải 見おろす. 2 Tình cờ gặp ở siêu thị phải nói 偶然見かけた・会った, không phải 見おろした. 3 Đi tiễn thầy ra sân bay phải nói 見送りに行った, không phải 見おろしに行った."
+  },
+  {
+    "id": 1170,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 70,
+    "target_word": "にじむ",
+    "question": "Cách dùng đúng của từ 「にじむ」:",
+    "options": [
+      "水にぬれて字がにじんでしまった。",
+      "今日は風邪で鼻がにじんでいます。",
+      "話しすぎて声がにじんで困った。",
+      "これはよく味がにじんでおいしいね。"
+    ],
+    "correct_option": 1,
+    "translation": "Vì bị ướt nước nên chữ đã nhòe đi.",
+    "explanation": "にじむ（にじむ）: Bị nhòe, bị lem (mực, chữ khi gặp nước) | にじむ là mực, chữ bị nhòe, lem ra khi gặp nước: 字がにじむ・インクがにじむ. Câu 1 đúng vì bị ướt nên chữ nhòe đi. | Câu sai: 2 Bị cảm mà chảy nước mũi phải nói 鼻水が出る・鼻がつまる, không phải 鼻がにじむ. 3 Nói nhiều mà khản giọng phải nói 声がかれる・かすれる, không phải 声がにじむ. 4 Món ăn thấm vị phải nói 味がしみている, không phải 味がにじむ."
+  },
+  {
+    "id": 1171,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 71,
+    "target_word": "蹴る",
+    "question": "Cách dùng đúng của từ 「蹴る」:",
+    "options": [
+      "顔を手でけられて、けがをした。",
+      "いたずらが見つかって、父に大声でけられた。",
+      "前の席をけらないでください。",
+      "相手のチームのボールは最後までゴールにけらなかった。"
+    ],
+    "correct_option": 3,
+    "translation": "Xin đừng đá ghế phía trước.",
+    "explanation": "蹴る（ける）: Đá (bằng chân) | 蹴る là đá bằng chân: ボールを蹴る・椅子を蹴る. Câu 3 đúng vì xin đừng đá ghế phía trước. | Câu sai: 1 Bị đánh bằng tay phải nói 殴られた・叩かれた, không phải けられた (蹴る chỉ dùng chân). 2 Bị mắng to tiếng phải nói 怒鳴られた・叱られた, không phải けられた. 4 Đưa bóng vào gôn không thành phải nói ゴールに入れられなかった・決められなかっ た, không phải けらなかった."
+  },
+  {
+    "id": 1172,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 72,
+    "target_word": "うなる",
+    "question": "Cách dùng đúng của từ 「うなる」:",
+    "options": [
+      "赤ちゃんがうなってすやすや寝ている。",
+      "雷がうなっています。",
+      "問題の答えがわからずうなってしまった。",
+      "父に大きな声でうなられてしまった。"
+    ],
+    "correct_option": 3,
+    "translation": "Vì không biết đáp án nên tôi đành ậm ừ rên rỉ.",
+    "explanation": "うなる（うなる）: Gầm gừ, rên rỉ, ậm ừ (vì đau, bực, bí) | うなる (唸る) là rên rỉ, gầm gừ khi đau, bực hay bí không nghĩ ra: うなってしまった. Câu 3 đúng vì không biết đáp án nên đành ậm ừ rên rỉ. | Câu sai: 1 うなる mâu thuẫn với すやすや (ngủ ngon); em bé ngủ say không \"gầm gừ\". 2 Sấm rền phải nói 雷が鳴っている・とどろいている, không phải うなっている. 4 Bị quát to tiếng phải nói 怒鳴られた・叱られた; うなる là tự mình rên rỉ, không phải quát người khác."
+  },
+  {
+    "id": 1173,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 73,
+    "target_word": "こなす",
+    "question": "Cách dùng đúng của từ 「こなす」:",
+    "options": [
+      "ミーティングをこなしています。",
+      "彼は早めに昼食をこなした。",
+      "電話の保留をこなした。",
+      "スケジュールどおり仕事をこなしていった。"
+    ],
+    "correct_option": 4,
+    "translation": "Tôi đã hoàn thành công việc đúng tiến độ.",
+    "explanation": "こなす（こなす）: Xoay xở xong, hoàn thành (khối lượng công việc) | こなす là xoay xở, xử lý xong khối lượng công việc: 仕事をこなす・大量の注文をこなす. Câu 4 đúng vì hoàn thành công việc đúng tiến độ. | Câu sai: 1 Họp hành phải nói ミーティングをする・進める, không phải こなす. 2 Ăn trưa xong phải nói 昼食を済ませた・食べた, không phải こなした. 3 Hủy giữ máy điện thoại phải nói 保留を解除した, không phải こなした."
+  },
+  {
+    "id": 1174,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 74,
+    "target_word": "しぼむ",
+    "question": "Cách dùng đúng của từ 「しぼむ」:",
+    "options": [
+      "地面がしぼんだ場所に水が流れている。",
+      "新しい酒をしぼむ作業が始まっている。",
+      "現実を知るほど、夢はしぼんでいった。",
+      "車を電柱にぶつけて、ドアがしぼんだ。"
+    ],
+    "correct_option": 3,
+    "translation": "Càng biết thực tế thì giấc mơ càng tan dần.",
+    "explanation": "しぼむ（しぼむ）: Héo, xẹp, tàn (hoa, bóng, giấc mơ, hy vọng) | しぼむ là héo, xẹp, tàn dần (hoa, bóng bay, giấc mơ): 花がしぼむ・夢がしぼむ. Câu 3 đúng vì càng biết thực tế thì giấc mơ càng tàn dần. | Câu sai: 1 Mặt đất lún xuống phải nói 地面がへこんだ・沈んだ, không phải しぼんだ. 2 Ép rượu phải nói 酒をしぼる (tha động từ 絞る); しぼむ là tự động từ chỉ héo tàn, không ép được. 4 Cửa xe bị móp phải nói ドアがへこんだ, không phải しぼんだ."
+  },
+  {
+    "id": 1175,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 75,
+    "target_word": "もうける",
+    "question": "Cách dùng đúng của từ 「もうける」:",
+    "options": [
+      "授業料をもうけるためにバイトをしている。",
+      "漢字の問題で点数をもうけることができる。",
+      "最後の判断は、現場にもうけることにする。",
+      "その後、2 人はさらに 2 人の子をもうける。"
+    ],
+    "correct_option": 4,
+    "translation": "Sau đó, hai người có thêm hai đứa con nữa.",
+    "explanation": "もうける（もうける）: 1. Có con 2. Kiếm lời, kiếm được tiền | 子をもうける là có con, sinh con: 2人の子をもうける. Câu 4 đúng vì sau đó hai người có thêm hai đứa con. | Câu sai: 1 Kiếm tiền đóng học phí phải nói 授業料を稼ぐ・工面する, không phải もうける. 2 Được điểm bài kanji phải nói 点数を取る, không phải もうける. 3 Giao quyết định cho hiện trường phải nói 判断を現場に任せる・委ねる, không phải もうける."
+  },
+  {
+    "id": 1176,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 76,
+    "target_word": "ささやく",
+    "question": "Cách dùng đúng của từ 「ささやく」:",
+    "options": [
+      "この鳥は、よくささやく。",
+      "こんばんは、いい風がささやいている。",
+      "彼は、ぶつぶつと不平不満をささやく。",
+      "耳元で彼女が甘い声でささやく。"
+    ],
+    "correct_option": 4,
+    "translation": "Cô ấy thì thầm lời ngọt ngào bên tai tôi.",
+    "explanation": "ささやく（ささやく）: Thì thầm (nói nhỏ bên tai) | ささやく là thì thầm, nói nhỏ vào tai ai: 耳元でささやく. Câu 4 đúng vì cô ấy thì thầm lời ngọt ngào bên tai. | Câu sai: 1 Chim hót phải nói 鳥はさえずる, không phải ささやく. 2 Gió thổi phải nói 風が吹いている; ささやく chỉ người thì thầm. 3 Càu nhàu bất mãn phải nói 不平をぶつぶつ言う・つぶやく, không phải ささやく."
+  },
+  {
+    "id": 1177,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 77,
+    "target_word": "さびる",
+    "question": "Cách dùng đúng của từ 「さびる」:",
+    "options": [
+      "赤い水が出た。たぶん水道管がさびているのだろう。",
+      "この宝石は 10 年たつと色がさびて、とてもきれいです。",
+      "好きな人と別れて、気持ちがさびてしまいました。",
+      "昔は、ここはさびていたけど、今ではとてもにぎやかだ。"
+    ],
+    "correct_option": 1,
+    "translation": "Nước đỏ chảy ra. Có lẽ ống nước đã bị gỉ.",
+    "explanation": "さびる（さびる）: Bị gỉ, gỉ sét (kim loại) | さびる (錆びる) là kim loại bị gỉ sét: 水道管がさびる・刃がさびる. Câu 1 đúng vì nước đỏ chảy ra, có lẽ ống nước đã gỉ. | Câu sai: 2 Màu đá quý phai đi phải nói 色があせた, không phải さびた. 3 Tâm trạng chùng xuống phải nói 気持ちがすさんだ・沈んだ, không phải さびた. 4 Nơi chốn trở nên vắng vẻ phải nói 寂れていた (寂れる), không phải さびていた."
+  },
+  {
+    "id": 1178,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 78,
+    "target_word": "かかえる",
+    "question": "Cách dùng đúng của từ 「かかえる」:",
+    "options": [
+      "料理に塩をかかえる時は、入れすぎないようにしましょう。",
+      "今世界は、さまざまな問題をかかえている。",
+      "この事件は、日本の歴史をかかえる事件だ。",
+      "教科書を忘れて、かかえていたら、隣の人が見せてくれた。"
+    ],
+    "correct_option": 2,
+    "translation": "Thế giới hiện nay đang vướng phải nhiều vấn đề khác nhau.",
+    "explanation": "かかえる（かかえる）: 1. Ôm, bế trong tay 2. Vướng phải, gánh (vấn đề) | 問題をかかえる là vướng phải, gánh vác vấn đề: さまざまな問題をかかえている. Câu 2 đúng vì thế giới hiện nay vướng phải nhiều vấn đề khác nhau. | Câu sai: 1 Cho muối vào món ăn phải nói 塩を入れる・加える, không phải かかえる. 3 Vụ việc liên quan đến lịch sử phải nói 歴史に関わる事件, không phải 歴史をかかえる 事件. 4 Câu văn gãy, không rõ ôm cái gì; 抱える không dùng như vậy với sách giáo khoa bị quên."
+  },
+  {
+    "id": 1179,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 79,
+    "target_word": "ふくらむ",
+    "question": "Cách dùng đúng của từ 「ふくらむ」:",
+    "options": [
+      "風船に空気を入れるとふくらむ。",
+      "彼女は怒ると、いつもふくらむ。",
+      "早くしないと、電車がふくらみます。",
+      "試験には、先がふくらんでいる鉛筆を用意してください。"
+    ],
+    "correct_option": 1,
+    "translation": "Bơm không khí vào quả bóng thì nó sẽ căng phồng lên.",
+    "explanation": "ふくらむ（ふくらむ）: Phồng lên, căng lên (bóng, bụng, kỳ vọng) | ふくらむ (膨らむ) là phồng, căng lên: 風船がふくらむ・お腹がふくらむ. Câu 1 đúng vì bơm không khí vào bóng thì bóng căng phồng lên. | Câu sai: 2 Giận mà phồng má phải nói 頬をふくらませる (tha động từ); người giận không tự ふ くらむ. 3 Tàu điện đông lên phải nói 電車が混む, không phải ふくらむ. 4 Đầu bút chì tù, to ra phải nói 先が丸くなっている・太い, không phải ふくらんでいる."
+  },
+  {
+    "id": 1180,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 80,
+    "target_word": "むれ",
+    "question": "Cách dùng đúng của từ 「むれ」:",
+    "options": [
+      "鳥のむれが湖で休んでいる。",
+      "冬になると、むれが早くなる。",
+      "この犬はすぐにほえるむれがある。",
+      "あなたの考えているむれはよくわかりました。"
+    ],
+    "correct_option": 1,
+    "translation": "Bầy chim đang nghỉ trên hồ.",
+    "explanation": "むれ（むれ）: Bầy, đàn, nhóm (chim, thú, người) | むれ (群れ) là bầy, đàn, nhóm sinh vật: 鳥のむれ・魚のむれ. Câu 1 đúng vì bầy chim đang nghỉ trên hồ. | Câu sai: 2 むれが早くなる không có nghĩa; mùa đông đến chim bay nhanh hơn phải nói 飛ぶの が早くなる. 3 Chó sủa phải nói 犬がほえる; むれ là bầy đàn, không phải thứ chó \"có mà sủa\". 4 Ý nghĩ của bạn phải nói 考え・意見, không phải むれ."
+  },
+  {
+    "id": 1181,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 81,
+    "target_word": "くやむ",
+    "question": "Cách dùng đúng của từ 「くやむ」:",
+    "options": [
+      "彼の早すぎる出世をくやむ人が周囲に少なくない。",
+      "事故にあったが、たいしたけがもなくて心から くやんだ。",
+      "何もしないであとでくやむくらいなら今すぐ行動すべきだ。",
+      "何をしても失敗して、自分の能力をくやむばかりだ。"
+    ],
+    "correct_option": 3,
+    "translation": "Thà hành động ngay bây giờ còn hơn để sau này hối hận vì đã không làm gì.",
+    "explanation": "くやむ（くやむ）: Hối hận, tiếc nuối, ăn năn (về việc đã làm hoặc không làm) | くやむ (悔やむ) là hối hận về việc đã làm hoặc đã không làm: あとでくやむ・しなかったこ とをくやむ. Câu 3 đúng vì thà hành động ngay còn hơn để sau hối hận. | Câu sai: 1 Ghen tị với sự thăng tiến của người khác phải nói ねたむ, không phải くやむ. 2 Không bị thương nặng mà nhẹ nhõm phải nói 安心した・ほっとした; くやむ (hối hận) mâu thuẫn với sự nhẹ nhõm. 4 悔やむ lấy đối tượng là hành động/quyết định trong quá khứ, không lấy năng lực làm đối tượng (phải nói 能力を嘆く)."
+  },
+  {
+    "id": 1182,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 82,
+    "target_word": "ついやす",
+    "question": "Cách dùng đúng của từ 「ついやす」:",
+    "options": [
+      "彼は努力をついやして現在の地位を手にした。",
+      "その祭りは人手をついやして派手に行われた。",
+      "たくさんの時間とお金をついやしたが、実験は失敗した。",
+      "そのセーターは母が愛をついやして編んでくれたものだ。"
+    ],
+    "correct_option": 3,
+    "translation": "Dù đã tốn rất nhiều thời gian và tiền bạc nhưng thí nghiệm vẫn thất bại.",
+    "explanation": "ついやす（ついやす）: Tiêu tốn, dùng (thời gian, tiền bạc, công sức) | ついやす (費やす) là tiêu tốn thời gian, tiền bạc, công sức: 時間とお金をついやす. Câu 3 đúng vì tốn nhiều thời gian và tiền mà thí nghiệm vẫn thất bại. | Câu sai: 1 Nỗ lực thường đi với 注ぐ・傾ける・払う; 費やす lấy đối tượng điển hình là 時間・ 金・労力. 2 Huy động nhân lực cho lễ hội phải nói 人手をかける・動員する, không phải ついや す. 4 Đan áo bằng tình yêu phải nói 愛を込めて編む, không phải 愛をついやす."
+  },
+  {
+    "id": 1183,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 83,
+    "target_word": "省く",
+    "question": "Cách dùng đúng của từ 「省く」:",
+    "options": [
+      "時間が足りないので要点だけ話して、あとは はぶいた。",
+      "テストでわからないところははぶいてやった。",
+      "胃の病気で手術をして悪いところをはぶいた。",
+      "この特急電車はいくつも駅をはぶいて走ります。"
+    ],
+    "correct_option": 1,
+    "translation": "Vì không đủ thời gian nên tôi chỉ nói những điểm chính, còn lại lược bỏ.",
+    "explanation": "省く（はぶく） [TỈNH]: Lược bỏ, bỏ bớt (phần không cần thiết) | 省く là lược bỏ phần không cần thiết, thừa ra; câu 1 lược phần còn lại của bài nói vì hết giờ, đúng nghĩa này. | Câu sai: 2 Bỏ qua câu không biết trong bài thi phải dùng とばす, không phải はぶく. 3 Cắt bỏ phần bệnh trong phẫu thuật là 切除する・取り除く, không phải はぶく. 4 Tàu bỏ qua ga không dừng là とばす・通過する, không phải はぶく."
+  },
+  {
+    "id": 1184,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 84,
+    "target_word": "振り向く",
+    "question": "Cách dùng đúng của từ 「振り向く」:",
+    "options": [
+      "窓から外をふりむいたら、富士山がきれいに見えた。",
+      "声をかけられてふりむくと、林先生が立っていた。",
+      "どんなことがあっても未来をふりむいて生きていきたい。",
+      "下をふりむかずに歩きなさい。"
+    ],
+    "correct_option": 2,
+    "translation": "Nghe có tiếng gọi, ngoảnh lại thì thầy Hayashi đã đứng ở đó.",
+    "explanation": "振り向く（ふりむく） [CHẤN HƯỚNG]: Quay lại, ngoảnh lại (về phía sau) | 振り向く là quay đầu/người lại phía sau khi có tiếng gọi; câu 2 đúng: nghe gọi, ngoảnh lại thì thấy thầy Hayashi. | Câu sai: 1 Nhìn ra ngoài cửa sổ là 眺める, không phải 振り向く. 3 振り向く hướng về phía sau/quá khứ, không thể 未来を振り向く. 4 Cúi nhìn xuống là 下を向く, không phải 振り向く."
+  },
+  {
+    "id": 1185,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 85,
+    "target_word": "疑う",
+    "question": "Cách dùng đúng của từ 「疑う」:",
+    "options": [
+      "田中君は、クラスのみんながうたがっている人気者である。",
+      "私は、彼が必ず帰ってきてくれるとうたがっている。",
+      "あの人は、私がうそを言っているのではないかと うたがっている。",
+      "前からうたがっていたのですが、あのカレンダーの写真は何の写真ですか。"
+    ],
+    "correct_option": 3,
+    "translation": "Người đó nghi ngờ rằng tôi đang nói dối.",
+    "explanation": "疑う（うたがう） [NGHI]: Nghi ngờ | 疑う đi với nội dung bị nghi ngờ (〜のではないかと疑う); câu 3 nghi rằng mình nói dối, đúng mẫu này. | Câu sai: 1 人気者 (người được yêu mến) không đi với 疑う một cách vô lý như vậy. 2 必ず帰ってくれる là tin tưởng, phải dùng 信じる, trái nghĩa với 疑う. 4 Câu hỏi ảnh lịch là gì không liên quan gì đến hành vi nghi ngờ."
+  },
+  {
+    "id": 1186,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 86,
+    "target_word": "爽やかな",
+    "question": "Cách dùng đúng của từ 「爽やかな」:",
+    "options": [
+      "何回も試験に落ちて、さわやかな気持ちになりました。",
+      "昨日の大雨がうそのように、さわやかな朝を迎えている。",
+      "お酒をよく飲んで大声を出すさわやかな男性はきらいだ。",
+      "さわやかな食事ですが、どうぞ召し上がってください。"
+    ],
+    "correct_option": 2,
+    "translation": "Trận mưa lớn hôm qua như chưa từng có, sáng nay đón buổi sáng trong lành sảng khoái.",
+    "explanation": "爽やかな（さわやか）: Sảng khoái, dễ chịu, trong lành | さわやか tả thời tiết, buổi sáng, cảm giác trong lành dễ chịu; câu 2 đón buổi sáng trong lành sau mưa lớn. | Câu sai: 1 Thi trượt nhiều lần thì không thể có さわやかな気持ち (phải là 落ち込む). 3 Người uống rượu la hét không thể tả là さわやか. 4 さわやか không bổ nghĩa cho 食事 (phải là おいしい・あっさりした)."
+  },
+  {
+    "id": 1187,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 87,
+    "target_word": "卑怯な",
+    "question": "Cách dùng đúng của từ 「卑怯な」:",
+    "options": [
+      "彼女はいつも人のアイデアを盗むひきょうな人だ。",
+      "彼はいつもひきょうな服を着ているから、目立つ。",
+      "遅刻してばかりいると、皆にひきょうな人だと思われますよ。",
+      "最近、ひきょうな言葉づかいをしている若い人が多い。"
+    ],
+    "correct_option": 1,
+    "translation": "Cô ta là người xảo quyệt, lúc nào cũng ăn cắp ý tưởng của người khác.",
+    "explanation": "卑怯な（ひきょう）: Hèn hạ, xảo quyệt, chơi xấu (= ずるい) | 卑怯な tả người/hành vi chơi xấu, hèn hạ; câu 1 ăn cắp ý tưởng của người khác đúng nghĩa này. | Câu sai: 2 Quần áo không thể 卑怯 (phải là 派手な・目立つ). 3 Hay đi muộn là だらしない・ルーズ, không phải 卑怯. 4 Cách dùng từ không thể 卑怯 (phải là 乱暴な・汚い)."
+  },
+  {
+    "id": 1188,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 88,
+    "target_word": "強気",
+    "question": "Cách dùng đúng của từ 「強気」:",
+    "options": [
+      "このエアコンは、強気で冷やすことができる。",
+      "このガラスはとても強気で、たたいても割れない。",
+      "彼はとても頭がいいが、強気が読めないところがある。",
+      "売り上げがよいせいか(良い成果)、社長は強気な発言ばかりしている。"
+    ],
+    "correct_option": 4,
+    "translation": "Có lẽ do doanh số tốt nên giám đốc toàn phát biểu đầy tự tin.",
+    "explanation": "強気（つよき）: Thái độ mạnh mẽ, tự tin, cứng rắn (trong phát ngôn, đàm phán) | 強気 là thái độ tự tin, cứng rắn khi phát ngôn/đàm phán; câu 4 giám đốc phát biểu đầy tự tin nhờ doanh số tốt. | Câu sai: 1 Điều hòa làm lạnh mạnh là 強く・強力に, không phải 強気. 2 Kính cứng, khó vỡ là 丈夫な・強い, không phải 強気. 3 強気 không phải thứ để 読む (phải là 気持ち・考えが読めない)."
+  },
+  {
+    "id": 1189,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 89,
+    "target_word": "妥当",
+    "question": "Cách dùng đúng của từ 「妥当」:",
+    "options": [
+      "仕事をしても給料をもらえないのは、妥当なことではない。",
+      "雨が激しくなる前に試合を中止したのは、妥当な判断だった。",
+      "飲み物は何でもいいから、妥当に選んでおいて。",
+      "結婚式では受付を妥当することになりました。"
+    ],
+    "correct_option": 2,
+    "translation": "Việc hủy trận đấu trước khi mưa trở nên dữ dội là một quyết định hợp lý.",
+    "explanation": "妥当（だとう）: Hợp lý, thỏa đáng | 妥当 đi với 判断・処置・評価 (quyết định, biện pháp được đánh giá là hợp lý); câu 2 hủy trận đấu trước mưa lớn là 妥当な判断. | Câu sai: 1 妥当 không nói 妥当なこと cho một sự việc chung chung (việc không được trả lương phải nói 不当だ・おかしい). 3 Không có dạng 妥当に選ぶ (phải là 適当に選ぶ). 4 妥当 là tính từ な, không phải động từ nên không nói 妥当する."
+  },
+  {
+    "id": 1190,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 90,
+    "target_word": "卑怯",
+    "question": "Cách dùng đúng của từ 「卑怯」:",
+    "options": [
+      "どうも厳しい先輩の前ではひきょうになってしまう。",
+      "そんなひきょうなやり方で勝っても、誰も尊敬しないよ。",
+      "部長は大事な場面でひきょうするから、信頼されない。",
+      "このままひきょうでいても、何も解決しないだろう。"
+    ],
+    "correct_option": 2,
+    "translation": "Dù thắng bằng cách chơi xấu như vậy thì cũng chẳng ai tôn trọng đâu.",
+    "explanation": "卑怯（ひきょう）: Hèn hạ, chơi xấu (tính chất của hành vi, cách làm) | 卑怯 tả cách làm, hành vi chơi xấu; câu 2 thắng bằng ひきょうなやり方 đúng nghĩa này. | Câu sai: 1 Trước senpai nghiêm khắc mà rụt rè là 臆病・おどおど, không phải 卑怯. 3 卑怯 là danh từ/tính từ な, không có động từ ひきょうする. 4 Không nói ひきょうでいる để chỉ trạng thái nhút nhát (đó là 臆病でいる)."
+  },
+  {
+    "id": 1191,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 91,
+    "target_word": "危うい",
+    "question": "Cách dùng đúng của từ 「危うい」:",
+    "options": [
+      "最近子どもの様子が少し危うい。",
+      "おぼれかけたが、危ういところで助けられた。",
+      "この道路は夜とても暗いので、1人で歩くのは危うい。",
+      "近所を危うい男がうろついている。"
+    ],
+    "correct_option": 2,
+    "translation": "Suýt chết đuối nhưng đã được cứu kịp thời.",
+    "explanation": "危うい（あやうい） [NGUY]: Nguy hiểm, suýt nữa; 危ういところで: suýt nữa, kịp thời | 危ういところで là mẫu cố định: suýt nữa thì nguy, may mà kịp; câu 2 suýt chết đuối nhưng được cứu kịp thời. | Câu sai: 1 様子 của trẻ không nói 危うい (phải là 心配・おかしい). 3 Đi một mình ban đêm nguy hiểm là 危ない・危険だ, không phải 危うい. 4 Người đàn ông đáng ngờ là 危ない男・不審な男, không nói 危うい男."
+  },
+  {
+    "id": 1192,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 92,
+    "target_word": "頼もしい",
+    "question": "Cách dùng đúng của từ 「頼もしい」:",
+    "options": [
+      "彼はカッコ良くて、礼儀頼もしい男性だ。",
+      "お金がたまったら、頼もしい車を買おう。",
+      "うちの庭に、太くて頼もしい木がある。",
+      "小さかった息子が立派に成長して頼もしい青年になった。"
+    ],
+    "correct_option": 4,
+    "translation": "Cậu con trai bé bỏng ngày nào giờ đã trưởng thành thành một chàng trai đáng tin cậy.",
+    "explanation": "頼もしい（たのもしい）: Đáng tin cậy, đáng trông cậy | 頼もしい tả người (sự trưởng thành, tương lai) đáng tin cậy; câu 4 con trai trưởng thành thành chàng trai đáng trông cậy. | Câu sai: 1 Lễ phép là 礼儀正しい, không nói 礼儀頼もしい. 2 Xe hơi không thể 頼もしい. 3 Cái cây không thể 頼もしい (phải là 立派な)."
+  },
+  {
+    "id": 1193,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 93,
+    "target_word": "頼もしい",
+    "question": "Cách dùng đúng của từ 「頼もしい」:",
+    "options": [
+      "どんなに働いても会社は、結局、たのもしいものではない。",
+      "彼は優しいから、何でもたのもしい。",
+      "ここは、彼らにたのもしい力を発揮してもらおう。",
+      "彼女がキャプテンとは、たのもしい。"
+    ],
+    "correct_option": 4,
+    "translation": "Cô ấy làm đội trưởng thì thật đáng tin cậy!",
+    "explanation": "頼もしい（たのもしい）: Đáng tin cậy, đáng trông cậy | 頼もしい dùng cảm thán về người đáng tin cậy; câu 4 cô ấy làm đội trưởng thì thật đáng tin cậy. | Câu sai: 1 Công ty không nói たのもしいもの (頼もしい tả người, sự trưởng thành). 2 優しい không suy ra 何でもたのもしい, logic vô lý. 3 頼もしい không bổ nghĩa cho 力 (phải là 実力を発揮してもらう)."
+  },
+  {
+    "id": 1194,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 94,
+    "target_word": "要領がいい",
+    "question": "Cách dùng đúng của từ 「要領がいい」:",
+    "options": [
+      "彼女は洋服の要領がいいですね。",
+      "手の要領がいい彼女は、編み物が上手ですね。",
+      "彼は要領がいいので、どんどん出世していった。",
+      "この子猫はおとなしくてとても要領がいいですね。"
+    ],
+    "correct_option": 3,
+    "translation": "Anh ấy lanh lợi nên thăng tiến rất nhanh.",
+    "explanation": "要領がいい（ようりょうがいい）: Lanh lợi, khéo xoay xở, làm việc hiệu quả | 要領がいい tả người lanh lợi, xoay xở khéo léo trong công việc, học tập; câu 3 nhờ lanh lợi mà thăng tiến nhanh. | Câu sai: 1 Gu quần áo là センスがいい, không phải 要領がいい. 2 Khéo tay là 手先が器用, không phải 手の要領がいい. 4 Mèo con không thể 要領がいい (chỉ dùng cho năng lực làm việc của người). =利口な"
+  },
+  {
+    "id": 1195,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 95,
+    "target_word": "厚かましい",
+    "question": "Cách dùng đúng của từ 「厚かましい」:",
+    "options": [
+      "夏は夜もあつかましいので、寝苦しい。",
+      "このあつかましい百科事典がすべて電子事典に入っています。",
+      "スピーカーの音量があつかましいのでちょっと下げてくれませんか。",
+      "あつかましいお願いで申し訳ありませんが、駅まで車に乗せてくれませんか。"
+    ],
+    "correct_option": 4,
+    "translation": "Xin lỗi vì lời nhờ mặt dày này, nhưng anh cho tôi đi nhờ xe đến ga được không?",
+    "explanation": "厚かましい（あつかましい）: Mặt dày, trơ trẽn, không biết xấu hổ | あつかましい tả lời nhờ, thái độ mặt dày; câu 4 あつかましいお願い là mẫu xin lỗi lịch sự khi nhờ vả quá đáng. | Câu sai: 1 Đêm hè không thể あつかましい (phải là 蒸し暑い). 2 Bách khoa toàn thư không thể あつかましい (dày là 厚い・分厚い). 3 Âm lượng không thể あつかましい (phải là 大きい)."
+  },
+  {
+    "id": 1196,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 96,
+    "target_word": "めでたい",
+    "question": "Cách dùng đúng của từ 「めでたい」:",
+    "options": [
+      "長男が結婚し、長女は大学合格とは、めでたい話だ。",
+      "優勝のめでたいに、酒を贈った。",
+      "あなたから受けた親切がとてもめでたい。",
+      "彼らはめでたい結婚生活を送っている。"
+    ],
+    "correct_option": 1,
+    "translation": "Con trai cả kết hôn, con gái lớn đỗ đại học — đúng là chuyện đáng mừng.",
+    "explanation": "めでたい（めでたい）: Đáng mừng, đáng chúc mừng | めでたい tả tin vui, sự kiện đáng chúc mừng; câu 1 con cưới vợ, con gái đỗ đại học là めで たい話. | Câu sai: 2 Không nói 優勝のめでたいに (phải là 優勝のお祝いに). 3 Lòng tốt nhận được là ありがたい・うれしい, không phải めでたい. 4 Cuộc sống hôn nhân là 幸せな, không nói めでたい結婚生活."
+  },
+  {
+    "id": 1197,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 97,
+    "target_word": "そそっかしい",
+    "question": "Cách dùng đúng của từ 「そそっかしい」:",
+    "options": [
+      "そそっかしい事情があって、これから出かければならない。",
+      "約束に遅れないよう、そそっかしい電車に乗った。",
+      "今日は予定が沢山あって、とてもそそっかしい。",
+      "母は、そそっかしいので、よく忘れ物をする。"
+    ],
+    "correct_option": 4,
+    "translation": "Mẹ tôi tính cẩu thả nên hay quên đồ.",
+    "explanation": "そそっかしい（そそっかしい）: Cẩu thả, đãng trí, hay quên | そそっかしい là tính cách cẩu thả, hay quên của con người; câu 4 mẹ tính cẩu thả nên hay quên đồ. | Câu sai: 1 事情 (hoàn cảnh) không thể そそっかしい. 2 Điện xe lửa không thể そそっかしい. 3 そそっかしい là tính cách, không phải trạng thái nhất thời do nhiều dự định."
+  },
+  {
+    "id": 1198,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 98,
+    "target_word": "鈍い",
+    "question": "Cách dùng đúng của từ 「鈍い」:",
+    "options": [
+      "明日の天気は今日よりももっとにぶくなるそうだ。",
+      "機械の回転がにぶいのは回転のための油が足りないからだ。",
+      "この車の形は、少しにぶいですね。",
+      "みかんの味がにぶくなる前に食べてください。"
+    ],
+    "correct_option": 2,
+    "translation": "Máy quay chậm là vì thiếu dầu bôi trơn cho bộ phận quay.",
+    "explanation": "鈍い（にぶい）: Cùn; chậm (chuyển động, phản ứng); đần độn | 鈍い tả chuyển động, phản ứng chậm chạp; câu 2 máy quay chậm vì thiếu dầu bôi trơn. | Câu sai: 1 Thời tiết không thể にぶい. 3 Kiểu dáng xe không thể にぶい. 4 Vị quýt không nói にぶくなる (phải là 味が落ちる・薄くなる)."
+  },
+  {
+    "id": 1199,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 99,
+    "target_word": "懐かしい",
+    "question": "Cách dùng đúng của từ 「懐かしい」:",
+    "options": [
+      "10 年ぶりにふるさとに帰ったら、なつかしい気持ちになった。",
+      "毎日犬を訓練するのはとてもなつかしい。",
+      "服の種類がなつかしい場合に限り、選択することを許可します。",
+      "今年の全国大会は力が出せず、なつかしい結果に終わった。"
+    ],
+    "correct_option": 1,
+    "translation": "Về quê sau 10 năm, tôi thấy bồi hồi hoài niệm.",
+    "explanation": "懐かしい（なつかしい） [HOÀI]: Hoài niệm, nhớ nhung (về quá khứ, quê hương) | 懐かしい là cảm giác hoài niệm khi gặp lại điều xưa cũ; câu 1 về quê sau 10 năm thấy bồi hồi. | Câu sai: 2 Huấn luyện chó hằng ngày không thể なつかしい. 3 Loại quần áo không thể なつかしい. 4 Kết quả thi đấu không thể なつかしい (phải là 残念な・悔しい)."
+  },
+  {
+    "id": 1200,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 100,
+    "target_word": "憎らしい",
+    "question": "Cách dùng đúng của từ 「憎らしい」:",
+    "options": [
+      "このペンはにくらしくて使いやすい。",
+      "彼女が飲んでいる飲み物はとてもにくらしいそうだ。",
+      "あの人はいつも皮肉を言っていて、とてもにくらしい。",
+      "この薬を使うと、体がにくらしくなりますよ。"
+    ],
+    "correct_option": 3,
+    "translation": "Người đó lúc nào cũng nói mỉa nên rất đáng ghét.",
+    "explanation": "憎らしい（にくらしい） [TĂNG]: Đáng ghét | 憎らしい tả người đáng ghét; câu 3 người hay nói mỉa nên rất đáng ghét. | Câu sai: 1 Cái bút không thể にくらしい. 2 Đồ uống không thể にくらしい (phải là まずい). 4 Cơ thể không thể にくらしくなる."
+  },
+  {
+    "id": 1201,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 101,
+    "target_word": "わざと",
+    "question": "Cách dùng đúng của từ 「わざと」:",
+    "options": [
+      "彼女は、わざとうちまで見舞いに来てくれた。",
+      "わざと彼女のうちまで行ったのに留守だった。",
+      "彼女は、わざと知らないふりをした。",
+      "彼の顔がおかしくて、わざと笑ってしまった。"
+    ],
+    "correct_option": 3,
+    "translation": "Cô ấy cố tình giả vờ không biết.",
+    "explanation": "わざと（わざと）: Cố tình (làm điều không nên một cách có chủ ý) | わざと là cố ý làm điều xấu/không nên; câu 3 cố tình giả vờ không biết. | Câu sai: 1 Đến thăm bệnh là việc tốt, phải dùng わざわざ, không phải わざと. 2 Đến nhà người ta không phải hành vi わざと (phải là わざわざ). 4 Bật cười vô tình là 思わず・つい, trái với わざと (cố ý)."
+  },
+  {
+    "id": 1202,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 102,
+    "target_word": "わざと",
+    "question": "Cách dùng đúng của từ 「わざと」:",
+    "options": [
+      "皆さんがわざと来てくれて、ありがとうございます。",
+      "わざと日本に行ったのに、桜が見られなくて、残念です。",
+      "彼はわざと知らないふりをした。",
+      "わざと彼女の家に行ったのに、彼女が留守だった。"
+    ],
+    "correct_option": 3,
+    "translation": "Anh ấy cố tình giả vờ không biết.",
+    "explanation": "わざと（わざと）: Cố tình (làm điều không nên một cách có chủ ý) | わざと là cố ý làm điều xấu/không nên; câu 3 cố tình giả vờ không biết. | Câu sai: 1 Mọi người cất công đến thì phải nói わざわざ来てくれて, không phải わざと. 2 Đi Nhật mà không xem được hoa phải nói せっかく, không phải わざと. 4 Đến nhà người ta mà vắng mặt phải nói わざわざ, không phải わざと."
+  },
+  {
+    "id": 1203,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 103,
+    "target_word": "ざっと",
+    "question": "Cách dùng đúng của từ 「ざっと」:",
+    "options": [
+      "毎朝コーヒーを飲んだら、新聞にざっと目を通す。",
+      "かぎがかかっていなかったので、ドアをざっと押してみた。",
+      "本の発売と同時にざっと注文が来たため、大忙しだ。",
+      "昨日の授業中、初めて、隣の人にざっと話しかけてみた。"
+    ],
+    "correct_option": 1,
+    "translation": "Mỗi sáng sau khi uống cà phê, tôi lướt qua báo.",
+    "explanation": "ざっと（ざっと）: Lướt qua, xem qua loa | ざっと目を通す là mẫu cố định: lướt qua, xem qua loa; câu 1 mỗi sáng lướt báo. | Câu sai: 2 ざっと không bổ nghĩa cho 押す (phải là 軽く押す). 3 ざっと không có nghĩa là đơn đặt hàng ồ ạt kéo đến (phải là どっと・殺到した). 4 ざっと không bổ nghĩa cho 話しかける (phải là ちょっと・軽く)."
+  },
+  {
+    "id": 1204,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 104,
+    "target_word": "ざっと",
+    "question": "Cách dùng đúng của từ 「ざっと」:",
+    "options": [
+      "今、私のさいふの中には、ざっと 4981 円ある。",
+      "暗い夜の道で後から急に声をかけられて、ざっとした。",
+      "次の授業まで時間がないので、ざっと食事をすませた。",
+      "報告書をざっと見たけど、特に問題はなさそうだね。"
+    ],
+    "correct_option": 4,
+    "translation": "Tôi xem lướt qua báo cáo, có vẻ không có vấn đề gì đặc biệt.",
+    "explanation": "ざっと（ざっと）: Đại khái, khoảng; xem qua loa | ざっと見る là xem lướt qua, qua loa; câu 4 xem lướt báo cáo thấy không có vấn đề gì. | Câu sai: 1 ざっと đi với số tròn (ざっと5000円), không đi với số lẻ chính xác 4981円. 2 Giật mình là ぞっと・びっくりした, không có ざっとした. 3 Ăn vội cho xong là さっと済ませた, không nói ざっと食事をすませた. =大まかに"
+  },
+  {
+    "id": 1205,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 105,
+    "target_word": "すっきり",
+    "question": "Cách dùng đúng của từ 「すっきり」:",
+    "options": [
+      "奥田先生の話が難しくてすっきり分からない。",
+      "昨日すっきり寝たので、今朝とても元気になった。",
+      "要らないものを全部捨てたら、家の中がすっきりした。",
+      "久しぶりに会った友達は、すっきり変わってしまって違う人のようだ。"
+    ],
+    "correct_option": 3,
+    "translation": "Vứt hết đồ không cần, trong nhà trở nên gọn gàng.",
+    "explanation": "すっきり（すっきり）: Gọn gàng, thông thoáng, nhẹ nhõm | すっきり tả không gian gọn gàng, cảm giác nhẹ nhõm; câu 3 vứt đồ thừa, nhà trở nên gọn gàng. | Câu sai: 1 Không hiểu gì phải nói さっぱり分からない, không phải すっきり分からない. 2 Ngủ ngon, ngủ sâu là ぐっすり寝た, không phải すっきり寝た. 4 Thay đổi hoàn toàn là すっかり変わった, không phải すっきり変わった."
+  },
+  {
+    "id": 1206,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 106,
+    "target_word": "がっかり",
+    "question": "Cách dùng đúng của từ 「がっかり」:",
+    "options": [
+      "楽しみにしていた旅行に行けなくなってがっかりした。",
+      "自分が作った会社がうまくいくとがっかりした。",
+      "会えないと思っていた人に偶然会えてがっかりした。",
+      "すぐ緊張するタイプなので、スピーチの前にはがっかりする。"
+    ],
+    "correct_option": 1,
+    "translation": "Không đi được chuyến du lịch mong đợi nên tôi rất thất vọng.",
+    "explanation": "がっかり（がっかり）: Thất vọng, chán nản (khi kỳ vọng không thành) | がっかり là thất vọng khi điều mong đợi không xảy ra; câu 1 không đi được chuyến du lịch mong đợi nên thất vọng. | Câu sai: 2 Công ty làm ăn tốt thì không thể がっかり (phải là うれしい). 3 Gặp lại người tưởng không gặp được thì vui, không phải がっかり. 4 Trước bài phát biểu, người hay căng thẳng thì 緊張する, không phải がっかり."
+  },
+  {
+    "id": 1207,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 107,
+    "target_word": "めったに",
+    "question": "Cách dùng đúng của từ 「めったに」:",
+    "options": [
+      "私は朝はめったにご飯を食べる。",
+      "このあたりで雪が降ることはめったにない。",
+      "昔、外国に行く人はめったに多くなかった。",
+      "隣の部屋の人とは、めったに会うことは少ない。"
+    ],
+    "correct_option": 2,
+    "translation": "Quanh vùng này hiếm khi có tuyết rơi.",
+    "explanation": "めったに（めったに）: Hiếm khi (luôn đi với phủ định) | めったに luôn đi với dạng phủ định 〜ない; câu 2 vùng này hiếm khi có tuyết (めったにな い). | Câu sai: 1 めったに không đi với động từ khẳng định (phải là めったに食べない). 3 めったに không kết hợp với 多くなかった (phải là めったにいなかった). 4 めったに không kết hợp với 少ない (phải là めったに会わない)."
+  },
+  {
+    "id": 1208,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 108,
+    "target_word": "せっかく",
+    "question": "Cách dùng đúng của từ 「せっかく」:",
+    "options": [
+      "せっかく休みをとって旅行をしたんだから、仕事のことの考えるのはやめよう。",
+      "彼女にせっかくお土産をあげたら、いらないと言われた。",
+      "せっかく考えて下さって、ありがとうございます。",
+      "彼はせっかくパソコンを買って、Eメールを始めた。"
+    ],
+    "correct_option": 1,
+    "translation": "Đã cất công xin nghỉ để đi du lịch thì đừng nghĩ đến chuyện công việc nữa.",
+    "explanation": "せっかく（せっかく）: Đã cất công, đã mất công | せっかく〜んだから là mẫu cố định: đã cất công làm gì thì...; câu 1 đã cất công nghỉ đi du lịch thì đừng nghĩ việc nữa. | Câu sai: 2 せっかく đi với のに (せっかくあげたのに), không đi với たら. 3 Cảm ơn thuần túy phải dùng わざわざ, không phải せっかく. 4 Mua máy tính rồi dùng email là trình tự tự nhiên, không có nghĩa せっかく."
+  },
+  {
+    "id": 1209,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 109,
+    "target_word": "一層",
+    "question": "Cách dùng đúng của từ 「一層」:",
+    "options": [
+      "頼んだピザがいっそう来ていない。",
+      "あちこち修理するよりも、 いっそう家を新しく建て直してしまおう。",
+      "お酒を加えたら、料理がいっそうおいしくなった。",
+      "のどがかわいていたので、水をいっそう飲んでしまった。"
+    ],
+    "correct_option": 3,
+    "translation": "Thêm rượu vào, món ăn càng trở nên ngon hơn.",
+    "explanation": "一層（いっそう）: Càng thêm, hơn nữa | 一層 (=一段と) là phó từ chỉ mức độ tăng thêm, đi với tính từ/động từ chỉ sự thay đổi; câu 3 thêm rượu, món ăn càng ngon hơn. | Câu sai: 1 いっそう không đi với phủ định 来ていない (phải là まだ来ていない). 2 いっそう không đứng trước động từ ý chí 建て直してしまおう (muốn nói 'thà rằng' phải dùng いっそ). 4 Uống quá chén vì lỡ tay là つい飲みすぎた, không nói いっそう飲んでしまった. =一段と 検品注記Đáp án gốc ghi 2, nhưng câu đúng là 3 — いっそう chỉ mức độ tăng thêm, không đứng trước động từ ý chí."
+  },
+  {
+    "id": 1210,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 110,
+    "target_word": "いったん",
+    "question": "Cách dùng đúng của từ 「いったん」:",
+    "options": [
+      "いったんだけ言うなら、よく聞いてほしい。",
+      "週にいったん母に電話をします。",
+      "ここは今までいったんも来た事がない。",
+      "いったんうちに帰ってから、また来ます。"
+    ],
+    "correct_option": 4,
+    "translation": "Tôi về nhà một lát rồi sẽ quay lại.",
+    "explanation": "いったん（いったん）: Một khi; tạm thời, một lát | いったん còn có nghĩa tạm thời, một lát rồi quay lại; câu 4 về nhà một lát rồi quay lại. | Câu sai: 1 Chỉ nói một lần là 一度だけ, không phải いったんだけ. 2 Một lần mỗi tuần là 週に一度・一回, không phải 週にいったん. 3 Chưa từng đến một lần là 一度も, không phải いったんも."
+  },
+  {
+    "id": 1211,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 111,
+    "target_word": "実に",
+    "question": "Cách dùng đúng của từ 「実に」:",
+    "options": [
+      "実にこの目で見たんですから、間違いありません。",
+      "申し訳ありません。実に私がやったんです。",
+      "実に言いますと、本社のほうから指示があります。",
+      "実に残念なご報告をしなければならないのですが。"
+    ],
+    "correct_option": 4,
+    "translation": "Thật đáng tiếc nhưng tôi phải báo cáo điều này.",
+    "explanation": "実に（じつに） [THỰC]: Quả thật, thực sự (phó từ chỉ mức độ) | 実に là phó từ nhấn mạnh mức độ trước tính từ; câu 4 実に残念なご報告 (báo cáo thật đáng tiếc). | Câu sai: 1 Nhìn tận mắt phải nói 実際に・現に, không phải 実に. 2 Chính tôi đã làm phải nói 実は, không phải 実に. 3 Thực ra mà nói phải nói 実は言いますと, không phải 実に."
+  },
+  {
+    "id": 1212,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 112,
+    "target_word": "大した",
+    "question": "Cách dùng đúng của từ 「大した」:",
+    "options": [
+      "先日ここで大した事故が起きました。",
+      "この県の中央には大した湖があります。",
+      "大した怪我じゃなくて良かったですね。",
+      "うしろから大した声で呼ばれば、びっくりしました。"
+    ],
+    "correct_option": 3,
+    "translation": "May quá, không phải vết thương nghiêm trọng.",
+    "explanation": "大した（たいした）: Đáng kể, nghiêm trọng (thường dùng dạng phủ định: 大した〜ない) | 大した thường dùng dạng phủ định 大した〜じゃない để nói 'không nghiêm trọng'; câu 3 may mà không phải vết thương nghiêm trọng. | Câu sai: 1 Tai nạn lớn phải nói 大きな事故・重大な事故, không nói 大した事故. 2 Hồ lớn về kích thước là 大きな湖, 大した không chỉ độ lớn vật lý. 4 Giọng lớn là 大きな声, không nói 大した声."
+  },
+  {
+    "id": 1213,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 113,
+    "target_word": "せめて",
+    "question": "Cách dùng đúng của từ 「せめて」:",
+    "options": [
+      "せめて死んでも話すことはできない。",
+      "せめておいしいのか、５個も食べた。",
+      "見たところ、せめて 30 個ほどはある。",
+      "せめて名前だけでも数えてください。"
+    ],
+    "correct_option": 4,
+    "translation": "Ít nhất cũng hãy cho tôi biết tên.",
+    "explanation": "せめて（せめて）: Ít nhất (mức tối thiểu mong muốn, thường với 〜だけでも) | せめて〜だけでも là mẫu cố định: ít nhất cũng...; câu 4 ít nhất cũng hãy cho biết tên. | Câu sai: 1 せめて không kết hợp với 死んでも trong câu vô nghĩa này. 2 Câu 2 không có cấu trúc mong muốn tối thiểu, せめて đặt vô lý. 3 Ước lượng số lượng phải dùng 少なくとも, không phải せめて. 検品注記Câu 4 in là 数えて, có lẽ là lỗi in của 教えて."
+  },
+  {
+    "id": 1214,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 114,
+    "target_word": "せめて",
+    "question": "Cách dùng đúng của từ 「せめて」:",
+    "options": [
+      "100 点がとれなくても、せめて 80 点はとりたい。",
+      "どんなに頑張っても、せめて 50 点しかとれないだろう。",
+      "頑張ったので、せめて 60 点とれた。",
+      "前回の試験は、せめて 40 点だった。"
+    ],
+    "correct_option": 1,
+    "translation": "Dù không được 100 điểm thì ít nhất cũng muốn được 80 điểm.",
+    "explanation": "せめて（せめて）: Ít nhất (mức tối thiểu mong muốn) | せめて〜は〜たい là mẫu mong muốn mức tối thiểu; câu 1 dù không được 100 thì ít nhất muốn được 80. | Câu sai: 2 せめて không đi với しかとれない (mức tối đa khiêm tốn phải nói せいぜい). 3 せめて không dùng để báo cáo kết quả đã đạt (phải là なんとか). 4 せめて không dùng để kể sự thật quá khứ (phải là たった40点だった)."
+  },
+  {
+    "id": 1215,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 115,
+    "target_word": "まさか",
+    "question": "Cách dùng đúng của từ 「まさか」:",
+    "options": [
+      "この犬は頭がよくて、まさかサルか人間のようだ。",
+      "まさか彼女が本当は男だったとは、信じられない。",
+      "まさかそれが私の言いたかったことです。",
+      "今日は、まさか仕事があるので行けません。"
+    ],
+    "correct_option": 2,
+    "translation": "Không thể tin được cô ấy thực ra là đàn ông.",
+    "explanation": "まさか（まさか）: Không ngờ, không thể tin được (まさか〜とは) | まさか〜とは、信じられない là mẫu cố định bày tỏ sự không thể tin; câu 2 không tin được cô ấy thực ra là đàn ông. | Câu sai: 1 まさか không dùng để so sánh ようだ (phải là まるで). 3 まさか không đi với khẳng định hiển nhiên (phải là まさに・ちょうど). 4 まさか không dùng để nêu lý do bình thường (có việc nên không đi)."
+  },
+  {
+    "id": 1216,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 116,
+    "target_word": "にわかに",
+    "question": "Cách dùng đúng của từ 「にわかに」:",
+    "options": [
+      "急に言われても、にわかには 決められない。",
+      "ショーが７時にわかに始まった。",
+      "にわかに 100 人は集まっているだろう。",
+      "「大変です！にわかに来て下さい！」"
+    ],
+    "correct_option": 1,
+    "translation": "Dù bị bảo đột ngột thì cũng không thể quyết định ngay được.",
+    "explanation": "にわかに（にわかに）: Đột nhiên, bất ngờ; にわかに〜ない: không thể ngay được | にわかに〜ない (không thể ngay lập tức) là mẫu văn viết; câu 1 bị bảo đột ngột nên không quyết ngay được. | Câu sai: 2 にわかに không bổ nghĩa cho 始まる (phải là 突然・いきなり). 3 にわかに không có nghĩa 'khoảng' (phải là ざっと・およそ). 4 にわかに không dùng để yêu cầu khẩn cấp (phải là すぐに・急いで)."
+  },
+  {
+    "id": 1217,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 117,
+    "target_word": "どうせ",
+    "question": "Cách dùng đúng của từ 「どうせ」:",
+    "options": [
+      "どうせ健康でも、体に気をつけたほうがいい。",
+      "今から行ってもどうせ遅刻だから、行かないことにする。",
+      "結果がよくても悪くても、どうせテストが終わるとうれしい。",
+      "パーティーに来るかどうか分からないが、どうせ聞いてみよう。"
+    ],
+    "correct_option": 2,
+    "translation": "Bây giờ mà đi thì đằng nào cũng muộn nên tôi quyết định không đi.",
+    "explanation": "どうせ（どうせ）: Đằng nào thì cũng (kết quả như nhau) | どうせ〜だから là mẫu cố định: đằng nào kết quả cũng vậy nên...; câu 2 giờ đi đằng nào cũng muộn nên không đi. | Câu sai: 1 どうせ không đi với 健康でも trong câu điều kiện vô lý này. 3 どうせ không dùng cho cảm xúc vui khi thi xong (phải là とにかく). 4 どうせ không dùng cho hành động thử hỏi (phải là とりあえず・ダメもとで)."
+  },
+  {
+    "id": 1218,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 118,
+    "target_word": "あるいは",
+    "question": "Cách dùng đúng của từ 「あるいは」:",
+    "options": [
+      "この寺は古い、あるいは、有名な寺です。",
+      "この書類をファイル、あるいは、どうしましょうか。",
+      "私は夏休みに温泉、あるいは、海水溶に行きました。",
+      "今日中にファックス、あるいは、メールで送ってください。"
+    ],
+    "correct_option": 4,
+    "translation": "Xin hãy gửi bằng fax hoặc email trong hôm nay.",
+    "explanation": "あるいは（あるいは）: Hoặc (nối hai lựa chọn); có lẽ | あるいは nối hai phương thức, lựa chọn tương đương; câu 4 gửi bằng fax hoặc email. | Câu sai: 1 あるいは không nối hai tính chất song song 古い・有名な (phải là そして・しかも). 2 Câu 2 dở dang, あるいは đặt giữa câu không hoàn chỉnh. 3 Kể lại chuyến đi đã xảy ra thì dùng か, không dùng あるいは (chỉ lựa chọn chưa xác định)."
+  },
+  {
+    "id": 1219,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 119,
+    "target_word": "たちまち",
+    "question": "Cách dùng đúng của từ 「たちまち」:",
+    "options": [
+      "昨日は何時間も歩き続けたので、今朝起きたら、たちまち足が痛かった。",
+      "車を運転していた時、たちまち子供が飛び出してきた。",
+      "困ったことがあったら、たちまち連絡してください。",
+      "一階から出た火は、たちまち家全体に燃え広がった"
+    ],
+    "correct_option": 4,
+    "translation": "Lửa từ tầng 1 bốc lên, trong chốc lát đã lan khắp cả nhà.",
+    "explanation": "たちまち（たちまち）: Ngay lập tức, trong chốc lát (lan nhanh, thay đổi nhanh) | たちまち tả sự việc lan ra, thay đổi cực nhanh; câu 4 lửa từ tầng 1 lan khắp nhà trong chốc lát. | Câu sai: 1 たちまち không tả trạng thái đau nhận ra khi thức dậy (phải là すぐに). 2 Trẻ đột ngột lao ra là 突然・いきなり, không phải たちまち. 3 たちまち không dùng trong lời yêu cầu liên hệ (phải là すぐに)."
+  },
+  {
+    "id": 1220,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 120,
+    "target_word": "くれぐれも",
+    "question": "Cách dùng đúng của từ 「くれぐれも」:",
+    "options": [
+      "秋になるとくれぐれもさびしくなる。",
+      "母は手紙で家族のことをくれぐれも知らせてきた。",
+      "健康にはくれぐれも気をつけてください。",
+      "もう少しがんばればくれぐれも勝てたのに。"
+    ],
+    "correct_option": 3,
+    "translation": "Xin hãy hết sức giữ gìn sức khỏe.",
+    "explanation": "くれぐれも（くれぐれも）: Hết sức, kính mong (trong lời nhờ vả, dặn dò trang trọng) | くれぐれも dùng trong lời dặn dò, nhờ vả trang trọng; câu 3 xin hãy hết sức giữ gìn sức khỏe. | Câu sai: 1 くれぐれも không bổ nghĩa cho さびしくなる. 2 くれぐれも không bổ nghĩa cho 知らせてきた. 4 Cố thêm chút nữa thì thắng phải nói きっと・もう少しで, không phải くれぐれも."
+  },
+  {
+    "id": 1221,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 121,
+    "target_word": "すらすら",
+    "question": "Cách dùng đúng của từ 「すらすら」:",
+    "options": [
+      "その子は、難しい計算問題をすらすらと解いた。",
+      "そんなすらすらなところを通るのは危ないよ。",
+      "シャワーを浴びて、とてもすらすらした。",
+      "すらすら遊ぶのもいいかげんにしなさい。"
+    ],
+    "correct_option": 1,
+    "translation": "Đứa trẻ đó giải bài toán khó một cách trôi chảy.",
+    "explanation": "すらすら（すらすら）: Trôi chảy, trơn tru (giải bài, đọc, nói) | すらすら tả làm việc gì trôi chảy, không vấp; câu 1 đứa trẻ giải bài toán khó một cách trôi chảy. | Câu sai: 2 すらすらなところ là vô nghĩa (chỗ trơn trượt phải nói 滑りやすいところ). 3 Tắm xong thấy nhẹ nhõm là すっきりした, không phải すらすらした. 4 Chơi lang thang là ふらふら・ぶらぶら遊ぶ, không phải すらすら遊ぶ."
+  },
+  {
+    "id": 1222,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 122,
+    "target_word": "いきいき",
+    "question": "Cách dùng đúng của từ 「いきいき」:",
+    "options": [
+      "彼は最近いきいきと仕事をしている。",
+      "このさしみはいきいきとしている。",
+      "テレビから地震のいきいきとしたようすがわか。",
+      "テレビから地震のいきいきとしたようすがわか。"
+    ],
+    "correct_option": 1,
+    "translation": "Gần đây anh ấy làm việc rất hăng hái.",
+    "explanation": "いきいき（いきいき）: Tràn đầy sức sống, hăng hái | いきいき tả người làm việc hăng hái, tràn đầy sức sống; câu 1 gần đây anh ấy làm việc rất hăng hái. | Câu sai: 2 Sashimi tươi là 新鮮だ, không nói いきいきとしている. 3 Tin tức động đất sinh động, chân thực là 生々しい, không phải いきいきとした. 4 Câu 4 trùng hệt câu 3 trong tài liệu gốc và cũng sai như câu 3. 検品注記Câu 3 và câu 4 in trùng nhau (lỗi in của nguồn)."
+  },
+  {
+    "id": 1223,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 123,
+    "target_word": "明らか",
+    "question": "Cách dùng đúng của từ 「明らか」:",
+    "options": [
+      "彼女は試験に合格して、最近あきらかな顔をしている。",
+      "彼が言ったことがうそであるのはあきらかだ。",
+      "字がうまくてよく見えないので、あきらかに書いてください。",
+      "先生の質問に自信をもってあきらかに答えた。"
+    ],
+    "correct_option": 2,
+    "translation": "Chuyện anh ta nói là dối trá thì quá rõ ràng rồi.",
+    "explanation": "明らか（あきらか） [MINH]: Rõ ràng, hiển nhiên | 明らかだ dùng cho sự thật hiển nhiên, rõ ràng về mặt khách quan (〜のは明らかだ). Câu 2 khẳng định việc anh ta nói dối là điều hiển nhiên. | Câu sai: 1 明らか không tả nét mặt, khuôn mặt. 3 Viết cho dễ đọc phải dùng はっきり書く, không phải あきらかに. 4 Trả lời dứt khoát phải dùng はっきり答える."
+  },
+  {
+    "id": 1224,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 124,
+    "target_word": "たとえ",
+    "question": "Cách dùng đúng của từ 「たとえ」:",
+    "options": [
+      "たとえ彼が参加するなら、来週のハイキングは楽しいものになるだろう。",
+      "たとえ春になったのに、まだ寒い。",
+      "たとえ一度や二度失敗しても、私はあきらめない。",
+      "たとえ病気が治ったら、みんなとスキーに出かけたい。"
+    ],
+    "correct_option": 3,
+    "translation": "Cho dù thất bại một hai lần, tôi cũng không bỏ cuộc.",
+    "explanation": "たとえ（たとえ）: Cho dù, dù (たとえ〜ても) | たとえ luôn đi với ても/でも, diễn tả giả định trái ngược: dù có thế thì vẫn… Câu 3 đúng cặp たとえ〜ても. | Câu sai: 1 たとえ không đi với なら. 2 たとえ không đi với のに. 4 たとえ không đi với たら."
+  },
+  {
+    "id": 1225,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 125,
+    "target_word": "明かり",
+    "question": "Cách dùng đúng của từ 「明かり」:",
+    "options": [
+      "それがあかりとなって犯人がつかまった。",
+      "ストーブのあかりでお湯をわかした。",
+      "暗いからあかりをつけてください。",
+      "夏の太陽のあかりはまぶしい。"
+    ],
+    "correct_option": 3,
+    "translation": "Vì tối nên hãy bật đèn lên giúp tôi.",
+    "explanation": "明かり（あかり） [MINH]: Ánh sáng (đèn, lửa) | 明かり chỉ ánh sáng từ đèn/lửa, động từ đi kèm quen thuộc là つける (bật đèn). Câu 3 đúng cả nghĩa và kết hợp từ. | Câu sai: 1 明かり không dùng nghĩa bóng 'manh mối' (phải dùng 手がかり). 2 Đun nước dùng lửa của bếp (ストーブの火), không phải ánh sáng. 4 Ánh nắng mặt trời phải dùng 光・日差し, không phải 明かり."
+  },
+  {
+    "id": 1226,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 126,
+    "target_word": "向かい",
+    "question": "Cách dùng đúng của từ 「向かい」:",
+    "options": [
+      "海のむかいに船が見える。",
+      "この部屋は南むかいなので暖かい。",
+      "国へ帰ったとき、むかいで大山さんに会った。",
+      "山田さんの家はうちのむかいだ。"
+    ],
+    "correct_option": 4,
+    "translation": "Nhà anh Yamada ở đối diện nhà tôi.",
+    "explanation": "向かい（むかい） [HƯỚNG]: Phía đối diện | 向かい chỉ vị trí đối diện nhau (nhà đối diện, phía bên kia đường). Câu 4 đúng mẫu うち の向かいだ. | Câu sai: 1 Phía bên kia biển phải dùng 向こう, không phải 向かい. 2 Phòng hướng nam phải dùng 南向き, không phải 南むかい. 3 Trên đường về nước gặp ai phải dùng 帰り道で, không phải むかいで."
+  },
+  {
+    "id": 1227,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 127,
+    "target_word": "僅か",
+    "question": "Cách dùng đúng của từ 「僅か」:",
+    "options": [
+      "家から駅までわずか 5 分だ。",
+      "両親が死んで、私はわずかひとりになってしまった。",
+      "この問題はわずかに考えればできる。",
+      "先生の話はわずかすぎて聞こえなかった。"
+    ],
+    "correct_option": 1,
+    "translation": "Từ nhà đến ga chỉ vỏn vẹn 5 phút.",
+    "explanation": "僅か（わずか） [CẬN]: Chỉ vỏn vẹn, một chút | わずか nhấn mạnh số lượng/thời gian nhỏ đến bất ngờ ('chỉ có thế'). Câu 1 đúng: chỉ vỏn vẹn 5 phút. | Câu sai: 2 Một mình trơ trọi phải dùng ひとりぼっち, không phải わずかひとり. 3 Suy nghĩ một chút phải dùng 少し考えれば. 4 Giọng thầy nhỏ không nghe được phải dùng 声が小さすぎて."
+  },
+  {
+    "id": 1228,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 128,
+    "target_word": "いわば",
+    "question": "Cách dùng đúng của từ 「いわば」:",
+    "options": [
+      "本日の優勝者に、いわば、彼が選ばれた。",
+      "今日は暖かいので、いわば、コートはいらないだろう。",
+      "私の父親とは、いわば、古い考え方しかできない。",
+      "音楽を聴くということは、いわば、心に肥料をやることだ。"
+    ],
+    "correct_option": 4,
+    "translation": "Nghe nhạc, có thể nói là việc bón phân cho tâm hồn.",
+    "explanation": "いわば（いわば）: Có thể nói là, ví như | いわば dùng khi ví von, nói một cách hình ảnh: Aは、いわばBだ. Câu 4 ví nghe nhạc như bón phân cho tâm hồn. | Câu sai: 1 Chỉ nêu sự thật ai được chọn, không có phép ví von. 2 Chỉ là dự đoán thời tiết, không có phép ví von. 3 Câu lủng củng, không có cấu trúc ví von AはBだ."
+  },
+  {
+    "id": 1229,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 129,
+    "target_word": "遂に",
+    "question": "Cách dùng đúng của từ 「遂に」:",
+    "options": [
+      "彼は長い努力を重ね、ついに新たしい技術の開発に成功した。",
+      "彼女は悩んだついに自殺してしまった。",
+      "姉が夫と別れたのは、ついにのことがあったからだろう。",
+      "家を出るのが遅くなって、ついにバスに乗り遅れた。"
+    ],
+    "correct_option": 1,
+    "translation": "Sau thời gian dài nỗ lực, cuối cùng anh ấy đã thành công trong việc phát triển kỹ thuật mới.",
+    "explanation": "遂に（ついに） [TOẠI]: Cuối cùng (sau thời gian dài) | ついに dùng cho kết quả đến sau quá trình dài, thường là điều mong đợi. Câu 1: nỗ lực lâu dài rồi cuối cùng thành công. | Câu sai: 2 ついに không nối trực tiếp sau た形 như vậy (phải là 悩んだ末、ついに…). 3 ついに không làm định ngữ với の. 4 Lỡ xe do ra muộn chỉ là kết quả tất yếu, dùng 結局 chứ không phải ついに. ＝やっと; とうとう"
+  },
+  {
+    "id": 1230,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 130,
+    "target_word": "しょっちゅう",
+    "question": "Cách dùng đúng của từ 「しょっちゅう」:",
+    "options": [
+      "そのチケットはしょっちゅう売り切れてしまった。",
+      "練習したのでギターがしょっちゅううまくなってきた。",
+      "母はしょっちゅう文句を言っている。",
+      "単語をしょっちゅう覚えたのに英語の成績が悪かった。"
+    ],
+    "correct_option": 3,
+    "translation": "Mẹ tôi suốt ngày cằn nhằn.",
+    "explanation": "しょっちゅう（しょっちゅう）: Suốt ngày, luôn luôn (thường mang nghĩa tiêu cực) | しょっちゅう chỉ hành động lặp đi lặp lại với tần suất cao, thường gây khó chịu. Câu 3: mẹ suốt ngày cằn nhằn. | Câu sai: 1 Bán hết là sự việc một lần, không lặp lại nên không dùng しょっちゅう. 2 Tiến bộ dần lên không phải hành động lặp lại với tần suất cao. 4 覚える không phải hành động lặp lại gây khó chịu."
+  },
+  {
+    "id": 1231,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 131,
+    "target_word": "むしろ",
+    "question": "Cách dùng đúng của từ 「むしろ」:",
+    "options": [
+      "あのチンパンジーはサルと言うよりむしろ人間に近いです。",
+      "トレーニングのおかげでむしろ体がきたえられた。",
+      "あの大会社の社長はむしろお金を沢山持っている。",
+      "その高層ビルはむしろ完成した。"
+    ],
+    "correct_option": 1,
+    "translation": "Con tinh tinh đó, nói là khỉ thì đúng hơn là nó gần với con người.",
+    "explanation": "むしろ（むしろ）: Ngược lại, thà… hơn (trong so sánh) | むしろ dùng trong so sánh phủ định: Aと言うよりむしろB (thay vì A thì đúng hơn là B). Câu 1 đúng mẫu này. | Câu sai: 2 Không có đối tượng so sánh, chỉ nêu kết quả nhờ luyện tập. 3 Không có đối tượng so sánh, chỉ nêu sự thật giàu có. 4 Không có đối tượng so sánh, chỉ nêu tòa nhà đã hoàn thành."
+  },
+  {
+    "id": 1232,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 132,
+    "target_word": "心当たり",
+    "question": "Cách dùng đúng của từ 「心当たり」:",
+    "options": [
+      "心当たりが激しいので、病院にいってきます。",
+      "そのことで彼女が怒るのも、心当たりだ。",
+      "今日は彼のおかげで試合に勝った。とてもいい心当たりだ。",
+      "心当たりのない人からメールが沢山届いて困っている。"
+    ],
+    "correct_option": 4,
+    "translation": "Tôi thấy rắc rối vì nhận được nhiều thư từ những người không quen biết.",
+    "explanation": "心当たり（こころあたり） [TÂM ĐƯƠNG]: Nhớ ra, có liên hệ; 心当たりのない: không quen biết, không ngờ tới | 心当たり chỉ việc 'có nhớ ra, có liên hệ' với ai/việc gì; dạng phủ định 心当たりのない dùng cho người/việc không quen biết. Câu 4 đúng mẫu này. | Câu sai: 1 心当たり không phải triệu chứng cơ thể (phải dùng 痛み・動悸). 2 'Cũng phải thôi' phải dùng 無理もない, không phải 心当たりだ. 3 心当たり không đi với いい để khen ngợi cảm giác."
+  },
+  {
+    "id": 1233,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 133,
+    "target_word": "いきなり",
+    "question": "Cách dùng đúng của từ 「いきなり」:",
+    "options": [
+      "そんなことを今いきなり言われても、返事はできない。",
+      "その道をまっすぐ行くと、いきなり広い通りに出ますよ。",
+      "昨日デパートで田中さんにいきなりあいました。",
+      "金庫のお金が、昨夜からけさの間にいきなりなくなった。"
+    ],
+    "correct_option": 1,
+    "translation": "Đột nhiên bị nói như vậy ngay lúc này thì tôi không thể trả lời được.",
+    "explanation": "いきなり（いきなり）: Đột ngột, bất thình lình | いきなり chỉ hành động xảy ra bất ngờ, không báo trước, tác động đến người nói. Câu 1: đột nhiên bị nói như vậy nên không trả lời được. | Câu sai: 2 Ra đường lớn là kết quả tự nhiên của việc đi thẳng, không có tính bất ngờ. 3 Gặp tình cờ phải dùng 偶然会った, không phải いきなり. 4 Mất trong một khoảng thời gian phải dùng いつの間にか. =にわかに＝いか"
+  },
+  {
+    "id": 1234,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 134,
+    "target_word": "いずれ",
+    "question": "Cách dùng đúng của từ 「いずれ」:",
+    "options": [
+      "リーさんはいずれの方ですか。",
+      "次の営業の会議は、いずれでしょうか。",
+      "いずれまたお会いしてお話ししましょう。",
+      "田中は午後にはいずれ席に戻ります。"
+    ],
+    "correct_option": 3,
+    "translation": "Một lúc nào đó chúng ta sẽ gặp lại và trò chuyện nhé.",
+    "explanation": "いずれ（いずれ）: Một lúc nào đó (trong tương lai) | いずれ chỉ thời điểm không xác định trong tương lai. Câu 3: một lúc nào đó sẽ gặp lại. | Câu sai: 1 Hỏi 'người nào' phải dùng どちら, không phải いずれ. 2 Hỏi thời gian cụ thể của cuộc họp phải dùng いつ. 4 Đã có 午後には cụ thể thì mâu thuẫn với いずれ (không xác định)."
+  },
+  {
+    "id": 1235,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 135,
+    "target_word": "うっかり",
+    "question": "Cách dùng đúng của từ 「うっかり」:",
+    "options": [
+      "雲が、空にうっかり浮かんでいる。",
+      "すばらしい風景に、うっかりしてしまった。",
+      "ドアの鍵は、うっかり閉めなくてはならない。",
+      "うっかり、財布を忘れて出かけてしまった。"
+    ],
+    "correct_option": 4,
+    "translation": "Tôi đã lơ đễnh quên ví rồi đi ra ngoài.",
+    "explanation": "うっかり（うっかり）: Lơ đễnh, bất cẩn | うっかり chỉ sự sơ suất do không chú ý, thường đi với 忘れる・ミス. Câu 4 đúng mẫu うっ かり〜てしまった. | Câu sai: 1 Mây không có ý thức nên không thể 'lơ đễnh'. 2 Ngẩn ngơ trước cảnh đẹp phải dùng 見とれる. 3 Nghĩa vụ phải khóa cửa không thể đi với うっかり (sơ suất)."
+  },
+  {
+    "id": 1236,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 136,
+    "target_word": "どっと",
+    "question": "Cách dùng đúng của từ 「どっと」:",
+    "options": [
+      "医者が来るまで、動かないでどっとしていなさい。",
+      "昨日からどっと待っているのだが、まだ返事が来ない。",
+      "泣いている子供の涙を、母はどっとふいてやった。",
+      "テストが終わると、たまっていた疲れがどっと出た。"
+    ],
+    "correct_option": 4,
+    "translation": "Khi kỳ thi kết thúc, mệt mỏi tích tụ bỗng ùa ra.",
+    "explanation": "どっと（どっと）: Ồ ạt, ùa ra cùng lúc | どっと chỉ thứ bị dồn nén bung ra cùng lúc (mệt mỏi, tiếng cười, đám đông). Câu 4: mệt mỏi tích tụ ùa ra sau kỳ thi. | Câu sai: 1 Nằm yên không động đậy phải dùng じっとしていなさい. 2 Chờ đợi lâu phải dùng ずっと待っている. 3 Lau nước mắt nhẹ nhàng phải dùng そっとふく."
+  },
+  {
+    "id": 1237,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 137,
+    "target_word": "労る",
+    "question": "Cách dùng đúng của từ 「労る」:",
+    "options": [
+      "犬は、いたわって寝ていた。",
+      "庭の花をいたわって水をやる。",
+      "もっと高齢者をいたわってほしい。",
+      "昨日サッカーで足をいたわってしまった。"
+    ],
+    "correct_option": 3,
+    "translation": "Tôi mong mọi người quan tâm đến người cao tuổi hơn nữa.",
+    "explanation": "労る（いたわる） [LAO]: Chăm sóc, quan tâm (người già, người bệnh) | 労る là quan tâm chăm sóc người yếu thế (người già, người bệnh). Câu 3 đúng đối tượng và cách dùng. | Câu sai: 1 Chó ngủ không liên quan đến việc chăm sóc ai. 2 Chăm sóc hoa phải dùng 世話をする, 労る chỉ dùng cho người. 4 Làm đau chân phải dùng 足を痛めた; 労る không có nghĩa 'làm đau'."
+  },
+  {
+    "id": 1238,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 138,
+    "target_word": "着々",
+    "question": "Cách dùng đúng của từ 「着々」:",
+    "options": [
+      "計画は着々と実行に移されている。",
+      "船は着々と港に着いた。",
+      "新しい学校が着々と増えた。",
+      "着々と貯金している。"
+    ],
+    "correct_option": 1,
+    "translation": "Kế hoạch đang được đưa vào thực hiện một cách vững chắc.",
+    "explanation": "着々（ちゃくちゃく） [TRƯỚC]: Tiến triển vững chắc, thuận lợi (theo kế hoạch) | 着々と chỉ công việc/kế hoạch tiến triển đều đặn, thuận lợi đúng kế hoạch. Câu 1 đúng mẫu 計画は着々と進む. | Câu sai: 2 Tàu cập cảng là sự việc nhất thời, không phải quá trình tiến triển. 3 Số lượng tăng lên phải dùng どんどん増えた. 4 Tiết kiệm từng chút một phải dùng こつこつと貯金する. ＝順調"
+  },
+  {
+    "id": 1239,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 139,
+    "target_word": "ひりひり",
+    "question": "Cách dùng đúng của từ 「ひりひり」:",
+    "options": [
+      "日に焼けて、肩がひりひりする。",
+      "なかなか電車が来なくてひりひりした。",
+      "車にひかれそうになってひりひりした。",
+      "甘いお菓子を食べるとひりひりする。"
+    ],
+    "correct_option": 1,
+    "translation": "Bị cháy nắng nên vai đau rát.",
+    "explanation": "ひりひり（ひりひり）: Đau rát (cháy nắng, vết xước) | ひりひり tả cảm giác rát bỏng trên da (cháy nắng, xước da). Câu 1 đúng: cháy nắng nên vai rát. | Câu sai: 2 Sốt ruột chờ đợi phải dùng イライラした. 3 Giật mình sợ hãi phải dùng ひやっとした. 4 Đồ ngọt không gây cảm giác rát trên da."
+  },
+  {
+    "id": 1240,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 140,
+    "target_word": "きつい",
+    "question": "Cách dùng đúng của từ 「きつい」:",
+    "options": [
+      "先輩のあの一言は、私にとってきつかった。",
+      "この英語の文法は、ちょっときつくて私にはわからない。",
+      "食べ過ぎて、胃がきつい。",
+      "日本のアパートは、一般的に狭くてきつい部屋が多い。"
+    ],
+    "correct_option": 1,
+    "translation": "Một câu nói đó của đàn anh, đối với tôi thật nặng nề.",
+    "explanation": "きつい（きつい）: 1. Hà khắc, nặng lời; 2. Chật, bó; 3. Vất vả | きつい tả lời nói/cách đối xử hà khắc gây tổn thương. Câu 1: một câu nói của đàn anh thật nặng nề với tôi. | Câu sai: 2 Ngữ pháp khó hiểu phải dùng 難しい. 3 Ăn no đầy bụng phải dùng 胃が重い・もたれる. 4 Phòng hẹp chỉ cần 狭い, きつい không tả phòng."
+  },
+  {
+    "id": 1241,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 141,
+    "target_word": "乏しい",
+    "question": "Cách dùng đúng của từ 「乏しい」:",
+    "options": [
+      "私は体力がとぼしくて、運動をするとすぐ疲れてしまう。",
+      "私は経験がとぼしいので仕事がうまくいく自信がない。",
+      "私は消極的な性格なので、知り合いや友達が とぼしい。",
+      "今回のテストは平均よりずっととぼしくて残念だった。"
+    ],
+    "correct_option": 2,
+    "translation": "Vì thiếu kinh nghiệm nên tôi không tự tin là công việc sẽ suôn sẻ.",
+    "explanation": "乏しい（とぼしい） [PHẠP]: Thiếu thốn, ít ỏi (kinh nghiệm, kiến thức, vốn) | 乏しい đi với danh từ chỉ tài nguyên/kinh nghiệm/kiến thức theo mẫu 〜が乏しい. Câu 2 đúng mẫu 経験が乏しい. | Câu sai: 1 Thể lực yếu phải dùng 体力がない・弱い. 3 Ít bạn bè phải dùng 友達が少ない. 4 Điểm thấp hơn trung bình phải dùng 低い."
+  },
+  {
+    "id": 1242,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 142,
+    "target_word": "ひとまず",
+    "question": "Cách dùng đúng của từ 「ひとまず」:",
+    "options": [
+      "まだ完成ではありませんが、ひとまず見てください。",
+      "仕事から帰ったら、ひとまず朝まで寝ます。",
+      "すみません。ひとまず待っていてください。",
+      "家にいらっしゃる前にひとまず電話をください。"
+    ],
+    "correct_option": 1,
+    "translation": "Tuy chưa hoàn thành nhưng trước tiên hãy xem qua giúp tôi.",
+    "explanation": "ひとまず（ひとまず）: Trước tiên, tạm thời | ひとまず chỉ việc làm tạm trước, trong khi chờ hoàn thiện/chính thức. Câu 1: chưa xong nhưng trước tiên hãy xem qua. | Câu sai: 2 Ngủ đến sáng là khoảng thời gian xác định, mâu thuẫn với 'tạm thời'. 3 Chờ đợi không phải việc làm tạm, chỉ cần ちょっと待ってください. 4 Gọi điện báo trước khi đến phải dùng あらかじめ・まず."
+  },
+  {
+    "id": 1243,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 143,
+    "target_word": "独りでに",
+    "question": "Cách dùng đúng của từ 「独りでに」:",
+    "options": [
+      "子供がひとりでに旅行に行くのは危険だ。",
+      "この料理はあなたがひとりでに作ったんですか。",
+      "うちの子はピアノで遊んでいて、ひとりでにひけるようになった。",
+      "サクラの花がひとりでに咲き、散っていった。"
+    ],
+    "correct_option": 3,
+    "translation": "Con tôi chơi đàn piano rồi tự nhiên mà biết chơi được.",
+    "explanation": "独りでに（ひとりでに） [ĐỘC]: Tự nhiên mà thành (không cần ai dạy, không có tác động ngoài) | ひとりでに chỉ việc tự nhiên thành ra, không có tác động bên ngoài (tự biết, tự mở). Câu 3: chơi đàn rồi tự nhiên biết chơi được, không qua dạy dỗ. | Câu sai: 1 Trẻ đi một mình phải dùng ひとりで, không phải ひとりでに. 2 Tự mình làm ra phải dùng 自分で・ひとりで. 4 Hoa nở theo tự nhiên phải dùng 自然に."
+  },
+  {
+    "id": 1244,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 144,
+    "target_word": "やたらに",
+    "question": "Cách dùng đúng của từ 「やたらに」:",
+    "options": [
+      "明日の朝、早く出かけるので、やたらにねよう。",
+      "やたらに他人のものを使うのはよくないですよ。",
+      "昨日のパーティーはやたらに楽しかった。",
+      "庭にやたらに花を植えたので、とてもきれいだ。"
+    ],
+    "correct_option": 2,
+    "translation": "Tùy tiện sử dụng đồ của người khác là không tốt đâu.",
+    "explanation": "やたらに（やたらに）: Bừa bãi, tùy tiện, quá mức | やたらに chỉ hành động bừa bãi không suy nghĩ, hoặc mức độ quá đáng (thường mang nghĩa tiêu cực). Câu 2: tùy tiện dùng đồ người khác là không tốt. | Câu sai: 1 Đi ngủ sớm phải dùng 早くねよう. 3 Rất vui phải dùng とても楽しかった. 4 Trồng bừa bãi thì không thể kết luận là đẹp được."
+  },
+  {
+    "id": 1245,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 145,
+    "target_word": "いちいち",
+    "question": "Cách dùng đúng của từ 「いちいち」:",
+    "options": [
+      "すみません、この三つ、いちいち包んでいただけますか。",
+      "小山さん、いちいち親切にしてくれてありがとう。",
+      "うちの親は私のやることにいちいち文句をつける。",
+      "棚の上には、思い出の品がいちいちならんでいる。"
+    ],
+    "correct_option": 3,
+    "translation": "Bố mẹ tôi cứ việc gì tôi làm cũng chê bai từng li từng tí.",
+    "explanation": "いちいち（いちいち）: Từng li từng tí (thường đi với phàn nàn, khó chịu) | いちいち nhấn mạnh 'cái gì cũng, từng chuyện nhỏ cũng', thường đi với 文句・注意 mang sắc thái khó chịu. Câu 3: việc gì bố mẹ cũng chê bai. | Câu sai: 1 Gói từng cái một phải dùng 一つずつ包む. 2 Cảm ơn không dùng いちいち (mang sắc thái khó chịu). 4 Xếp ngay ngắn phải dùng きちんと並んでいる."
+  },
+  {
+    "id": 1246,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 146,
+    "target_word": "少しも",
+    "question": "Cách dùng đúng của từ 「少しも」:",
+    "options": [
+      "いろいろ忙しいのは分かっているが、少しも私の話を聞いてほしい。",
+      "おもしろいと聞いて読んだ本は、少しもつまらなかった。",
+      "10 年ぶりに会った彼女は、少しも変わっていなかった。",
+      "フランス語はあまりうまくないが、少しも話せる。"
+    ],
+    "correct_option": 3,
+    "translation": "10 năm không gặp, cô ấy không thay đổi tí nào.",
+    "explanation": "少しも（すこしも） [THIỂU]: Một chút cũng không (luôn đi với phủ định) | 少しも luôn đi với phủ định, nhấn mạnh 'hoàn toàn không'. Câu 3: sau 10 năm không gặp, cô ấy hoàn toàn không thay đổi. | Câu sai: 1 Muốn nói 'dù chỉ một chút cũng muốn nghe' phải dùng 少しでも. 2 Cách nói vòng vo, không tự nhiên khi muốn khẳng định sách hay. 4 少しも không đi với khẳng định 話せる (phải dùng 少しは話せる)."
+  },
+  {
+    "id": 1247,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 147,
+    "target_word": "それとも",
+    "question": "Cách dùng đúng của từ 「それとも」:",
+    "options": [
+      "箱の中身はスカーフ、それともセーターでしょう。",
+      "18 歳未満の場合は父親、それとも母親の許可が必要です。",
+      "あしたうかがいます。それともあさってになるかもしれません。",
+      "あなたが知りたいのは住所ですが、それとも電話番号ですか。"
+    ],
+    "correct_option": 4,
+    "translation": "Bạn muốn biết địa chỉ hay là số điện thoại?",
+    "explanation": "それとも（それとも）: Hay là, hoặc (lựa chọn trong câu hỏi) | それとも nối hai lựa chọn trong câu hỏi, dạng Aですか、それともBですか. Câu 4: muốn biết địa chỉ hay số điện thoại? | Câu sai: 1 Câu phỏng đoán với でしょう không phải câu hỏi lựa chọn. 2 Điều kiện cần giấy phép của cha hoặc mẹ phải dùng または. 3 Nối hai câu riêng biệt phải dùng もしくは, không phải それとも."
+  },
+  {
+    "id": 1248,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 148,
+    "target_word": "たまたま",
+    "question": "Cách dùng đúng của từ 「たまたま」:",
+    "options": [
+      "ぼくはひまがあると、たまたま映画を見る。",
+      "たまたま遊びに来てください。",
+      "弟はたまたまいたずらをする。",
+      "きのうはたまたま父と同じバスで帰った。"
+    ],
+    "correct_option": 4,
+    "translation": "Hôm qua tôi tình cờ về cùng xe buýt với bố.",
+    "explanation": "たまたま（たまたま）: Tình cờ, ngẫu nhiên | たまたま chỉ sự trùng hợp ngẫu nhiên xảy ra một lần, không phải thói quen. Câu 4: hôm qua tình cờ về cùng xe buýt với bố. | Câu sai: 1 Thói quen khi rảnh phải dùng よく映画を見る. 2 Lời mời đến chơi phải dùng ぜひ遊びに来てください. 3 Hay nghịch ngợm phải dùng よくいたずらをする."
+  },
+  {
+    "id": 1249,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 149,
+    "target_word": "いまに",
+    "question": "Cách dùng đúng của từ 「いまに」:",
+    "options": [
+      "明日では間に合わないので、いまに掃除してしまってください。",
+      "もう勝負は始まったのだから、いまにやめたいと言っても遅すぎる。",
+      "最後のテストが終わったら、いまに覚えていたことを全部忘れた。",
+      "毎日休まずけいこ(khổ luyện)をしていれば、いまに上手になるよ。"
+    ],
+    "correct_option": 4,
+    "translation": "Nếu ngày nào cũng khổ luyện mà không nghỉ ngơi thì chẳng mấy chốc sẽ giỏi lên thôi.",
+    "explanation": "いまに（いまに） [KIM]: Chẳng mấy chốc, rồi sẽ (tương lai gần) | いまに chỉ kết quả sẽ đến trong tương lai gần nếu tiếp tục làm gì đó. Câu 4: ngày nào cũng luyện tập thì chẳng mấy chốc sẽ giỏi. | Câu sai: 1 Ngay bây giờ phải dùng 今すぐ掃除してください. 2 Chuyện đã rồi, muốn rút lui phải dùng 今さらやめたいと言っても. 3 Đã quên trong quá khứ thì không dùng いまに (chỉ tương lai)."
+  },
+  {
+    "id": 1250,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 150,
+    "target_word": "だらけ",
+    "question": "Cách dùng đúng của từ 「だらけ」:",
+    "options": [
+      "彼の部屋は汚いだらけだ。",
+      "彼の部屋を散らかしだらけだ。",
+      "彼の部屋は不潔だらけだ。",
+      "彼の部屋はゴミだらけだ。"
+    ],
+    "correct_option": 4,
+    "translation": "Phòng anh ấy toàn là rác.",
+    "explanation": "だらけ（だらけ）: Toàn là… (thường là thứ tiêu cực) | だらけ gắn sau danh từ, chỉ trạng thái đầy những thứ (thường xấu) đó. Câu 4: phòng toàn là rác. | Câu sai: 1 だらけ không gắn sau tính từ い (汚いだらけ là sai). 2 Câu sai ngữ pháp; だらけ cần danh từ đứng trước. 3 だらけ không gắn sau tính từ な (不潔だらけ là sai)."
+  },
+  {
+    "id": 1251,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 151,
+    "target_word": "〜たて",
+    "question": "Cách dùng đúng của từ 「〜たて」:",
+    "options": [
+      "彼の話したては父親にそっくりだ。",
+      "ご飯を食べたてにして、どこへ行くの。",
+      "パソコンを使いたてにするのは難しい。",
+      "料理はできたてがおいしい。"
+    ],
+    "correct_option": 4,
+    "translation": "Món ăn vừa nấu xong thì ngon.",
+    "explanation": "〜たて（たて）: Vừa mới (làm xong — với động từ chế tạo, sản xuất) | 〜たて gắn sau động từ chỉ chế tạo, nấu nướng, sản xuất để chỉ 'vừa mới xong còn tươi mới'. Câu 4: できたて = vừa nấu xong. | Câu sai: 1 話す không phải động từ chế tạo nên không có 話したて. 2 Ăn xong phải dùng 食べたばかり, không phải 食べたて. 3 使う không phải động từ chế tạo nên không có 使いたて."
+  },
+  {
+    "id": 1252,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 152,
+    "target_word": "つまらないものですが",
+    "question": "Cách dùng đúng của từ 「つまらないものですが」:",
+    "options": [
+      "よくいらっしゃいました。 つまらないものですが、お元気でしたか。",
+      "つまらないものですが、どうぞゆっくりしていってください。",
+      "これ、つまらないものですが、よろしかったらどうぞ。",
+      "ありがとうございます。つまらないものですが、遠慮なくいただき ます。"
+    ],
+    "correct_option": 3,
+    "translation": "Đây là món quà nhỏ mọn, nếu được thì xin mời nhận.",
+    "explanation": "つまらないものですが: Câu khiêm tốn khi tặng quà: món quà nhỏ mọn này | つまらないものですが là câu khiêm tốn của NGƯỜI TẶNG khi đưa quà. Câu 3: vừa đưa quà vừa nói khiêm tốn. | Câu sai: 1 Chỉ chào hỏi, không tặng gì thì không dùng câu này. 2 Mời ở lại chơi không phải tặng quà nên không dùng. 4 Người NHẬN quà không nói câu này (đây là câu của người tặng)."
+  },
+  {
+    "id": 1253,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 153,
+    "target_word": "席をはずす",
+    "question": "Cách dùng đúng của từ 「席をはずす」:",
+    "options": [
+      "課長の鈴木はあいにく今、席をはずしております。",
+      "課長の鈴木が席をはずしてお伺いいたします。",
+      "バスで老人に席をはずした。",
+      "朝のラッシュ時、電車は席をはずして運行している。"
+    ],
+    "correct_option": 1,
+    "translation": "Rất tiếc, hiện giờ trưởng phòng Suzuki đã rời khỏi chỗ làm việc.",
+    "explanation": "席をはずす（せきをはずす） [TỊCH]: Rời khỏi chỗ làm việc (tạm ra ngoài) | 席をはずす chỉ việc tạm rời khỏi chỗ làm việc, dùng trong giao tiếp lịch sự khi người cần gặp vắng mặt. Câu 1 đúng mẫu này. | Câu sai: 2 はずす không có nghĩa 'đi đến thăm ai'. 3 Nhường ghế trên xe buýt phải dùng 席をゆずる. 4 Tàu chạy không liên quan đến 席をはずす."
+  },
+  {
+    "id": 1254,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 154,
+    "target_word": "ゴマをする",
+    "question": "Cách dùng đúng của từ 「ゴマをする」:",
+    "options": [
+      "部長は正直に社長にゴマをすった。",
+      "上司にゴマをすらないように、相談にのった。",
+      "彼は上司にゴマをすりながら出世した。",
+      "疲れたのでちょっとゴマをすってもいいでしょうか。"
+    ],
+    "correct_option": 3,
+    "translation": "Anh ta vừa nịnh nọt cấp trên vừa thăng tiến.",
+    "explanation": "ゴマをする [HỒ MA]: Nịnh nọt, bợ đỡ | ゴマをする là nịnh bợ cấp trên một cách không thật lòng để lấy lòng, thăng tiến. Câu 3: vừa nịnh cấp trên vừa thăng tiến. | Câu sai: 1 Nịnh bợ thì không thể đi với 正直に (thật thà). 2 相談にのる (cùng bàn bạc) không liên quan đến việc nịnh. 4 Mệt thì xin nghỉ chứ không xin 'nịnh một chút'."
+  },
+  {
+    "id": 1255,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 155,
+    "target_word": "やけど",
+    "question": "Cách dùng đúng của từ 「やけど」:",
+    "options": [
+      "彼は彼女にふられてから、やけどになっている。",
+      "その火事のために、彼女は大きなやけどをした。",
+      "甘いものを食べすぎて、胸がやけどしている。",
+      "高層ビルから見える東京のやけどがとても美しかった。"
+    ],
+    "correct_option": 2,
+    "translation": "Vì vụ hỏa hoạn nên cô ấy đã bị bỏng nặng.",
+    "explanation": "やけど（やけど） [HỎA THƯƠNG]: Vết bỏng | やけど là vết bỏng do lửa/nước nóng gây ra. Câu 2: vì hỏa hoạn nên bị bỏng nặng. | Câu sai: 1 Thất tình trở nên liều lĩnh phải dùng やけになる, không phải やけど. 3 Ợ nóng, nóng rát ngực phải dùng 胸やけ. 4 Cảnh đêm Tokyo phải dùng 夜景."
+  },
+  {
+    "id": 1256,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 156,
+    "target_word": "ほこり",
+    "question": "Cách dùng đúng của từ 「ほこり」:",
+    "options": [
+      "部屋の隅すみにほこりが積もっている。",
+      "寒いと思ったら、ほこりが降ってきた。",
+      "服にコーヒーのほこりがついてしまった。",
+      "タバコのほこりを外に出してください。"
+    ],
+    "correct_option": 1,
+    "translation": "Bụi tích tụ ở các góc phòng.",
+    "explanation": "ほこり（ほこり）: Bụi | ほこり là bụi bám trong nhà, góc phòng, lâu ngày tích lại. Câu 1: bụi tích tụ ở các góc phòng. | Câu sai: 2 Trời lạnh thì tuyết rơi chứ không phải bụi rơi. 3 Vết cà phê dính áo phải dùng しみ. 4 Khói thuốc phải dùng 煙, không phải ほこり."
+  },
+  {
+    "id": 1257,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 157,
+    "target_word": "麓",
+    "question": "Cách dùng đúng của từ 「麓」:",
+    "options": [
+      "ビルのふもとの小さなレストランで食事をしました。",
+      "山のふもとに小さな村があります。",
+      "足のふもとの小さな石につまずいてころんでしまった。",
+      "大きな木のふもとに小さな花が咲いていた。"
+    ],
+    "correct_option": 2,
+    "translation": "Ở chân núi có một ngôi làng nhỏ.",
+    "explanation": "麓（ふもと） [LỘC]: Chân núi | ふもと chỉ vùng chân núi. Câu 2: dưới chân núi có ngôi làng nhỏ. | Câu sai: 1 Chân tòa nhà phải dùng ビルの下・そば. 3 Dưới chân mình phải dùng 足もと. 4 Gốc cây phải dùng 木の根もと."
+  },
+  {
+    "id": 1258,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 158,
+    "target_word": "スライド",
+    "question": "Cách dùng đúng của từ 「スライド」:",
+    "options": [
+      "予定を 1 日ずつスライドさせる。",
+      "頭が悪くて、スライドだけ高い。",
+      "肉と野菜をすべてスライドする。",
+      "東京へのスライドは午後になる。"
+    ],
+    "correct_option": 1,
+    "translation": "Dời lịch trình từng ngày một.",
+    "explanation": "スライド（スライド）: Dời lịch trình, trượt (khỏi kế hoạch) | スライドさせる dùng khi dời lịch trình sang thời điểm khác. Câu 1: dời dự định từng ngày một. | Câu sai: 2 Tự ái cao phải dùng プライドだけが高い. 3 Thái lát thịt và rau phải dùng スライスする. 4 Khởi hành đi Tokyo phải dùng 出発."
+  },
+  {
+    "id": 1259,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 159,
+    "target_word": "スピード",
+    "question": "Cách dùng đúng của từ 「スピード」:",
+    "options": [
+      "このガラスはスピードを増してあるので、ボールをぶつけても割れませ ん。",
+      "この火山のエネルギーはこのところスピードを増してきています。",
+      "夏が近づくにつれ、気温はスピードを増してきた。",
+      "トラックは徐徐にスピードを増していった。"
+    ],
+    "correct_option": 4,
+    "translation": "Chiếc xe tải dần dần tăng tốc độ.",
+    "explanation": "スピード（スピード）: Tốc độ, vận tốc | スピードを増す dùng cho vật chuyển động tăng tốc dần. Câu 4: xe tải dần dần tăng tốc độ. | Câu sai: 1 Kính bền, chịu va đập phải dùng 強度を増してある. 2 Núi lửa hoạt động mạnh lên phải dùng 活発化. 3 Nhiệt độ tăng lên phải dùng 上昇."
+  },
+  {
+    "id": 1260,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 160,
+    "target_word": "スケジュール",
+    "question": "Cách dùng đúng của từ 「スケジュール」:",
+    "options": [
+      "来月のスケジュールを、早めに決めよう。",
+      "本日の会議のスケジュールは、私が務める。",
+      "彼がスピーチをするスケジュールになった。",
+      "来週の天気のスケジュールが発表になった。"
+    ],
+    "correct_option": 1,
+    "translation": "Hãy quyết định sớm lịch trình cho tháng sau.",
+    "explanation": "スケジュール（スケジュール）: Lịch trình, thời khóa biểu | スケジュール là lịch trình làm việc/học tập, đi với 決める・立てる・調整する. Câu 1: quyết định sớm lịch tháng sau. | Câu sai: 2 Chủ trì cuộc họp phải dùng 司会を務める. 3 Đến lượt phát biểu phải dùng 順番になった. 4 Thời tiết phải dùng 天気予報."
+  },
+  {
+    "id": 1261,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 161,
+    "target_word": "ユーモア",
+    "question": "Cách dùng đúng của từ 「ユーモア」:",
+    "options": [
+      "木村さんはいつもユーモアばかり言っていて、感じが悪い。",
+      "大木さんはユーモアのある人で、一緒にいるといつも楽しい。",
+      "山口さんは授業中よくユーモアをして、先生に怒られている。",
+      "村山さんは仕事に対してユーモアは持っているのだが、うまくいかないことが多い。"
+    ],
+    "correct_option": 2,
+    "translation": "Anh Ooki là người có khiếu hài hước, ở cùng anh ấy lúc nào cũng vui.",
+    "explanation": "ユーモア（ユーモア）: Khiếu hài hước | ユーモアのある人 = người có khiếu hài hước, khiến người xung quanh vui vẻ. Câu 2 đúng mẫu này. | Câu sai: 1 Nói đùa phải dùng 冗談ばかり言う; ユーモア không đi với 言う. 3 Đùa giỡn trong giờ học phải dùng ふざける. 4 Thái độ với công việc không dùng ユーモア (phải dùng やる気・責任感)."
+  },
+  {
+    "id": 1262,
+    "level": "N2",
+    "mondai": 6,
+    "exam_period": "162 Dùng pháp N2 (Mondai 6)",
+    "q_num": 162,
+    "target_word": "ドライブ",
+    "question": "Cách dùng đúng của từ 「ドライブ」:",
+    "options": [
+      "雨が降っていたので、駅まで息子をドライブしてやった。",
+      "家族を海の近くをドライブするのが、休日の楽しみだ。",
+      "オートバイをドライブするには、特別な免許が必要だ。",
+      "子供のころ、飛行機をドライブするのが夢だった。"
+    ],
+    "correct_option": 2,
+    "translation": "Lái xe dạo cùng gia đình gần biển là niềm vui ngày nghỉ.",
+    "explanation": "ドライブ（ドライブ）: Lái xe đi chơi (bằng ô tô) | ドライブ là lái xe đi dạo/chơi bằng ô tô. Câu 2: lái xe dạo gần biển cùng gia đình là niềm vui ngày nghỉ. | Câu sai: 1 Đưa con đến ga bằng xe phải dùng 車で送ってやった. 3 Lái xe máy phải dùng 運転する. 4 Lái máy bay phải dùng 操縦する. 検品注記Câu 2 in thừa を (家族を海の近くを), có lẽ là 家族と."
+  }
+]

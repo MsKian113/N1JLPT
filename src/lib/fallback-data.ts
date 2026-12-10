@@ -47,22 +47,45 @@ export function loadFallbackData() {
       level: "N2" as const,
     }));
 
-    const vN1 = readJsonFile<VocabQuizItem[]>("vocab_n1_quiz.json").map((v) => ({
+    const sN1 = readJsonFile<StarQuestionItem[]>("star_n1.json").map((s) => ({
+      ...s,
+      level: "N1" as const,
+    }));
+    const sN2 = readJsonFile<StarQuestionItem[]>("star_n2.json").map((s) => ({
+      ...s,
+      level: "N2" as const,
+    }));
+    const sN3 = readJsonFile<StarQuestionItem[]>("star_n3.json").map((s) => ({
+      ...s,
+      level: "N3" as const,
+    }));
+
+    const vN1 = [
+      ...readJsonFile<VocabQuizItem[]>("vocab_n1_quiz.json"),
+      ...readJsonFile<VocabQuizItem[]>("vocab_n1_extra.json"),
+    ].map((v) => ({
       ...v,
       level: "N1" as const,
     }));
-    const vN3 = readJsonFile<VocabQuizItem[]>("vocab_n3_quiz.json").map((v) => ({
+    const vN2 = readJsonFile<VocabQuizItem[]>("vocab_n2_quiz.json").map((v) => ({
+      ...v,
+      level: "N2" as const,
+    }));
+    const vN3 = [
+      ...readJsonFile<VocabQuizItem[]>("vocab_n3_kanji.json"),
+      ...readJsonFile<VocabQuizItem[]>("vocab_n3_quiz.json"),
+    ].map((v) => ({
       ...v,
       level: "N3" as const,
     }));
 
     cachedFallback = {
-      starQuestions: readJsonFile<StarQuestionItem[]>("star_n1.json"),
+      starQuestions: [...sN1, ...sN2, ...sN3],
       grammarPoints: [...gN1, ...gN2, ...gN3],
       grammarQuiz: [...qN1, ...qN2],
       readingPassages: readJsonFile<ReadingPassage[]>("grammar_n1_reading.json"),
       tapReadings: readJsonFile<TapReadingPassage[]>("tap_reading.json"),
-      vocabQuiz: [...vN1, ...vN3],
+      vocabQuiz: [...vN1, ...vN2, ...vN3],
     };
   }
   return cachedFallback;

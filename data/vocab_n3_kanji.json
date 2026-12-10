@@ -1,0 +1,7652 @@
+[
+  {
+    "id": 2501,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 1",
+    "q_num": 1,
+    "target_word": "調査",
+    "question": "その町の人口を【調査】します。",
+    "options": [
+      "ちょうさ",
+      "ちょうさつ",
+      "ちょさ",
+      "ちょさつ"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. ちょうさ (Từ hỏi: 調査)"
+  },
+  {
+    "id": 2502,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 1",
+    "q_num": 2,
+    "target_word": "預け",
+    "question": "入り口でコートを【預け】た。",
+    "options": [
+      "あすけた",
+      "とどけた",
+      "あずけた",
+      "ととけた"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. あずけた (Từ hỏi: 預け)"
+  },
+  {
+    "id": 2503,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 1",
+    "q_num": 3,
+    "target_word": "裏",
+    "question": "わたしの家の【裏】は幼稚園です。",
+    "options": [
+      "うら",
+      "よこ",
+      "かげ",
+      "そば"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. うら (Từ hỏi: 裏)"
+  },
+  {
+    "id": 2504,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 1",
+    "q_num": 4,
+    "target_word": "若く",
+    "question": "【若く】見られることはいいことばかりではない。",
+    "options": [
+      "さむく",
+      "わかく",
+      "こわく",
+      "わるく"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. わかく (Từ hỏi: 若く)"
+  },
+  {
+    "id": 2505,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 1",
+    "q_num": 5,
+    "target_word": "相談",
+    "question": "留学について両親に【相談】した。",
+    "options": [
+      "しょうたん",
+      "しょうだん",
+      "そうたん",
+      "そうだん"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. そうだん (Từ hỏi: 相談)"
+  },
+  {
+    "id": 2506,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 1",
+    "q_num": 6,
+    "target_word": "命令",
+    "question": "そういう【命令】するような言い方はやめてほしい。",
+    "options": [
+      "めれん",
+      "めいれん",
+      "めれい",
+      "めいれい"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. めいれい (Từ hỏi: 命令)"
+  },
+  {
+    "id": 2507,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 1",
+    "q_num": 7,
+    "target_word": "燃え",
+    "question": "これはよく【燃え】ます。",
+    "options": [
+      "にえます",
+      "ひえます",
+      "きえます",
+      "もえます"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. もえます (Từ hỏi: 燃え)"
+  },
+  {
+    "id": 2508,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 1",
+    "q_num": 8,
+    "target_word": "下線",
+    "question": "重要な所に赤で【下線】を引いてください。",
+    "options": [
+      "かぜん",
+      "かせん",
+      "げぜん",
+      "げせん"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. かせん (Từ hỏi: 下線)"
+  },
+  {
+    "id": 2509,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 1",
+    "q_num": 9,
+    "target_word": "払っ",
+    "question": "会費は山下くんに【払っ】てください。",
+    "options": [
+      "ひろって",
+      "くばって",
+      "はらって",
+      "かざって"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. はらって (Từ hỏi: 払っ)"
+  },
+  {
+    "id": 2510,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 1",
+    "q_num": 10,
+    "target_word": "個人",
+    "question": "これは【個人】の力でできるものではない。",
+    "options": [
+      "こうじん",
+      "こじん",
+      "こにん",
+      "こうにん"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. こじん (Từ hỏi: 個人)"
+  },
+  {
+    "id": 2511,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 2",
+    "q_num": 11,
+    "target_word": "種類",
+    "question": "この店はケーキの【種類】が多い。",
+    "options": [
+      "しゅれい",
+      "じゅれい",
+      "しゅるい",
+      "じゅるい"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. しゅるい (Từ hỏi: 種類)"
+  },
+  {
+    "id": 2512,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 2",
+    "q_num": 12,
+    "target_word": "疑っ",
+    "question": "わたしは自分の目を【疑っ】た。",
+    "options": [
+      "ことわった",
+      "うたがった",
+      "きらった",
+      "おこった"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. うたがった (Từ hỏi: 疑っ)"
+  },
+  {
+    "id": 2513,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 2",
+    "q_num": 13,
+    "target_word": "悲し",
+    "question": "「結婚なんかしない」と言ったら母は【悲し】そうだった。",
+    "options": [
+      "やさしそう",
+      "きびしそう",
+      "さびしそう",
+      "かなしそう"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. かなしそう (Từ hỏi: 悲し)"
+  },
+  {
+    "id": 2514,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 2",
+    "q_num": 14,
+    "target_word": "助け",
+    "question": "彼は市長を【助け】て市政を再建した。",
+    "options": [
+      "うけて",
+      "とどけて",
+      "たすけて",
+      "かたづけて"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. たすけて (Từ hỏi: 助け)"
+  },
+  {
+    "id": 2515,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 2",
+    "q_num": 15,
+    "target_word": "遊ぶ",
+    "question": "今は【遊ぶ】気分じゃない。",
+    "options": [
+      "よぶ",
+      "あそぶ",
+      "まなぶ",
+      "さけぶ"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. あそぶ (Từ hỏi: 遊ぶ)"
+  },
+  {
+    "id": 2516,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 2",
+    "q_num": 16,
+    "target_word": "休日",
+    "question": "山田さんはときどき【休日】出勤します。",
+    "options": [
+      "しゅくじつ",
+      "きゅうじつ",
+      "きゅうにち",
+      "しゅくにち"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. きゅうじつ (Từ hỏi: 休日)"
+  },
+  {
+    "id": 2517,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 2",
+    "q_num": 17,
+    "target_word": "計算",
+    "question": "母は店の売り上げを【計算】している。",
+    "options": [
+      "けいかく",
+      "けいざん",
+      "けいさん",
+      "けいがく"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. けいさん (Từ hỏi: 計算)"
+  },
+  {
+    "id": 2518,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 2",
+    "q_num": 18,
+    "target_word": "冷え",
+    "question": "このビールはまだ【冷え】ていないよ。",
+    "options": [
+      "ひえて",
+      "うえて",
+      "もえて",
+      "にえて"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. ひえて (Từ hỏi: 冷え)"
+  },
+  {
+    "id": 2519,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 2",
+    "q_num": 19,
+    "target_word": "訓練",
+    "question": "彼はパイロットになるための【訓練】を受けた。",
+    "options": [
+      "ぐんれい",
+      "ぐんれん",
+      "くんれい",
+      "くんれん"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. くんれん (Từ hỏi: 訓練)"
+  },
+  {
+    "id": 2520,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 2",
+    "q_num": 20,
+    "target_word": "申し込み",
+    "question": "チケットの【申し込み】をインターネットで行った。",
+    "options": [
+      "もしくみ",
+      "もしこみ",
+      "もうしくみ",
+      "もうしこみ"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. もうしこみ (Từ hỏi: 申し込み)"
+  },
+  {
+    "id": 2521,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 3",
+    "q_num": 21,
+    "target_word": "岩",
+    "question": "【岩】の多い山に登りました。",
+    "options": [
+      "かい",
+      "いわ",
+      "すな",
+      "どろ"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. いわ (Từ hỏi: 岩)"
+  },
+  {
+    "id": 2522,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 3",
+    "q_num": 22,
+    "target_word": "留守",
+    "question": "しばらく旅行で【留守】にします。",
+    "options": [
+      "りゅうす",
+      "しゅうしゅ",
+      "るす",
+      "るしゅ"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. るす (Từ hỏi: 留守)"
+  },
+  {
+    "id": 2523,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 3",
+    "q_num": 23,
+    "target_word": "未来",
+    "question": "【未来】には人類は月に住むようになるかもしれない。",
+    "options": [
+      "みいらい",
+      "みらい",
+      "しょうらい",
+      "しょらい"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. みらい (Từ hỏi: 未来)"
+  },
+  {
+    "id": 2524,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 3",
+    "q_num": 24,
+    "target_word": "各駅",
+    "question": "この列車は【各駅】に停車する。",
+    "options": [
+      "かくえき",
+      "がくえき",
+      "きゃくえき",
+      "ぎゃくえき"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. かくえき (Từ hỏi: 各駅)"
+  },
+  {
+    "id": 2525,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 3",
+    "q_num": 25,
+    "target_word": "換え",
+    "question": "窓を開けて空気を【換え】てください。",
+    "options": [
+      "つたえて",
+      "くわえて",
+      "つかまえて",
+      "かえて"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. かえて (Từ hỏi: 換え)"
+  },
+  {
+    "id": 2526,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 3",
+    "q_num": 26,
+    "target_word": "得意",
+    "question": "山本さんは数学が【得意】です。",
+    "options": [
+      "とくい",
+      "とうい",
+      "どくい",
+      "どうい"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. とくい (Từ hỏi: 得意)"
+  },
+  {
+    "id": 2527,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 3",
+    "q_num": 27,
+    "target_word": "結ん",
+    "question": "これをリボンで【結ん】でください。",
+    "options": [
+      "たたんで",
+      "むすんで",
+      "つつんで",
+      "ならんで"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. むすんで (Từ hỏi: 結ん)"
+  },
+  {
+    "id": 2528,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 3",
+    "q_num": 28,
+    "target_word": "汚く",
+    "question": "川の水はごみで【汚く】なっています。",
+    "options": [
+      "せまく",
+      "うるさく",
+      "くさく",
+      "きたなく"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. きたなく (Từ hỏi: 汚く)"
+  },
+  {
+    "id": 2529,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 3",
+    "q_num": 29,
+    "target_word": "税金",
+    "question": "その国は【税金】が高い。",
+    "options": [
+      "せいきん",
+      "せっきん",
+      "ぜいきん",
+      "ぜっきん"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. ぜいきん (Từ hỏi: 税金)"
+  },
+  {
+    "id": 2530,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 3",
+    "q_num": 30,
+    "target_word": "独立",
+    "question": "姉は親から【独立】して生計を立てている。",
+    "options": [
+      "どくりつ",
+      "とくりつ",
+      "どくれつ",
+      "とくれつ"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. どくりつ (Từ hỏi: 独立)"
+  },
+  {
+    "id": 2531,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 4",
+    "q_num": 31,
+    "target_word": "印象",
+    "question": "この絵を見て強い【印象】を受けた。",
+    "options": [
+      "いんしょう",
+      "いんしょ",
+      "いんそう",
+      "いんぞう"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. いんしょう (Từ hỏi: 印象)"
+  },
+  {
+    "id": 2532,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 4",
+    "q_num": 32,
+    "target_word": "交流",
+    "question": "あの人たちとは【交流】がない。",
+    "options": [
+      "ごうりゅ",
+      "こうりゅう",
+      "こうりゅ",
+      "ごうりゅう"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. こうりゅう (Từ hỏi: 交流)"
+  },
+  {
+    "id": 2533,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 4",
+    "q_num": 33,
+    "target_word": "勝っ",
+    "question": "ぼくはどんなけんかにも【勝っ】たことがない。",
+    "options": [
+      "かった",
+      "かざった",
+      "おった",
+      "のこった"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. かった (Từ hỏi: 勝っ)"
+  },
+  {
+    "id": 2534,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 4",
+    "q_num": 34,
+    "target_word": "駐車",
+    "question": "【駐車】は30分以内です。",
+    "options": [
+      "しゅうしゃ",
+      "しゅしゃ",
+      "ちゅしゃ",
+      "ちゅうしゃ"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. ちゅうしゃ (Từ hỏi: 駐車)"
+  },
+  {
+    "id": 2535,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 4",
+    "q_num": 35,
+    "target_word": "制服",
+    "question": "そのレストランの人はみんな同じ【制服】を着ている。",
+    "options": [
+      "せいふう",
+      "せいふく",
+      "ようふう",
+      "ようふく"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. せいふく (Từ hỏi: 制服)"
+  },
+  {
+    "id": 2536,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 4",
+    "q_num": 36,
+    "target_word": "改札",
+    "question": "【改札】の前で待ってるよ。",
+    "options": [
+      "かいさつ",
+      "かいせつ",
+      "けいさつ",
+      "けいせつ"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. かいさつ (Từ hỏi: 改札)"
+  },
+  {
+    "id": 2537,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 4",
+    "q_num": 37,
+    "target_word": "直接",
+    "question": "社長に【直接】お目にかかりたいのですが。",
+    "options": [
+      "ちょうぜつ",
+      "ちょくせつ",
+      "ちょくぜつ",
+      "ちょうせつ"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. ちょくせつ (Từ hỏi: 直接)"
+  },
+  {
+    "id": 2538,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 4",
+    "q_num": 38,
+    "target_word": "早退",
+    "question": "体調が悪いので【早退】します。",
+    "options": [
+      "そうてい",
+      "ぞうたい",
+      "そうたい",
+      "ぞうてい"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. そうたい (Từ hỏi: 早退)"
+  },
+  {
+    "id": 2539,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 4",
+    "q_num": 39,
+    "target_word": "到着",
+    "question": "列車は8時に東京駅に【到着】した。",
+    "options": [
+      "とうつく",
+      "とつく",
+      "とうちゃく",
+      "とちゃく"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. とうちゃく (Từ hỏi: 到着)"
+  },
+  {
+    "id": 2540,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 4",
+    "q_num": 40,
+    "target_word": "測っ",
+    "question": "昨日体重を【測っ】た。",
+    "options": [
+      "まもった",
+      "したがった",
+      "しまった",
+      "はかった"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. はかった (Từ hỏi: 測っ)"
+  },
+  {
+    "id": 2541,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 5",
+    "q_num": 41,
+    "target_word": "普通",
+    "question": "わたしは、【普通】朝食前に新聞を読みます。",
+    "options": [
+      "ふつつう",
+      "ふつう",
+      "ふうだん",
+      "ふだん"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. ふつう (Từ hỏi: 普通)"
+  },
+  {
+    "id": 2542,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 5",
+    "q_num": 42,
+    "target_word": "遅く",
+    "question": "あまり【遅く】ならないうちに帰ってきなさい。",
+    "options": [
+      "おそく",
+      "きたなく",
+      "みじかく",
+      "とおく"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. おそく (Từ hỏi: 遅く)"
+  },
+  {
+    "id": 2543,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 5",
+    "q_num": 43,
+    "target_word": "腰",
+    "question": "祖父は年のせいで少し【腰】が曲がっています。",
+    "options": [
+      "むね",
+      "かた",
+      "こし",
+      "くび"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. こし (Từ hỏi: 腰)"
+  },
+  {
+    "id": 2544,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 5",
+    "q_num": 44,
+    "target_word": "部分",
+    "question": "興味ある【部分】には下線を引いてください。",
+    "options": [
+      "ぶふん",
+      "ぶうぶん",
+      "ぶうふん",
+      "ぶぶん"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. ぶぶん (Từ hỏi: 部分)"
+  },
+  {
+    "id": 2545,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 5",
+    "q_num": 45,
+    "target_word": "塩",
+    "question": "トマトに【塩】をつけて食べた。",
+    "options": [
+      "まめ",
+      "こめ",
+      "あぶら",
+      "しお"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. しお (Từ hỏi: 塩)"
+  },
+  {
+    "id": 2546,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 5",
+    "q_num": 46,
+    "target_word": "位置",
+    "question": "このテーブルの【位置】を変えたほうがいいよ。",
+    "options": [
+      "とち",
+      "いち",
+      "とじ",
+      "いじ"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. いち (Từ hỏi: 位置)"
+  },
+  {
+    "id": 2547,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 5",
+    "q_num": 47,
+    "target_word": "商品",
+    "question": "その店はもうクリスマスの【商品】をならべている。",
+    "options": [
+      "せいひん",
+      "せひん",
+      "しょうひん",
+      "しょひん"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. しょうひん (Từ hỏi: 商品)"
+  },
+  {
+    "id": 2548,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 5",
+    "q_num": 48,
+    "target_word": "観客",
+    "question": "その試合に約3万人の【観客】が集まった。",
+    "options": [
+      "けんぎゃく",
+      "かんぎゃく",
+      "けんきゃく",
+      "かんきゃく"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. かんきゃく (Từ hỏi: 観客)"
+  },
+  {
+    "id": 2549,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 5",
+    "q_num": 49,
+    "target_word": "加え",
+    "question": "司会者が説明を【加え】ました。",
+    "options": [
+      "くわえました",
+      "かえました",
+      "おえました",
+      "つたえました"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. くわえました (Từ hỏi: 加え)"
+  },
+  {
+    "id": 2550,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 5",
+    "q_num": 50,
+    "target_word": "折れ",
+    "question": "転んで前歯が2本【折れ】た。",
+    "options": [
+      "われた",
+      "おれた",
+      "ぬれた",
+      "こわれた"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. おれた (Từ hỏi: 折れ)"
+  },
+  {
+    "id": 2551,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 6",
+    "q_num": 51,
+    "target_word": "線",
+    "question": "このえんぴつで【線】をかいてください。",
+    "options": [
+      "す",
+      "せん",
+      "え",
+      "もじ"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. せん (Từ hỏi: 線)"
+  },
+  {
+    "id": 2552,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 6",
+    "q_num": 52,
+    "target_word": "逃げ",
+    "question": "安全な場所へ【逃げ】てください。",
+    "options": [
+      "にげて",
+      "こげて",
+      "なげて",
+      "あげて"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. にげて (Từ hỏi: 逃げ)"
+  },
+  {
+    "id": 2553,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 6",
+    "q_num": 53,
+    "target_word": "卒業",
+    "question": "娘は来年【卒業】します。",
+    "options": [
+      "さつきょう",
+      "さつぎょう",
+      "そうきょう",
+      "そつぎょう"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. そつぎょう (Từ hỏi: 卒業)"
+  },
+  {
+    "id": 2554,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 6",
+    "q_num": 54,
+    "target_word": "恋しい",
+    "question": "こたつが【恋しい】季節になった。",
+    "options": [
+      "やさしい",
+      "こいしい",
+      "したしい",
+      "なつかしい"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. こいしい (Từ hỏi: 恋しい)"
+  },
+  {
+    "id": 2555,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 6",
+    "q_num": 55,
+    "target_word": "回し",
+    "question": "彼が腕をぐるぐる【回し】た。",
+    "options": [
+      "おした",
+      "まわした",
+      "のばした",
+      "おろした"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. まわした (Từ hỏi: 回し)"
+  },
+  {
+    "id": 2556,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 6",
+    "q_num": 56,
+    "target_word": "手術",
+    "question": "【手術】は成功した。",
+    "options": [
+      "しゅしゅつ",
+      "しゅじゅつ",
+      "てしゅつ",
+      "てじゅつ"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. しゅじゅつ (Từ hỏi: 手術)"
+  },
+  {
+    "id": 2557,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 6",
+    "q_num": 57,
+    "target_word": "転ん",
+    "question": "階段で【転ん】でしまった。",
+    "options": [
+      "はこんで",
+      "ふんで",
+      "ころんで",
+      "つつんで"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. ころんで (Từ hỏi: 転ん)"
+  },
+  {
+    "id": 2558,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 6",
+    "q_num": 58,
+    "target_word": "豆",
+    "question": "ゆでる前に【豆】を一晩水につけておいてください。",
+    "options": [
+      "いも",
+      "こな",
+      "まめ",
+      "かい"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. まめ (Từ hỏi: 豆)"
+  },
+  {
+    "id": 2559,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 6",
+    "q_num": 59,
+    "target_word": "努力",
+    "question": "彼の長年の【努力】が実った。",
+    "options": [
+      "ぎょうりょく",
+      "きょうりょく",
+      "とりょく",
+      "どりょく"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. どりょく (Từ hỏi: 努力)"
+  },
+  {
+    "id": 2560,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 6",
+    "q_num": 60,
+    "target_word": "血圧",
+    "question": "病院で【血圧】を測ってもらった。",
+    "options": [
+      "けつえき",
+      "けつあつ",
+      "ちいき",
+      "ちあつ"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. けつあつ (Từ hỏi: 血圧)"
+  },
+  {
+    "id": 2561,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 7",
+    "q_num": 61,
+    "target_word": "動作",
+    "question": "彼は【動作】がにぶい。",
+    "options": [
+      "とうさ",
+      "どうさ",
+      "とうさく",
+      "どうさく"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. どうさ (Từ hỏi: 動作)"
+  },
+  {
+    "id": 2562,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 7",
+    "q_num": 62,
+    "target_word": "包ん",
+    "question": "そのプレゼントはきれいな紙で【包ん】でありました。",
+    "options": [
+      "むすんで",
+      "あんで",
+      "つつんで",
+      "はこんで"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. つつんで (Từ hỏi: 包ん)"
+  },
+  {
+    "id": 2563,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 7",
+    "q_num": 63,
+    "target_word": "確か",
+    "question": "手紙はきのう【確か】に受け取りました。",
+    "options": [
+      "たしか",
+      "しずか",
+      "たじか",
+      "しすか"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. たしか (Từ hỏi: 確か)"
+  },
+  {
+    "id": 2564,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 7",
+    "q_num": 64,
+    "target_word": "機械",
+    "question": "池田さんは【機械】に弱いらしい。",
+    "options": [
+      "きかい",
+      "きけい",
+      "ぎかい",
+      "ぎけい"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. きかい (Từ hỏi: 機械)"
+  },
+  {
+    "id": 2565,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 7",
+    "q_num": 65,
+    "target_word": "禁煙",
+    "question": "あすから【禁煙】するつもりです。",
+    "options": [
+      "きねん",
+      "きえん",
+      "きんねん",
+      "きんえん"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. きんえん (Từ hỏi: 禁煙)"
+  },
+  {
+    "id": 2566,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 7",
+    "q_num": 66,
+    "target_word": "主要",
+    "question": "わたしは山本先生の講義の【主要】な点をメモした。",
+    "options": [
+      "しゅよ",
+      "じゅよ",
+      "しゅよう",
+      "じゅよう"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. しゅよう (Từ hỏi: 主要)"
+  },
+  {
+    "id": 2567,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 7",
+    "q_num": 67,
+    "target_word": "過去",
+    "question": "【過去】から学ぶことは多い。",
+    "options": [
+      "かこう",
+      "かきよ",
+      "かこ",
+      "かきょう"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. かこ (Từ hỏi: 過去)"
+  },
+  {
+    "id": 2568,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 7",
+    "q_num": 68,
+    "target_word": "共通",
+    "question": "音楽は人類に【共通】のことばだ。",
+    "options": [
+      "きょうつ",
+      "きょうつう",
+      "こうつ",
+      "こうつう"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. きょうつう (Từ hỏi: 共通)"
+  },
+  {
+    "id": 2569,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 7",
+    "q_num": 69,
+    "target_word": "丸い",
+    "question": "【丸い】皿を買った。",
+    "options": [
+      "まるい",
+      "ひくい",
+      "かるい",
+      "ほそい"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. まるい (Từ hỏi: 丸い)"
+  },
+  {
+    "id": 2570,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 7",
+    "q_num": 70,
+    "target_word": "方向",
+    "question": "駅はどちらの【方向】ですか。",
+    "options": [
+      "ほうほう",
+      "ほうこう",
+      "ほうぼう",
+      "ほうごう"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. ほうこう (Từ hỏi: 方向)"
+  },
+  {
+    "id": 2571,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 8",
+    "q_num": 71,
+    "target_word": "美しい",
+    "question": "少年は成長し【美しい】若者になった。",
+    "options": [
+      "こいしい",
+      "くるしい",
+      "うつくしい",
+      "おそろしい"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. うつくしい (Từ hỏi: 美しい)"
+  },
+  {
+    "id": 2572,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 8",
+    "q_num": 72,
+    "target_word": "横5",
+    "question": "この箱は【横5】0センチあります。",
+    "options": [
+      "よこ",
+      "たて",
+      "そば",
+      "うら"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. よこ (Từ hỏi: 横5)"
+  },
+  {
+    "id": 2573,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 8",
+    "q_num": 73,
+    "target_word": "商業",
+    "question": "江戸時代、大阪は【商業】の中心地だった。",
+    "options": [
+      "こうぎょ",
+      "こうぎょう",
+      "しょうぎょ",
+      "しょうぎょう"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. しょうぎょう (Từ hỏi: 商業)"
+  },
+  {
+    "id": 2574,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 8",
+    "q_num": 74,
+    "target_word": "留守",
+    "question": "彼女は旅行に行っていて【留守】だ。",
+    "options": [
+      "ふざい",
+      "ふさい",
+      "るす",
+      "るしゅ"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. るす (Từ hỏi: 留守)"
+  },
+  {
+    "id": 2575,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 8",
+    "q_num": 75,
+    "target_word": "根",
+    "question": "松の【根】はかなり遠いところまで伸びる。",
+    "options": [
+      "め",
+      "ね",
+      "は",
+      "かわ"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. ね (Từ hỏi: 根)"
+  },
+  {
+    "id": 2576,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 8",
+    "q_num": 76,
+    "target_word": "笑顔",
+    "question": "彼女は【笑顔】でわたしを迎えてくれた。",
+    "options": [
+      "えがん",
+      "えがお",
+      "しょうがん",
+      "しょうがお"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. えがお (Từ hỏi: 笑顔)"
+  },
+  {
+    "id": 2577,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 8",
+    "q_num": 77,
+    "target_word": "困っ",
+    "question": "彼は【困っ】ていた老人を助けた。",
+    "options": [
+      "よわって",
+      "しばって",
+      "とまって",
+      "こまって"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. こまって (Từ hỏi: 困っ)"
+  },
+  {
+    "id": 2578,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 8",
+    "q_num": 78,
+    "target_word": "疑問",
+    "question": "子どもはいろいろなことに【疑問】を持ちます。",
+    "options": [
+      "ぎもん",
+      "きもん",
+      "ぐもん",
+      "くもん"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. ぎもん (Từ hỏi: 疑問)"
+  },
+  {
+    "id": 2579,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 8",
+    "q_num": 79,
+    "target_word": "組ん",
+    "question": "秘書が社長の日程を【組ん】でいる。",
+    "options": [
+      "あんで",
+      "かこんで",
+      "くんで",
+      "つつんで"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. くんで (Từ hỏi: 組ん)"
+  },
+  {
+    "id": 2580,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 8",
+    "q_num": 80,
+    "target_word": "努力",
+    "question": "【努力】してもむだです。",
+    "options": [
+      "どうりょく",
+      "とうりょく",
+      "どりょく",
+      "とりょく"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. どりょく (Từ hỏi: 努力)"
+  },
+  {
+    "id": 2581,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 9",
+    "q_num": 81,
+    "target_word": "想像",
+    "question": "この話を聞いて彼が何と言うかは、容易に【想像】がつく。",
+    "options": [
+      "そうそう",
+      "そうぞう",
+      "そうしょう",
+      "そうじょう"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. そうぞう (Từ hỏi: 想像)"
+  },
+  {
+    "id": 2582,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 9",
+    "q_num": 82,
+    "target_word": "自然",
+    "question": "【自然】を守ることは人間を守ることです。",
+    "options": [
+      "しぜん",
+      "しねん",
+      "じぜん",
+      "じねん"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. しぜん (Từ hỏi: 自然)"
+  },
+  {
+    "id": 2583,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 9",
+    "q_num": 83,
+    "target_word": "覚え",
+    "question": "父が何と言ったかよく【覚え】ています。",
+    "options": [
+      "かんがえて",
+      "つかまえて",
+      "おぼえて",
+      "つたえて"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. おぼえて (Từ hỏi: 覚え)"
+  },
+  {
+    "id": 2584,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 9",
+    "q_num": 84,
+    "target_word": "浅い",
+    "question": "あまり泳げないので、いつもプールの【浅い】方で泳いでいる。",
+    "options": [
+      "ふかい",
+      "あさい",
+      "あつい",
+      "うすい"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. あさい (Từ hỏi: 浅い)"
+  },
+  {
+    "id": 2585,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 9",
+    "q_num": 85,
+    "target_word": "卒業",
+    "question": "彼は働きながら大学を【卒業】した。",
+    "options": [
+      "そつぎょう",
+      "そつぎょ",
+      "そつごう",
+      "そつご"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. そつぎょう (Từ hỏi: 卒業)"
+  },
+  {
+    "id": 2586,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 9",
+    "q_num": 86,
+    "target_word": "深く",
+    "question": "息を【深く】吸ってください。",
+    "options": [
+      "ながく",
+      "ふかく",
+      "だるく",
+      "ゆるく"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. ふかく (Từ hỏi: 深く)"
+  },
+  {
+    "id": 2587,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 9",
+    "q_num": 87,
+    "target_word": "発表",
+    "question": "3月に【発表】された論文です。",
+    "options": [
+      "はっぴょ",
+      "はっぴょう",
+      "はつひょ",
+      "はつひょう"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. はっぴょう (Từ hỏi: 発表)"
+  },
+  {
+    "id": 2588,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 9",
+    "q_num": 88,
+    "target_word": "首都",
+    "question": "大韓民国の【首都】はソウルです。",
+    "options": [
+      "しゅとう",
+      "しゅうと",
+      "しゅと",
+      "しゅうとう"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. しゅと (Từ hỏi: 首都)"
+  },
+  {
+    "id": 2589,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 9",
+    "q_num": 89,
+    "target_word": "空席",
+    "question": "こちらに3名様分の【空席】がございます。",
+    "options": [
+      "あいど",
+      "あいせき",
+      "くうど",
+      "くうせき"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. くうせき (Từ hỏi: 空席)"
+  },
+  {
+    "id": 2590,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 9",
+    "q_num": 90,
+    "target_word": "得意",
+    "question": "彼は料理が【得意】だ。",
+    "options": [
+      "どくい",
+      "どおくい",
+      "とくい",
+      "とおくい"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. とくい (Từ hỏi: 得意)"
+  },
+  {
+    "id": 2591,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 10",
+    "q_num": 91,
+    "target_word": "汚れたら",
+    "question": "布団は【汚れたら】洗いにくいです。",
+    "options": [
+      "かくれたら",
+      "おぼれたら",
+      "たおれたら",
+      "よごれたら"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. よごれたら (Từ hỏi: 汚れたら)"
+  },
+  {
+    "id": 2592,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 10",
+    "q_num": 92,
+    "target_word": "替えて",
+    "question": "このシャツをもっと小さいサイズのと【替えて】もらえますか。",
+    "options": [
+      "きえて",
+      "かえて",
+      "うえて",
+      "はえて"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. かえて (Từ hỏi: 替えて)"
+  },
+  {
+    "id": 2593,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 10",
+    "q_num": 93,
+    "target_word": "広告",
+    "question": "その店は新聞に【広告】を出した。",
+    "options": [
+      "こうこく",
+      "こうごく",
+      "こうこう",
+      "こうごう"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. こうこく (Từ hỏi: 広告)"
+  },
+  {
+    "id": 2594,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 10",
+    "q_num": 94,
+    "target_word": "文章",
+    "question": "君は【文章】が下手だ。",
+    "options": [
+      "もんしょ",
+      "もんしょう",
+      "ぶんしょ",
+      "ぶんしょう"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. ぶんしょう (Từ hỏi: 文章)"
+  },
+  {
+    "id": 2595,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 10",
+    "q_num": 95,
+    "target_word": "横断",
+    "question": "道路の【横断】には気をつけてください。",
+    "options": [
+      "よこたん",
+      "よこだん",
+      "おうたん",
+      "おうだん"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. おうだん (Từ hỏi: 横断)"
+  },
+  {
+    "id": 2596,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 10",
+    "q_num": 96,
+    "target_word": "返した",
+    "question": "友達にノートを【返した】。",
+    "options": [
+      "わたした",
+      "さがした",
+      "かえした",
+      "もどした"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. かえした (Từ hỏi: 返した)"
+  },
+  {
+    "id": 2597,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 10",
+    "q_num": 97,
+    "target_word": "単語",
+    "question": "【単語】テストは月曜です。",
+    "options": [
+      "だんご",
+      "たんご",
+      "げいご",
+      "けいご"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. たんご (Từ hỏi: 単語)"
+  },
+  {
+    "id": 2598,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 10",
+    "q_num": 98,
+    "target_word": "地球",
+    "question": "【地球】温暖化を防止するために京都議定書が採択された。",
+    "options": [
+      "じきゅ",
+      "じきゅう",
+      "ちきゅ",
+      "ちきゅう"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. ちきゅう (Từ hỏi: 地球)"
+  },
+  {
+    "id": 2599,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 10",
+    "q_num": 99,
+    "target_word": "夫婦",
+    "question": "【夫婦】になって40年です。",
+    "options": [
+      "ふふ",
+      "ふぶ",
+      "ふうふ",
+      "ふうぶ"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. ふうふ (Từ hỏi: 夫婦)"
+  },
+  {
+    "id": 2600,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 10",
+    "q_num": 100,
+    "target_word": "生物",
+    "question": "新しい【生物】が発見された。",
+    "options": [
+      "はけん",
+      "はっけん",
+      "はつけん",
+      "ぱつけん"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. はっけん (Từ hỏi: 生物)"
+  },
+  {
+    "id": 2601,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 11",
+    "q_num": 101,
+    "target_word": "朝食",
+    "question": "あしたの【朝食】は遅めでいいです。",
+    "options": [
+      "ちょうしょく",
+      "ちょうじき",
+      "あさしょく",
+      "あさじき"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. ちょうしょく (Từ hỏi: 朝食)"
+  },
+  {
+    "id": 2602,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 11",
+    "q_num": 102,
+    "target_word": "相手",
+    "question": "彼はその老人にとっていい話し【相手】だ。",
+    "options": [
+      "あいて",
+      "あいしゅ",
+      "そうて",
+      "そうしゅ"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. あいて (Từ hỏi: 相手)"
+  },
+  {
+    "id": 2603,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 11",
+    "q_num": 103,
+    "target_word": "改札",
+    "question": "もう【改札】は閉まりました。",
+    "options": [
+      "かいさつ",
+      "かいじょう",
+      "けいさつ",
+      "けいじょう"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. かいさつ (Từ hỏi: 改札)"
+  },
+  {
+    "id": 2604,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 11",
+    "q_num": 104,
+    "target_word": "選手",
+    "question": "彼はサッカーの【選手】です。",
+    "options": [
+      "せんて",
+      "せんしゅ",
+      "ぜんて",
+      "ぜんしゅ"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. せんしゅ (Từ hỏi: 選手)"
+  },
+  {
+    "id": 2605,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 11",
+    "q_num": 105,
+    "target_word": "合図",
+    "question": "10時の時報を【合図】にパレードが出発した。",
+    "options": [
+      "ごうず",
+      "ごうと",
+      "あいず",
+      "あいと"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. あいず (Từ hỏi: 合図)"
+  },
+  {
+    "id": 2606,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 11",
+    "q_num": 106,
+    "target_word": "短すぎて",
+    "question": "昼休みが【短すぎて】何もできない。",
+    "options": [
+      "きたなすぎて",
+      "あつすぎて",
+      "みじかすぎて",
+      "あさすぎて"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. みじかすぎて (Từ hỏi: 短すぎて)"
+  },
+  {
+    "id": 2607,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 11",
+    "q_num": 107,
+    "target_word": "表面",
+    "question": "皿の【表面】には少し傷がついていた。",
+    "options": [
+      "ほめん",
+      "ほうめん",
+      "ひよめん",
+      "ひょうめん"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. ひょうめん (Từ hỏi: 表面)"
+  },
+  {
+    "id": 2608,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 11",
+    "q_num": 108,
+    "target_word": "過去",
+    "question": "その男には複雑な【過去】があった。",
+    "options": [
+      "かきょう",
+      "かきよ",
+      "かこう",
+      "かこ"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. かこ (Từ hỏi: 過去)"
+  },
+  {
+    "id": 2609,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 11",
+    "q_num": 109,
+    "target_word": "順番",
+    "question": "子どもたちは【順番】に立って歌を歌った。",
+    "options": [
+      "しゅんばん",
+      "しゅんじょ",
+      "じゅんばん",
+      "じゅんじょ"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. じゅんばん (Từ hỏi: 順番)"
+  },
+  {
+    "id": 2610,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 11",
+    "q_num": 110,
+    "target_word": "表し",
+    "question": "このグラフは価格の変化を【表し】ている。",
+    "options": [
+      "うごかして",
+      "あらわして",
+      "しめして",
+      "ふやして"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. あらわして (Từ hỏi: 表し)"
+  },
+  {
+    "id": 2611,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 12",
+    "q_num": 111,
+    "target_word": "首",
+    "question": "彼女は【首】に白い包帯をしていた。",
+    "options": [
+      "こし",
+      "くび",
+      "かた",
+      "のど"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. くび (Từ hỏi: 首)"
+  },
+  {
+    "id": 2612,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 12",
+    "q_num": 112,
+    "target_word": "一般的",
+    "question": "そのようにするのが【一般的】です。",
+    "options": [
+      "いっぽんてき",
+      "いっぽんでき",
+      "いっぱんてき",
+      "いっぱんでき"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. いっぱんてき (Từ hỏi: 一般的)"
+  },
+  {
+    "id": 2613,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 12",
+    "q_num": 113,
+    "target_word": "大会",
+    "question": "あすマラソン【大会】があります。",
+    "options": [
+      "たいがい",
+      "たいかい",
+      "だいがい",
+      "だいかい"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. たいかい (Từ hỏi: 大会)"
+  },
+  {
+    "id": 2614,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 12",
+    "q_num": 114,
+    "target_word": "実力",
+    "question": "彼は英語の【実力】があります。",
+    "options": [
+      "じつりょく",
+      "じつりき",
+      "しつりょく",
+      "しつりき"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. じつりょく (Từ hỏi: 実力)"
+  },
+  {
+    "id": 2615,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 12",
+    "q_num": 115,
+    "target_word": "苦しかった",
+    "question": "毎朝5時に起きるのはとても【苦しかった】。",
+    "options": [
+      "くやしかった",
+      "さびしかった",
+      "くるしかった",
+      "すずしかった"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. くるしかった (Từ hỏi: 苦しかった)"
+  },
+  {
+    "id": 2616,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 12",
+    "q_num": 116,
+    "target_word": "他人",
+    "question": "【他人】に迷惑をかけてはいけない。",
+    "options": [
+      "ほかじん",
+      "ほかにん",
+      "たじん",
+      "たにん"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. たにん (Từ hỏi: 他人)"
+  },
+  {
+    "id": 2617,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 12",
+    "q_num": 117,
+    "target_word": "汗",
+    "question": "【汗】をかいたら風邪が治った。",
+    "options": [
+      "なみだ",
+      "あせ",
+      "いき",
+      "あわ"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. あせ (Từ hỏi: 汗)"
+  },
+  {
+    "id": 2618,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 12",
+    "q_num": 118,
+    "target_word": "到着",
+    "question": "列車は午前11時に上野駅に【到着】した。",
+    "options": [
+      "とうちく",
+      "とちく",
+      "とうちゃく",
+      "とちゃく"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. とうちゃく (Từ hỏi: 到着)"
+  },
+  {
+    "id": 2619,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 12",
+    "q_num": 119,
+    "target_word": "移す",
+    "question": "席を後ろから前に【移す】。",
+    "options": [
+      "すごす",
+      "わたす",
+      "なおす",
+      "うつす"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. うつす (Từ hỏi: 移す)"
+  },
+  {
+    "id": 2620,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 12",
+    "q_num": 120,
+    "target_word": "件",
+    "question": "内田さんから、来週のセミナーの【件】で電話がありました。",
+    "options": [
+      "けん",
+      "よう",
+      "あん",
+      "ほう"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. けん (Từ hỏi: 件)"
+  },
+  {
+    "id": 2621,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 13",
+    "q_num": 121,
+    "target_word": "経営学",
+    "question": "わたしの専門は【経営学】です。",
+    "options": [
+      "げいざいがく",
+      "けいざいがく",
+      "げいえいがく",
+      "けいえいがく"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. けいえいがく (Từ hỏi: 経営学)"
+  },
+  {
+    "id": 2622,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 13",
+    "q_num": 122,
+    "target_word": "呼吸",
+    "question": "患者は【呼吸】が荒かった。",
+    "options": [
+      "ほきゅ",
+      "ほきゅう",
+      "こきゅ",
+      "こきゅう"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. こきゅう (Từ hỏi: 呼吸)"
+  },
+  {
+    "id": 2623,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 13",
+    "q_num": 123,
+    "target_word": "検査",
+    "question": "【検査】の結果彼は入院することになった。",
+    "options": [
+      "けんさ",
+      "けんしゃ",
+      "かんさ",
+      "かんしゃ"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. けんさ (Từ hỏi: 検査)"
+  },
+  {
+    "id": 2624,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 13",
+    "q_num": 124,
+    "target_word": "生えて",
+    "question": "赤ちゃんの歯がようやく【生えて】きた。",
+    "options": [
+      "かえて",
+      "ふえて",
+      "はえて",
+      "きえて"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. はえて (Từ hỏi: 生えて)"
+  },
+  {
+    "id": 2625,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 13",
+    "q_num": 125,
+    "target_word": "出張",
+    "question": "来月大阪に1週間【出張】します。",
+    "options": [
+      "しゅっちよ",
+      "しゅっちょう",
+      "しゅつじよ",
+      "しゅつじょう"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. しゅっちょう (Từ hỏi: 出張)"
+  },
+  {
+    "id": 2626,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 13",
+    "q_num": 126,
+    "target_word": "示し",
+    "question": "この表は地球温暖化が進んでいることを【示し】ている。",
+    "options": [
+      "のばして",
+      "しめして",
+      "こぼして",
+      "あらわして"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. しめして (Từ hỏi: 示し)"
+  },
+  {
+    "id": 2627,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 13",
+    "q_num": 127,
+    "target_word": "完成",
+    "question": "このビルは6月【完成】予定です。",
+    "options": [
+      "かんしょう",
+      "かんじょう",
+      "かんせい",
+      "かんぜい"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. かんせい (Từ hỏi: 完成)"
+  },
+  {
+    "id": 2628,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 13",
+    "q_num": 128,
+    "target_word": "折った",
+    "question": "彼は桜の木の枝を1本【折った】。",
+    "options": [
+      "おった",
+      "かった",
+      "とった",
+      "へった"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. おった (Từ hỏi: 折った)"
+  },
+  {
+    "id": 2629,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 13",
+    "q_num": 129,
+    "target_word": "協力",
+    "question": "ご【協力】、ありがとうございます。",
+    "options": [
+      "どりょく",
+      "どうりょく",
+      "きよりょく",
+      "きょうりょく"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. きょうりょく (Từ hỏi: 協力)"
+  },
+  {
+    "id": 2630,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 13",
+    "q_num": 130,
+    "target_word": "息",
+    "question": "彼は病院に着いたときにはまだ【息】があった。",
+    "options": [
+      "あわ",
+      "あせ",
+      "いわ",
+      "いき"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. いき (Từ hỏi: 息)"
+  },
+  {
+    "id": 2631,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 14",
+    "q_num": 131,
+    "target_word": "分類",
+    "question": "領収書は項目別に【分類】してください。",
+    "options": [
+      "ぶんるい",
+      "ぶんすう",
+      "ぶんりゅう",
+      "ぶんべつ"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. ぶんるい (Từ hỏi: 分類)"
+  },
+  {
+    "id": 2632,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 14",
+    "q_num": 132,
+    "target_word": "集中",
+    "question": "今日は頭が痛くて仕事に【集中】できなかった。",
+    "options": [
+      "しゅじゅう",
+      "しゅちゅう",
+      "しゅうじゅう",
+      "しゅうちゅう"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. しゅうちゅう (Từ hỏi: 集中)"
+  },
+  {
+    "id": 2633,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 14",
+    "q_num": 133,
+    "target_word": "厚く",
+    "question": "ハムを【厚く】切りました。",
+    "options": [
+      "あさく",
+      "うすく",
+      "あつく",
+      "かたく"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. あつく (Từ hỏi: 厚く)"
+  },
+  {
+    "id": 2634,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 14",
+    "q_num": 134,
+    "target_word": "貯金",
+    "question": "【貯金】なら300万円あります。",
+    "options": [
+      "ちょきん",
+      "だいきん",
+      "げんきん",
+      "ぜいきん"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. ちょきん (Từ hỏi: 貯金)"
+  },
+  {
+    "id": 2635,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 14",
+    "q_num": 135,
+    "target_word": "席",
+    "question": "指示があるまで【席】を立たないこと。",
+    "options": [
+      "ふた",
+      "あな",
+      "かぎ",
+      "せき"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. せき (Từ hỏi: 席)"
+  },
+  {
+    "id": 2636,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 14",
+    "q_num": 136,
+    "target_word": "外科",
+    "question": "本日の【外科】担当医師は山田先生です。",
+    "options": [
+      "げか",
+      "けが",
+      "がいか",
+      "がいが"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. げか (Từ hỏi: 外科)"
+  },
+  {
+    "id": 2637,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 14",
+    "q_num": 137,
+    "target_word": "情報",
+    "question": "彼はその件に関してわたしに【情報】をくれた。",
+    "options": [
+      "ぞうほう",
+      "ぞうほ",
+      "じょうほう",
+      "じょうほ"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. じょうほう (Từ hỏi: 情報)"
+  },
+  {
+    "id": 2638,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 14",
+    "q_num": 138,
+    "target_word": "応募",
+    "question": "写真コンテストに【応募】した。",
+    "options": [
+      "おうぼ",
+      "おうぼう",
+      "おうも",
+      "おうもう"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. おうぼ (Từ hỏi: 応募)"
+  },
+  {
+    "id": 2639,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 14",
+    "q_num": 139,
+    "target_word": "失業",
+    "question": "わたしの父は【失業】した。",
+    "options": [
+      "しつこう",
+      "しつきょう",
+      "しつごう",
+      "しつぎょう"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. しつぎょう (Từ hỏi: 失業)"
+  },
+  {
+    "id": 2640,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 14",
+    "q_num": 140,
+    "target_word": "岩",
+    "question": "この海岸は【岩】が少ない。",
+    "options": [
+      "なみ",
+      "いわ",
+      "すな",
+      "かい"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. いわ (Từ hỏi: 岩)"
+  },
+  {
+    "id": 2641,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 15",
+    "q_num": 141,
+    "target_word": "干す",
+    "question": "天気のいい日は布団を【干す】。",
+    "options": [
+      "さす",
+      "おす",
+      "ほす",
+      "たす"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. ほす (Từ hỏi: 干す)"
+  },
+  {
+    "id": 2642,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 15",
+    "q_num": 142,
+    "target_word": "包んで",
+    "question": "プレゼントは赤い紙で【包んで】あった。",
+    "options": [
+      "つうづんで",
+      "つうつんで",
+      "つづんで",
+      "つつんで"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. つつんで (Từ hỏi: 包んで)"
+  },
+  {
+    "id": 2643,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 15",
+    "q_num": 143,
+    "target_word": "事情",
+    "question": "詳しい【事情】がわかればすぐご連絡します。",
+    "options": [
+      "じじょう",
+      "じじょ",
+      "じこう",
+      "じこ"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. じじょう (Từ hỏi: 事情)"
+  },
+  {
+    "id": 2644,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 15",
+    "q_num": 144,
+    "target_word": "通知",
+    "question": "合格【通知】を受け取って彼は大喜びした。",
+    "options": [
+      "とうち",
+      "とうじ",
+      "つうち",
+      "つうじ"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. つうち (Từ hỏi: 通知)"
+  },
+  {
+    "id": 2645,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 15",
+    "q_num": 145,
+    "target_word": "固くて",
+    "question": "びんのふたが【固くて】なかなか開かない。",
+    "options": [
+      "かたくて",
+      "ふるくて",
+      "こわくて",
+      "ふかくて"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. かたくて (Từ hỏi: 固くて)"
+  },
+  {
+    "id": 2646,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 15",
+    "q_num": 146,
+    "target_word": "遅れる",
+    "question": "時計が5分【遅れる】。",
+    "options": [
+      "よごれる",
+      "おくれる",
+      "こわれる",
+      "たおれる"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. おくれる (Từ hỏi: 遅れる)"
+  },
+  {
+    "id": 2647,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 15",
+    "q_num": 147,
+    "target_word": "笑って",
+    "question": "彼女は無理に【笑って】みせた。",
+    "options": [
+      "おこって",
+      "わらって",
+      "こまって",
+      "うたがって"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. わらって (Từ hỏi: 笑って)"
+  },
+  {
+    "id": 2648,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 15",
+    "q_num": 148,
+    "target_word": "苦労",
+    "question": "安いアパートを探すのに【苦労】した。",
+    "options": [
+      "ころ",
+      "ころう",
+      "くろ",
+      "くろう"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. くろう (Từ hỏi: 苦労)"
+  },
+  {
+    "id": 2649,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 15",
+    "q_num": 149,
+    "target_word": "割れる",
+    "question": "ガチャンと皿の【割れる】音がしました。",
+    "options": [
+      "おれる",
+      "われる",
+      "かれる",
+      "たれる"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. われる (Từ hỏi: 割れる)"
+  },
+  {
+    "id": 2650,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 15",
+    "q_num": 150,
+    "target_word": "食器",
+    "question": "【食器】をテーブルに並べました。",
+    "options": [
+      "しょつわ",
+      "しょっき",
+      "しょくわ",
+      "しょくき"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. しょっき (Từ hỏi: 食器)"
+  },
+  {
+    "id": 2651,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 16",
+    "q_num": 151,
+    "target_word": "ひくい",
+    "question": "今日は気温が【ひくい】。",
+    "options": [
+      "冷い",
+      "低い",
+      "底い",
+      "令い"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 低い (Từ hỏi: ひくい)"
+  },
+  {
+    "id": 2652,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 16",
+    "q_num": 152,
+    "target_word": "いこう",
+    "question": "3時【いこう】なら空いています。",
+    "options": [
+      "以降",
+      "以向",
+      "移降",
+      "移向"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 以降 (Từ hỏi: いこう)"
+  },
+  {
+    "id": 2653,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 16",
+    "q_num": 153,
+    "target_word": "とまって",
+    "question": "もう終電には間に合わないよ。今夜はうちに【とまって】いけば？",
+    "options": [
+      "止まって",
+      "留まって",
+      "停まって",
+      "泊まって"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 泊まって (Từ hỏi: とまって)"
+  },
+  {
+    "id": 2654,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 16",
+    "q_num": 154,
+    "target_word": "しま",
+    "question": "その【しま】にはだれも住んでいません。",
+    "options": [
+      "寺",
+      "島",
+      "庭",
+      "村"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 島 (Từ hỏi: しま)"
+  },
+  {
+    "id": 2655,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 16",
+    "q_num": 155,
+    "target_word": "ねっしん",
+    "question": "彼は【ねっしん】に勉強しています。",
+    "options": [
+      "熱心",
+      "燃心",
+      "熱身",
+      "燃身"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 熱心 (Từ hỏi: ねっしん)"
+  },
+  {
+    "id": 2656,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 16",
+    "q_num": 156,
+    "target_word": "あたった",
+    "question": "ボールが頭に【あたった】。",
+    "options": [
+      "過たった",
+      "打たった",
+      "当たった",
+      "何たった"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 当たった (Từ hỏi: あたった)"
+  },
+  {
+    "id": 2657,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 16",
+    "q_num": 157,
+    "target_word": "さかみち",
+    "question": "カーブの多い【さかみち】です。",
+    "options": [
+      "岩道",
+      "板道",
+      "石道",
+      "坂道"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 坂道 (Từ hỏi: さかみち)"
+  },
+  {
+    "id": 2658,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 16",
+    "q_num": 158,
+    "target_word": "ずつう",
+    "question": "今朝は【ずつう】がしました。",
+    "options": [
+      "腹病",
+      "頭病",
+      "腹痛",
+      "頭痛"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 頭痛 (Từ hỏi: ずつう)"
+  },
+  {
+    "id": 2659,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 16",
+    "q_num": 159,
+    "target_word": "まんぞく",
+    "question": "わたしは今の仕事に一応【まんぞく】しています。",
+    "options": [
+      "満続",
+      "万続",
+      "満足",
+      "万足"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 満足 (Từ hỏi: まんぞく)"
+  },
+  {
+    "id": 2660,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 16",
+    "q_num": 160,
+    "target_word": "やいて",
+    "question": "パンをオーブンで【やいて】食べた。",
+    "options": [
+      "爆いて",
+      "燃いて",
+      "煙いて",
+      "焼いて"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 焼いて (Từ hỏi: やいて)"
+  },
+  {
+    "id": 2661,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 17",
+    "q_num": 161,
+    "target_word": "かんさつ",
+    "question": "わたしの趣味は野鳥の【かんさつ】です。",
+    "options": [
+      "観祭",
+      "視察",
+      "観察",
+      "視祭"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 観察 (Từ hỏi: かんさつ)"
+  },
+  {
+    "id": 2662,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 17",
+    "q_num": 162,
+    "target_word": "ふくざつ",
+    "question": "それは問題を【ふくざつ】にするだけだ。",
+    "options": [
+      "復推",
+      "復雑",
+      "複推",
+      "複雑"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 複雑 (Từ hỏi: ふくざつ)"
+  },
+  {
+    "id": 2663,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 17",
+    "q_num": 163,
+    "target_word": "あたたかい",
+    "question": "ことしの冬は【あたたかい】。",
+    "options": [
+      "明かい",
+      "暑かい",
+      "暖かい",
+      "熱かい"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 暖かい (Từ hỏi: あたたかい)"
+  },
+  {
+    "id": 2664,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 17",
+    "q_num": 164,
+    "target_word": "いっぱんてき",
+    "question": "【いっぱんてき】に言って日本人は野球が好きです。",
+    "options": [
+      "一般的",
+      "一方的",
+      "一時的",
+      "一半的"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 一般的 (Từ hỏi: いっぱんてき)"
+  },
+  {
+    "id": 2665,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 17",
+    "q_num": 165,
+    "target_word": "あつく",
+    "question": "湖の氷が【あつく】なりました。",
+    "options": [
+      "丸く",
+      "厚く",
+      "細く",
+      "浅く"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 厚く (Từ hỏi: あつく)"
+  },
+  {
+    "id": 2666,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 17",
+    "q_num": 166,
+    "target_word": "うせつ",
+    "question": "つぎの信号で【うせつ】してください。",
+    "options": [
+      "左折",
+      "左曲",
+      "右折",
+      "右曲"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 右折 (Từ hỏi: うせつ)"
+  },
+  {
+    "id": 2667,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 17",
+    "q_num": 167,
+    "target_word": "かんけい",
+    "question": "父は仕事の【かんけい】でよく出張します。",
+    "options": [
+      "関系",
+      "関係",
+      "間系",
+      "間係"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 関係 (Từ hỏi: かんけい)"
+  },
+  {
+    "id": 2668,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 17",
+    "q_num": 168,
+    "target_word": "は",
+    "question": "息子が公園でいろいろな形の【は】を集めてきました。",
+    "options": [
+      "草",
+      "葉",
+      "菜",
+      "芽"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 葉 (Từ hỏi: は)"
+  },
+  {
+    "id": 2669,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 17",
+    "q_num": 169,
+    "target_word": "ゆしゅつ",
+    "question": "その国は原料を日本に【ゆしゅつ】している。",
+    "options": [
+      "輸出",
+      "論出",
+      "輸出",
+      "論出"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 輸出 (Từ hỏi: ゆしゅつ)"
+  },
+  {
+    "id": 2670,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 17",
+    "q_num": 170,
+    "target_word": "きろく",
+    "question": "事件を【きろく】した映画が公開された。",
+    "options": [
+      "議録",
+      "記禄",
+      "記録",
+      "議禄"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 記録 (Từ hỏi: きろく)"
+  },
+  {
+    "id": 2671,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 18",
+    "q_num": 171,
+    "target_word": "ぎゃく",
+    "question": "その絵は上下が【ぎゃく】だ。",
+    "options": [
+      "途",
+      "辺",
+      "逆",
+      "造"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 逆 (Từ hỏi: ぎゃく)"
+  },
+  {
+    "id": 2672,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 18",
+    "q_num": 172,
+    "target_word": "ないて",
+    "question": "あかちゃんが【ないて】います。",
+    "options": [
+      "恋いて",
+      "涙いて",
+      "悲いて",
+      "泣いて"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 泣いて (Từ hỏi: ないて)"
+  },
+  {
+    "id": 2673,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 18",
+    "q_num": 173,
+    "target_word": "かならず",
+    "question": "今夜【かならず】電話してね。",
+    "options": [
+      "要ず",
+      "必ず",
+      "寝ず",
+      "忘ず"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 必ず (Từ hỏi: かならず)"
+  },
+  {
+    "id": 2674,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 18",
+    "q_num": 174,
+    "target_word": "あらわれた",
+    "question": "不意に一人の男が玄関先に【あらわれた】。",
+    "options": [
+      "明れた",
+      "乱れた",
+      "荒れた",
+      "現れた"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 現れた (Từ hỏi: あらわれた)"
+  },
+  {
+    "id": 2675,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 18",
+    "q_num": 175,
+    "target_word": "しゅうかんし",
+    "question": "彼に【しゅうかんし】を買ってきてもらいました。",
+    "options": [
+      "週完誌",
+      "週刊記",
+      "週刊誌",
+      "週完記"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 週刊誌 (Từ hỏi: しゅうかんし)"
+  },
+  {
+    "id": 2676,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 18",
+    "q_num": 176,
+    "target_word": "つかれ",
+    "question": "夏の【つかれ】がまだ残っているようだ。",
+    "options": [
+      "疲れ",
+      "痛れ",
+      "疫れ",
+      "病れ"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 疲れ (Từ hỏi: つかれ)"
+  },
+  {
+    "id": 2677,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 18",
+    "q_num": 177,
+    "target_word": "1びょう",
+    "question": "その競技は100分の【1びょう】を争う競技だ。",
+    "options": [
+      "培",
+      "抄",
+      "倍",
+      "秒"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 秒 (Từ hỏi: 1びょう)"
+  },
+  {
+    "id": 2678,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 18",
+    "q_num": 178,
+    "target_word": "こまって",
+    "question": "歯が悪くて【こまって】います。",
+    "options": [
+      "因って",
+      "困って",
+      "固って",
+      "囚って"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 困って (Từ hỏi: こまって)"
+  },
+  {
+    "id": 2679,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 18",
+    "q_num": 179,
+    "target_word": "なみ",
+    "question": "今日は【なみ】が荒い。",
+    "options": [
+      "池",
+      "湖",
+      "港",
+      "波"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 波 (Từ hỏi: なみ)"
+  },
+  {
+    "id": 2680,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 18",
+    "q_num": 180,
+    "target_word": "にげた",
+    "question": "彼は店にあったお金を全部持って【にげた】。",
+    "options": [
+      "遠げた",
+      "返げた",
+      "逃げた",
+      "逆げた"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 逃げた (Từ hỏi: にげた)"
+  },
+  {
+    "id": 2681,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 19",
+    "q_num": 181,
+    "target_word": "さいしょ",
+    "question": "彼女はその山に登った【さいしょ】の外国人でした。",
+    "options": [
+      "最後",
+      "最始",
+      "最初",
+      "最終"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 最初 (Từ hỏi: さいしょ)"
+  },
+  {
+    "id": 2682,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 19",
+    "q_num": 182,
+    "target_word": "やっきょく",
+    "question": "医師のしょほうせんがないと、【やっきょく】で薬が買えない。",
+    "options": [
+      "楽曲",
+      "薬曲",
+      "楽局",
+      "薬局"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 薬局 (Từ hỏi: やっきょく)"
+  },
+  {
+    "id": 2683,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 19",
+    "q_num": 183,
+    "target_word": "やく",
+    "question": "この小説は多くの言語に【やく】されています。",
+    "options": [
+      "訳されて",
+      "説されて",
+      "記されて",
+      "語されて"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 訳されて (Từ hỏi: やく)"
+  },
+  {
+    "id": 2684,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 19",
+    "q_num": 184,
+    "target_word": "つづき",
+    "question": "この小説の【つづき】が早く読みたい。",
+    "options": [
+      "統き",
+      "続き",
+      "総き",
+      "績き"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 続き (Từ hỏi: つづき)"
+  },
+  {
+    "id": 2685,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 19",
+    "q_num": 185,
+    "target_word": "たいいん",
+    "question": "医者はあと3日で彼を【たいいん】させる予定だ。",
+    "options": [
+      "帰院",
+      "帰員",
+      "退院",
+      "退員"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 退院 (Từ hỏi: たいいん)"
+  },
+  {
+    "id": 2686,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 19",
+    "q_num": 186,
+    "target_word": "とんで",
+    "question": "たくさんの風船が空中を【とんで】いた。",
+    "options": [
+      "飛んで",
+      "転んで",
+      "投んで",
+      "打んで"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 飛んで (Từ hỏi: とんで)"
+  },
+  {
+    "id": 2687,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 19",
+    "q_num": 187,
+    "target_word": "ちがいます",
+    "question": "あの兄弟は性格がまったく【ちがいます】。",
+    "options": [
+      "違います",
+      "遅います",
+      "達います",
+      "遣います"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 違います (Từ hỏi: ちがいます)"
+  },
+  {
+    "id": 2688,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 19",
+    "q_num": 188,
+    "target_word": "きたい",
+    "question": "彼は親の【きたい】どおりには勉強しなかった。",
+    "options": [
+      "期願",
+      "期待",
+      "規願",
+      "規待"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 期待 (Từ hỏi: きたい)"
+  },
+  {
+    "id": 2689,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 19",
+    "q_num": 189,
+    "target_word": "くんで",
+    "question": "彼は腕を【くんで】立っていた。",
+    "options": [
+      "結んで",
+      "接んで",
+      "折んで",
+      "組んで"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 組んで (Từ hỏi: くんで)"
+  },
+  {
+    "id": 2690,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 19",
+    "q_num": 190,
+    "target_word": "せいせき",
+    "question": "日本語の試験でいい【せいせき】を取った。",
+    "options": [
+      "成積",
+      "成績",
+      "整積",
+      "整績"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 成績 (Từ hỏi: せいせき)"
+  },
+  {
+    "id": 2691,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 20",
+    "q_num": 191,
+    "target_word": "でんごん",
+    "question": "友だちが読めるように【でんごん】を残した。",
+    "options": [
+      "伝記",
+      "伝言",
+      "転記",
+      "転言"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 伝言 (Từ hỏi: でんごん)"
+  },
+  {
+    "id": 2692,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 20",
+    "q_num": 192,
+    "target_word": "うちがわ",
+    "question": "お母さんが留守のときは【うちがわ】からかぎをかけておきなさい。",
+    "options": [
+      "裏測",
+      "裏側",
+      "内測",
+      "内側"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 内側 (Từ hỏi: うちがわ)"
+  },
+  {
+    "id": 2693,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 20",
+    "q_num": 193,
+    "target_word": "あさく",
+    "question": "この川はあそこで【あさく】なっています。",
+    "options": [
+      "軽く",
+      "浅く",
+      "厚く",
+      "細く"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 浅く (Từ hỏi: あさく)"
+  },
+  {
+    "id": 2694,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 20",
+    "q_num": 194,
+    "target_word": "しゅっきん",
+    "question": "父は日曜日も【しゅっきん】した。",
+    "options": [
+      "出勤",
+      "出働",
+      "出励",
+      "出動"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 出勤 (Từ hỏi: しゅっきん)"
+  },
+  {
+    "id": 2695,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 20",
+    "q_num": 195,
+    "target_word": "きょうし",
+    "question": "わたしは地元の小学校で【きょうし】をしています。",
+    "options": [
+      "教任",
+      "教師",
+      "教帥",
+      "教仕"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 教師 (Từ hỏi: きょうし)"
+  },
+  {
+    "id": 2696,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 20",
+    "q_num": 196,
+    "target_word": "ねむって",
+    "question": "わたしはいつのまにか【ねむって】しまった。",
+    "options": [
+      "宿って",
+      "眼って",
+      "眠って",
+      "寝って"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 眠って (Từ hỏi: ねむって)"
+  },
+  {
+    "id": 2697,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 20",
+    "q_num": 197,
+    "target_word": "あずける",
+    "question": "銀行にお金を【あずける】のがきらいな人もいる。",
+    "options": [
+      "借ける",
+      "替ける",
+      "預ける",
+      "貯ける"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 預ける (Từ hỏi: あずける)"
+  },
+  {
+    "id": 2698,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 20",
+    "q_num": 198,
+    "target_word": "まわして",
+    "question": "用紙を1枚ずつ取って後ろの人へ【まわして】ください。",
+    "options": [
+      "回して",
+      "曲して",
+      "押して",
+      "引して"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 回して (Từ hỏi: まわして)"
+  },
+  {
+    "id": 2699,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 20",
+    "q_num": 199,
+    "target_word": "けいゆ",
+    "question": "ネットワーク【けいゆ】でサーバーにアクセスした。",
+    "options": [
+      "経郵",
+      "経由",
+      "係郵",
+      "係由"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 経由 (Từ hỏi: けいゆ)"
+  },
+  {
+    "id": 2700,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 20",
+    "q_num": 200,
+    "target_word": "じょうしゃ",
+    "question": "まちがって反対方向の電車に【じょうしゃ】した。",
+    "options": [
+      "下車",
+      "乗車",
+      "降車",
+      "上車"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 乗車 (Từ hỏi: じょうしゃ)"
+  },
+  {
+    "id": 2701,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 21",
+    "q_num": 201,
+    "target_word": "せいかい",
+    "question": "【せいかい】に丸をつけてください。",
+    "options": [
+      "成解",
+      "成確",
+      "正解",
+      "正確"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 正解 (Từ hỏi: せいかい)"
+  },
+  {
+    "id": 2702,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 21",
+    "q_num": 202,
+    "target_word": "ちゅうしゃ",
+    "question": "この場所に【ちゅうしゃ】してはいけません。",
+    "options": [
+      "駐車",
+      "駅車",
+      "停車",
+      "享車"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 駐車 (Từ hỏi: ちゅうしゃ)"
+  },
+  {
+    "id": 2703,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 21",
+    "q_num": 203,
+    "target_word": "けっせき",
+    "question": "彼は昨日風邪で学校を【けっせき】した。",
+    "options": [
+      "欠度",
+      "欠席",
+      "決度",
+      "決席"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 欠席 (Từ hỏi: けっせき)"
+  },
+  {
+    "id": 2704,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 21",
+    "q_num": 204,
+    "target_word": "3ばい",
+    "question": "赤ちゃんは1年で体重が【3ばい】になった。",
+    "options": [
+      "倍",
+      "部",
+      "加",
+      "足"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 倍 (Từ hỏi: 3ばい)"
+  },
+  {
+    "id": 2705,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 21",
+    "q_num": 205,
+    "target_word": "かさねて",
+    "question": "お皿は【かさねて】置いてください。",
+    "options": [
+      "結ねて",
+      "連ねて",
+      "吊ねて",
+      "重ねて"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 重ねて (Từ hỏi: かさねて)"
+  },
+  {
+    "id": 2706,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 21",
+    "q_num": 206,
+    "target_word": "きたく",
+    "question": "主人は毎晩【きたく】が遅い。",
+    "options": [
+      "帰家",
+      "帰宅",
+      "帰屋",
+      "帰沢"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 帰宅 (Từ hỏi: きたく)"
+  },
+  {
+    "id": 2707,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 21",
+    "q_num": 207,
+    "target_word": "まもった",
+    "question": "その犬は目の不自由な主人をいろいろな危険から【まもった】。",
+    "options": [
+      "迷った",
+      "移った",
+      "守った",
+      "保った"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 守った (Từ hỏi: まもった)"
+  },
+  {
+    "id": 2708,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 21",
+    "q_num": 208,
+    "target_word": "げんざい",
+    "question": "わたしは【げんざい】の仕事に満足している。",
+    "options": [
+      "今存",
+      "今在",
+      "現存",
+      "現在"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 現在 (Từ hỏi: げんざい)"
+  },
+  {
+    "id": 2709,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 21",
+    "q_num": 209,
+    "target_word": "きおん",
+    "question": "今年の夏は【きおん】が高かった。",
+    "options": [
+      "気混",
+      "気湯",
+      "気温",
+      "気湿"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 気温 (Từ hỏi: きおん)"
+  },
+  {
+    "id": 2710,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 21",
+    "q_num": 210,
+    "target_word": "うちがわ",
+    "question": "彼女は門のすぐ【うちがわ】に立っていた。",
+    "options": [
+      "内則",
+      "内側",
+      "家則",
+      "家側"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 内側 (Từ hỏi: うちがわ)"
+  },
+  {
+    "id": 2711,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 22",
+    "q_num": 211,
+    "target_word": "かんしん",
+    "question": "若者の政治への【かんしん】が薄れてきている。",
+    "options": [
+      "関心",
+      "歓心",
+      "感心",
+      "肝心"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 関心 (Từ hỏi: かんしん)"
+  },
+  {
+    "id": 2712,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 22",
+    "q_num": 212,
+    "target_word": "うつって",
+    "question": "となりの席に【うつって】話を聞く。",
+    "options": [
+      "動って",
+      "写って",
+      "映って",
+      "移って"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 移って (Từ hỏi: うつって)"
+  },
+  {
+    "id": 2713,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 22",
+    "q_num": 213,
+    "target_word": "こまかくて",
+    "question": "字が【こまかくて】読めない。",
+    "options": [
+      "畑くて",
+      "畑かくて",
+      "細くて",
+      "細かくて"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 細かくて (Từ hỏi: こまかくて)"
+  },
+  {
+    "id": 2714,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 22",
+    "q_num": 214,
+    "target_word": "にげる",
+    "question": "【にげる】犯人を追いかけた。",
+    "options": [
+      "送げる",
+      "逃げる",
+      "亡げる",
+      "忘げる"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 逃げる (Từ hỏi: にげる)"
+  },
+  {
+    "id": 2715,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 22",
+    "q_num": 215,
+    "target_word": "ようき",
+    "question": "空の【ようき】はあとで回収に来ます。",
+    "options": [
+      "用具",
+      "用紙",
+      "容器",
+      "容機"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 容器 (Từ hỏi: ようき)"
+  },
+  {
+    "id": 2716,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 22",
+    "q_num": 216,
+    "target_word": "そだてる",
+    "question": "部下をきびしく【そだてる】。",
+    "options": [
+      "息てる",
+      "健てる",
+      "育てる",
+      "建てる"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 育てる (Từ hỏi: そだてる)"
+  },
+  {
+    "id": 2717,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 22",
+    "q_num": 217,
+    "target_word": "しゅうかんし",
+    "question": "きょう発売の【しゅうかんし】を読んだ。",
+    "options": [
+      "週刊紙",
+      "週刊誌",
+      "日刊紙",
+      "日刊誌"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 週刊誌 (Từ hỏi: しゅうかんし)"
+  },
+  {
+    "id": 2718,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 22",
+    "q_num": 218,
+    "target_word": "じゆう",
+    "question": "わたしの自転車を【じゆう】に使っていただいてもけっこうです。",
+    "options": [
+      "利用",
+      "使用",
+      "事由",
+      "自由"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 自由 (Từ hỏi: じゆう)"
+  },
+  {
+    "id": 2719,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 22",
+    "q_num": 219,
+    "target_word": "いたい",
+    "question": "頭が【いたい】ので、薬を飲みました。",
+    "options": [
+      "病い",
+      "疲い",
+      "症い",
+      "痛い"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 痛い (Từ hỏi: いたい)"
+  },
+  {
+    "id": 2720,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 22",
+    "q_num": 220,
+    "target_word": "くらした",
+    "question": "学生時代は京都で【くらした】。",
+    "options": [
+      "暮らした",
+      "幕らした",
+      "募らした",
+      "墓らした"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 暮らした (Từ hỏi: くらした)"
+  },
+  {
+    "id": 2721,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 23",
+    "q_num": 221,
+    "target_word": "なげて",
+    "question": "ボールをこっちに【なげて】ください。",
+    "options": [
+      "投げて",
+      "役げて",
+      "捨げて",
+      "放げて"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 投げて (Từ hỏi: なげて)"
+  },
+  {
+    "id": 2722,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 23",
+    "q_num": 222,
+    "target_word": "ざっし",
+    "question": "この【ざっし】の4月号はありますか。",
+    "options": [
+      "雑紙",
+      "雑誌",
+      "冊紙",
+      "冊誌"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 雑誌 (Từ hỏi: ざっし)"
+  },
+  {
+    "id": 2723,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 23",
+    "q_num": 223,
+    "target_word": "わかい",
+    "question": "この学校の先生はみな【わかい】。",
+    "options": [
+      "強い",
+      "細い",
+      "若い",
+      "苦い"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 若い (Từ hỏi: わかい)"
+  },
+  {
+    "id": 2724,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 23",
+    "q_num": 224,
+    "target_word": "ていでん",
+    "question": "電力会社のストのため、その地域一帯は【ていでん】になった。",
+    "options": [
+      "止電",
+      "落電",
+      "停電",
+      "開電"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 停電 (Từ hỏi: ていでん)"
+  },
+  {
+    "id": 2725,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 23",
+    "q_num": 225,
+    "target_word": "つかれる",
+    "question": "パソコンの仕事は目が【つかれる】。",
+    "options": [
+      "疲れる",
+      "労れる",
+      "突れる",
+      "苦れる"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 疲れる (Từ hỏi: つかれる)"
+  },
+  {
+    "id": 2726,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 23",
+    "q_num": 226,
+    "target_word": "きろく",
+    "question": "その事件は【きろく】に残っている。",
+    "options": [
+      "紀緑",
+      "紀録",
+      "記緑",
+      "記録"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 記録 (Từ hỏi: きろく)"
+  },
+  {
+    "id": 2727,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 23",
+    "q_num": 227,
+    "target_word": "じしん",
+    "question": "わたしは成功する【じしん】がある。",
+    "options": [
+      "自信",
+      "自身",
+      "目信",
+      "目身"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 自信 (Từ hỏi: じしん)"
+  },
+  {
+    "id": 2728,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 23",
+    "q_num": 228,
+    "target_word": "ほうりつ",
+    "question": "彼は大学で【ほうりつ】を学んでいる。",
+    "options": [
+      "法律",
+      "法理",
+      "放律",
+      "放理"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 法律 (Từ hỏi: ほうりつ)"
+  },
+  {
+    "id": 2729,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 23",
+    "q_num": 229,
+    "target_word": "せいせき",
+    "question": "英語の【せいせき】は上がったり下がったりです。",
+    "options": [
+      "成箱",
+      "成積",
+      "成適",
+      "成績"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 成績 (Từ hỏi: せいせき)"
+  },
+  {
+    "id": 2730,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 23",
+    "q_num": 230,
+    "target_word": "けつえき",
+    "question": "健康診断で【けつえき】検査をうけた。",
+    "options": [
+      "皿液",
+      "皿圧",
+      "血液",
+      "血圧"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 血液 (Từ hỏi: けつえき)"
+  },
+  {
+    "id": 2731,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 24",
+    "q_num": 231,
+    "target_word": "げんいん",
+    "question": "事故の【げんいん】はスピードの出しすぎです。",
+    "options": [
+      "源因",
+      "源困",
+      "原因",
+      "原困"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 原因 (Từ hỏi: げんいん)"
+  },
+  {
+    "id": 2732,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 24",
+    "q_num": 232,
+    "target_word": "こいしい",
+    "question": "別れた彼女が【こいしい】。",
+    "options": [
+      "愛しい",
+      "悲しい",
+      "恋しい",
+      "変しい"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 恋しい (Từ hỏi: こいしい)"
+  },
+  {
+    "id": 2733,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 24",
+    "q_num": 233,
+    "target_word": "ふくすう",
+    "question": "【ふくすう】の人がそれに関係している。",
+    "options": [
+      "複数",
+      "複類",
+      "復数",
+      "復類"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 複数 (Từ hỏi: ふくすう)"
+  },
+  {
+    "id": 2734,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 24",
+    "q_num": 234,
+    "target_word": "かす",
+    "question": "友だちに本を3冊【かす】。",
+    "options": [
+      "消す",
+      "貸す",
+      "削す",
+      "賃す"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 貸す (Từ hỏi: かす)"
+  },
+  {
+    "id": 2735,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 24",
+    "q_num": 235,
+    "target_word": "おそく",
+    "question": "列車は予定より1時間【おそく】着いた。",
+    "options": [
+      "送く",
+      "早く",
+      "速く",
+      "遅く"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 遅く (Từ hỏi: おそく)"
+  },
+  {
+    "id": 2736,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 24",
+    "q_num": 236,
+    "target_word": "むすぶ",
+    "question": "ゴムで髪を一つに【むすぶ】。",
+    "options": [
+      "結ぶ",
+      "運ぶ",
+      "巻ぶ",
+      "締ぶ"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 結ぶ (Từ hỏi: むすぶ)"
+  },
+  {
+    "id": 2737,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 24",
+    "q_num": 237,
+    "target_word": "は",
+    "question": "わたし【は】寝る前にかならずはをみがく。",
+    "options": [
+      "首",
+      "顔",
+      "靴",
+      "歯"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 歯 (Từ hỏi: は)"
+  },
+  {
+    "id": 2738,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 24",
+    "q_num": 238,
+    "target_word": "どくしん",
+    "question": "30代男性の4割が【どくしん】です。",
+    "options": [
+      "単身",
+      "単者",
+      "独身",
+      "独者"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 独身 (Từ hỏi: どくしん)"
+  },
+  {
+    "id": 2739,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 24",
+    "q_num": 239,
+    "target_word": "がっき",
+    "question": "きのう新しい【がっき】を買いました。",
+    "options": [
+      "薬器",
+      "薬機",
+      "楽器",
+      "楽機"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 楽器 (Từ hỏi: がっき)"
+  },
+  {
+    "id": 2740,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 24",
+    "q_num": 240,
+    "target_word": "おって",
+    "question": "母親が子どもの後を【おって】走っている。",
+    "options": [
+      "折って",
+      "押って",
+      "送って",
+      "追って"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 追って (Từ hỏi: おって)"
+  },
+  {
+    "id": 2741,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 25",
+    "q_num": 241,
+    "target_word": "つとめて",
+    "question": "彼女は銀行に【つとめて】います。",
+    "options": [
+      "働めて",
+      "勤めて",
+      "務めて",
+      "勉めて"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 勤めて (Từ hỏi: つとめて)"
+  },
+  {
+    "id": 2742,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 25",
+    "q_num": 242,
+    "target_word": "かてい",
+    "question": "スマホがないと【かてい】してみましょう。",
+    "options": [
+      "仮定",
+      "仮程",
+      "過程",
+      "過定"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 仮定 (Từ hỏi: かてい)"
+  },
+  {
+    "id": 2743,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 25",
+    "q_num": 243,
+    "target_word": "げんしょう",
+    "question": "この町の人口は【げんしょう】している。",
+    "options": [
+      "滅小",
+      "滅少",
+      "減小",
+      "減少"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 減少 (Từ hỏi: げんしょう)"
+  },
+  {
+    "id": 2744,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 25",
+    "q_num": 244,
+    "target_word": "つつんで",
+    "question": "やきにくをレタスに【つつんで】食べる。",
+    "options": [
+      "包んで",
+      "含んで",
+      "内んで",
+      "泡んで"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 包んで (Từ hỏi: つつんで)"
+  },
+  {
+    "id": 2745,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 25",
+    "q_num": 245,
+    "target_word": "ざんぎょう",
+    "question": "今夜は【ざんぎょう】なので遅くなるよ。",
+    "options": [
+      "残庫",
+      "残業",
+      "産庫",
+      "産業"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 残業 (Từ hỏi: ざんぎょう)"
+  },
+  {
+    "id": 2746,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 25",
+    "q_num": 246,
+    "target_word": "そうだん",
+    "question": "そのことを医者に【そうだん】しましたか。",
+    "options": [
+      "相詰",
+      "相談",
+      "相語",
+      "相話"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 相談 (Từ hỏi: そうだん)"
+  },
+  {
+    "id": 2747,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 25",
+    "q_num": 247,
+    "target_word": "なみだ",
+    "question": "その子の目に【なみだ】があふれてきた。",
+    "options": [
+      "泡",
+      "泉",
+      "涙",
+      "汗"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 涙 (Từ hỏi: なみだ)"
+  },
+  {
+    "id": 2748,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 25",
+    "q_num": 248,
+    "target_word": "けんこう",
+    "question": "わたしは【けんこう】のために毎日走っています。",
+    "options": [
+      "建庫",
+      "健康",
+      "健庫",
+      "健康"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 健康 (Từ hỏi: けんこう)"
+  },
+  {
+    "id": 2749,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 25",
+    "q_num": 249,
+    "target_word": "せんもんか",
+    "question": "彼は環境問題の【せんもんか】です。",
+    "options": [
+      "専門屋",
+      "専門家",
+      "専問屋",
+      "専問家"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 専門家 (Từ hỏi: せんもんか)"
+  },
+  {
+    "id": 2750,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 25",
+    "q_num": 250,
+    "target_word": "おりる",
+    "question": "電車を【おりる】ときに、かさを忘れてしまった。",
+    "options": [
+      "降りる",
+      "降る",
+      "移りる",
+      "移る"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 降りる (Từ hỏi: おりる)"
+  },
+  {
+    "id": 2751,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 26",
+    "q_num": 251,
+    "target_word": "きそく",
+    "question": "薬の輸入に関しては多くの【きそく】があります。",
+    "options": [
+      "基律",
+      "基則",
+      "規律",
+      "規則"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 規則 (Từ hỏi: きそく)"
+  },
+  {
+    "id": 2752,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 26",
+    "q_num": 252,
+    "target_word": "げんりょう",
+    "question": "海外から安い【げんりょう】を輸入する。",
+    "options": [
+      "源料",
+      "源量",
+      "原料",
+      "原量"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 原料 (Từ hỏi: げんりょう)"
+  },
+  {
+    "id": 2753,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 26",
+    "q_num": 253,
+    "target_word": "ふくしゅう",
+    "question": "初めに昨日の授業の【ふくしゅう】をしましょう。",
+    "options": [
+      "復数",
+      "復類",
+      "復習",
+      "復学"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 復習 (Từ hỏi: ふくしゅう)"
+  },
+  {
+    "id": 2754,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 26",
+    "q_num": 254,
+    "target_word": "あたためる",
+    "question": "レンジで料理を【あたためる】。",
+    "options": [
+      "湿める",
+      "温める",
+      "覚める",
+      "冷める"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 温める (Từ hỏi: あたためる)"
+  },
+  {
+    "id": 2755,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 26",
+    "q_num": 255,
+    "target_word": "かんこう",
+    "question": "アジアの多くの国が【かんこう】に力を入れている。",
+    "options": [
+      "観告",
+      "観光",
+      "勧告",
+      "勧光"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 観光 (Từ hỏi: かんこう)"
+  },
+  {
+    "id": 2756,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 26",
+    "q_num": 256,
+    "target_word": "かいけつ",
+    "question": "みんなで話し合って、問題を【かいけつ】した。",
+    "options": [
+      "改結",
+      "改決",
+      "解結",
+      "解決"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 解決 (Từ hỏi: かいけつ)"
+  },
+  {
+    "id": 2757,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 26",
+    "q_num": 257,
+    "target_word": "たいりょう",
+    "question": "このシャツは工場で【たいりょう】に作られている。",
+    "options": [
+      "大量",
+      "大料",
+      "多量",
+      "多料"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 大量 (Từ hỏi: たいりょう)"
+  },
+  {
+    "id": 2758,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 26",
+    "q_num": 258,
+    "target_word": "せいじょう",
+    "question": "機械が【せいじょう】かどうかチェックした。",
+    "options": [
+      "正情",
+      "正常",
+      "成情",
+      "正精"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 正常 (Từ hỏi: せいじょう)"
+  },
+  {
+    "id": 2759,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 26",
+    "q_num": 259,
+    "target_word": "ものがたり",
+    "question": "この【ものがたり】は、だれでも知っている。",
+    "options": [
+      "物語",
+      "物記",
+      "物説",
+      "物話"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 物語 (Từ hỏi: ものがたり)"
+  },
+  {
+    "id": 2760,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 26",
+    "q_num": 260,
+    "target_word": "しんちょう",
+    "question": "高校に入ってから、【しんちょう】が変わっていない。",
+    "options": [
+      "身張",
+      "身長",
+      "背張",
+      "背長"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 身長 (Từ hỏi: しんちょう)"
+  },
+  {
+    "id": 2761,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 27",
+    "q_num": 261,
+    "target_word": "移転",
+    "question": "会社の新社屋への【移転】は1週間かかった。",
+    "options": [
+      "はってん",
+      "じてん",
+      "かいてん",
+      "いてん"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. いてん (Từ hỏi: 移転)"
+  },
+  {
+    "id": 2762,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 27",
+    "q_num": 262,
+    "target_word": "代表",
+    "question": "これは現代アメリカ文学を【代表】する作品です。",
+    "options": [
+      "たいしょう",
+      "たいひょう",
+      "だいしょう",
+      "だいひょう"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. だいひょう (Từ hỏi: 代表)"
+  },
+  {
+    "id": 2763,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 27",
+    "q_num": 263,
+    "target_word": "通行",
+    "question": "日本では車は左側【通行】、人は右側です。",
+    "options": [
+      "こつう",
+      "こうつう",
+      "つこう",
+      "つうこう"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. つうこう (Từ hỏi: 通行)"
+  },
+  {
+    "id": 2764,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 27",
+    "q_num": 264,
+    "target_word": "机",
+    "question": "いろいろな本を広げるので大きな【机】がほしい。",
+    "options": [
+      "はこ",
+      "つくえ",
+      "いす",
+      "たな"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. つくえ (Từ hỏi: 机)"
+  },
+  {
+    "id": 2765,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 27",
+    "q_num": 265,
+    "target_word": "応対",
+    "question": "苦情にはすばやく【応対】することが大切です。",
+    "options": [
+      "おうえん",
+      "おうせつ",
+      "おうたい",
+      "おうよう"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. おうたい (Từ hỏi: 応対)"
+  },
+  {
+    "id": 2766,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 27",
+    "q_num": 266,
+    "target_word": "主な",
+    "question": "その事故の【主な】原因は変わりやすい天候であった。",
+    "options": [
+      "あらたな",
+      "おもな",
+      "まれな",
+      "ゆたかな"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. おもな (Từ hỏi: 主な)"
+  },
+  {
+    "id": 2767,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 27",
+    "q_num": 267,
+    "target_word": "各国",
+    "question": "東京には世界【各国】から最新の情報が入ってくる。",
+    "options": [
+      "かくこく",
+      "かくごく",
+      "かっこく",
+      "かっごく"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. かっこく (Từ hỏi: 各国)"
+  },
+  {
+    "id": 2768,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 27",
+    "q_num": 268,
+    "target_word": "会談",
+    "question": "【会談】は双方合意に至ることなく終わりました。",
+    "options": [
+      "かいけん",
+      "かいげん",
+      "かいたん",
+      "かいだん"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. かいだん (Từ hỏi: 会談)"
+  },
+  {
+    "id": 2769,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 27",
+    "q_num": 269,
+    "target_word": "内容",
+    "question": "予算的に厳しいけれど、【内容】の充実した講演にしたい。",
+    "options": [
+      "ないゆ",
+      "ないゆう",
+      "ないよ",
+      "ないよう"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. ないよう (Từ hỏi: 内容)"
+  },
+  {
+    "id": 2770,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 27",
+    "q_num": 270,
+    "target_word": "日課",
+    "question": "朝食前に新聞を読むのがわたしの【日課】です。",
+    "options": [
+      "にっき",
+      "にっか",
+      "にちか",
+      "にちき"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. にっか (Từ hỏi: 日課)"
+  },
+  {
+    "id": 2771,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 28",
+    "q_num": 271,
+    "target_word": "反対",
+    "question": "車は駅とは【反対】の方向に走っていった。",
+    "options": [
+      "はんだい",
+      "はんたい",
+      "ほんだい",
+      "ほんたい"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. はんたい (Từ hỏi: 反対)"
+  },
+  {
+    "id": 2772,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 28",
+    "q_num": 272,
+    "target_word": "部分的",
+    "question": "森さんの意見には【部分的】に賛成です。",
+    "options": [
+      "ぶふんてき",
+      "ぶぶんてき",
+      "ぶんぶてき",
+      "ぶんぷてき"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. ぶぶんてき (Từ hỏi: 部分的)"
+  },
+  {
+    "id": 2773,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 28",
+    "q_num": 273,
+    "target_word": "可能性",
+    "question": "今シーズンあのチームが優勝する【可能性】はない。",
+    "options": [
+      "かんのうしょう",
+      "かのうしょう",
+      "かんのうせい",
+      "かのうせい"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. かのうせい (Từ hỏi: 可能性)"
+  },
+  {
+    "id": 2774,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 28",
+    "q_num": 274,
+    "target_word": "減って",
+    "question": "村の小学校は新入生が【減って】廃校寸前だ。",
+    "options": [
+      "あまって",
+      "へって",
+      "そって",
+      "いたって"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. へって (Từ hỏi: 減って)"
+  },
+  {
+    "id": 2775,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 28",
+    "q_num": 275,
+    "target_word": "決まった",
+    "question": "今度の会議は京都で開催されることに【決まった】。",
+    "options": [
+      "きまった",
+      "おさまった",
+      "かたまった",
+      "まとまった"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. きまった (Từ hỏi: 決まった)"
+  },
+  {
+    "id": 2776,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 28",
+    "q_num": 276,
+    "target_word": "休息",
+    "question": "【休息】をたっぷり取ったらすっかり元気になりました。",
+    "options": [
+      "きゅうそく",
+      "きゅうか",
+      "きゅうよう",
+      "きゅうけい"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. きゅうそく (Từ hỏi: 休息)"
+  },
+  {
+    "id": 2777,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 28",
+    "q_num": 277,
+    "target_word": "空港",
+    "question": "連絡しておけば駅や【空港】まで迎えにきてくれます。",
+    "options": [
+      "くうこ",
+      "くうこう",
+      "こうくう",
+      "こくう"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. くうこう (Từ hỏi: 空港)"
+  },
+  {
+    "id": 2778,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 28",
+    "q_num": 278,
+    "target_word": "貿易",
+    "question": "日本の対米【貿易】は年々増加しています。",
+    "options": [
+      "ぼうえき",
+      "ぼうい",
+      "りゅうえき",
+      "りゅうい"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. ぼうえき (Từ hỏi: 貿易)"
+  },
+  {
+    "id": 2779,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 28",
+    "q_num": 279,
+    "target_word": "方針",
+    "question": "野党は政府の【方針】にはげしく反発しました。",
+    "options": [
+      "ほうしん",
+      "ほうじん",
+      "かたより",
+      "かたばり"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. ほうしん (Từ hỏi: 方針)"
+  },
+  {
+    "id": 2780,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 28",
+    "q_num": 280,
+    "target_word": "星",
+    "question": "今夜はとても明るいので、【星】明かりでも本が読めるくらいだ。",
+    "options": [
+      "ふし",
+      "ふうし",
+      "ほし",
+      "ほうし"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. ほし (Từ hỏi: 星)"
+  },
+  {
+    "id": 2781,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 29",
+    "q_num": 281,
+    "target_word": "交代",
+    "question": "監督は5回に先発ピッチャーを【交代】させた。",
+    "options": [
+      "こうだい",
+      "こうたい",
+      "こうはつ",
+      "こうばつ"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. こうたい (Từ hỏi: 交代)"
+  },
+  {
+    "id": 2782,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 29",
+    "q_num": 282,
+    "target_word": "氷",
+    "question": "今朝は水が【氷】のように冷たかったです。",
+    "options": [
+      "あぶら",
+      "こおり",
+      "こな",
+      "こめ"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. こおり (Từ hỏi: 氷)"
+  },
+  {
+    "id": 2783,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 29",
+    "q_num": 283,
+    "target_word": "両国",
+    "question": "彼の行動は【両国】にとってなんの得にもならない。",
+    "options": [
+      "ろうくに",
+      "ろうこく",
+      "りょうくに",
+      "りょうこく"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. りょうこく (Từ hỏi: 両国)"
+  },
+  {
+    "id": 2784,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 29",
+    "q_num": 284,
+    "target_word": "小包",
+    "question": "この【小包】を送るのにいくらかかりますか。",
+    "options": [
+      "しょうほう",
+      "しょうぼう",
+      "こつづみ",
+      "こづつみ"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. こづつみ (Từ hỏi: 小包)"
+  },
+  {
+    "id": 2785,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 29",
+    "q_num": 285,
+    "target_word": "役目",
+    "question": "自分の【役目】はよくわかっているつもりです。",
+    "options": [
+      "やきめ",
+      "やくもく",
+      "やくめ",
+      "やきもく"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. やくめ (Từ hỏi: 役目)"
+  },
+  {
+    "id": 2786,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 29",
+    "q_num": 286,
+    "target_word": "良く",
+    "question": "わたしの父は最近体調が【良く】ない。",
+    "options": [
+      "うまくない",
+      "まずくない",
+      "いくない",
+      "よくない"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. よくない (Từ hỏi: 良く)"
+  },
+  {
+    "id": 2787,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 29",
+    "q_num": 287,
+    "target_word": "再利用",
+    "question": "古新聞を【再利用】してエコバックを作りました。",
+    "options": [
+      "さいかつよう",
+      "ざいかつよう",
+      "さいりよう",
+      "ざいりよう"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. さいりよう (Từ hỏi: 再利用)"
+  },
+  {
+    "id": 2788,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 29",
+    "q_num": 288,
+    "target_word": "幸い",
+    "question": "外に出ると【幸い】なことに雪がやんでいた。",
+    "options": [
+      "からい",
+      "とくい",
+      "あいまい",
+      "さいわい"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. さいわい (Từ hỏi: 幸い)"
+  },
+  {
+    "id": 2789,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 29",
+    "q_num": 289,
+    "target_word": "若者",
+    "question": "これが今、【若者】の間で流行の水着です。",
+    "options": [
+      "にゃくもの",
+      "にゃくしゃ",
+      "わかもの",
+      "わかしゃ"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. わかもの (Từ hỏi: 若者)"
+  },
+  {
+    "id": 2790,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 29",
+    "q_num": 290,
+    "target_word": "事件",
+    "question": "その傷害【事件】は新聞で詳しく報道されました。",
+    "options": [
+      "じじょう",
+      "じだい",
+      "じけん",
+      "じこ"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. じけん (Từ hỏi: 事件)"
+  },
+  {
+    "id": 2791,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 30",
+    "q_num": 291,
+    "target_word": "例外",
+    "question": "その法律は【例外】なく適用されるべきです。",
+    "options": [
+      "れが",
+      "れいがい",
+      "れつがい",
+      "れんがい"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. れいがい (Từ hỏi: 例外)"
+  },
+  {
+    "id": 2792,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 30",
+    "q_num": 292,
+    "target_word": "正門",
+    "question": "当社訪問の方は【正門】からお入りください。",
+    "options": [
+      "しょうもん",
+      "しょうむん",
+      "せいむん",
+      "せいもん"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. せいもん (Từ hỏi: 正門)"
+  },
+  {
+    "id": 2793,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 30",
+    "q_num": 293,
+    "target_word": "占める",
+    "question": "野党は国会で過半数を【占める】ことを目指している。",
+    "options": [
+      "しめる",
+      "うめる",
+      "つめる",
+      "はめる"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. しめる (Từ hỏi: 占める)"
+  },
+  {
+    "id": 2794,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 30",
+    "q_num": 294,
+    "target_word": "歴史",
+    "question": "人類の長い【歴史】から見れば、これも1つの小さな変化に過ぎない。",
+    "options": [
+      "えきし",
+      "ねきし",
+      "りきし",
+      "れきし"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. れきし (Từ hỏi: 歴史)"
+  },
+  {
+    "id": 2795,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 30",
+    "q_num": 295,
+    "target_word": "連続",
+    "question": "この曲は5週【連続】シングルチャート第1位だ。",
+    "options": [
+      "れいそく",
+      "れいぞく",
+      "れんそく",
+      "れんぞく"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. れんぞく (Từ hỏi: 連続)"
+  },
+  {
+    "id": 2796,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 30",
+    "q_num": 296,
+    "target_word": "快適",
+    "question": "【快適】な海辺の生活を楽しんでいます。",
+    "options": [
+      "かいてき",
+      "かいでき",
+      "かいそく",
+      "かいぞく"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. かいてき (Từ hỏi: 快適)"
+  },
+  {
+    "id": 2797,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 30",
+    "q_num": 297,
+    "target_word": "時報",
+    "question": "お昼の12時、正午の【時報】が鳴りました。",
+    "options": [
+      "じほ",
+      "じほう",
+      "じぼ",
+      "じぼう"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. じほう (Từ hỏi: 時報)"
+  },
+  {
+    "id": 2798,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 30",
+    "q_num": 298,
+    "target_word": "現象",
+    "question": "おならは生理【現象】なのでしかたがない。",
+    "options": [
+      "げんぞう",
+      "げんしょう",
+      "げんそう",
+      "げんじょう"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. げんしょう (Từ hỏi: 現象)"
+  },
+  {
+    "id": 2799,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 30",
+    "q_num": 299,
+    "target_word": "宇宙",
+    "question": "【宇宙】で見る景色はまるで夢のようでした。",
+    "options": [
+      "うっちょう",
+      "うちゅう",
+      "うちょう",
+      "うっちゅう"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. うちゅう (Từ hỏi: 宇宙)"
+  },
+  {
+    "id": 2800,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 30",
+    "q_num": 300,
+    "target_word": "正直",
+    "question": "【正直】なところ彼女のことはあまり好きではありません。",
+    "options": [
+      "せいちょく",
+      "せいじき",
+      "しょうじき",
+      "しょうちよく"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. しょうじき (Từ hỏi: 正直)"
+  },
+  {
+    "id": 2801,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 31",
+    "q_num": 301,
+    "target_word": "温かく",
+    "question": "外国からの訪問客を【温かく】迎えた。",
+    "options": [
+      "あたたかく",
+      "やわらかく",
+      "こまかく",
+      "わかく"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. あたたかく (Từ hỏi: 温かく)"
+  },
+  {
+    "id": 2802,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 31",
+    "q_num": 302,
+    "target_word": "成長",
+    "question": "悩んでいるときが、【成長】しているときでもあるのです。",
+    "options": [
+      "せいなが",
+      "ぜいなが",
+      "せいちょう",
+      "ぜいちょう"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. せいちょう (Từ hỏi: 成長)"
+  },
+  {
+    "id": 2803,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 31",
+    "q_num": 303,
+    "target_word": "案外",
+    "question": "読んでみたらこの本は【案外】やさしかった。",
+    "options": [
+      "あんがい",
+      "あんかい",
+      "いがい",
+      "いかい"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. あんがい (Từ hỏi: 案外)"
+  },
+  {
+    "id": 2804,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 31",
+    "q_num": 304,
+    "target_word": "信用",
+    "question": "そのスキャンダルは彼の社会的【信用】を傷つけた。",
+    "options": [
+      "しにょう",
+      "しんおう",
+      "しんよう",
+      "しんにょ"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. しんよう (Từ hỏi: 信用)"
+  },
+  {
+    "id": 2805,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 31",
+    "q_num": 305,
+    "target_word": "数年",
+    "question": "ここ【数年】でいちばん楽しい仕事でした。",
+    "options": [
+      "すうねん",
+      "すねん",
+      "そうねん",
+      "そねん"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. すうねん (Từ hỏi: 数年)"
+  },
+  {
+    "id": 2806,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 31",
+    "q_num": 306,
+    "target_word": "性格",
+    "question": "彼女の明るい【性格】にひかれた。",
+    "options": [
+      "せいしつ",
+      "せいかく",
+      "しょうしつ",
+      "しょうかく"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. せいかく (Từ hỏi: 性格)"
+  },
+  {
+    "id": 2807,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 31",
+    "q_num": 307,
+    "target_word": "二倍",
+    "question": "その時、妻の収入はわたしの【二倍】以上になっていました。",
+    "options": [
+      "にかい",
+      "にき",
+      "にばい",
+      "にぶ"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. にばい (Từ hỏi: 二倍)"
+  },
+  {
+    "id": 2808,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 31",
+    "q_num": 308,
+    "target_word": "残って",
+    "question": "ケーキが1つ【残って】いるけど、だれか取り忘れていない？",
+    "options": [
+      "あまって",
+      "おわって",
+      "のこって",
+      "かわって"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. のこって (Từ hỏi: 残って)"
+  },
+  {
+    "id": 2809,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 31",
+    "q_num": 309,
+    "target_word": "失って",
+    "question": "ふとした油断から絶好のチャンスを【失って】しまった。",
+    "options": [
+      "まかなって",
+      "おこなって",
+      "うしなって",
+      "あきなって"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. うしなって (Từ hỏi: 失って)"
+  },
+  {
+    "id": 2810,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 31",
+    "q_num": 310,
+    "target_word": "迎え",
+    "question": "わざわざ駅まで【迎え】に来てくださらなくていいですよ。",
+    "options": [
+      "ささえに",
+      "むかえに",
+      "そろえに",
+      "おさえに"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. むかえに (Từ hỏi: 迎え)"
+  },
+  {
+    "id": 2811,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 32",
+    "q_num": 311,
+    "target_word": "比べて",
+    "question": "2つの機械の性能を【比べて】みました。",
+    "options": [
+      "のべて",
+      "すべて",
+      "くらべて",
+      "ならべて"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. くらべて (Từ hỏi: 比べて)"
+  },
+  {
+    "id": 2812,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 32",
+    "q_num": 312,
+    "target_word": "算数",
+    "question": "ぼくのもっとも得意な科目は、【算数】です。",
+    "options": [
+      "ざんすう",
+      "ざんずう",
+      "さんすう",
+      "さんずう"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. さんすう (Từ hỏi: 算数)"
+  },
+  {
+    "id": 2813,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 32",
+    "q_num": 313,
+    "target_word": "政府",
+    "question": "経済政策の失敗などによって【政府】の支持率が著しく低下した。",
+    "options": [
+      "せいふ",
+      "せいぶ",
+      "せんふ",
+      "せんぷ"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. せいふ (Từ hỏi: 政府)"
+  },
+  {
+    "id": 2814,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 32",
+    "q_num": 314,
+    "target_word": "洗濯",
+    "question": "今回は宿泊先での【洗濯】事情について書いてみようと思います。",
+    "options": [
+      "せんだく",
+      "せんたく",
+      "せっだく",
+      "せったく"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. せんたく (Từ hỏi: 洗濯)"
+  },
+  {
+    "id": 2815,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 32",
+    "q_num": 315,
+    "target_word": "工夫",
+    "question": "子どもをやる気にさせる何かいい【工夫】はありませんか。",
+    "options": [
+      "こうふ",
+      "こうふう",
+      "くふう",
+      "くうふ"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. くふう (Từ hỏi: 工夫)"
+  },
+  {
+    "id": 2816,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 32",
+    "q_num": 316,
+    "target_word": "全般",
+    "question": "彼の批判は社会【全般】に向けたものだった。",
+    "options": [
+      "ぜんはい",
+      "ぜんぱん",
+      "ぜんはん",
+      "ぜんぱい"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. ぜんぱん (Từ hỏi: 全般)"
+  },
+  {
+    "id": 2817,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 32",
+    "q_num": 317,
+    "target_word": "集団",
+    "question": "ツバメは秋になると【集団】を作って南へ渡る。",
+    "options": [
+      "じゅうだん",
+      "じゅうたん",
+      "しゅうだん",
+      "しゅうたん"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. しゅうだん (Từ hỏi: 集団)"
+  },
+  {
+    "id": 2818,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 32",
+    "q_num": 318,
+    "target_word": "流す",
+    "question": "健康を保つには規則的に運動して汗を【流す】のがいいと思う。",
+    "options": [
+      "おとす",
+      "たらす",
+      "ながす",
+      "ぬらす"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. ながす (Từ hỏi: 流す)"
+  },
+  {
+    "id": 2819,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 32",
+    "q_num": 319,
+    "target_word": "並んで",
+    "question": "道の両側にたくさんの屋台が【並んで】いた。",
+    "options": [
+      "えらんで",
+      "ならんで",
+      "つかんで",
+      "たのんで"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. ならんで (Từ hỏi: 並んで)"
+  },
+  {
+    "id": 2820,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 32",
+    "q_num": 320,
+    "target_word": "表示",
+    "question": "だまっていないで意思【表示】をしてほしいです。",
+    "options": [
+      "ひょじ",
+      "ひょし",
+      "ひょうじ",
+      "ひょうし"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. ひょうじ (Từ hỏi: 表示)"
+  },
+  {
+    "id": 2821,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 33",
+    "q_num": 321,
+    "target_word": "正面",
+    "question": "交差点でトラック同士が【正面】衝突した。",
+    "options": [
+      "せいもん",
+      "しょうもん",
+      "せいめん",
+      "しょうめん"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. しょうめん (Từ hỏi: 正面)"
+  },
+  {
+    "id": 2822,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 33",
+    "q_num": 322,
+    "target_word": "最大",
+    "question": "学校をやめたのはわたしにとって人生【最大】の誤りだった。",
+    "options": [
+      "せいたい",
+      "せいだい",
+      "さいたい",
+      "さいだい"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. さいだい (Từ hỏi: 最大)"
+  },
+  {
+    "id": 2823,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 33",
+    "q_num": 323,
+    "target_word": "虫",
+    "question": "ベランダに出しておいたバラに【虫】がついてしまった。",
+    "options": [
+      "とり",
+      "しも",
+      "むし",
+      "かぜ"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. むし (Từ hỏi: 虫)"
+  },
+  {
+    "id": 2824,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 33",
+    "q_num": 324,
+    "target_word": "夢中",
+    "question": "幼いころは読書に【夢中】になっていました。",
+    "options": [
+      "むちゅう",
+      "むうちゅう",
+      "むっちゅう",
+      "うちゅう"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. むちゅう (Từ hỏi: 夢中)"
+  },
+  {
+    "id": 2825,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 33",
+    "q_num": 325,
+    "target_word": "行動",
+    "question": "結果よりも【行動】することに意味がある。",
+    "options": [
+      "ぎょうどう",
+      "ぎょうとう",
+      "こうどう",
+      "こうとう"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. こうどう (Từ hỏi: 行動)"
+  },
+  {
+    "id": 2826,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 33",
+    "q_num": 326,
+    "target_word": "細かく",
+    "question": "いろいろな野菜を【細かく】刻んで入れるといい。",
+    "options": [
+      "みじかく",
+      "ちかく",
+      "こまかく",
+      "ふかく"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. こまかく (Từ hỏi: 細かく)"
+  },
+  {
+    "id": 2827,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 33",
+    "q_num": 327,
+    "target_word": "限定",
+    "question": "この夏、【限定】で最大7,000円相当がもらえます。",
+    "options": [
+      "けってい",
+      "げってい",
+      "けんてい",
+      "げんてい"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. げんてい (Từ hỏi: 限定)"
+  },
+  {
+    "id": 2828,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 33",
+    "q_num": 328,
+    "target_word": "夜中",
+    "question": "隣の店で【夜中】まで大きな声で歌っています。",
+    "options": [
+      "よじゅう",
+      "やじゅう",
+      "よなか",
+      "やなか"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. よなか (Từ hỏi: 夜中)"
+  },
+  {
+    "id": 2829,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 33",
+    "q_num": 329,
+    "target_word": "左右",
+    "question": "野菜の生育は天候に【左右】されやすいです。",
+    "options": [
+      "さゆ",
+      "さゆう",
+      "さう",
+      "さよう"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. さゆう (Từ hỏi: 左右)"
+  },
+  {
+    "id": 2830,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 33",
+    "q_num": 330,
+    "target_word": "実験",
+    "question": "息子はその日、学校で習ったことをさっそく【実験】してみたがった。",
+    "options": [
+      "じつげん",
+      "じげん",
+      "じっけん",
+      "じけん"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. じっけん (Từ hỏi: 実験)"
+  },
+  {
+    "id": 2831,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 34",
+    "q_num": 331,
+    "target_word": "住宅",
+    "question": "わたしたち夫婦は両親と2世帯【住宅】に住んでいます。",
+    "options": [
+      "しゅうきょ",
+      "しゅうたく",
+      "じゅうきょ",
+      "じゅうたく"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. じゅうたく (Từ hỏi: 住宅)"
+  },
+  {
+    "id": 2832,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 34",
+    "q_num": 332,
+    "target_word": "老人",
+    "question": "両親はわたしに【老人】をうやまうように言った。",
+    "options": [
+      "ろじん",
+      "ろにん",
+      "ろうじん",
+      "ろうにん"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. ろうじん (Từ hỏi: 老人)"
+  },
+  {
+    "id": 2833,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 34",
+    "q_num": 333,
+    "target_word": "労働",
+    "question": "高山さんは中小企業の【労働】問題にくわしい。",
+    "options": [
+      "ろうとう",
+      "ろうどう",
+      "とうろう",
+      "どうろう"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. ろうどう (Từ hỏi: 労働)"
+  },
+  {
+    "id": 2834,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 34",
+    "q_num": 334,
+    "target_word": "論文",
+    "question": "毎回、数多くの【論文】を提出していただいています。",
+    "options": [
+      "ろうぶん",
+      "ろんぶん",
+      "ろうもん",
+      "ろんもん"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. ろんぶん (Từ hỏi: 論文)"
+  },
+  {
+    "id": 2835,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 34",
+    "q_num": 335,
+    "target_word": "支えて",
+    "question": "みなで倒れそうなわたしの体を【支えて】くれました。",
+    "options": [
+      "たとえて",
+      "おしえて",
+      "ささえて",
+      "うたえて"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. ささえて (Từ hỏi: 支えて)"
+  },
+  {
+    "id": 2836,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 34",
+    "q_num": 336,
+    "target_word": "続いて",
+    "question": "バーゲンセールの開始を待つ列が100メートルも【続いて】いる。",
+    "options": [
+      "うごいて",
+      "かわいて",
+      "つづいて",
+      "ひらいて"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. つづいて (Từ hỏi: 続いて)"
+  },
+  {
+    "id": 2837,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 34",
+    "q_num": 337,
+    "target_word": "渡して",
+    "question": "この本を田中さんに【渡して】ください。",
+    "options": [
+      "だして",
+      "かして",
+      "おとして",
+      "わたして"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. わたして (Từ hỏi: 渡して)"
+  },
+  {
+    "id": 2838,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 34",
+    "q_num": 338,
+    "target_word": "首相",
+    "question": "この島でアメリカの大統領とイギリスの【首相】が会談した。",
+    "options": [
+      "しゅしょう",
+      "しゅうしょう",
+      "しゅそう",
+      "しゅうそう"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. しゅしょう (Từ hỏi: 首相)"
+  },
+  {
+    "id": 2839,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 34",
+    "q_num": 339,
+    "target_word": "出席",
+    "question": "大学には【出席】を取らない教授がたくさんいます。",
+    "options": [
+      "しゅっせい",
+      "しゅっせき",
+      "しゅせい",
+      "しゅせき"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. しゅっせき (Từ hỏi: 出席)"
+  },
+  {
+    "id": 2840,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 34",
+    "q_num": 340,
+    "target_word": "司会",
+    "question": "上野さんは5年以上もその番組の【司会】を務めている。",
+    "options": [
+      "しあい",
+      "しかい",
+      "じあい",
+      "じかい"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. しかい (Từ hỏi: 司会)"
+  },
+  {
+    "id": 2841,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 35",
+    "q_num": 341,
+    "target_word": "育つ",
+    "question": "2人の間に愛情が【育つ】のに時間はかからなかった。",
+    "options": [
+      "たもつ",
+      "はなつ",
+      "めだつ",
+      "そだつ"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. そだつ (Từ hỏi: 育つ)"
+  },
+  {
+    "id": 2842,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 35",
+    "q_num": 342,
+    "target_word": "以内",
+    "question": "1万円【以内】の品物はどれでもさしあげます。",
+    "options": [
+      "いぜん",
+      "いない",
+      "いがい",
+      "いご"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. いない (Từ hỏi: 以内)"
+  },
+  {
+    "id": 2843,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 35",
+    "q_num": 343,
+    "target_word": "飲酒",
+    "question": "わたしは【飲酒】の習慣を治してもらいました。",
+    "options": [
+      "のみさけ",
+      "のみしゅ",
+      "いんさけ",
+      "いんしゅ"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. いんしゅ (Từ hỏi: 飲酒)"
+  },
+  {
+    "id": 2844,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 35",
+    "q_num": 344,
+    "target_word": "受けた",
+    "question": "今回の台風で、この地区の農家は大きな被害を【受けた】。",
+    "options": [
+      "うけた",
+      "とどけた",
+      "つづけた",
+      "さけた"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. うけた (Từ hỏi: 受けた)"
+  },
+  {
+    "id": 2845,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 35",
+    "q_num": 345,
+    "target_word": "永遠",
+    "question": "この時間が【永遠】に続いてほしいです。",
+    "options": [
+      "えいげん",
+      "えいごん",
+      "えいえん",
+      "えいおん"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. えいえん (Từ hỏi: 永遠)"
+  },
+  {
+    "id": 2846,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 35",
+    "q_num": 346,
+    "target_word": "映って",
+    "question": "故郷の風景がスクリーンに【映って】います。",
+    "options": [
+      "ひかって",
+      "うつって",
+      "てって",
+      "はって"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. うつって (Từ hỏi: 映って)"
+  },
+  {
+    "id": 2847,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 35",
+    "q_num": 347,
+    "target_word": "都合",
+    "question": "仕事の【都合】でめいの結婚式に出られなくて残念です。",
+    "options": [
+      "つごう",
+      "つあい",
+      "とごう",
+      "とあい"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. つごう (Từ hỏi: 都合)"
+  },
+  {
+    "id": 2848,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 35",
+    "q_num": 348,
+    "target_word": "分量",
+    "question": "勉強の【分量】が多すぎて、遊ぶことができない。",
+    "options": [
+      "ふんりょう",
+      "ふんりょ",
+      "ぶんりょう",
+      "ぶんりょ"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. ぶんりょう (Từ hỏi: 分量)"
+  },
+  {
+    "id": 2849,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 35",
+    "q_num": 349,
+    "target_word": "部品",
+    "question": "【部品】が足りなくて組立が遅くなった。",
+    "options": [
+      "ふひん",
+      "ぶひん",
+      "ふしな",
+      "ぶしな"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. ぶひん (Từ hỏi: 部品)"
+  },
+  {
+    "id": 2850,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 35",
+    "q_num": 350,
+    "target_word": "係員",
+    "question": "各所で担当の【係員】が説明しますから、必ず聞いておいてください。",
+    "options": [
+      "やくいん",
+      "しょくいん",
+      "かかりいん",
+      "けいいん"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. かかりいん (Từ hỏi: 係員)"
+  },
+  {
+    "id": 2851,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 36",
+    "q_num": 351,
+    "target_word": "箱",
+    "question": "簡単に壊れない丈夫な【箱】をさがしています。",
+    "options": [
+      "かん",
+      "かご",
+      "はん",
+      "はこ"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. はこ (Từ hỏi: 箱)"
+  },
+  {
+    "id": 2852,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 36",
+    "q_num": 352,
+    "target_word": "働く",
+    "question": "わたしたちは生きるために【働く】のであって、その逆ではない。",
+    "options": [
+      "はたらく",
+      "かがやく",
+      "かたむく",
+      "みちびく"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. はたらく (Từ hỏi: 働く)"
+  },
+  {
+    "id": 2853,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 36",
+    "q_num": 353,
+    "target_word": "家庭",
+    "question": "きのう娘の学校の先生の【家庭】訪問がありました。",
+    "options": [
+      "やてい",
+      "かてい",
+      "やけい",
+      "かけい"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. かてい (Từ hỏi: 家庭)"
+  },
+  {
+    "id": 2854,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 36",
+    "q_num": 354,
+    "target_word": "順調",
+    "question": "計画は【順調】に進んでいる。",
+    "options": [
+      "しゅんちょ",
+      "しゅんちょう",
+      "じゅんちょ",
+      "じゅんちょう"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. じゅんちょう (Từ hỏi: 順調)"
+  },
+  {
+    "id": 2855,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 36",
+    "q_num": 355,
+    "target_word": "角",
+    "question": "この通りをまっすぐ行って2つ目の【角】を右に曲がってください。",
+    "options": [
+      "かく",
+      "つの",
+      "かど",
+      "すみ"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. かど (Từ hỏi: 角)"
+  },
+  {
+    "id": 2856,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 36",
+    "q_num": 356,
+    "target_word": "分野",
+    "question": "この番組では、社会のあらゆる【分野】の問題を取り上げるつもりです。",
+    "options": [
+      "ふんの",
+      "ふんや",
+      "ぶんの",
+      "ぶんや"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. ぶんや (Từ hỏi: 分野)"
+  },
+  {
+    "id": 2857,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 36",
+    "q_num": 357,
+    "target_word": "淡い",
+    "question": "ラベンダーは【淡い】紫色だ。",
+    "options": [
+      "こい",
+      "あわい",
+      "うすい",
+      "あさい"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. あわい (Từ hỏi: 淡い)"
+  },
+  {
+    "id": 2858,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 36",
+    "q_num": 358,
+    "target_word": "草",
+    "question": "犬が散歩中に突然【草】を食べ始めるときがあります。",
+    "options": [
+      "くき",
+      "は",
+      "くさ",
+      "ね"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. くさ (Từ hỏi: 草)"
+  },
+  {
+    "id": 2859,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 36",
+    "q_num": 359,
+    "target_word": "住民",
+    "question": "地域【住民】は高層ビル建設反対の署名を集めている。",
+    "options": [
+      "じゅうにん",
+      "じゅうみん",
+      "しゅうにん",
+      "しゅうみん"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. じゅうみん (Từ hỏi: 住民)"
+  },
+  {
+    "id": 2860,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 36",
+    "q_num": 360,
+    "target_word": "全国",
+    "question": "学力テストが【全国】で実施されます。",
+    "options": [
+      "ぜんこく",
+      "ぜんくに",
+      "せんごく",
+      "せんぐに"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. ぜんこく (Từ hỏi: 全国)"
+  },
+  {
+    "id": 2861,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 37",
+    "q_num": 361,
+    "target_word": "泉",
+    "question": "岩の間から出る【泉】を井戸にしたものです。",
+    "options": [
+      "あせ",
+      "いずみ",
+      "みずうみ",
+      "なみだ"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. いずみ (Từ hỏi: 泉)"
+  },
+  {
+    "id": 2862,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 37",
+    "q_num": 362,
+    "target_word": "面接",
+    "question": "わたしは今週2つの【面接】があります。",
+    "options": [
+      "ぼくせつ",
+      "ぼくぜつ",
+      "めんせつ",
+      "めんぜつ"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. めんせつ (Từ hỏi: 面接)"
+  },
+  {
+    "id": 2863,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 37",
+    "q_num": 363,
+    "target_word": "上司",
+    "question": "会社の【上司】が、部下に仕事の説明をしている。",
+    "options": [
+      "じょうし",
+      "じょし",
+      "じょうじ",
+      "じょじ"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. じょうし (Từ hỏi: 上司)"
+  },
+  {
+    "id": 2864,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 37",
+    "q_num": 364,
+    "target_word": "登山",
+    "question": "実は、わたしはまだ【登山】したことがありません。",
+    "options": [
+      "どさん",
+      "とうさん",
+      "とざん",
+      "とうざん"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. とざん (Từ hỏi: 登山)"
+  },
+  {
+    "id": 2865,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 37",
+    "q_num": 365,
+    "target_word": "流行",
+    "question": "彼は学者というよりもむしろ【流行】作家だ。",
+    "options": [
+      "りゅうこう",
+      "りょうこう",
+      "りゅうぎょう",
+      "りょうぎょう"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. りゅうこう (Từ hỏi: 流行)"
+  },
+  {
+    "id": 2866,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 37",
+    "q_num": 366,
+    "target_word": "風景",
+    "question": "山の上から見る美しい【風景】に感動する。",
+    "options": [
+      "ふうきょう",
+      "ふきょう",
+      "ふうけい",
+      "ふけい"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. ふうけい (Từ hỏi: 風景)"
+  },
+  {
+    "id": 2867,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 37",
+    "q_num": 367,
+    "target_word": "感想",
+    "question": "彼の意見について素直な【感想】を述べてください。",
+    "options": [
+      "かんぞう",
+      "かんそう",
+      "かんじょう",
+      "かんしょう"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. かんそう (Từ hỏi: 感想)"
+  },
+  {
+    "id": 2868,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 37",
+    "q_num": 368,
+    "target_word": "安定",
+    "question": "国民経済の【安定】を確保することを目的とする。",
+    "options": [
+      "あんてい",
+      "あんでい",
+      "あんじょう",
+      "あんぞう"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. あんてい (Từ hỏi: 安定)"
+  },
+  {
+    "id": 2869,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 37",
+    "q_num": 369,
+    "target_word": "存在",
+    "question": "中山さんはこの分野では貴重な【存在】です。",
+    "options": [
+      "そんさい",
+      "そんざい",
+      "ぞんざい",
+      "ぞんさい"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. そんざい (Từ hỏi: 存在)"
+  },
+  {
+    "id": 2870,
+    "level": "N3",
+    "mondai": 1,
+    "exam_period": "450 Kanji N3 · Set 37",
+    "q_num": 370,
+    "target_word": "器用",
+    "question": "彼女は【器用】に紙を折ってつるを作りました。",
+    "options": [
+      "ぎよ",
+      "ぎよう",
+      "きよ",
+      "きよう"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. きよう (Từ hỏi: 器用)"
+  },
+  {
+    "id": 2871,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 38",
+    "q_num": 371,
+    "target_word": "しゅだん",
+    "question": "目的のためには【しゅだん】を選ばない。",
+    "options": [
+      "取担",
+      "取段",
+      "手担",
+      "手段"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 手段 (Từ hỏi: しゅだん)"
+  },
+  {
+    "id": 2872,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 38",
+    "q_num": 372,
+    "target_word": "きょだい",
+    "question": "遺跡は想像していたより【きょだい】です。",
+    "options": [
+      "巨大",
+      "過大",
+      "偉大",
+      "絶大"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 巨大 (Từ hỏi: きょだい)"
+  },
+  {
+    "id": 2873,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 38",
+    "q_num": 373,
+    "target_word": "つづい",
+    "question": "最近ずっと暑い日が【つづい】ています。",
+    "options": [
+      "縁いて",
+      "続いて",
+      "継いて",
+      "継いで"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 続いて (Từ hỏi: つづい)"
+  },
+  {
+    "id": 2874,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 38",
+    "q_num": 374,
+    "target_word": "よさん",
+    "question": "家のリフォームは【よさん】オーバーしてしまった。",
+    "options": [
+      "要算",
+      "余算",
+      "与算",
+      "予算"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 予算 (Từ hỏi: よさん)"
+  },
+  {
+    "id": 2875,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 38",
+    "q_num": 375,
+    "target_word": "けいき",
+    "question": "【けいき】がいいのは一部のデパートだけです。",
+    "options": [
+      "経気",
+      "景気",
+      "経機",
+      "景機"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 景気 (Từ hỏi: けいき)"
+  },
+  {
+    "id": 2876,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 38",
+    "q_num": 376,
+    "target_word": "ひつよう",
+    "question": "試験に【ひつよう】でないものは会場に持ち込まないでください。",
+    "options": [
+      "秘容",
+      "秘要",
+      "必容",
+      "必要"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 必要 (Từ hỏi: ひつよう)"
+  },
+  {
+    "id": 2877,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 38",
+    "q_num": 377,
+    "target_word": "ひろがっ",
+    "question": "道幅が【ひろがっ】て歩きやすくなりました。",
+    "options": [
+      "広って",
+      "広がって",
+      "開って",
+      "開がって"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 広がって (Từ hỏi: ひろがっ)"
+  },
+  {
+    "id": 2878,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 38",
+    "q_num": 378,
+    "target_word": "りかい",
+    "question": "彼がなぜそんなことをしたのか【りかい】できません。",
+    "options": [
+      "理解",
+      "理触",
+      "埋解",
+      "埋触"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 理解 (Từ hỏi: りかい)"
+  },
+  {
+    "id": 2879,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 38",
+    "q_num": 379,
+    "target_word": "さいてい5",
+    "question": "わたしは睡眠時間を【さいてい5】時間は取るようにしています。",
+    "options": [
+      "再低",
+      "再底",
+      "最低",
+      "最底"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 最低 (Từ hỏi: さいてい5)"
+  },
+  {
+    "id": 2880,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 38",
+    "q_num": 380,
+    "target_word": "けいじ",
+    "question": "学園祭についての【けいじ】を廊下の壁に張り出した。",
+    "options": [
+      "掲示",
+      "掲視",
+      "携示",
+      "携視"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 掲示 (Từ hỏi: けいじ)"
+  },
+  {
+    "id": 2881,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 39",
+    "q_num": 381,
+    "target_word": "はんせい",
+    "question": "毎日の行動を【はんせい】して、欠点をあらためる。",
+    "options": [
+      "反省",
+      "反成",
+      "半省",
+      "半成"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 反省 (Từ hỏi: はんせい)"
+  },
+  {
+    "id": 2882,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 39",
+    "q_num": 382,
+    "target_word": "せいぶん",
+    "question": "この薬には、虫の好まない【せいぶん】が含まれている。",
+    "options": [
+      "成分",
+      "清分",
+      "正分",
+      "性分"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 成分 (Từ hỏi: せいぶん)"
+  },
+  {
+    "id": 2883,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 39",
+    "q_num": 383,
+    "target_word": "せつやく",
+    "question": "頑張って【せつやく】しているのに、なぜか貯金額が増えない。",
+    "options": [
+      "倹約",
+      "倹略",
+      "節約",
+      "節略"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 節約 (Từ hỏi: せつやく)"
+  },
+  {
+    "id": 2884,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 39",
+    "q_num": 384,
+    "target_word": "せなか",
+    "question": "息を深く吸うと【せなか】が痛いです。",
+    "options": [
+      "肯中",
+      "背中",
+      "脊中",
+      "排中"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 背中 (Từ hỏi: せなか)"
+  },
+  {
+    "id": 2885,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 39",
+    "q_num": 385,
+    "target_word": "よけい",
+    "question": "【よけい】なものは入れないでください。",
+    "options": [
+      "余過",
+      "余計",
+      "予過",
+      "予計"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 余計 (Từ hỏi: よけい)"
+  },
+  {
+    "id": 2886,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 39",
+    "q_num": 386,
+    "target_word": "はたけ",
+    "question": "農家の人が、【はたけ】に野菜の種をまいている。",
+    "options": [
+      "畑",
+      "細",
+      "田",
+      "旧"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 畑 (Từ hỏi: はたけ)"
+  },
+  {
+    "id": 2887,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 39",
+    "q_num": 387,
+    "target_word": "たすかる",
+    "question": "雪山で道に迷ったが、何とか【たすかる】方法を探した。",
+    "options": [
+      "助かる",
+      "守かる",
+      "支かる",
+      "協かる"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 助かる (Từ hỏi: たすかる)"
+  },
+  {
+    "id": 2888,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 39",
+    "q_num": 388,
+    "target_word": "ひょうげん",
+    "question": "この【ひょうげん】は目上の人に対するものとしては適切ではない。",
+    "options": [
+      "標現",
+      "標言",
+      "表現",
+      "表言"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 表現 (Từ hỏi: ひょうげん)"
+  },
+  {
+    "id": 2889,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 39",
+    "q_num": 389,
+    "target_word": "ちゅうしゃじょう",
+    "question": "【ちゅうしゃじょう】が狭いので、公共交通機関をご利用ください。",
+    "options": [
+      "駐車場",
+      "駐車場",
+      "馳車場",
+      "騒車場"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 駐車場 (Từ hỏi: ちゅうしゃじょう)"
+  },
+  {
+    "id": 2890,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 39",
+    "q_num": 390,
+    "target_word": "にがて",
+    "question": "中村さんは英語を話すのがとても【にがて】です。",
+    "options": [
+      "左手",
+      "若手",
+      "右手",
+      "苦手"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 苦手 (Từ hỏi: にがて)"
+  },
+  {
+    "id": 2891,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 40",
+    "q_num": 391,
+    "target_word": "むすめ",
+    "question": "うちの【むすめ】ももう10歳になった。",
+    "options": [
+      "嫁",
+      "嬢",
+      "婦",
+      "娘"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 娘 (Từ hỏi: むすめ)"
+  },
+  {
+    "id": 2892,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 40",
+    "q_num": 392,
+    "target_word": "さい",
+    "question": "お帰りの【さい】にはかさのお忘れのないようにご注意ください。",
+    "options": [
+      "際",
+      "末",
+      "折",
+      "内"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 際 (Từ hỏi: さい)"
+  },
+  {
+    "id": 2893,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 40",
+    "q_num": 393,
+    "target_word": "いっぱん",
+    "question": "その本は【いっぱん】の読者によく読まれています。",
+    "options": [
+      "一販",
+      "一帆",
+      "一般",
+      "一版"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 一般 (Từ hỏi: いっぱん)"
+  },
+  {
+    "id": 2894,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 40",
+    "q_num": 394,
+    "target_word": "かならずしも",
+    "question": "お金があっても【かならずしも】幸せとは限らないよ。",
+    "options": [
+      "心ずしも",
+      "必ずしも",
+      "委ずしも",
+      "要ずしも"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 必ずしも (Từ hỏi: かならずしも)"
+  },
+  {
+    "id": 2895,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 40",
+    "q_num": 395,
+    "target_word": "さいのう",
+    "question": "本当の芸術的【さいのう】がある学生は少ないです。",
+    "options": [
+      "才能",
+      "才脳",
+      "歳能",
+      "歳脳"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 才能 (Từ hỏi: さいのう)"
+  },
+  {
+    "id": 2896,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 40",
+    "q_num": 396,
+    "target_word": "さい",
+    "question": "庭に白い花が【さい】ています。",
+    "options": [
+      "吹いて",
+      "咲いて",
+      "吹いて",
+      "咲いて"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 咲いて (Từ hỏi: さい)"
+  },
+  {
+    "id": 2897,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 40",
+    "q_num": 397,
+    "target_word": "しゅうい",
+    "question": "展望台から【しゅうい】の山々が見渡せました。",
+    "options": [
+      "周囲",
+      "集居",
+      "周居",
+      "集囲"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 周囲 (Từ hỏi: しゅうい)"
+  },
+  {
+    "id": 2898,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 40",
+    "q_num": 398,
+    "target_word": "おさけ",
+    "question": "【おさけ】に弱い人が多量に飲むのはとても危険です。",
+    "options": [
+      "酪",
+      "酔",
+      "酊",
+      "酒"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 酒 (Từ hỏi: おさけ)"
+  },
+  {
+    "id": 2899,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 40",
+    "q_num": 399,
+    "target_word": "たっ",
+    "question": "研究はいよいよ問題の核心に【たっ】した。",
+    "options": [
+      "達した",
+      "到した",
+      "徹した",
+      "接した"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 達した (Từ hỏi: たっ)"
+  },
+  {
+    "id": 2900,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 40",
+    "q_num": 400,
+    "target_word": "2ひき",
+    "question": "きのう金魚を【2ひき】買った。",
+    "options": [
+      "匹",
+      "皿",
+      "羽",
+      "尾"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 匹 (Từ hỏi: 2ひき)"
+  },
+  {
+    "id": 2901,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 41",
+    "q_num": 401,
+    "target_word": "こくさい",
+    "question": "外国人留学生との交流は【こくさい】親善に役立つ。",
+    "options": [
+      "国祭",
+      "国際",
+      "国擦",
+      "国察"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 国際 (Từ hỏi: こくさい)"
+  },
+  {
+    "id": 2902,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 41",
+    "q_num": 402,
+    "target_word": "こじんてき",
+    "question": "これはあくまで【こじんてき】な意見です。",
+    "options": [
+      "独人的",
+      "単人的",
+      "自人的",
+      "個人的"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 個人的 (Từ hỏi: こじんてき)"
+  },
+  {
+    "id": 2903,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 41",
+    "q_num": 403,
+    "target_word": "こっせつ",
+    "question": "【こっせつ】で入院した患者には高齢者が多いです。",
+    "options": [
+      "背切",
+      "骨切",
+      "背折",
+      "骨折"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 骨折 (Từ hỏi: こっせつ)"
+  },
+  {
+    "id": 2904,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 41",
+    "q_num": 404,
+    "target_word": "のばし",
+    "question": "背中をまっすぐ【のばし】姿勢をよくする。",
+    "options": [
+      "仲ばし",
+      "伸ばし",
+      "由ばし",
+      "申ばし"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 伸ばし (Từ hỏi: のばし)"
+  },
+  {
+    "id": 2905,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 41",
+    "q_num": 405,
+    "target_word": "しょくよく",
+    "question": "あいにくみな寝不足で、あまり【しょくよく】がないようだ。",
+    "options": [
+      "食好",
+      "食探",
+      "食求",
+      "食欲"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 食欲 (Từ hỏi: しょくよく)"
+  },
+  {
+    "id": 2906,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 41",
+    "q_num": 406,
+    "target_word": "ほぞん",
+    "question": "われわれは子孫のために森林を【ほぞん】しなければなりません。",
+    "options": [
+      "保存",
+      "保在",
+      "保左",
+      "保式"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 保存 (Từ hỏi: ほぞん)"
+  },
+  {
+    "id": 2907,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 41",
+    "q_num": 407,
+    "target_word": "えのぐ",
+    "question": "さまざまな【えのぐ】を使ってふでで友達の顔を描きます。",
+    "options": [
+      "絵の具",
+      "画の貝",
+      "画の具",
+      "絵の貝"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 絵の具 (Từ hỏi: えのぐ)"
+  },
+  {
+    "id": 2908,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 41",
+    "q_num": 408,
+    "target_word": "いし",
+    "question": "労働組合への加入は個人の自由【いし】に任されている。",
+    "options": [
+      "意思",
+      "意地",
+      "意持",
+      "意見"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 意思 (Từ hỏi: いし)"
+  },
+  {
+    "id": 2909,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 41",
+    "q_num": 409,
+    "target_word": "なれる",
+    "question": "すぐにこの新しい生活に【なれる】でしょう。",
+    "options": [
+      "情れる",
+      "慎れる",
+      "慣れる",
+      "憤れる"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 慣れる (Từ hỏi: なれる)"
+  },
+  {
+    "id": 2910,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 41",
+    "q_num": 410,
+    "target_word": "けしき",
+    "question": "テラスからながめる【けしき】がとてもきれいです。",
+    "options": [
+      "景色",
+      "風色",
+      "景気",
+      "風気"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 景色 (Từ hỏi: けしき)"
+  },
+  {
+    "id": 2911,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 42",
+    "q_num": 411,
+    "target_word": "さくじつ",
+    "question": "【さくじつ】の最低気温が0.8℃を記録しました。",
+    "options": [
+      "先日",
+      "去日",
+      "前日",
+      "昨日"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 昨日 (Từ hỏi: さくじつ)"
+  },
+  {
+    "id": 2912,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 42",
+    "q_num": 412,
+    "target_word": "ささえられ",
+    "question": "周囲の人々に【ささえられ】て今日まで子育てができました。",
+    "options": [
+      "与えられて",
+      "支えられて",
+      "備えられて",
+      "構えられて"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 支えられて (Từ hỏi: ささえられ)"
+  },
+  {
+    "id": 2913,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 42",
+    "q_num": 413,
+    "target_word": "どうじ",
+    "question": "今、3つのプロジェクトを【どうじ】進行で担当しています。",
+    "options": [
+      "同時",
+      "同自",
+      "等時",
+      "等自"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 同時 (Từ hỏi: どうじ)"
+  },
+  {
+    "id": 2914,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 42",
+    "q_num": 414,
+    "target_word": "せいのう",
+    "question": "【せいのう】のよい機械ほど高価になります。",
+    "options": [
+      "製能",
+      "性能",
+      "精脳",
+      "制脳"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 性能 (Từ hỏi: せいのう)"
+  },
+  {
+    "id": 2915,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 42",
+    "q_num": 415,
+    "target_word": "けずっ",
+    "question": "市長はスピーチ原稿を読み直し無駄な所を【けずっ】た。",
+    "options": [
+      "削った",
+      "切った",
+      "減った",
+      "消った"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 削った (Từ hỏi: けずっ)"
+  },
+  {
+    "id": 2916,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 42",
+    "q_num": 416,
+    "target_word": "あやしい",
+    "question": "こんなに親切にしてくれるなんて【あやしい】なあ。",
+    "options": [
+      "快しい",
+      "険しい",
+      "怪しい",
+      "危しい"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 怪しい (Từ hỏi: あやしい)"
+  },
+  {
+    "id": 2917,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 42",
+    "q_num": 417,
+    "target_word": "さいこう",
+    "question": "彼女は世界選手権で日本【さいこう】記録を出した。",
+    "options": [
+      "最古",
+      "最好",
+      "最後",
+      "最高"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 最高 (Từ hỏi: さいこう)"
+  },
+  {
+    "id": 2918,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 42",
+    "q_num": 418,
+    "target_word": "はつばい",
+    "question": "新しい辞書は来月から【はつばい】されます。",
+    "options": [
+      "発買",
+      "発売",
+      "販売",
+      "販買"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 発売 (Từ hỏi: はつばい)"
+  },
+  {
+    "id": 2919,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 42",
+    "q_num": 419,
+    "target_word": "はぶく",
+    "question": "時間を【はぶく】ため、冷凍食品を使いました。",
+    "options": [
+      "削く",
+      "除く",
+      "省く",
+      "外く"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 省く (Từ hỏi: はぶく)"
+  },
+  {
+    "id": 2920,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 42",
+    "q_num": 420,
+    "target_word": "さいかい",
+    "question": "わたしは学校での授業の【さいかい】を楽しみにしています。",
+    "options": [
+      "展開",
+      "展会",
+      "再開",
+      "再会"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 再開 (Từ hỏi: さいかい)"
+  },
+  {
+    "id": 2921,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 43",
+    "q_num": 421,
+    "target_word": "ひにく",
+    "question": "健康には人一倍気をつかっていた彼が入院とは、【ひにく】なものだ。",
+    "options": [
+      "皮肉な",
+      "否肉な",
+      "非肉な",
+      "比肉な"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 皮肉な (Từ hỏi: ひにく)"
+  },
+  {
+    "id": 2922,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 43",
+    "q_num": 422,
+    "target_word": "たんしん",
+    "question": "彼女はヨーロッパを【たんしん】旅行した。",
+    "options": [
+      "単身",
+      "単体",
+      "担身",
+      "担体"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 単身 (Từ hỏi: たんしん)"
+  },
+  {
+    "id": 2923,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 43",
+    "q_num": 423,
+    "target_word": "ふきん",
+    "question": "この【ふきん】に病院がありますか。",
+    "options": [
+      "府近",
+      "辺近",
+      "布近",
+      "付近"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 付近 (Từ hỏi: ふきん)"
+  },
+  {
+    "id": 2924,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 43",
+    "q_num": 424,
+    "target_word": "じょうたい",
+    "question": "この車は多少修理が必要だが【じょうたい】はよい。",
+    "options": [
+      "状態",
+      "常態",
+      "状帯",
+      "常帯"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 状態 (Từ hỏi: じょうたい)"
+  },
+  {
+    "id": 2925,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 43",
+    "q_num": 425,
+    "target_word": "こうえん",
+    "question": "わたしは犬と一緒に【こうえん】を散歩するのが好きです。",
+    "options": [
+      "郊遠",
+      "郊園",
+      "公遠",
+      "公園"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 公園 (Từ hỏi: こうえん)"
+  },
+  {
+    "id": 2926,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 43",
+    "q_num": 426,
+    "target_word": "どうろ",
+    "question": "その【どうろ】は気をつけて渡ってください。",
+    "options": [
+      "導路",
+      "導渡",
+      "道路",
+      "道渡"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 道路 (Từ hỏi: どうろ)"
+  },
+  {
+    "id": 2927,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 43",
+    "q_num": 427,
+    "target_word": "こうがくれき",
+    "question": "留学は【こうがくれき】になるほど活発化する傾向がある。",
+    "options": [
+      "高学歴",
+      "高学暦",
+      "広学暦",
+      "広学歴"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 高学歴 (Từ hỏi: こうがくれき)"
+  },
+  {
+    "id": 2928,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 43",
+    "q_num": 428,
+    "target_word": "こうつう",
+    "question": "【こうつう】機関が不通になった場合は休講とします。",
+    "options": [
+      "向通",
+      "広通",
+      "互通",
+      "交通"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 交通 (Từ hỏi: こうつう)"
+  },
+  {
+    "id": 2929,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 43",
+    "q_num": 429,
+    "target_word": "ほそく",
+    "question": "えんぴつを【ほそく】削ります。",
+    "options": [
+      "狭く",
+      "弱く",
+      "細く",
+      "鋭く"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 細く (Từ hỏi: ほそく)"
+  },
+  {
+    "id": 2930,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 43",
+    "q_num": 430,
+    "target_word": "こむぎ",
+    "question": "山田さんの家族は【こむぎ】農家でした。",
+    "options": [
+      "黄麦",
+      "小麦",
+      "香麦",
+      "（空欄）"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 小麦 (Từ hỏi: こむぎ)"
+  },
+  {
+    "id": 2931,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 44",
+    "q_num": 431,
+    "target_word": "しだい",
+    "question": "わたしのパソコンは【しだい】に動きが遅くなってきた。",
+    "options": [
+      "次第に",
+      "次題に",
+      "次待に",
+      "次退に"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 次第に (Từ hỏi: しだい)"
+  },
+  {
+    "id": 2932,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 44",
+    "q_num": 432,
+    "target_word": "じつげん",
+    "question": "君の夢が【じつげん】されるかどうかは君の努力しだいだ。",
+    "options": [
+      "実現",
+      "実元",
+      "実限",
+      "実言"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 実現 (Từ hỏi: じつげん)"
+  },
+  {
+    "id": 2933,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 44",
+    "q_num": 433,
+    "target_word": "い",
+    "question": "わたしは今日少し【い】の調子が悪いです。",
+    "options": [
+      "胃",
+      "骨",
+      "育",
+      "背"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 胃 (Từ hỏi: い)"
+  },
+  {
+    "id": 2934,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 44",
+    "q_num": 434,
+    "target_word": "きのう",
+    "question": "このスマホの【きのう】について説明してください。",
+    "options": [
+      "帰脳",
+      "機脳",
+      "帰能",
+      "機能"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 機能 (Từ hỏi: きのう)"
+  },
+  {
+    "id": 2935,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 44",
+    "q_num": 435,
+    "target_word": "じゅうりょう",
+    "question": "いすに過度の【じゅうりょう】がかかるとこわれます。",
+    "options": [
+      "重両",
+      "重領",
+      "重量",
+      "重料"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 重量 (Từ hỏi: じゅうりょう)"
+  },
+  {
+    "id": 2936,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 44",
+    "q_num": 436,
+    "target_word": "がっしゅく",
+    "question": "陸上部は避暑地で1週間の【がっしゅく】をした。",
+    "options": [
+      "合屋",
+      "合宿",
+      "下屋",
+      "下宿"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 合宿 (Từ hỏi: がっしゅく)"
+  },
+  {
+    "id": 2937,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 44",
+    "q_num": 437,
+    "target_word": "いどう",
+    "question": "画面の指示にしたがって、データを【いどう】してください。",
+    "options": [
+      "異道",
+      "異動",
+      "移道",
+      "移動"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 移動 (Từ hỏi: いどう)"
+  },
+  {
+    "id": 2938,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 44",
+    "q_num": 438,
+    "target_word": "じょうしゃけん",
+    "question": "わたしは今日、旅行の【じょうしゃけん】を買いに行きました。",
+    "options": [
+      "上車券",
+      "上者券",
+      "乗車券",
+      "乗者券"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 乗車券 (Từ hỏi: じょうしゃけん)"
+  },
+  {
+    "id": 2939,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 44",
+    "q_num": 439,
+    "target_word": "いりぐち",
+    "question": "大使館の【いりぐち】はしまっていました。",
+    "options": [
+      "人り口",
+      "出り口",
+      "入り口",
+      "居り口"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 入り口 (Từ hỏi: いりぐち)"
+  },
+  {
+    "id": 2940,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 44",
+    "q_num": 440,
+    "target_word": "さし",
+    "question": "少女は森の方角を【さし】た。",
+    "options": [
+      "差した",
+      "指した",
+      "刺した",
+      "削した"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 指した (Từ hỏi: さし)"
+  },
+  {
+    "id": 2941,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 45",
+    "q_num": 441,
+    "target_word": "しどう",
+    "question": "プロのテニス選手が【しどう】に来てくれるそうだ。",
+    "options": [
+      "指導",
+      "指道",
+      "使導",
+      "使道"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 指導 (Từ hỏi: しどう)"
+  },
+  {
+    "id": 2942,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 45",
+    "q_num": 442,
+    "target_word": "ぞうか",
+    "question": "わが家の光熱費は前月比20パーセントも【ぞうか】した。",
+    "options": [
+      "層加",
+      "憎加",
+      "贈加",
+      "増加"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 増加 (Từ hỏi: ぞうか)"
+  },
+  {
+    "id": 2943,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 45",
+    "q_num": 443,
+    "target_word": "かみ",
+    "question": "【かみ】にかけて誓うよ、ぼくはそんなことは言ってない。",
+    "options": [
+      "伸",
+      "神",
+      "紳",
+      "禅"
+    ],
+    "correct_option": 2,
+    "explanation": "Đáp án đúng: 2. 神 (Từ hỏi: かみ)"
+  },
+  {
+    "id": 2944,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 45",
+    "q_num": 444,
+    "target_word": "はっかん",
+    "question": "その本は2021年に初めて【はっかん】されました。",
+    "options": [
+      "初巻",
+      "初刊",
+      "発巻",
+      "発刊"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 発刊 (Từ hỏi: はっかん)"
+  },
+  {
+    "id": 2945,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 45",
+    "q_num": 445,
+    "target_word": "きかい",
+    "question": "彼は歌手デビューする絶好の【きかい】をとらえた。",
+    "options": [
+      "機回",
+      "期会",
+      "期回",
+      "機会"
+    ],
+    "correct_option": 4,
+    "explanation": "Đáp án đúng: 4. 機会 (Từ hỏi: きかい)"
+  },
+  {
+    "id": 2946,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 45",
+    "q_num": 446,
+    "target_word": "きめ",
+    "question": "旅行についてはまだ何も【きめ】ていない。",
+    "options": [
+      "決めて",
+      "規めて",
+      "効めて",
+      "期めて"
+    ],
+    "correct_option": 1,
+    "explanation": "Đáp án đúng: 1. 決めて (Từ hỏi: きめ)"
+  },
+  {
+    "id": 2947,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 45",
+    "q_num": 447,
+    "target_word": "きょくせん",
+    "question": "この絵の【きょくせん】は見事で神秘的でさえあります。",
+    "options": [
+      "局線",
+      "極線",
+      "曲線",
+      "境線"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 曲線 (Từ hỏi: きょくせん)"
+  },
+  {
+    "id": 2948,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 45",
+    "q_num": 448,
+    "target_word": "ぐたいか",
+    "question": "頭の中の映像を【ぐたいか】してみます。",
+    "options": [
+      "具帯化",
+      "具対化",
+      "具体化",
+      "具態化"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 具体化 (Từ hỏi: ぐたいか)"
+  },
+  {
+    "id": 2949,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 45",
+    "q_num": 449,
+    "target_word": "とい",
+    "question": "笑顔で接したら子供たちは警戒心を【とい】てくれた。",
+    "options": [
+      "説いて",
+      "溶いて",
+      "解いて",
+      "得いて"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 解いて (Từ hỏi: とい)"
+  },
+  {
+    "id": 2950,
+    "level": "N3",
+    "mondai": 2,
+    "exam_period": "450 Kanji N3 · Set 45",
+    "q_num": 450,
+    "target_word": "けいしき",
+    "question": "日本語で手紙を書きたいが、【けいしき】がわかりません。",
+    "options": [
+      "刑式",
+      "刑弐",
+      "形式",
+      "形式"
+    ],
+    "correct_option": 3,
+    "explanation": "Đáp án đúng: 3. 形式 (Từ hỏi: けいしき)"
+  }
+]

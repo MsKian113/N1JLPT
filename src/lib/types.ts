@@ -102,6 +102,7 @@ export interface StudyLog {
 
 export interface StarQuestionItem {
   id: number;
+  level?: "N1" | "N2" | "N3";
   part: number;
   prefix: string;
   suffix: string;
@@ -111,6 +112,7 @@ export interface StarQuestionItem {
   answer: number; // 1..4 choice number at ★
   full_sentence?: string;
   meaning?: string;
+  explanation?: string;
 }
 
 export interface TapReadingSegment {

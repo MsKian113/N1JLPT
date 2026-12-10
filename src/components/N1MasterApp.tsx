@@ -38,11 +38,23 @@ type PillarKey = "learn" | "practice" | "review";
 type LearnSubKey = "flashcard" | "browse";
 type PracticeMode = "hub" | "star" | "vocab" | "reading" | "quiz" | "tap_reading";
 
-const MONDAI_LABELS: Record<number, string> = {
-  1: "Mondai 1 — Cách đọc Kanji (138)",
-  2: "Mondai 2 — Điền từ theo ngữ cảnh (165)",
-  3: "Mondai 3 — Từ đồng nghĩa (144)",
-  4: "Mondai 4 — Cách dùng từ (143)",
+const MONDAI_NAMES: Record<"N1" | "N2" | "N3", Record<number, string>> = {
+  N1: {
+    1: "Mondai 1 — Cách đọc & Chữ Hán",
+    2: "Mondai 2 — Điền từ theo ngữ cảnh",
+    3: "Mondai 3 — Từ gần / đồng nghĩa",
+    4: "Mondai 4 — Cách dùng từ (Dùng pháp)",
+  },
+  N2: {
+    5: "Mondai 5 — Từ đồng nghĩa N2",
+    6: "Mondai 6 — Cách dùng từ N2 (Dùng pháp)",
+  },
+  N3: {
+    1: "Mondai 1 — Cách đọc Kanji N3",
+    2: "Mondai 2 — Chọn Chữ Hán N3",
+    4: "Mondai 4 — Từ đồng nghĩa N3",
+    5: "Mondai 5 — Cách dùng từ N3",
+  },
 };
 
 function shuffleArray<T>(arr: T[]): T[] {
@@ -82,7 +94,8 @@ export default function N1MasterApp() {
   const [gOnlyUnmastered, setGOnlyUnmastered] = useState(false);
   const [activeGrammarId, setActiveGrammarId] = useState<number | null>(null);
 
-  // Star order (Điền sao 320) state
+  // Star order (Điền sao N1: 320, N2: 240, N3: 260) state
+  const [starLevel, setStarLevel] = useState<"N1" | "N2" | "N3">("N1");
   const [starPart, setStarPart] = useState<number>(0);
   const [starOnlyWrong, setStarOnlyWrong] = useState(false);
   const [starOrder, setStarOrder] = useState<number[]>([]);
@@ -103,8 +116,8 @@ export default function N1MasterApp() {
   const [rAnswers, setRAnswers] = useState<Record<number, number>>({});
   const [rChecked, setRChecked] = useState(false);
 
-  // Vocab quiz (N1: 590, N3: 208) state
-  const [vLevel, setVLevel] = useState<"N1" | "N3">("N1");
+  // Vocab quiz (N1: 1260, N2: 249, N3: 658) state
+  const [vLevel, setVLevel] = useState<"N1" | "N2" | "N3">("N1");
   const [vMondai, setVMondai] = useState<number>(0);
   const [vOnlyWrong, setVOnlyWrong] = useState(false);
   const [vOrder, setVOrder] = useState<number[]>([]);
@@ -365,6 +378,7 @@ export default function N1MasterApp() {
       return;
     }
     const pool = data.starQuestions.filter((item) => {
+      if ((item.level || "N1") !== starLevel) return false;
       if (starPart !== 0 && item.part !== starPart) return false;
       if (starOnlyWrong && !wrongStar.has(item.id)) return false;
       return true;
@@ -374,7 +388,7 @@ export default function N1MasterApp() {
     setStarSlots([null, null, null, null]);
     setStarChecked(false);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data, starPart, starOnlyWrong]);
+  }, [data, starLevel, starPart, starOnlyWrong]);
 
   const currentStar: StarQuestionItem | undefined = useMemo(() => {
     if (!data || starOrder.length === 0) return undefined;
@@ -797,7 +811,7 @@ export default function N1MasterApp() {
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                      {/* Card 1: Điền Sao ★ (320) */}
+                      {/* Card 1: Điền Sao ★ (N1 · N2 · N3) */}
                       <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-5 flex flex-col justify-between gap-4 transition shadow-xs">
                         <div className="space-y-2">
                           <div className="flex items-center justify-between">
@@ -805,12 +819,12 @@ export default function N1MasterApp() {
                               <Star className="w-3.5 h-3.5" /> Mondai Sắp Xếp
                             </span>
                             <span className="text-xs font-bold text-[#667279]">
-                              {data.starQuestions.length} câu · 8 phần
+                              {data.starQuestions.length} câu · N1 · N2 · N3
                             </span>
                           </div>
-                          <h3 className="text-base font-extrabold">Điền Sao N1 (Hái Sao ★)</h3>
+                          <h3 className="text-base font-extrabold">Điền Sao N1 · N2 · N3 (Hái Sao ★)</h3>
                           <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
-                            Sắp xếp 4 mảnh ghép tìm vị trí ★. Chia theo Phần 1–8 (40 câu/phần), kèm giải thích Bản chất & Mẹo làm bài.
+                            Sắp xếp 4 mảnh ghép tìm vị trí ★: N1 (320), N2 (240), N3 (260). Kèm giải thích Mẫu ngữ pháp, Bản chất & Mẹo làm bài.
                           </p>
                         </div>
                         <div className="space-y-2.5">
@@ -844,7 +858,7 @@ export default function N1MasterApp() {
                         </div>
                       </div>
 
-                      {/* Card 2: Từ Vựng (590) */}
+                      {/* Card 2: Từ Vựng & Kanji (N1 · N2 · N3) */}
                       <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-5 flex flex-col justify-between gap-4 transition shadow-xs">
                         <div className="space-y-2">
                           <div className="flex items-center justify-between">
@@ -852,12 +866,12 @@ export default function N1MasterApp() {
                               <Layers className="w-3.5 h-3.5" /> 文字・語彙
                             </span>
                             <span className="text-xs font-bold text-[#667279]">
-                              {data.vocabQuiz.length} câu · Mondai 1–4
+                              {data.vocabQuiz.length} câu · N1 · N2 · N3
                             </span>
                           </div>
-                          <h3 className="text-base font-extrabold">Từ Vựng Đề Thi Thật N1</h3>
+                          <h3 className="text-base font-extrabold">Từ Vựng &amp; Kanji N1 · N2 · N3</h3>
                           <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
-                            24 kỳ thi JLPT N1 (2010–2022): Cách đọc Kanji (138), Điền từ (165), Đồng nghĩa (144), Cách dùng từ (143).
+                            N1 (1.260 câu: Đề thi thật + 400 Kanji + 272 Đồng nghĩa), N2 (249 câu: Đồng nghĩa &amp; Dùng pháp), N3 (658 câu: 450 Kanji + Mondai 4–5).
                           </p>
                         </div>
                         <div className="space-y-2.5">
@@ -1004,22 +1018,62 @@ export default function N1MasterApp() {
                       <TapReadingView passages={data.tapReadings || []} />
                     )}
 
-                    {/* PRACTICE MODE A: ĐIỀN SAO (320) */}
+                    {/* PRACTICE MODE A: ĐIỀN SAO (N1 · N2 · N3) */}
                     {practiceMode === "star" && (
                       <div className="space-y-4">
                         <div className="flex flex-wrap gap-2 items-center justify-between bg-white dark:bg-[#111c20] p-3 rounded-2xl border border-[#d9e3e4] dark:border-slate-800">
                           <div className="flex flex-wrap gap-2 items-center">
+                            <div className="inline-flex rounded-lg p-0.5 bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800">
+                              {(["N1", "N2", "N3"] as const).map((lv) => {
+                                const cnt = data.starQuestions.filter(
+                                  (s) => (s.level || "N1") === lv
+                                ).length;
+                                return (
+                                  <button
+                                    key={lv}
+                                    onClick={() => {
+                                      setStarLevel(lv);
+                                      setStarPart(0);
+                                    }}
+                                    className={`px-2.5 py-1 rounded-md text-xs font-bold cursor-pointer ${
+                                      starLevel === lv
+                                        ? "bg-[#004646] text-[#27c4b5]"
+                                        : "text-[#667279]"
+                                    }`}
+                                  >
+                                    {lv} ({cnt})
+                                  </button>
+                                );
+                              })}
+                            </div>
                             <select
                               value={starPart}
                               onChange={(e) => setStarPart(Number(e.target.value))}
                               className="px-3 py-1.5 text-xs font-semibold rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800"
                             >
-                              <option value={0}>Tất cả 8 phần ({data.starQuestions.length} câu)</option>
-                              {[1, 2, 3, 4, 5, 6, 7, 8].map((p) => (
-                                <option key={p} value={p}>
-                                  Phần {p} (Câu {(p - 1) * 40 + 1} – {p * 40})
-                                </option>
-                              ))}
+                              {(() => {
+                                const lvItems = data.starQuestions.filter(
+                                  (s) => (s.level || "N1") === starLevel
+                                );
+                                const parts = Array.from(
+                                  new Set(lvItems.map((s) => s.part))
+                                ).sort((a, b) => a - b);
+                                return (
+                                  <>
+                                    <option value={0}>
+                                      Tất cả {parts.length} phần ({lvItems.length} câu)
+                                    </option>
+                                    {parts.map((p) => {
+                                      const pCnt = lvItems.filter((s) => s.part === p).length;
+                                      return (
+                                        <option key={p} value={p}>
+                                          Phần {p} ({pCnt} câu)
+                                        </option>
+                                      );
+                                    })}
+                                  </>
+                                );
+                              })()}
                             </select>
                             <label className="flex items-center gap-1.5 text-xs font-semibold cursor-pointer">
                               <input
@@ -1051,7 +1105,7 @@ export default function N1MasterApp() {
                           <div className="p-5 sm:p-6 rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 space-y-5">
                             <div className="flex items-center justify-between text-xs text-[#667279]">
                               <span>
-                                Câu {starIndex + 1} / {starOrder.length} · Mã #{currentStar.id} (Phần {currentStar.part})
+                                {currentStar.level || "N1"} · Câu {starIndex + 1} / {starOrder.length} · Mã #{currentStar.id % 1000 || currentStar.id} (Phần {currentStar.part})
                               </span>
                               <span className="px-2.5 py-0.5 rounded-full bg-[#ffebeb] dark:bg-[#3a1618] text-[#ed3838] font-bold">
                                 Tìm mảnh ở vị trí ★
@@ -1167,7 +1221,12 @@ export default function N1MasterApp() {
                                 )}
                                 {currentStar.meaning && (
                                   <div className="whitespace-pre-line text-xs text-slate-700 dark:text-slate-300 leading-relaxed pt-1">
-                                    {currentStar.meaning}
+                                    <strong>Dịch:</strong> {currentStar.meaning}
+                                  </div>
+                                )}
+                                {currentStar.explanation && (
+                                  <div className="whitespace-pre-line text-xs text-slate-600 dark:text-slate-400 leading-relaxed border-t border-[#e3dec9] dark:border-slate-700 pt-2">
+                                    {currentStar.explanation}
                                   </div>
                                 )}
                               </div>
@@ -1473,13 +1532,13 @@ export default function N1MasterApp() {
                       </div>
                     )}
 
-                    {/* PRACTICE MODE D: TỪ VỰNG (N1 + N3) */}
+                    {/* PRACTICE MODE D: TỪ VỰNG & KANJI (N1 · N2 · N3) */}
                     {practiceMode === "vocab" && (
                       <div className="space-y-4">
                         <div className="flex flex-wrap gap-2 items-center justify-between bg-white dark:bg-[#111c20] p-3 rounded-2xl border border-[#d9e3e4] dark:border-slate-800">
                           <div className="flex flex-wrap gap-2 items-center">
                             <div className="inline-flex rounded-lg p-0.5 bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800">
-                              {(["N1", "N3"] as const).map((lv) => {
+                              {(["N1", "N2", "N3"] as const).map((lv) => {
                                 const cnt = data.vocabQuiz.filter(
                                   (v) => (v.level || "N1") === lv
                                 ).length;
@@ -1506,21 +1565,31 @@ export default function N1MasterApp() {
                               onChange={(e) => setVMondai(Number(e.target.value))}
                               className="px-3 py-1.5 text-xs font-semibold rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800"
                             >
-                              <option value={0}>
-                                Tất cả Mondai {vLevel} ({vOrder.length} câu)
-                              </option>
-                              {vLevel === "N1" ? (
-                                [1, 2, 3, 4].map((m) => (
-                                  <option key={m} value={m}>
-                                    {MONDAI_LABELS[m]}
-                                  </option>
-                                ))
-                              ) : (
-                                <>
-                                  <option value={4}>Mondai 4 — Tìm từ đồng nghĩa N3 (103)</option>
-                                  <option value={5}>Mondai 5 — Cách dùng từ N3 (105)</option>
-                                </>
-                              )}
+                              {(() => {
+                                const lvItems = data.vocabQuiz.filter(
+                                  (v) => (v.level || "N1") === vLevel
+                                );
+                                const mondais = Array.from(
+                                  new Set(lvItems.map((v) => v.mondai))
+                                ).sort((a, b) => a - b);
+                                return (
+                                  <>
+                                    <option value={0}>
+                                      Tất cả Mondai {vLevel} ({lvItems.length} câu)
+                                    </option>
+                                    {mondais.map((m) => {
+                                      const mCnt = lvItems.filter((v) => v.mondai === m).length;
+                                      const label =
+                                        MONDAI_NAMES[vLevel]?.[m] || `Mondai ${m}`;
+                                      return (
+                                        <option key={m} value={m}>
+                                          {label} ({mCnt})
+                                        </option>
+                                      );
+                                    })}
+                                  </>
+                                );
+                              })()}
                             </select>
                             <label className="flex items-center gap-1.5 text-xs font-semibold cursor-pointer">
                               <input

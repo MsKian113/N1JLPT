@@ -1,0 +1,5762 @@
+[
+  {
+    "id": 1001,
+    "level": "N2",
+    "part": 1,
+    "prefix": "",
+    "suffix": "このシャツはとても着やすい。",
+    "choices": [
+      "シンプルな",
+      "生地で",
+      "デザインした",
+      "柔らかい"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "柔らかい生地でデザインしたシンプルなこのシャツはとても着やすい。",
+    "meaning": "Chiếc áo sơ mi đơn giản được thiết kế bằng chất liệu mềm này mặc rất thoải mái.",
+    "explanation": "Mẫu: 連体修飾の語順（名詞修飾） | 「柔らかい生地でデザインした」が「シンプルなシャツ」を修飾する。形容詞・連体形は必ず名詞の直 前に置く。 | Mẹo: 「シンプルなこのシャツ」のようにナ形容詞＋こそあどは自然。修飾語の塊ごと動かす。"
+  },
+  {
+    "id": 1002,
+    "level": "N2",
+    "part": 1,
+    "prefix": "そろそろ準備",
+    "suffix": "はじめよう。",
+    "choices": [
+      "新しいプロジェクトを",
+      "整ったので",
+      "来週から",
+      "も"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "そろそろ準備も整ったので来週から新しいプロジェクトをはじめよう。",
+    "meaning": "Chuẩn bị cũng đã xong rồi nên từ tuần sau hãy bắt đầu dự án mới nào.",
+    "explanation": "Mẫu: 〜も〜ので（理由・きっかけ） | 「準備も整ったので」が理由を表し、「来週から」が開始時点、「新しいプロジェクトを」が目的語で 動詞「はじめよう」につながる。 | Mẹo: 「〜ので」の前は理由、「〜から」は開始時点。順序を間違えると理由と時点が入れ替わる。"
+  },
+  {
+    "id": 1003,
+    "level": "N2",
+    "part": 1,
+    "prefix": "ご利用",
+    "suffix": "このボタンをしっかりお押しください。",
+    "choices": [
+      "の際は",
+      "流れる",
+      "音声案内が",
+      "まで"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "ご利用の際は音声案内が流れるまでこのボタンをしっかりお押しください。",
+    "meaning": "Khi sử dụng, xin hãy giữ chặt nút này cho đến khi có hướng dẫn bằng giọng nói.",
+    "explanation": "Mẫu: 〜の際は／〜まで（時間の範囲） | 「ご利用の際は」で場面を設定し、「音声案内が流れるまで」がボタンを押す期間を限定する。 | Mẹo: 「〜まで」は動作の終わりの時点。「〜の際は」は「〜するときは」の丁寧な言い方。"
+  },
+  {
+    "id": 1004,
+    "level": "N2",
+    "part": 1,
+    "prefix": "初めて",
+    "suffix": "詳しいご案内をお願いします。",
+    "choices": [
+      "の場所な",
+      "に",
+      "ので",
+      "受付の方"
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "初めての場所なので受付の方に詳しいご案内をお願いします。",
+    "meaning": "Vì là nơi lần đầu đến nên xin nhờ nhân viên lễ tân hướng dẫn chi tiết giúp.",
+    "explanation": "Mẫu: 〜なので（理由）／〜に〜をお願いします | 「初めての場所なので」が理由、「受付の方に」が相手、「詳しいご案内を」がお願いする内容。 | Mẹo: 「〜の方に」は丁寧な相手の言い方。「〜ので」の前は理由の文。"
+  },
+  {
+    "id": 1005,
+    "level": "N2",
+    "part": 1,
+    "prefix": "夜遅く",
+    "suffix": "電話で話している。",
+    "choices": [
+      "友達と",
+      "なっても",
+      "楽しく",
+      "に"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "夜遅くになっても友達と楽しく電話で話している。",
+    "meaning": "Dù đã khuya vẫn vui vẻ nói chuyện điện thoại với bạn bè.",
+    "explanation": "Mẫu: 〜になっても（逆接・譲歩） | 「夜遅くになっても」が譲歩の条件、「友達と楽しく」が様子、「電話で話している」が主動作。 | Mẹo: 「〜ても」は「たとえ〜でも」の意味。「夜遅くに」だけでは譲歩にならない。"
+  },
+  {
+    "id": 1006,
+    "level": "N2",
+    "part": 1,
+    "prefix": "朝から",
+    "suffix": "切れてしまった。",
+    "choices": [
+      "携帯の",
+      "使っていた",
+      "電池が",
+      "完全に"
+    ],
+    "order": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "朝から使っていた携帯の電池が完全に切れてしまった。",
+    "meaning": "Pin điện thoại dùng từ sáng đã hết sạch hoàn toàn.",
+    "explanation": "Mẫu: 〜てしまった（残念な結果）／連体修飾 | 「朝から使っていた」が「携帯」を修飾し、「携帯の電池が」が主語、「完全に切れてしまった」が結 果。 | Mẹo: 「〜てしまった」は残念・後悔の気持ちを添える。原因の連体修飾は名詞の前に置く。"
+  },
+  {
+    "id": 1007,
+    "level": "N2",
+    "part": 1,
+    "prefix": "すみませんが、",
+    "suffix": "いただけますか。",
+    "choices": [
+      "運んで",
+      "玄関",
+      "この荷物を",
+      "まで"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "すみませんが、この荷物を玄関まで運んでいただけますか。",
+    "meaning": "Xin lỗi, bạn có thể mang giúp hành lý này đến cửa ra vào được không?",
+    "explanation": "Mẫu: 〜ていただけますか（丁寧な依頼） | 「この荷物を」が目的語、「玄関まで」が目的地、「運んでいただけますか」が丁寧な依頼の形。 | Mẹo: 依頼は「〜を〜まで〜ていただけますか」の順。目的地の「まで」を忘れやすい。"
+  },
+  {
+    "id": 1008,
+    "level": "N2",
+    "part": 1,
+    "prefix": "地図を",
+    "suffix": "道を探してみる。",
+    "choices": [
+      "目的地",
+      "の",
+      "まで",
+      "広げて"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "地図を広げて目的地までの道を探してみる。",
+    "meaning": "Trải bản đồ ra và thử tìm đường đến điểm đến.",
+    "explanation": "Mẫu: 〜てみる（試し）／〜までの（範囲） | 「地図を広げて」が手段、「目的地までの道」が探す対象。目的地＋まで＋のの順で「〜までの＋名 詞」を作る。 | Mẹo: 「〜までの道」は「まで＋の」の順。のとまでの順序を逆にしやすいので注意。"
+  },
+  {
+    "id": 1009,
+    "level": "N2",
+    "part": 1,
+    "prefix": "テスト",
+    "suffix": "してある。",
+    "choices": [
+      "の",
+      "前日は",
+      "ちゃんと",
+      "勉強"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "テストの前日はちゃんと勉強してある。",
+    "meaning": "Hôm trước kỳ thi đã học hành tử tế rồi.",
+    "explanation": "Mẫu: 〜てある（準備・結果の状態） | 「テストの前日は」が時間、「ちゃんと勉強してある」が準備完了の状態を表す。 | Mẹo: 「〜てある」は意図的な準備の結果。「〜ている」との違いに注意。"
+  },
+  {
+    "id": 1010,
+    "level": "N2",
+    "part": 1,
+    "prefix": "不安",
+    "suffix": "と思う。",
+    "choices": [
+      "一人で海外へ旅行を",
+      "してみたい",
+      "も",
+      "あるけど"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "不安もあるけど一人で海外へ旅行をしてみたいと思う。",
+    "meaning": "Dù cũng lo lắng nhưng tôi nghĩ mình muốn thử đi du lịch nước ngoài một mình.",
+    "explanation": "Mẫu: 〜もあるけど（逆接）／〜てみたい | 「不安もあるけど」が逆接、「一人で海外へ旅行をしてみたい」が願望。 | Mẹo: 「〜けど」は前置きの逆接。願望は「〜てみたいと思う」で締める。"
+  },
+  {
+    "id": 1011,
+    "level": "N2",
+    "part": 1,
+    "prefix": "健康の",
+    "suffix": "と思っている。",
+    "choices": [
+      "本当によかった",
+      "ジムに通い",
+      "ために",
+      "始めて"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "健康のためにジムに通い始めて本当によかったと思っている。",
+    "meaning": "Vì sức khỏe mà bắt đầu đi tập gym, thật sự thấy tốt.",
+    "explanation": "Mẫu: 〜ために（目的）／〜始める（開始） | 「健康のために」が目的、「ジムに通い始めて」が開始した行動、「本当によかった」が評価。 | Mẹo: 「〜始める」は動詞のマス形＋始める。「〜ために」は目的を表す。"
+  },
+  {
+    "id": 1012,
+    "level": "N2",
+    "part": 1,
+    "prefix": "最近は",
+    "suffix": "ジムに通っている。",
+    "choices": [
+      "ダイエットの",
+      "週に3回",
+      "ために",
+      "ほど"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "最近はダイエットのために週に3回ほどジムに通っている。",
+    "meaning": "Gần đây vì giảm cân nên đi tập gym khoảng 3 lần một tuần.",
+    "explanation": "Mẫu: 〜ために（目的）／〜ほど（概数） | 「ダイエットのために」が目的、「週に3回ほど」が頻度の概数。 | Mẹo: 「ダイエットのために」は「ダイエットの＋ために」の組み立て。名詞＋の＋ためにで目的を表す。"
+  },
+  {
+    "id": 1013,
+    "level": "N2",
+    "part": 1,
+    "prefix": "そろそろ出発",
+    "suffix": "だ。",
+    "choices": [
+      "ので",
+      "な",
+      "まとめるところ",
+      "荷物をスーツケースに"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "そろそろ出発なので荷物をスーツケースにまとめるところだ。",
+    "meaning": "Vì sắp xuất phát nên đang trong lúc gói hành lý vào vali.",
+    "explanation": "Mẫu: 〜ところだ（まさに〜する段階） | 「そろそろ出発なのだ」の「な＋ので」が理由を表し、「荷物をスーツケースにまとめるところだ」が まさに作業中の段階。 | Mẹo: 名詞の後は「な＋ので」。動詞なら「〜ので」だけでよい。「〜ところだ」は「ちょうど〜する段 階」。"
+  },
+  {
+    "id": 1014,
+    "level": "N2",
+    "part": 1,
+    "prefix": "来年は少し休み",
+    "suffix": "と思っている。",
+    "choices": [
+      "海外旅行に",
+      "いいな",
+      "を取って",
+      "行けたら"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "来年は少し休みを取って海外旅行に行けたらいいなと思っている。",
+    "meaning": "Năm sau nghỉ một chút, nếu được đi du lịch nước ngoài thì tốt biết mấy.",
+    "explanation": "Mẫu: 〜たらいいな（願望） | 「休みを取って」が準備、「海外旅行に行けたらいいな」が願望の中心。 | Mẹo: 「〜たらいいな」は実現してほしい願望。「〜を取って」はテ形の手順。"
+  },
+  {
+    "id": 1015,
+    "level": "N2",
+    "part": 1,
+    "prefix": "人気店な",
+    "suffix": "かもしれない。",
+    "choices": [
+      "予約しないと",
+      "レストランに入れない",
+      "ので",
+      "すぐには"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "人気店なので予約しないとすぐにはレストランに入れないかもしれない。",
+    "meaning": "Vì là quán nổi tiếng nên nếu không đặt trước thì có thể không vào được ngay.",
+    "explanation": "Mẫu: 〜ないと（条件）／〜かもしれない（推量） | 「人気店なので」が理由、「予約しないと」が条件、「すぐにはレストランに入れない」が結果の推 量。 | Mẹo: 「〜ないと」は「〜なければ」の口語形。条件の後は推量の「かもしれない」で締める。"
+  },
+  {
+    "id": 1016,
+    "level": "N2",
+    "part": 1,
+    "prefix": "",
+    "suffix": "頑張っていこうと思う。",
+    "choices": [
+      "つらくても",
+      "泣かないで",
+      "に",
+      "前向き"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "つらくても泣かないで前向きに頑張っていこうと思う。",
+    "meaning": "Dù vất vả cũng không khóc mà sẽ cố gắng với tinh thần tích cực.",
+    "explanation": "Mẫu: 〜ても（譲歩）／〜ないで（否定の手段） | 「つらくても」が譲歩、「泣かないで」が否定の仕方、「前向きに」が態度。 | Mẹo: 「〜ないで」は「〜ずに」と同じ働き。「前向きに」はナ形容詞＋にで副詞化。"
+  },
+  {
+    "id": 1017,
+    "level": "N2",
+    "part": 1,
+    "prefix": "お金",
+    "suffix": "毎月予算を決めている。",
+    "choices": [
+      "を無駄に",
+      "ように",
+      "私は",
+      "使わない"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "お金を無駄に使わないように私は毎月予算を決めている。",
+    "meaning": "Để không tiêu tiền lãng phí, tôi quyết định ngân sách hàng tháng.",
+    "explanation": "Mẫu: 〜ないように（目的・回避） | 「お金を無駄に使わないように」が目的、「私は」が主語（目的節の後に置かれる）、「毎月予算を決 めている」が習慣。 | Mẹo: 「〜ないように」は「〜しないため」の目的。主語の「私は」は文頭に置く。"
+  },
+  {
+    "id": 1018,
+    "level": "N2",
+    "part": 1,
+    "prefix": "休日は公園",
+    "suffix": "と休んだりする。",
+    "choices": [
+      "のんびり",
+      "を",
+      "散歩したり",
+      "ベンチで"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "休日は公園を散歩したりベンチでのんびりと休んだりする。",
+    "meaning": "Vào ngày nghỉ, tôi lúc thì dạo quanh công viên, lúc thì thong thả nghỉ trên ghế đá.",
+    "explanation": "Mẫu: 〜たり〜たりする（例示・並列） | Mẫu 〜たり〜たりする liệt kê các hoạt động ngày nghỉ: 公園を散歩したり (dạo quanh công viên) rồi ベンチでのんびりと休んだり (thong thả nghỉ trên ghế đá); のんびり đứng ngay trước と của hậu tố thành のんびりと, dạng phó từ chuẩn. | Mẹo: のんびりと・ゆっくりと là dạng phó từ + と, đừng tách と ra khỏi phó từ khi xếp câu."
+  },
+  {
+    "id": 1019,
+    "level": "N2",
+    "part": 1,
+    "prefix": "今日の授業",
+    "suffix": "すぐに提出した。",
+    "choices": [
+      "で",
+      "終えて",
+      "レポートを",
+      "書き"
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "今日の授業でレポートを書き終えてすぐに提出した。",
+    "meaning": "Đã viết xong báo cáo trong tiết học hôm nay rồi nộp ngay.",
+    "explanation": "Mẫu: 複合動詞 〜終える（完了） | 「今日の授業で」が場所・時間、「レポートを書き終えて」が完了した動作、「すぐに提出した」が次 の動作。 | Mẹo: 「書き終える」は「書き＋終える」の複合動詞。目的語「レポートを」は動詞の前に置くのが自然。"
+  },
+  {
+    "id": 1020,
+    "level": "N2",
+    "part": 1,
+    "prefix": "今日は朝",
+    "suffix": "少し休もう。",
+    "choices": [
+      "忙しくて",
+      "から",
+      "かなり",
+      "疲れたから"
+    ],
+    "order": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "今日は朝から忙しくてかなり疲れたから少し休もう。",
+    "meaning": "Hôm nay từ sáng đã bận rộn nên khá mệt, mình nghỉ một chút nhé.",
+    "explanation": "Mẫu: 〜から（起点）／〜て（理由の並列） | 朝から mở đầu chỉ mốc thời gian (từ sáng), rồi 忙しくて nối lý do, かなり疲れたから là lý do trực tiếp dẫn tới đề nghị 少し休もう. | Mẹo: 朝から = \"từ sáng\" (mốc bắt đầu); 〜て〜から xếp chồng lý do: bận nên mệt, mệt nên nghỉ."
+  },
+  {
+    "id": 1021,
+    "level": "N2",
+    "part": 1,
+    "prefix": "お昼",
+    "suffix": "カフェでランチを食べよう。",
+    "choices": [
+      "になった",
+      "近くの",
+      "同僚と一緒に",
+      "ので"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "お昼になったので同僚と一緒に近くのカフェでランチを食べよう。",
+    "meaning": "Vì đã đến trưa nên cùng đồng nghiệp ăn trưa ở quán cà phê gần đây nào.",
+    "explanation": "Mẫu: 〜ので（理由）／〜と一緒に | 「お昼になったので」が理由、「同僚と一緒に」が相手、「近くのカフェで」が場所。 | Mẹo: 「〜ので」の前は理由の文。「〜と一緒に」は同伴の相手を表す。"
+  },
+  {
+    "id": 1022,
+    "level": "N2",
+    "part": 1,
+    "prefix": "プレゼン",
+    "suffix": "して、どうすればいいのか。",
+    "choices": [
+      "深呼吸するなど",
+      "緊張する時は",
+      "の場では",
+      "とても"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "プレゼンの場ではとても緊張する時は深呼吸するなどして、どうすればいいのか。",
+    "meaning": "Khi thuyết trình mà rất căng thẳng thì hít thở sâu các kiểu, vậy phải làm sao?",
+    "explanation": "Mẫu: 〜などして（例示）／〜時は | 「プレゼンの場では」が場面、「とても緊張する時は」が条件、「深呼吸するなどして」が対処の例。 | Mẹo: 「〜など」は例示。「の場では」は「〜のとき」の場面を限定する言い方。"
+  },
+  {
+    "id": 1023,
+    "level": "N2",
+    "part": 1,
+    "prefix": "店長は朝",
+    "suffix": "。",
+    "choices": [
+      "アルバイトに",
+      "商品を",
+      "丁寧に並べさせた",
+      "の準備で"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "店長は朝の準備でアルバイトに商品を丁寧に並べさせた。",
+    "meaning": "Trong lúc chuẩn bị buổi sáng, quản lý đã bắt nhân viên bán thời gian xếp hàng hóa cẩn thận.",
+    "explanation": "Mẫu: 使役形 〜させる（人に〜させる） | 「朝の準備で」が時間・場面、「アルバイトに」が使役の相手、「商品を丁寧に並べさせた」が使役の 動作。 | Mẹo: 使役は「人に〜をさせる」の形。相手は「に」、対象は「を」。"
+  },
+  {
+    "id": 1024,
+    "level": "N2",
+    "part": 1,
+    "prefix": "体の具合",
+    "suffix": "病院に行こう。",
+    "choices": [
+      "無理せず",
+      "が悪い場合",
+      "すぐに",
+      "は"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "体の具合が悪い場合は無理せずすぐに病院に行こう。",
+    "meaning": "Nếu sức khỏe không tốt thì đừng cố gắng mà hãy đi bệnh viện ngay.",
+    "explanation": "Mẫu: 〜場合は（条件）／〜せず（否定） | 「体の具合が悪い場合は」が条件、「無理せず」が否定の仕方、「すぐに病院に行こう」が勧め。 | Mẹo: 「〜場合は」は仮定の条件。「〜せず」は「〜ないで」の書き言葉的な形。"
+  },
+  {
+    "id": 1025,
+    "level": "N2",
+    "part": 1,
+    "prefix": "今日は",
+    "suffix": "朝からずっと閉めたまま一日中家にいた。",
+    "choices": [
+      "気分が",
+      "カーテンを",
+      "いて",
+      "沈んで"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "今日は気分が沈んでいてカーテンを朝からずっと閉めたまま一日中家にいた。",
+    "meaning": "Hôm nay tâm trạng chùng xuống nên cứ để rèm đóng từ sáng mà ở nhà cả ngày.",
+    "explanation": "Mẫu: 〜たまま（状態の継続）／〜ていて（理由） | 「気分が沈んでいて」が理由・状態、「カーテンを朝からずっと閉めたまま」が継続する状態。 | Mẹo: 「〜たまま」は「その状態のままで」。テ形の「〜ていて」は理由・前置きにもなる。"
+  },
+  {
+    "id": 1026,
+    "level": "N2",
+    "part": 1,
+    "prefix": "トイレの",
+    "suffix": "ある。",
+    "choices": [
+      "書いて",
+      "表示が",
+      "『清掃中』という",
+      "ドアに"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "トイレのドアに『清掃中』という表示が書いてある。",
+    "meaning": "Trên cửa nhà vệ sinh có ghi biển báo 'Đang dọn dẹp'.",
+    "explanation": "Mẫu: 〜という（引用・内容）／〜てある | 「トイレのドアに」が場所、「『清掃中』という表示が」が主語、「書いてある」が掲示の状態。 | Mẹo: 「〜という＋名詞」は内容を示す。「〜てある」は掲示・設置の結果の状態。"
+  },
+  {
+    "id": 1027,
+    "level": "N2",
+    "part": 1,
+    "prefix": "さっき",
+    "suffix": "言っていた。",
+    "choices": [
+      "会議は",
+      "先輩が",
+      "だと",
+      "3時から"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "さっき先輩が会議は3時からだと言っていた。",
+    "meaning": "Lúc nãy anh/chị khóa trên nói rằng cuộc họp bắt đầu từ 3 giờ.",
+    "explanation": "Mẫu: 〜だと言う（伝聞・引用） | 「さっき先輩が」が話し手、「会議は3時からだ」が引用内容、「と言っていた」が伝聞。 | Mẹo: 引用は「〜だと／〜と言っていた」の形。時間の「3時から」は引用の中に入る。"
+  },
+  {
+    "id": 1028,
+    "level": "N2",
+    "part": 1,
+    "prefix": "この仕事は",
+    "suffix": "ね。",
+    "choices": [
+      "職場の雰囲気も",
+      "理想的だ",
+      "給料がいいし",
+      "休みも多いし"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この仕事は給料がいいし休みも多いし職場の雰囲気も理想的だね。",
+    "meaning": "Công việc này lương cao, ngày nghỉ cũng nhiều, bầu không khí nơi làm việc cũng lý tưởng nhỉ.",
+    "explanation": "Mẫu: 〜し〜し（理由の並列） | 「給料がいいし」「休みも多いし」が理由の並列、「職場の雰囲気も理想的だ」が結論。 | Mẹo: 「〜し〜し」は理由を2つ以上並べる。「も」は「〜もまた」の追加の意味。"
+  },
+  {
+    "id": 1029,
+    "level": "N2",
+    "part": 1,
+    "prefix": "",
+    "suffix": "来るだろう。",
+    "choices": [
+      "数分で",
+      "駅に",
+      "あと",
+      "電車は"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "あと数分で電車は駅に来るだろう。",
+    "meaning": "Chắc tàu sẽ đến ga sau vài phút nữa.",
+    "explanation": "Mẫu: 〜だろう（推量）／あと〜で（時間） | あと数分で là cụm thời gian đứng đầu câu (sau vài phút nữa), sau đó chủ đề 電車は đi với vị ngữ 駅に来るだろう; だろう ở cuối câu diễn tả phỏng đoán. | Mẹo: あと〜で = \"sau khoảng…\" chỉ thời gian ước lượng; だろう luôn chốt cuối câu phỏng đoán."
+  },
+  {
+    "id": 1030,
+    "level": "N2",
+    "part": 1,
+    "prefix": "私の",
+    "suffix": "だろう？",
+    "choices": [
+      "上手に",
+      "日本語が",
+      "最近",
+      "なってきた"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "私の日本語が最近上手になってきただろう？",
+    "meaning": "Tiếng Nhật của tôi gần đây đã giỏi lên rồi đúng không?",
+    "explanation": "Mẫu: 〜てきた（変化の進行） | 「私の日本語が」が主語、「最近上手になってきた」が変化の進行、「だろう？」が確認。 | Mẹo: 「〜てきた」は今までの変化の積み重ね。「最近」は変化の期間を示す。"
+  },
+  {
+    "id": 1031,
+    "level": "N2",
+    "part": 1,
+    "prefix": "この料理、",
+    "suffix": "んじゃない？",
+    "choices": [
+      "見た目は",
+      "塩辛すぎる",
+      "ちょっと",
+      "いいけど"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この料理、見た目はいいけどちょっと塩辛すぎるんじゃない？",
+    "meaning": "Món này nhìn thì ngon đấy nhưng có phải hơi mặn quá không?",
+    "explanation": "Mẫu: 〜すぎる（程度）／〜んじゃない？（確認） | 「見た目はいいけど」が譲歩、「ちょっと塩辛すぎる」が程度の指摘、「んじゃない？」が確認の問い かけ。 | Mẹo: 「〜すぎる」は程度が過剰。「見た目はいいけど」で一度ほめてから指摘する流れ。"
+  },
+  {
+    "id": 1032,
+    "level": "N2",
+    "part": 1,
+    "prefix": "彼は",
+    "suffix": "だよ。",
+    "choices": [
+      "悪くて",
+      "顔色が",
+      "よう",
+      "とても疲れている"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼は顔色が悪くてとても疲れているようだよ。",
+    "meaning": "Anh ấy sắc mặt kém, trông có vẻ rất mệt.",
+    "explanation": "Mẫu: 〜ようだ（様態の推量） | 「顔色が悪くて」が根拠、「とても疲れているようだ」が様子からの推量。 | Mẹo: 「〜ようだ」は目に見える様子からの推測。根拠はテ形で前置きする。"
+  },
+  {
+    "id": 1033,
+    "level": "N2",
+    "part": 1,
+    "prefix": "彼は最近",
+    "suffix": "。",
+    "choices": [
+      "がなくて",
+      "ずっと連絡",
+      "みたい",
+      "かなり忙しい"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼は最近ずっと連絡がなくてかなり忙しいみたい。",
+    "meaning": "Gần đây chẳng liên lạc gì với anh ấy, có vẻ anh ấy khá bận.",
+    "explanation": "Mẫu: 〜みたい（推量） | 「ずっと連絡がなくて」が根拠、「かなり忙しいみたい」が推量の結論。 | Mẹo: 「〜みたい」は根拠に基づく推測。根拠のテ形を前に置き、推量で締める。"
+  },
+  {
+    "id": 1034,
+    "level": "N2",
+    "part": 1,
+    "prefix": "彼からは",
+    "suffix": "遅刻するかもしれない。",
+    "choices": [
+      "連絡も来ない",
+      "ぜんぜん",
+      "し",
+      "このままだと"
+    ],
+    "order": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼からはぜんぜん連絡も来ないしこのままだと遅刻するかもしれない。",
+    "meaning": "Chẳng có liên lạc gì từ anh ấy, cứ thế này có khi sẽ đến muộn.",
+    "explanation": "Mẫu: 〜し（理由の並列）／このままだと（仮定） | 「ぜんぜん連絡も来ないし」が状況、「このままだと」が仮定、「遅刻するかもしれない」が推量。 | Mẹo: 「〜し」は理由・状況の提示。「このままだと」は「この状態が続けば」の仮定。"
+  },
+  {
+    "id": 1035,
+    "level": "N2",
+    "part": 1,
+    "prefix": "先生は今、",
+    "suffix": "教室の隅に立っているよ。",
+    "choices": [
+      "誰にも",
+      "ないように",
+      "静かに",
+      "気づかれ"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "先生は今、誰にも気づかれないように静かに教室の隅に立っているよ。",
+    "meaning": "Bây giờ thầy đang đứng lặng lẽ ở góc lớp để không ai phát hiện.",
+    "explanation": "Mẫu: 〜ないように（目的・回避）／受身形 | 「誰にも気づかれないように」が目的、「静かに」が様子、「教室の隅に立っている」が動作。 | Mẹo: 「〜ないように」は「〜されないため」の目的。受身の「気づかれる」に注意。"
+  },
+  {
+    "id": 1036,
+    "level": "N2",
+    "part": 1,
+    "prefix": "",
+    "suffix": "行けるからいい季節だと思う。",
+    "choices": [
+      "寒いけれど",
+      "スキーに",
+      "冬のほうが",
+      "夏より"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "夏より冬のほうが寒いけれどスキーに行けるからいい季節だと思う。",
+    "meaning": "Tuy mùa đông lạnh hơn mùa hè nhưng lại là mùa đẹp vì có thể đi trượt tuyết.",
+    "explanation": "Mẫu: 〜より〜のほうが（比較） | So sánh phải đặt trước: 夏より冬のほうが寒いけれど（mùa đông lạnh hơn mùa hè nhưng…）， sau đó mới tới スキーに行ける。 | Mẹo: 比較文は「AよりBのほうが〜」の順を固定してから ghép phần còn lại."
+  },
+  {
+    "id": 1037,
+    "level": "N2",
+    "part": 1,
+    "prefix": "忙しい",
+    "suffix": "欲しいと思っている。",
+    "choices": [
+      "日々が",
+      "ゆっくり休める時間が",
+      "少しでも",
+      "続いているので"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "忙しい日々が続いているので少しでもゆっくり休める時間が欲しいと思っている。",
+    "meaning": "Vì những ngày bận rộn cứ kéo dài nên tôi muốn có dù chỉ một chút thời gian được nghỉ ngơi thong thả.",
+    "explanation": "Mẫu: 〜ているので（理由）＋少しでも | 日々が続いているので là mệnh đề lý do, còn 少しでもゆっくり休める時間が欲しい là mong muốn chính. | Mẹo: 少しでも luôn đứng ngay trước cụm nó nhấn mạnh（少しでも〜時間が欲しい）."
+  },
+  {
+    "id": 1038,
+    "level": "N2",
+    "part": 1,
+    "prefix": "最近は、",
+    "suffix": "ことがたくさんある。",
+    "choices": [
+      "で",
+      "仕事の忙しさ",
+      "とても疲れてしまったが",
+      "まだやらなければならない"
+    ],
+    "order": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "最近は、仕事の忙しさでとても疲れてしまったがまだやらなければならないことがたくさんある。",
+    "meaning": "Gần đây, vì công việc bận rộn mà tôi mệt lử, nhưng vẫn còn rất nhiều việc phải làm.",
+    "explanation": "Mẫu: 〜てしまった（後悔）＋〜なければならない（義務） | 仕事の忙しさで là nguyên nhân gây mệt, とても疲れてしまったが chuyển ý sang việc vẫn còn nhiều thứ phải làm. | Mẹo: 「〜で疲れてしまったが、まだ〜なければならない」là khung than thở quen thuộc của N2."
+  },
+  {
+    "id": 1039,
+    "level": "N2",
+    "part": 1,
+    "prefix": "この学校",
+    "suffix": "多くの学生がまじめに勉強するようになった。",
+    "choices": [
+      "学生の間で有名だが",
+      "先生の厳しさは",
+      "では",
+      "その厳しさのおかげで"
+    ],
+    "order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この学校では先生の厳しさは学生の間で有名だがその厳しさのおかげで多くの学生がまじめに勉強するようになった。",
+    "meaning": "Ở trường này, sự nghiêm khắc của thầy cô nổi tiếng trong học sinh, nhưng nhờ chính sự nghiêm khắc đó mà nhiều học sinh đã trở nên chăm học.",
+    "explanation": "Mẫu: 〜は〜だが、〜のおかげで | この学校では mở đầu chỉ phạm vi, rồi 先生の厳しさは学生の間で有名だが nêu sự thật kèm nhượng bộ (…nhưng), và その厳しさのおかげで chỉ ngược lại chính \"sự nghiêm khắc\" vừa nhắc để dẫn tới kết quả. | Mẹo: その + danh từ lặp lại (その厳しさ) luôn chỉ về danh từ vừa xuất hiện ngay trước đó — thấy その là lần ngược lên tìm danh từ gốc."
+  },
+  {
+    "id": 1040,
+    "level": "N2",
+    "part": 1,
+    "prefix": "",
+    "suffix": "毎日部屋を丁寧に掃除しているに違いない。",
+    "choices": [
+      "突然来ても",
+      "彼女は",
+      "来客が",
+      "困らないように"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "来客が突然来ても困らないように彼女は毎日部屋を丁寧に掃除しているに違いない。",
+    "meaning": "Chắc chắn là cô ấy ngày nào cũng dọn phòng cẩn thận để dù khách có đột ngột tới cũng không bị lúng túng. 第二部 文の組み立て・前編 Câu 041 – 080",
+    "explanation": "Mẫu: 〜ても〜ないように＋に違いない（推量） | Mệnh đề mục đích 来客が突然来ても困らないように (để dù khách đột ngột tới cũng không lúng túng) đứng trước chủ đề 彼女は, rồi vị ngữ 推量 掃除しているに違いない chốt câu: chắc chắn cô ấy dọn phòng mỗi ngày vì mục đích đó. | Mẹo: 〜ないように đứng ngay trước mệnh đề chính chỉ mục đích; に違いない ở cuối câu = phỏng đoán chắc chắn, khác hẳn かもしれない."
+  },
+  {
+    "id": 1041,
+    "level": "N2",
+    "part": 2,
+    "prefix": "この犬",
+    "suffix": "気持ちよさそうに寝てる。",
+    "choices": [
+      "お気に入りの",
+      "ったら",
+      "ソファで",
+      "また"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この犬ったらまたお気に入りのソファで気持ちよさそうに寝てる。",
+    "meaning": "Con chó này lại nữa, cứ nằm ngủ trông khoan khoái trên chiếc ghế sofa yêu thích của nó.",
+    "explanation": "Mẫu: 〜ったら（呆れ・親しみを込めた取り立て） | この犬ったら gắn trực tiếp sau chủ ngữ để tỏ vẻ ngán ngẩm yêu, rồi またお気に入りのソファで mới là nội dung chính. | Mẹo: ったら đứng sát sau danh từ, không chen thêm từ khác vào giữa."
+  },
+  {
+    "id": 1042,
+    "level": "N2",
+    "part": 2,
+    "prefix": "あのマンションは",
+    "suffix": "だ。",
+    "choices": [
+      "通勤向き",
+      "非常に",
+      "駅から",
+      "近くて"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "あのマンションは駅から非常に近くて通勤向きだ。",
+    "meaning": "Căn chung cư đó gần ga nên rất tiện đi làm.",
+    "explanation": "Mẫu: 〜から近くて非常に〜向きだ | 駅から chỉ điểm xuất phát (từ ga), 非常に đứng sát tính từ 近い mà nó bổ nghĩa (非常に近くて), rồi 通勤向きだ kết luận: gần ga nên tiện đi làm. | Mẹo: 非常に luôn đứng ngay trước tính từ/trạng từ nó bổ nghĩa — thấy 非常に là tìm tính từ đi ngay sau nó."
+  },
+  {
+    "id": 1043,
+    "level": "N2",
+    "part": 2,
+    "prefix": "試験問題",
+    "suffix": "難しかった。",
+    "choices": [
+      "2問が",
+      "のうち",
+      "最後の",
+      "とくに"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "試験問題のうち最後の2問がとくに難しかった。",
+    "meaning": "Trong số các câu hỏi thi, đặc biệt 2 câu cuối là khó.",
+    "explanation": "Mẫu: 〜のうち、〜がとくに | 試験問題のうち mở phạm vi, 最後の2問が xác định đối tượng, とくに難しかった là nhận xét. | Mẹo: のうち phải đi ngay sau danh từ chỉ tổng thể（試験問題のうち）."
+  },
+  {
+    "id": 1044,
+    "level": "N2",
+    "part": 2,
+    "prefix": "この料理は",
+    "suffix": "甘い味だ。",
+    "choices": [
+      "見た目ほど",
+      "ではなく",
+      "辛いの",
+      "むしろ"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この料理は見た目ほど辛いのではなくむしろ甘い味だ。",
+    "meaning": "Món này không cay như vẻ ngoài, mà ngược lại có vị ngọt.",
+    "explanation": "Mẫu: 〜ほど〜ではなく、むしろ | 見た目ほど辛いのではなく phủ định phỏng đoán từ vẻ ngoài, むしろ甘い味だ đưa ra sự thật ngược lại. | Mẹo: ではなく nối hai vế đối lập; vế sau むしろ mới là ý thật."
+  },
+  {
+    "id": 1045,
+    "level": "N2",
+    "part": 2,
+    "prefix": "時間",
+    "suffix": "か。",
+    "choices": [
+      "も",
+      "先に食べてしまおう",
+      "きたから",
+      "遅くなって"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "時間も遅くなってきたから先に食べてしまおうか。",
+    "meaning": "Vì thời gian đã muộn rồi nên mình ăn trước đi nhé?",
+    "explanation": "Mẫu: 〜てきたから、もう〜してしまおう（提案） | 時間も (cả thời gian cũng…) làm chủ đề, 遅くなってきたから nêu lý do (đã trở nên muộn rồi nên…), rồi đề nghị 先に食べてしまおうか (ăn trước cho xong nhé?). | Mẹo: 〜てきた chỉ sự thay đổi dần tới hiện tại (遅くなってきた = đã muộn dần rồi); 〜てしまおうか là rủ làm trước cho xong."
+  },
+  {
+    "id": 1046,
+    "level": "N2",
+    "part": 2,
+    "prefix": "せっかく",
+    "suffix": "背景に、記念として写真を撮ろうか。",
+    "choices": [
+      "のだから",
+      "皆で",
+      "この美しい景色を",
+      "この場所に来た"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "せっかく皆でこの場所に来たのだからこの美しい景色を背景に、記念として写真を撮ろうか。",
+    "meaning": "Đã mất công đến tận nơi này rồi thì mọi người cùng chụp ảnh kỷ niệm với phong cảnh đẹp này làm nền nhé?",
+    "explanation": "Mẫu: せっかく〜のだから | Khung せっかく〜のだから cố định: せっかく mở đầu, mệnh đề lý do 皆でこの場所に来た (đã mất công cùng nhau đến tận nơi) rồi のだから, sau đó mới là đề nghị chụp ảnh kỷ niệm. | Mẹo: せっかく luôn đi với のだから・のに để nhấn mạnh \"đã mất công thì…\" — thấy せっかく là tìm の だから ở cuối mệnh đề lý do."
+  },
+  {
+    "id": 1047,
+    "level": "N2",
+    "part": 2,
+    "prefix": "このカメラは",
+    "suffix": "使いにくい。",
+    "choices": [
+      "ボタン",
+      "とても",
+      "初心者には",
+      "が多くて"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "このカメラはボタンが多くて初心者にはとても使いにくい。",
+    "meaning": "Chiếc máy ảnh này đối với người mới thì có quá nhiều nút nên rất khó dùng.",
+    "explanation": "Mẫu: 〜には〜が多くてとても〜にくい | ボタンが多くて nêu lý do trước (nhiều nút nên…), rồi 初心者にはとても使いにくい khép kín đánh giá: đối với người mới thì rất khó dùng; には đi sát cụm đánh giá とても使いにくい. | Mẹo: 〜にくい gắn trực tiếp vào thân động từ (使いにくい), đừng tách nó khỏi động từ khi xếp."
+  },
+  {
+    "id": 1048,
+    "level": "N2",
+    "part": 2,
+    "prefix": "これから",
+    "suffix": "しっかり学ぶ必要がある。",
+    "choices": [
+      "の仕事",
+      "しかたを",
+      "のために",
+      "上手なプレゼンの"
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "これからの仕事のために上手なプレゼンのしかたをしっかり学ぶ必要がある。",
+    "meaning": "Từ giờ tôi cần học chắc cách thuyết trình hay để phục vụ cho công việc sắp tới.",
+    "explanation": "Mẫu: これからの〜のために、〜のしかたを | これからの仕事のために là mục đích, 上手なプレゼンのしかたを là đối tượng cần học. | Mẹo: しかたを đi với động từ chỉ cách làm（プレゼンのしかたを学ぶ）."
+  },
+  {
+    "id": 1049,
+    "level": "N2",
+    "part": 2,
+    "prefix": "昨日は",
+    "suffix": "本を読んで内容を整理し、レポートを書き上げた。",
+    "choices": [
+      "間に合う",
+      "締め切り",
+      "ように",
+      "に"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "昨日は締め切りに間に合うように本を読んで内容を整理し、レポートを書き上げた。",
+    "meaning": "Hôm qua để kịp hạn nộp, tôi đã đọc sách, sắp xếp nội dung rồi viết xong báo cáo.",
+    "explanation": "Mẫu: 〜に間に合うように | 締め切りに間に合うように là mục đích, sau đó mới kể chuỗi hành động đã làm hôm qua. | Mẹo: 間に合うように luôn đứng trước động từ chỉ hành động hướng tới hạn chót."
+  },
+  {
+    "id": 1050,
+    "level": "N2",
+    "part": 2,
+    "prefix": "お金が足りなくて、ずっと",
+    "suffix": "だ。",
+    "choices": [
+      "買えなかった",
+      "欲しかった",
+      "あの本が",
+      "の"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "お金が足りなくて、ずっと欲しかったあの本が買えなかったのだ。",
+    "meaning": "Vì không đủ tiền nên cuốn sách mà tôi đã muốn từ lâu rốt cuộc đã không mua được.",
+    "explanation": "Mẫu: ずっと〜かった〜が〜なかったのだ（説明ののだ） | ずっと欲しかったあの本が買えなかったのだ: のだ ở cuối giải thích hoàn cảnh (không đủ tiền nên không mua được). | Mẹo: のだ cuối câu là dấu hiệu câu đang giải thích lý do, không phải kể đơn thuần."
+  },
+  {
+    "id": 1051,
+    "level": "N2",
+    "part": 2,
+    "prefix": "まず材料を",
+    "suffix": "煮込み始める。",
+    "choices": [
+      "やすい大きさに",
+      "切って",
+      "食べ",
+      "鍋に入れて"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "まず材料を食べやすい大きさに切って鍋に入れて煮込み始める。",
+    "meaning": "Trước tiên cắt nguyên liệu thành miếng vừa ăn, cho vào nồi rồi bắt đầu ninh.",
+    "explanation": "Mẫu: 〜やすい＋て形の連続動作 | 食べやすい大きさに切って là bước chuẩn bị, 鍋に入れて煮込み始める là bước tiếp theo. | Mẹo: Chuỗi て-form kể đúng thứ tự thao tác: 切って → 入れて → 煮込み始める."
+  },
+  {
+    "id": 1052,
+    "level": "N2",
+    "part": 2,
+    "prefix": "突然雨が",
+    "suffix": "中止になった。",
+    "choices": [
+      "降ってきて",
+      "楽しみにして",
+      "ピクニックが",
+      "いた"
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "突然雨が降ってきてピクニックがいた楽しみにして中止になった。",
+    "meaning": "Đột nhiên mưa đổ xuống nên buổi picnic mà mọi người mong chờ đã bị hủy.",
+    "explanation": "Mẫu: 〜てきて、楽しみにしていた〜が | 突然雨が降ってきて là sự cố, 楽しみにしていたピクニックが中止になった là hậu quả. | Mẹo: 楽しみにしていた＋danh từ: quá khứ tiếp diễn bổ nghĩa cho danh từ (buổi picnic đã mong chờ)."
+  },
+  {
+    "id": 1053,
+    "level": "N2",
+    "part": 2,
+    "prefix": "今日は",
+    "suffix": "を代わりに作ってほしい。",
+    "choices": [
+      "ので",
+      "疲れた",
+      "夕飯",
+      "誰かに"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "今日は疲れたので誰かに夕飯を代わりに作ってほしい。",
+    "meaning": "Hôm nay vì mệt nên tôi muốn nhờ ai đó nấu bữa tối thay mình.",
+    "explanation": "Mẫu: 〜たので、誰かに〜を代わりに〜てほしい | 今日は疲れたので là lý do, 誰かに夕飯を代わりに作ってほしい là nhờ vả. | Mẹo: 代わりに đứng trước động từ nhờ làm thay, chủ thể được nhờ đi với に（誰かに）."
+  },
+  {
+    "id": 1054,
+    "level": "N2",
+    "part": 2,
+    "prefix": "毎朝",
+    "suffix": "ずつ軽くなった気がする。",
+    "choices": [
+      "続けていたら",
+      "体が",
+      "散歩を",
+      "少し"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "毎朝散歩を続けていたら体が少しずつ軽くなった気がする。",
+    "meaning": "Nếu cứ đi bộ mỗi sáng thì tôi có cảm giác cơ thể nhẹ đi từng chút một.",
+    "explanation": "Mẫu: 〜を続けていたら、〜ずつ〜なった気がする | 毎朝散歩を続けていたら là điều kiện, 体が少しずつ軽くなった気がする là thay đổi cảm nhận. | Mẹo: 少しずつ tách ra: 少し đứng trước ずつ ở cuối cụm, đừng ghép 少しずつ thành một mảnh."
+  },
+  {
+    "id": 1055,
+    "level": "N2",
+    "part": 2,
+    "prefix": "外が明るくなってきたので、",
+    "suffix": "すばらしい景色が広がっているよ。",
+    "choices": [
+      "写真を撮り",
+      "ような",
+      "思わず",
+      "たくなる"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "外が明るくなってきたので、思わず写真を撮りたくなるようなすばらしい景色が広がっているよ。",
+    "meaning": "Vì trời đã sáng dần lên nên trước mắt trải ra phong cảnh tuyệt đẹp tới mức không kìm được muốn chụp ảnh.",
+    "explanation": "Mẫu: 思わず〜たくなるような | 思わず写真を撮りたくなるような là cụm bổ nghĩa cho すばらしい景色: cảnh đẹp tới mức không kìm được muốn chụp. | Mẹo: 思わず＋たくなる diễn tả hành động bột phát, không chủ ý."
+  },
+  {
+    "id": 1056,
+    "level": "N2",
+    "part": 2,
+    "prefix": "英語を",
+    "suffix": "を作った。",
+    "choices": [
+      "話せるように",
+      "自然に",
+      "外国の友達",
+      "なるために"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "英語を自然に話せるようになるために外国の友達を作った。",
+    "meaning": "Để có thể nói tiếng Anh một cách tự nhiên, tôi đã kết bạn với người nước ngoài.",
+    "explanation": "Mẫu: 〜ように〜なるために | 英語を自然に話せるようになるために là mục đích, 外国の友達を作った là hành động. | Mẹo: ように＋なるために: 'để trở nên có thể…' — mục đích là trạng thái đạt được."
+  },
+  {
+    "id": 1057,
+    "level": "N2",
+    "part": 2,
+    "prefix": "",
+    "suffix": "、全然覚えられなかった。",
+    "choices": [
+      "取らないで",
+      "全く",
+      "授業を聞いたら",
+      "メモを"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "メモを全く取らないで授業を聞いたら、全然覚えられなかった。",
+    "meaning": "Nghe giảng mà hoàn toàn không ghi chép gì thì rốt cuộc chẳng nhớ được gì cả.",
+    "explanation": "Mẫu: 全く〜ないで〜たら、全然〜なかった | メモを全く取らないで (hoàn toàn không ghi chép gì) là điều kiện phủ định, 授業を聞いたら (nếu nghe giảng mà…) dẫn tới kết quả 全然覚えられなかった — cặp phủ định toàn bộ 全く〜ない / 全然〜ない đi cùng nhau. | Mẹo: 全く〜ないで và 全然〜なかった là cặp phủ định toàn bộ hay đi cùng nhau; thấy 全く là tìm động từ phủ định ngay sau nó."
+  },
+  {
+    "id": 1058,
+    "level": "N2",
+    "part": 2,
+    "prefix": "私は小学生の頃、",
+    "suffix": "何時間も夢中になって読んでいた経験がある。",
+    "choices": [
+      "近所の古本屋に立ち寄って",
+      "毎日学校が終わったあとに",
+      "棚にずらりと並んでいた",
+      "さまざまなジャンルの日本の漫画を"
+    ],
+    "order": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "私は小学生の頃、毎日学校が終わったあとに近所の古本屋に立ち寄って棚にずらりと並んでいたさまざまなジャンルの日本の漫画を何時間も夢中になって読んでいた経験がある。",
+    "meaning": "Hồi tiểu học, tôi có kinh nghiệm là ngày nào tan học cũng ghé hiệu sách cũ gần nhà và đọc say sưa hàng giờ liền những cuốn truyện tranh Nhật đủ thể loại xếp đầy trên kệ.",
+    "explanation": "Mẫu: 〜たあとに〜て、〜ていた〜を〜経験がある | 毎日学校が終わったあとに近所の古本屋に立ち寄って là thói quen, 棚にずらりと並んでいた…漫画を là đối tượng đọc. | Mẹo: ずらりと並んでいた là mệnh đề bổ nghĩa cho 漫画, phải đứng ngay trước cụm danh từ đó."
+  },
+  {
+    "id": 1059,
+    "level": "N2",
+    "part": 2,
+    "prefix": "この道の",
+    "suffix": "、少なかったりだ。",
+    "choices": [
+      "時間帯",
+      "多かったり",
+      "によって",
+      "交通量は"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この道の交通量は時間帯によって多かったり、少なかったりだ。",
+    "meaning": "Lượng xe trên con đường này tùy theo khung giờ mà lúc nhiều lúc ít.",
+    "explanation": "Mẫu: 〜によって〜たり〜たりだ | この道の交通量は時間帯によって là khung 'tùy theo…', 多かったり少なかったりだ là hai trạng thái đối lập. | Mẹo: 〜たり〜たりだ phải có đủ hai vế đối lập (nhiều / ít)."
+  },
+  {
+    "id": 1060,
+    "level": "N2",
+    "part": 2,
+    "prefix": "寒くなったので、",
+    "suffix": "着た。",
+    "choices": [
+      "さっき",
+      "していた",
+      "この厚い服を",
+      "脱ぎっぱなしに"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "寒くなったので、さっき脱ぎっぱなしにしていたこの厚い服を着た。",
+    "meaning": "Vì trời lạnh nên tôi đã mặc lại chiếc áo dày mà lúc nãy vừa cởi ra vứt đó.",
+    "explanation": "Mẫu: 〜っぱなしにしていた（放置） | さっき脱ぎっぱなしにしていたこの厚い服を là đối tượng: cái áo vừa cởi ra vứt đó. | Mẹo: っぱなし diễn tả trạng thái bỏ mặc không dọn, gắn vào thân động từ（脱ぎっぱなし）."
+  },
+  {
+    "id": 1061,
+    "level": "N2",
+    "part": 2,
+    "prefix": "今日は午後の予定がキャンセルになって時間があるから、天気もいいし、",
+    "suffix": "どう？",
+    "choices": [
+      "駅まで君を車で",
+      "かと思っている",
+      "んだけど",
+      "送っていこう"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "今日は午後の予定がキャンセルになって時間があるから、天気もいいし、駅まで君を車で送っていこうかと思っているんだけどどう？",
+    "meaning": "Hôm nay lịch buổi chiều bị hủy nên mình rảnh, trời lại đẹp, hay là mình đưa cậu ra ga bằng xe nhé?",
+    "explanation": "Mẫu: 〜かと思っているんだけど、どう？（誘いを和らげる） | 駅まで君を車で送っていこうかと思っているんだけど、どう？ là lời rủ nhẹ nhàng, xin ý kiến đối phương. | Mẹo: かと思っているんだけど là cách nói giảm nhẹ khi rủ rê, đừng dùng dạng mệnh lệnh thẳng."
+  },
+  {
+    "id": 1062,
+    "level": "N2",
+    "part": 2,
+    "prefix": "最近は、",
+    "suffix": "取れなかったことを反省し、もっと意識的にしっかり話そうとしている。",
+    "choices": [
+      "忙しさに",
+      "ゆっくり話す時間が",
+      "家族と",
+      "かまけて"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "最近は、忙しさにかまけて家族とゆっくり話す時間が取れなかったことを反省し、もっと意識的にしっかり話そうとしている。",
+    "meaning": "Gần đây, vì mải mê với sự bận rộn mà tôi đã không có thời gian nói chuyện thong thả với gia đình, tôi đang tự kiểm điểm và cố nói chuyện cẩn thận hơn một cách có ý thức.",
+    "explanation": "Mẫu: 〜にかまけて（かまけて〜が取れない） | 忙しさにかまけて là nguyên nhân sao nhãng, 家族とゆっくり話す時間が取れなかった là hậu quả đang hối hận. | Mẹo: にかまけて đi với việc bị bỏ bê vì mải mê chuyện khác."
+  },
+  {
+    "id": 1063,
+    "level": "N2",
+    "part": 2,
+    "prefix": "山の上から見えた夕日は、",
+    "suffix": "を感じた。",
+    "choices": [
+      "ようで",
+      "特別に美しかった",
+      "心が落ち着いていくの",
+      "いつの間にか"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "山の上から見えた夕日は、特別に美しかったようでいつの間にか心が落ち着いていくのを感じた。",
+    "meaning": "Hoàng hôn nhìn từ trên núi dường như đẹp một cách đặc biệt, và không biết từ lúc nào tôi đã cảm thấy lòng mình dần lắng lại.",
+    "explanation": "Mẫu: 〜かったようで、いつの間にか〜ていくのを感じる | 特別に美しかったようで là cảm nhận về hoàng hôn, いつの間にか心が落ち着いていくのを感じた là thay đổi tâm trạng. | Mẹo: ようで nối cảm nhận với diễn biến tiếp theo; いつの間にか diễn tả thay đổi không nhận ra lúc nào."
+  },
+  {
+    "id": 1064,
+    "level": "N2",
+    "part": 2,
+    "prefix": "健康のために毎朝、",
+    "suffix": "、最近は体が疲れにくくなってきたように感じる。",
+    "choices": [
+      "行っている",
+      "仕事へ行く前に",
+      "軽い運動のおかげか",
+      "欠かさず"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "健康のために毎朝、仕事へ行く前に欠かさず行っている軽い運動のおかげか、最近は体が疲れにくくなってきたように感じる。",
+    "meaning": "Nhờ bài tập nhẹ mà mỗi sáng trước khi đi làm tôi đều tập không bỏ buổi nào, nên gần đây tôi cảm thấy cơ thể ít mệt hơn.",
+    "explanation": "Mẫu: 〜前に欠かさず行っている〜のおかげか | 仕事へ行く前に欠かさず行っている軽い運動のおかげか là nguyên nhân, 最近は体が疲れにくくなっ てきた là kết quả. | Mẹo: 欠かさず行っている＋danh từ: mệnh đề bổ nghĩa cho 軽い運動, phải đứng ngay trước nó."
+  },
+  {
+    "id": 1065,
+    "level": "N2",
+    "part": 2,
+    "prefix": "私は暇なとき、たまに静かな場所でゆっくりと、",
+    "suffix": "ような本を読むのが好きだ。",
+    "choices": [
+      "考えさせられる",
+      "深くて",
+      "読んだあとで",
+      "内容が"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "私は暇なとき、たまに静かな場所でゆっくりと、内容が深くて読んだあとで考えさせられるような本を読むのが好きだ。",
+    "meaning": "Khi rảnh, thỉnh thoảng tôi thích đọc ở nơi yên tĩnh một cuốn sách mà sau khi đọc xong, nội dung sâu sắc khiến mình phải suy ngẫm.",
+    "explanation": "Mẫu: 読んだあとで〜が〜て〜させられるような | Cụm bổ nghĩa cho 本 gồm hai lớp: 内容が深くて nêu tính chất vốn có của sách (nội dung sâu sắc), rồi 読んだあとで考えさせられる (sau khi đọc xong khiến mình suy ngẫm) — 読んだあとで bổ nghĩa sát cho 考えさせられる, và danh từ chính 本 luôn ở cuối cụm. | Mẹo: Mệnh đề bổ nghĩa cho danh từ có thể dài nhiều mảnh, nhưng danh từ chính (本) luôn ở cuối cụm — xếp xong cụm mới tới danh từ."
+  },
+  {
+    "id": 1066,
+    "level": "N2",
+    "part": 2,
+    "prefix": "ガイドブック",
+    "suffix": "400年前に建てられたそうだ。",
+    "choices": [
+      "に",
+      "この寺は",
+      "今から",
+      "書いてありましたが"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "ガイドブックに書いてありましたがこの寺は今から400年前に建てられたそうだ。",
+    "meaning": "Trong sách hướng dẫn có viết rằng ngôi chùa này được xây dựng cách đây 400 năm.",
+    "explanation": "Mẫu: 〜に書いてありましたが、〜は今から〜前に（伝聞のそうだ） | ガイドブックに書いてありましたが dẫn nguồn, この寺は今から400年前に建てられたそうだ là thông tin nghe được. | Mẹo: 今から400年前に: 'cách đây 400 năm tính từ bây giờ' — 今から đi với 前に."
+  },
+  {
+    "id": 1067,
+    "level": "N2",
+    "part": 2,
+    "prefix": "図書館では、",
+    "suffix": "そうだ。",
+    "choices": [
+      "借りてもいいこと",
+      "なら",
+      "この本は今週末まで",
+      "になっている"
+    ],
+    "order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "図書館では、この本は今週末までなら借りてもいいことになっているそうだ。",
+    "meaning": "Nghe nói ở thư viện thì cuốn sách này được mượn tới cuối tuần này.",
+    "explanation": "Mẫu: 〜は〜まで〜てもいいことになっている（規則） | Mẫu 〜までなら〜てもいいことになっている diễn tả quy định đã định sẵn: この本は今週末までな ら (cuốn này thì đến cuối tuần) + 借りてもいいことになっている (được phép mượn); そうだ cuối câu là nghe lại. | Mẹo: ことになっている = quy tắc đã định sẵn, khác ことになる (quyết định trở thành); そうだ cuối câu báo đây là thông tin nghe được."
+  },
+  {
+    "id": 1068,
+    "level": "N2",
+    "part": 2,
+    "prefix": "、",
+    "suffix": "ので、毎晩窓を少し開けたまま寝ている。",
+    "choices": [
+      "寝るのが好きな",
+      "たとえ",
+      "新鮮な空気を吸いながら",
+      "冬の夜で寒くても"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "たとえ冬の夜で寒くても、新鮮な空気を吸いながら寝るのが好きなので、毎晩窓を少し開けたまま寝ている。",
+    "meaning": "Dù cho là đêm đông lạnh đi nữa, vì thích ngủ trong lúc hít thở không khí trong lành, nên mỗi tối tôi vẫn ngủ để cửa sổ hé mở một chút.",
+    "explanation": "Mẫu: たとえ〜ても | たとえ〜ても là cặp cố định diễn tả giả định ngược. 「寝るのが好きな」 phải đứng trước ので để tạo thành mệnh đề lý do. | Mẹo: たとえと〜てもは必ずペアで現れる。まずこのペアを探す。"
+  },
+  {
+    "id": 1069,
+    "level": "N2",
+    "part": 2,
+    "prefix": "最近は、",
+    "suffix": "、なぜかあまり美味しく感じられないことが多い。",
+    "choices": [
+      "のに",
+      "体調が悪い",
+      "何を食べても",
+      "わけでもない"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "最近は、体調が悪いわけでもないのに何を食べても、なぜかあまり美味しく感じられないことが多い。",
+    "meaning": "Gần đây, dù chẳng phải do sức khỏe kém, nhưng ăn gì tôi cũng chẳng hiểu sao thường cảm thấy không ngon lắm.",
+    "explanation": "Mẫu: 何を〜ても／〜わけでもないのに | 体調が悪いわけでもないのに phủ định lý do trước (dù chẳng phải sức khỏe kém), rồi 何を食べて も (ăn gì cũng…) bổ nghĩa cho kết quả 美味しく感じられない (không thấy ngon) — lớp nhượng bộ bao quát 何を〜ても phải đứng sát kết quả nó nhượng bộ. | Mẹo: わけでもないのに = \"dù chẳng phải là…\"; 何を〜ても = \"dù… gì cũng…\" — hai lớp nhượng bộ xếp chồng, lớp phủ định lý do đứng trước, lớp bao quát đứng sau."
+  },
+  {
+    "id": 1070,
+    "level": "N2",
+    "part": 2,
+    "prefix": "特に出かける",
+    "suffix": "、、しながら、できるだけ静かに家の中でゆっくり過ごすようにしている。",
+    "choices": [
+      "掃除や洗濯でも",
+      "予定もない週末は",
+      "天気や気分",
+      "にもよるけど"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "特に出かける予定もない週末は、天気や気分にもよるけど、掃除や洗濯でもしながら、できるだけ静かに家の中でゆっくり過ごすようにしている。",
+    "meaning": "Đặc biệt là những cuối tuần không có kế hoạch đi đâu, tùy vào thời tiết hay tâm trạng, tôi vừa làm việc nhà như dọn dẹp hay giặt giũ, vừa cố gắng ở trong nhà thật yên tĩnh và thong thả.",
+    "explanation": "Mẫu: 〜にもよる／〜でもしながら | 「予定もない週末は」 làm chủ đề, 「天気や気分にもよるけど」 nêu điều kiện phụ thuộc, 「掃除や 洗濯でも」 đi với しながら ở cuối. | Mẹo: にもよるけど luôn đi sau danh từ chỉ yếu tố (thời tiết, tâm trạng) và đứng trước mệnh đề chính."
+  },
+  {
+    "id": 1071,
+    "level": "N2",
+    "part": 2,
+    "prefix": "買い物に",
+    "suffix": "、、すぐにスーパーに向かうつもりだ。",
+    "choices": [
+      "おろしてくる予定で",
+      "そのあと",
+      "銀行で生活に必要なお金を",
+      "出かける前に"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "買い物に出かける前に、銀行で生活に必要なお金をおろしてくる予定で、そのあとすぐにスーパーに向かうつもりだ。",
+    "meaning": "Trước khi đi mua sắm, tôi dự định sẽ rút số tiền cần thiết cho sinh hoạt ở ngân hàng, sau đó sẽ đi thẳng tới siêu thị.",
+    "explanation": "Mẫu: 〜前に／〜予定で／そのあと | 出かける前に mở đầu, 銀行で〜お金を là tân ngữ của おろしてくる, 予定で nối tiếp, そのあと dẫn sang hành động cuối. | Mẹo: Câu kể trình tự hành động: 〜前に → hành động trước → そのあと → hành động sau."
+  },
+  {
+    "id": 1072,
+    "level": "N2",
+    "part": 2,
+    "prefix": "最近、",
+    "suffix": "、以前よりも少しずつ日本語の文章が自然に理解できるようになってきた気がする。",
+    "choices": [
+      "文法や語彙の",
+      "おかげか",
+      "復習の",
+      "続けている"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "最近、続けている文法や語彙の復習のおかげか、以前よりも少しずつ日本語の文章が自然に理解できるようになってきた気がする。",
+    "meaning": "Gần đây, có lẽ nhờ việc ôn lại ngữ pháp và từ vựng mà tôi vẫn đang duy trì, tôi cảm thấy dần dần hiểu được các câu văn tiếng Nhật một cách tự nhiên hơn trước.",
+    "explanation": "Mẫu: 〜おかげか（mệnh đề quan hệ bổ nghĩa danh từ） | 続けている là mệnh đề quan hệ bổ nghĩa cho 復習 (việc ôn tập mà tôi vẫn đang duy trì), cả cụm 文法や語彙の復習 (việc ôn ngữ pháp và từ vựng) đi với おかげか (có lẽ nhờ…) để nêu nguyên nhân của sự tiến bộ. | Mẹo: Mệnh đề quan hệ luôn đứng trước danh từ nó bổ nghĩa (続けている復習 = việc ôn mà mình đang duy trì); おかげか cuối cụm = \"có lẽ nhờ…\"."
+  },
+  {
+    "id": 1073,
+    "level": "N2",
+    "part": 2,
+    "prefix": "このあと、時間があれば薬局に寄って、",
+    "suffix": "と思うけど、天気によっては寄らずにそのまま帰るかもしれない。",
+    "choices": [
+      "のど飴なんかを",
+      "風邪に",
+      "買っていこう",
+      "よく効く薬や"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "このあと、時間があれば薬局に寄って、風邪によく効く薬やのど飴なんかを買っていこうと思うけど、天気によっては寄らずにそのまま帰るかもしれない。",
+    "meaning": "Sau đây, nếu có thời gian tôi định ghé hiệu thuốc mua thuốc trị cảm hiệu quả hay kẹo ngậm họng gì đó, nhưng tùy thời tiết có khi tôi sẽ không ghé mà về thẳng.",
+    "explanation": "Mẫu: 〜や〜なんか／〜ていこうと思う | 風邪によく効く薬やのど飴なんかを tạo thành cụm tân ngữ liệt kê, rồi 買っていこうと思う diễn tả dự định. | Mẹo: や〜なんか dùng để liệt kê ví dụ: AやBなんかを＋động từ."
+  },
+  {
+    "id": 1074,
+    "level": "N2",
+    "part": 2,
+    "prefix": "夕方になると、",
+    "suffix": "から元気よく帰っていくのがよく見える。",
+    "choices": [
+      "部活動が終わった",
+      "校庭",
+      "話しながら笑顔で",
+      "子供たちが"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "夕方になると、部活動が終わった子供たちが話しながら笑顔で校庭から元気よく帰っていくのがよく見える。",
+    "meaning": "Cứ đến chiều tối, tôi thường thấy cảnh những đứa trẻ vừa kết thúc hoạt động câu lạc bộ vừa trò chuyện vui vẻ, từ sân trường ra về đầy năng lượng.",
+    "explanation": "Mẫu: mệnh đề quan hệ 〜た＋danh từ／〜ながら | 部活動が終わった bổ nghĩa cho 子供たち, 話しながら笑顔で bổ nghĩa cho 帰っていく, 校庭 phải đứng ở trống cuối để đi với から chỉ điểm xuất phát. | Mẹo: から luôn bám vào danh từ ngay trước nó: muốn nói 'từ sân trường' thì 校庭 phải đứng ngay trước から, tức là ở trống thứ 4."
+  },
+  {
+    "id": 1075,
+    "level": "N2",
+    "part": 2,
+    "prefix": "薬を飲んでから、",
+    "suffix": "、けど少し安心できそうだ。",
+    "choices": [
+      "治り始めたと言えるし",
+      "完全に治るわけではない",
+      "だんだんと",
+      "咳が止まっていくのは"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "薬を飲んでから、だんだんと咳が止まっていくのは治り始めたと言えるし、完全に治るわけではないけど少し安心できそうだ。",
+    "meaning": "Từ khi uống thuốc, việc cơn ho dần dần dứt có thể nói là dấu hiệu bắt đầu khỏi, tuy chưa khỏi hẳn nhưng cũng thấy yên tâm phần nào.",
+    "explanation": "Mẫu: 〜と言える／〜わけではない | だんだんと咳が止まっていくのは làm chủ ngữ, 治り始めたと言えるし nêu đánh giá, 完全に治るわ けではないけど giới hạn đánh giá đó. | Mẹo: Cấu trúc Aし、Bけど：nêu mặt tích cực rồi giới hạn bằng mặt chưa hoàn hảo."
+  },
+  {
+    "id": 1076,
+    "level": "N2",
+    "part": 2,
+    "prefix": "質問が",
+    "suffix": "、かまわないよ。",
+    "choices": [
+      "電話で",
+      "連絡しても",
+      "あれば",
+      "担当者に"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "質問があれば、電話で担当者に連絡してもかまわないよ。",
+    "meaning": "Nếu có câu hỏi, bạn cứ liên hệ với người phụ trách qua điện thoại cũng không sao đâu.",
+    "explanation": "Mẫu: 〜てもかまわない | 質問があれば nêu điều kiện (nếu có câu hỏi), rồi 電話で (bằng điện thoại, phương tiện) + 担当者 に連絡してもかまわない (liên hệ với người phụ trách cũng không sao) theo mẫu 〜てもかまわない. | Mẹo: 〜てもかまわない luôn đứng cuối câu, trước nó là động từ dạng て; phương tiện (で) và đối tượng (に) đứng trước động từ."
+  },
+  {
+    "id": 1077,
+    "level": "N2",
+    "part": 2,
+    "prefix": "私は英語で、",
+    "suffix": "してみせる。",
+    "choices": [
+      "スピーチを",
+      "前で",
+      "自信をもって",
+      "みんなの"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "私は英語で、みんなの前で自信をもってスピーチをしてみせる。",
+    "meaning": "Tôi sẽ trình bày bài phát biểu bằng tiếng Anh một cách tự tin trước mặt mọi người cho mà xem.",
+    "explanation": "Mẫu: 〜てみせる | みんなの前で là cụm nơi chốn, 自信をもって bổ nghĩa cho cách thực hiện, スピーチを là tân ngữ của してみせる. | Mẹo: みんなの＋前で tạo thành cụm nơi chốn; てみせる diễn tả quyết tâm cho người khác thấy."
+  },
+  {
+    "id": 1078,
+    "level": "N2",
+    "part": 2,
+    "prefix": "最近",
+    "suffix": "できる。",
+    "choices": [
+      "簡単に宿題の答えを",
+      "では",
+      "インターネットで",
+      "調べることが"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "最近ではインターネットで簡単に宿題の答えを調べることができる。",
+    "meaning": "Gần đây, trên Internet có thể dễ dàng tra được đáp án bài tập về nhà.",
+    "explanation": "Mẫu: 〜ことができる | 最近では mở đầu chỉ thời điểm (gần đây thì…), インターネットで chỉ phương tiện (trên internet), rồi 簡単に宿題の答えを調べることができる khép câu: có thể dễ dàng tra đáp án bài tập — mẫu 〜ことが できる sau động từ thể từ điển. | Mẹo: では gắn với mốc thời gian 最近 (gần đây thì…), で gắn với phương tiện インターネット (bằng/ trên internet) — mỗi trợ từ gắn đúng danh từ của nó, đừng hoán đổi."
+  },
+  {
+    "id": 1079,
+    "level": "N2",
+    "part": 2,
+    "prefix": "子供の頃からの",
+    "suffix": "、なのだけど、費用のことを考えると少し不安もあるんだ。",
+    "choices": [
+      "こそ",
+      "夢を叶えるために",
+      "日本へ留学するつもり",
+      "来年"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "子供の頃からの夢を叶えるために、来年こそ日本へ留学するつもりなのだけど、費用のことを考えると少し不安もあるんだ。",
+    "meaning": "Để thực hiện ước mơ từ thuở nhỏ, nhất định sang năm tôi sẽ đi du học Nhật Bản, nhưng nghĩ đến chuyện chi phí thì cũng hơi lo một chút.",
+    "explanation": "Mẫu: 〜ために／〜こそ | 夢を叶えるために nêu mục đích, 来年こそ nhấn mạnh thời điểm quyết tâm, 日本へ留学するつも り là nội dung dự định. | Mẹo: こそ đứng ngay sau từ cần nhấn mạnh (来年こそ＝nhất định là sang năm)."
+  },
+  {
+    "id": 1080,
+    "level": "N2",
+    "part": 2,
+    "prefix": "買い物の途中で、",
+    "suffix": "、お金が入っていなくて、少し焦ってしまった。",
+    "choices": [
+      "ふと",
+      "思ったより",
+      "のぞいてみたら",
+      "財布の中を"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "買い物の途中で、ふと財布の中をのぞいてみたら、思ったよりお金が入っていなくて、少し焦ってしまった。",
+    "meaning": "Đang đi mua sắm, tôi chợt ngó vào trong ví thì thấy tiền ít hơn tôi nghĩ, nên hơi hoảng một chút. 第三部 文の組み立て・前編 Câu 081 – 120",
+    "explanation": "Mẫu: 〜てみたら | ふと財布の中をのぞいてみたら là hành động và phát hiện, 思ったより so sánh với dự đoán, rồi mới đến kết quả 焦ってしまった. | Mẹo: ふと đứng đầu mệnh đề diễn tả hành động chợt nảy ra; 〜てみたら nối hành động với phát hiện bất ngờ."
+  },
+  {
+    "id": 1081,
+    "level": "N2",
+    "part": 3,
+    "prefix": "食べ物を",
+    "suffix": "、してください。",
+    "choices": [
+      "食べるように",
+      "無駄に",
+      "残さず",
+      "しないように"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "食べ物を無駄にしないように、残さず食べるようにしてください。",
+    "meaning": "Xin hãy ăn hết thức ăn, đừng để lãng phí.",
+    "explanation": "Mẫu: 〜ないように／〜ようにしてください | 無駄にしないように là mệnh đề mục đích, 残さず食べるように là nội dung yêu cầu đi với してくだ さい. | Mẹo: 無駄にしないように nêu mục đích phủ định, 残さず食べるように là yêu cầu cụ thể."
+  },
+  {
+    "id": 1082,
+    "level": "N2",
+    "part": 3,
+    "prefix": "この街には、",
+    "suffix": "雰囲気が残っている。",
+    "choices": [
+      "江戸時代の",
+      "面影",
+      "伝統的な",
+      "を感じさせる"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この街には、江戸時代の伝統的な面影を感じさせる雰囲気が残っている。",
+    "meaning": "Khu phố này vẫn còn phảng phất bầu không khí gợi lên dấu ấn truyền thống của thời Edo.",
+    "explanation": "Mẫu: mệnh đề quan hệ bổ nghĩa danh từ | 江戸時代の伝統的な面影を感じさせる là mệnh đề quan hệ dài bổ nghĩa cho 雰囲気, 残っている là động từ chính. | Mẹo: Toàn bộ cụm trước 雰囲気 là mệnh đề quan hệ bổ nghĩa cho nó: AのBなCを感じさせる雰囲気."
+  },
+  {
+    "id": 1083,
+    "level": "N2",
+    "part": 3,
+    "prefix": "新しいプロジェクトの成功は、",
+    "suffix": "といってもいい。",
+    "choices": [
+      "全員が協力して",
+      "ようなものだ",
+      "結果の",
+      "努力した"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "新しいプロジェクトの成功は、全員が協力して努力した結果のようなものだといってもいい。",
+    "meaning": "Có thể nói thành công của dự án mới chính là kết quả của việc mọi người đã cùng hợp sức nỗ lực.",
+    "explanation": "Mẫu: 〜ようなものだ／〜といってもいい | 全員が協力して努力した là mệnh đề quan hệ bổ nghĩa cho 結果, ようなものだ diễn tả bản chất, と いってもいい kết luận. | Mẹo: 〜た結果のようなものだ：kết quả của việc đã làm gì."
+  },
+  {
+    "id": 1084,
+    "level": "N2",
+    "part": 3,
+    "prefix": "彼女の描く絵には、",
+    "suffix": "不思議な美しさがある。",
+    "choices": [
+      "見る人の心を",
+      "ような",
+      "動かす",
+      "説明できない"
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼女の描く絵には、見る人の心を動かす説明できないような不思議な美しさがある。",
+    "meaning": "Trong những bức tranh cô ấy vẽ có một vẻ đẹp kỳ lạ, lay động lòng người xem mà không thể diễn tả được.",
+    "explanation": "Mẫu: mệnh đề quan hệ xếp tầng | 見る人の心を動かす và 説明できない là hai mệnh đề quan hệ, ような nối chúng với 不思議な美し さ. | Mẹo: Hai mệnh đề quan hệ xếp tầng cùng bổ nghĩa cho 美しさ: 動かす＋説明できない＋ような."
+  },
+  {
+    "id": 1085,
+    "level": "N2",
+    "part": 3,
+    "prefix": "",
+    "suffix": "、パソコンがフリーズしまった。",
+    "choices": [
+      "書いている",
+      "途中で",
+      "急いで",
+      "レポートを"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "急いでレポートを書いている途中で、パソコンがフリーズしまった。",
+    "meaning": "Đang vội viết báo cáo giữa chừng thì máy tính bị treo.",
+    "explanation": "Mẫu: 〜ている途中で | 急いでレポートを書いている là hành động đang diễn ra, 途中で đánh dấu thời điểm sự cố xảy ra. | Mẹo: 〜ている途中で＝đang làm gì giữa chừng thì xảy ra việc khác."
+  },
+  {
+    "id": 1086,
+    "level": "N2",
+    "part": 3,
+    "prefix": "この大事な書類を、",
+    "suffix": "。",
+    "choices": [
+      "勝手に",
+      "許可なく",
+      "ください",
+      "捨てないで"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "この大事な書類を、許可なく勝手に捨てないでください。",
+    "meaning": "Xin đừng tự ý vứt tài liệu quan trọng này mà không được phép.",
+    "explanation": "Mẫu: 〜ないでください | Hai trạng ngữ cùng bổ nghĩa cho động từ cấm: 許可なく (mà không được phép, điều kiện) đứng trước, 勝手に (tự ý) đứng sát 捨てないでください (xin đừng vứt) — mẫu 〜ないでください. | Mẹo: 勝手に + 許可なく là hai trạng ngữ song song cùng bổ nghĩa cho động từ cấm; trạng ngữ chỉ cách thức (勝手に) đứng sát động từ nhất."
+  },
+  {
+    "id": 1087,
+    "level": "N2",
+    "part": 3,
+    "prefix": "もし時間がなければ、",
+    "suffix": "。",
+    "choices": [
+      "プレゼントを",
+      "いいよ",
+      "無理して",
+      "買わなくても"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "もし時間がなければ、無理してプレゼントを買わなくてもいいよ。",
+    "meaning": "Nếu không có thời gian thì không cần cố mua quà cũng được.",
+    "explanation": "Mẫu: 〜なくてもいい | 無理してプレゼントを là cụm trạng ngữ và tân ngữ, 買わなくてもいいよ diễn tả sự không bắt buộc. | Mẹo: 〜なくてもいい luôn đứng cuối: không làm cũng được."
+  },
+  {
+    "id": 1088,
+    "level": "N2",
+    "part": 3,
+    "prefix": "今日は薬を",
+    "suffix": "、わけにはいかない。",
+    "choices": [
+      "我慢しているものの",
+      "飲まずに",
+      "寝込む",
+      "午後から会議があるため"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "今日は薬を飲まずに我慢しているものの、午後から会議があるため寝込むわけにはいかない。",
+    "meaning": "Hôm nay, dù đang cố chịu đựng mà không uống thuốc, nhưng vì từ chiều có cuộc họp nên tôi không thể nằm liệt giường được.",
+    "explanation": "Mẫu: 〜ものの／〜わけにはいかない | 飲まずに我慢しているものの là mệnh đề nhượng bộ, 午後から会議があるため nêu lý do, 寝込むわ けにはいかない là kết luận phủ định. | Mẹo: Ghi chú: phương án 3・4 của câu này nằm ở đầu trang 9. ものの＝dù…nhưng; わけにはいかない ＝không thể…được."
+  },
+  {
+    "id": 1089,
+    "level": "N2",
+    "part": 3,
+    "prefix": "年を取ると、",
+    "suffix": "、なるよ。",
+    "choices": [
+      "聞き取れなく",
+      "外国語が",
+      "なって",
+      "耳が悪く"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "年を取ると、耳が悪くなって、外国語が聞き取れなくなるよ。",
+    "meaning": "Tuổi càng cao, tai càng kém đi nên sẽ không nghe rõ được ngoại ngữ đâu.",
+    "explanation": "Mẫu: 〜てくる（biến đổi）／〜なくなる | 耳が悪くなって nêu biến đổi thứ nhất, 外国語が聞き取れなくなる là kết quả của nó. | Mẹo: Chuỗi biến đổi: Aが〜くなって、Bが〜なくなる."
+  },
+  {
+    "id": 1090,
+    "level": "N2",
+    "part": 3,
+    "prefix": "、",
+    "suffix": "控えたほうがいい。",
+    "choices": [
+      "食べすぎずに",
+      "甘いものを",
+      "と思うなら",
+      "太りたくない"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "太りたくないと思うなら、甘いものを食べすぎずに控えたほうがいい。",
+    "meaning": "Nếu bạn nghĩ là không muốn béo thì nên hạn chế, đừng ăn quá nhiều đồ ngọt.",
+    "explanation": "Mẫu: 〜たほうがいい／〜ずに | 太りたくないと思うなら mở đầu điều kiện, 甘いものを食べすぎずに là cách thực hiện, 控えたほう がいい là lời khuyên. | Mẹo: 〜ずに＝không làm gì mà…; 〜たほうがいい đưa ra lời khuyên."
+  },
+  {
+    "id": 1091,
+    "level": "N2",
+    "part": 3,
+    "prefix": "今年の",
+    "suffix": "、海に行きたい。",
+    "choices": [
+      "夏休みに",
+      "一緒に",
+      "なったら",
+      "友達と"
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "今年の夏休みになったら、友達と一緒に海に行きたい。",
+    "meaning": "Khi đến kỳ nghỉ hè năm nay, tôi muốn cùng bạn bè đi biển.",
+    "explanation": "Mẫu: 〜たら／〜と一緒に | 今年の夏休みになったら là mệnh đề thời gian, 友達と一緒に là cụm đồng hành, 海に行きたい là mong muốn. | Mẹo: なったら phải đi với danh từ chỉ thời điểm (夏休みに) để tạo mệnh đề thời gian."
+  },
+  {
+    "id": 1092,
+    "level": "N2",
+    "part": 3,
+    "prefix": "宿題を",
+    "suffix": "、してもいいよ。",
+    "choices": [
+      "あとで",
+      "しっかり",
+      "終わらせた",
+      "ゲームを"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "宿題をしっかり終わらせたあとで、ゲームをしてもいいよ。",
+    "meaning": "Làm bài tập xong một cách cẩn thận rồi thì chơi game cũng được.",
+    "explanation": "Mẫu: 〜たあとで／〜てもいい | しっかり終わらせたあとで nêu điều kiện hoàn thành trước, ゲームをしてもいいよ là sự cho phép sau đó. | Mẹo: 〜たあとで＝sau khi đã làm xong; ゲームを＋してもいい là sự cho phép."
+  },
+  {
+    "id": 1093,
+    "level": "N2",
+    "part": 3,
+    "prefix": "財布",
+    "suffix": "、あった。",
+    "choices": [
+      "意外に",
+      "ベッドの下に",
+      "を必死に",
+      "探したら"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "財布を必死に探したら、意外にベッドの下にあった。",
+    "meaning": "Khi tôi cuống cuồng tìm ví thì hóa ra nó ở ngay dưới gầm giường, thật bất ngờ.",
+    "explanation": "Mẫu: 〜たら（phát hiện）／意外に | 財布を必死に探したら là hành động dẫn đến phát hiện, 意外にベッドの下にあった là kết quả bất ngờ. | Mẹo: 〜たら ở đây diễn tả phát hiện bất ngờ sau hành động, không phải điều kiện giả định."
+  },
+  {
+    "id": 1094,
+    "level": "N2",
+    "part": 3,
+    "prefix": "今日は",
+    "suffix": "、と思う。",
+    "choices": [
+      "ので",
+      "外食しよう",
+      "忙しかった",
+      "ご飯を作らず"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "今日は忙しかったので、ご飯を作らず外食しようと思う。",
+    "meaning": "Hôm nay vì bận nên tôi nghĩ sẽ không nấu cơm mà ăn ngoài.",
+    "explanation": "Mẫu: 〜ので／〜ず（không làm） | 忙しかったので nêu lý do, ご飯を作らず外食しよう là quyết định thay thế, と思う kết câu. | Mẹo: 〜ず＋động từ ý chí: không làm A mà làm B."
+  },
+  {
+    "id": 1095,
+    "level": "N2",
+    "part": 3,
+    "prefix": "語彙",
+    "suffix": "、と思っている。",
+    "choices": [
+      "もっと読もう",
+      "ために",
+      "を増やす",
+      "日本語の本を"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "語彙を増やすために、日本語の本をもっと読もうと思っている。",
+    "meaning": "Để tăng vốn từ vựng, tôi đang nghĩ sẽ đọc nhiều sách tiếng Nhật hơn.",
+    "explanation": "Mẫu: 〜ために／〜ようと思っている | 語彙を増やすために nêu mục đích, 日本語の本をもっと読もう là phương tiện, と思っている diễn tả dự định đang ấp ủ. | Mẹo: 語彙を増やすために là mệnh đề mục đích, đứng trước dự định cụ thể."
+  },
+  {
+    "id": 1096,
+    "level": "N2",
+    "part": 3,
+    "prefix": "今は雨が降っているけれど、",
+    "suffix": "、、と思う。",
+    "choices": [
+      "もう少し待てば",
+      "駅員の話では",
+      "バスが来るはずなので",
+      "このままここで待っていよう"
+    ],
+    "order": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "今は雨が降っているけれど、駅員の話では、もう少し待てばバスが来るはずなので、このままここで待っていようと思う。",
+    "meaning": "Bây giờ trời đang mưa, nhưng theo lời nhân viên nhà ga, nếu đợi thêm một chút nữa thì xe buýt sẽ đến, nên tôi nghĩ cứ đợi ở đây như thế này.",
+    "explanation": "Mẫu: 〜はずだ／〜ば／〜ようと思う | 駅員の話では nêu căn cứ, もう少し待てばバスが来るはずなので là suy luận, このままここで待って いようと思う là quyết định. | Mẹo: Chuỗi suy luận: căn cứ (話では) → điều kiện (待てば) → dự đoán (はず) → quyết định (待っていよ う)."
+  },
+  {
+    "id": 1097,
+    "level": "N2",
+    "part": 3,
+    "prefix": "最近人気が高まっているこの曲が、",
+    "suffix": "、話題になっているようだ。",
+    "choices": [
+      "テレビのCMで使われている",
+      "ことから",
+      "さらに",
+      "有名な俳優が出演している"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "最近人気が高まっているこの曲が、有名な俳優が出演しているテレビのCMで使われていることから、さらに話題になっているようだ。",
+    "meaning": "Có vẻ bài hát đang ngày càng được yêu thích này lại càng trở thành chủ đề bàn tán hơn nữa, vì nó được dùng trong quảng cáo TV có diễn viên nổi tiếng đóng.",
+    "explanation": "Mẫu: 〜ことから／さらに | 有名な俳優が出演しているテレビのCMで使われていることから là nguyên nhân, さらに話題になって いるようだ là kết quả tăng thêm. | Mẹo: 有名な俳優が出演している bổ nghĩa cho テレビのCM; ことから＝vì, đứng sau mệnh đề nguyên nhân."
+  },
+  {
+    "id": 1098,
+    "level": "N2",
+    "part": 3,
+    "prefix": "昨日父は、通学中に突然",
+    "suffix": "、、彼に少しでも責任感を持たせたいという思いがあったから。",
+    "choices": [
+      "壊れてしまった古い自転車の修理を",
+      "息子にさせた",
+      "のは",
+      "自分ではなく"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "昨日父は、通学中に突然壊れてしまった古い自転車の修理を、自分ではなく息子にさせたのは、彼に少しでも責任感を持たせたいという思いがあったから。",
+    "meaning": "Hôm qua, việc bố bắt con trai chứ không phải tự mình sửa chiếc xe đạp cũ đột nhiên bị hỏng trên đường đi học, là vì bố muốn cho con có chút ý thức trách nhiệm.",
+    "explanation": "Mẫu: 〜させる（sai khiến）／〜のは〜から | 壊れてしまった古い自転車の修理を là tân ngữ, 自分ではなく息子にさせたのは nêu hành động được nhấn mạnh, 思いがあったから giải thích lý do. | Mẹo: Cấu trúc nhấn mạnh lý do: 〜のは、〜から. 自分ではなく＋息子に là cặp đối lập trong câu sai khiến."
+  },
+  {
+    "id": 1099,
+    "level": "N2",
+    "part": 3,
+    "prefix": "先日の",
+    "suffix": "、、同じ方法で試させていただけないでしょうか。",
+    "choices": [
+      "今度こそ最後までやり遂げたいので",
+      "実験では不注意から",
+      "もう一度だけ",
+      "失敗してしまったのだけど"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "先日の実験では不注意から失敗してしまったのだけど、今度こそ最後までやり遂げたいので、もう一度だけ同じ方法で試させていただけないでしょうか。",
+    "meaning": "Thí nghiệm hôm trước do bất cẩn nên tôi đã làm hỏng, nhưng lần này tôi nhất định muốn làm đến cùng, nên liệu có thể cho tôi thử thêm một lần nữa bằng cùng phương pháp được không ạ?",
+    "explanation": "Mẫu: 〜ていただけないでしょうか／今度こそ | 実験では不注意から失敗してしまったのだけど nêu bối cảnh, 今度こそ最後までやり遂げたいので nêu quyết tâm và lý do, もう一度だけ là nội dung xin phép. | Mẹo: Ghi chú: toàn bộ phương án của câu này nằm ở đầu trang 10. 〜ていただけないでしょうか là cách xin phép lịch sự."
+  },
+  {
+    "id": 1100,
+    "level": "N2",
+    "part": 3,
+    "prefix": "今日は",
+    "suffix": "する予定だ。",
+    "choices": [
+      "料理の",
+      "誕生日パーティーの",
+      "飾り付けや",
+      "準備を"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "今日は誕生日パーティーの飾り付けや料理の準備をする予定だ。",
+    "meaning": "Hôm nay mình định chuẩn bị đồ trang trí và món ăn cho tiệc sinh nhật.",
+    "explanation": "Mẫu: 名詞の修飾（〜の〜の準備） | 「誕生日パーティーの飾り付けや料理の準備をする」が自然な名詞修飾の連鎖。★は3番目の「料理 の」。 | Mẹo: 名詞が続くときは「何の・何の準備」か後ろからたどると順番が見える。"
+  },
+  {
+    "id": 1101,
+    "level": "N2",
+    "part": 3,
+    "prefix": "病院で医者に",
+    "suffix": "、代わりの薬を出していただけないかと伝えていただけませんか。",
+    "choices": [
+      "いただいた",
+      "ので",
+      "効かないような",
+      "薬がどうも"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "病院で医者にいただいた薬がどうも効かないようなので、代わりの薬を出していただけないかと伝えていただけませんか。",
+    "meaning": "Ở bệnh viện, nhờ chuyển lời tới bác sĩ rằng thuốc tôi nhận dường như chẳng có tác dụng gì, liệu có thể kê thuốc khác thay thế không?",
+    "explanation": "Mẫu: 〜ような＋〜ので（理由） | 「いただいた薬がどうも効かないようなので」が理由節。★は3番目の「効かないような」。 | Mẹo: 「どうも〜ない」は「どうも効かない」のように否定とセットで使う。"
+  },
+  {
+    "id": 1102,
+    "level": "N2",
+    "part": 3,
+    "prefix": "天気予報によると、明日は",
+    "suffix": "ほうがいいよ。",
+    "choices": [
+      "雨が降る",
+      "傘を持っていった",
+      "出かけるときは",
+      "らしいから"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "天気予報によると、明日は雨が降るらしいから出かけるときは傘を持っていったほうがいいよ。",
+    "meaning": "Theo dự báo thời tiết, ngày mai hình như trời mưa nên khi ra ngoài thì nên mang theo ô.",
+    "explanation": "Mẫu: 〜らしい＋〜たほうがいい（助言） | 「雨が降るらしいから」が理由、「出かけるときは傘を持っていったほうがいい」が助言。★は3番目 の「出かけるときは」。 | Mẹo: 「らしいから」は推量の理由、「〜たほうがいい」は助言の定番ペア。"
+  },
+  {
+    "id": 1103,
+    "level": "N2",
+    "part": 3,
+    "prefix": "この町には",
+    "suffix": "を思い出させる。",
+    "choices": [
+      "訪れる人々にどこか懐かしい気持ち",
+      "らしい風景が",
+      "いまも残っていて",
+      "昔ながらの田舎"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この町には昔ながらの田舎らしい風景がいまも残っていて訪れる人々にどこか懐かしい気持ちを思い出させる。",
+    "meaning": "Ở thị trấn này vẫn còn phong cảnh quê xưa, khiến những người ghé thăm nhớ lại cảm giác hoài niệm mơ hồ.",
+    "explanation": "Mẫu: 〜らしい＋〜ていて（接続） | 「昔ながらの田舎らしい風景がいまも残っていて」が主節、「訪れる人々に〜気持ちを思い出させる」 が結果。★は3番目の「いまも残っていて」。 | Mẹo: 「〜ていて」は前の状態を保ったまま次の動作につなげる。"
+  },
+  {
+    "id": 1104,
+    "level": "N2",
+    "part": 3,
+    "prefix": "今日は",
+    "suffix": "、自分でも驚いた。",
+    "choices": [
+      "約束を",
+      "なんて",
+      "忘れてしまった",
+      "大事な"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "今日は大事な約束を忘れてしまったなんて、自分でも驚いた。",
+    "meaning": "Hôm nay đến cả lời hẹn quan trọng mà mình cũng quên mất, chính mình cũng ngạc nhiên.",
+    "explanation": "Mẫu: 〜なんて（驚き・意外） | 「大事な約束を忘れてしまったなんて、自分でも驚いた」が驚きの文型。★は3番目の「忘れてしまっ た」。 | Mẹo: 「〜なんて」は意外な出来事のあとに置き、「まさか」に近い気持ちを表す。"
+  },
+  {
+    "id": 1105,
+    "level": "N2",
+    "part": 3,
+    "prefix": "そのやり方は",
+    "suffix": "?",
+    "choices": [
+      "んじゃない",
+      "本当に",
+      "間違っている",
+      "正しいのか"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "そのやり方は本当に正しいのか間違っているんじゃない?",
+    "meaning": "Cách làm đó thực sự đúng hay là sai vậy?",
+    "explanation": "Mẫu: 〜のか＋〜んじゃない（反語的疑問） | 「本当に正しいのか間違っているんじゃない」が「本当に正しいのか、それとも間違っているのではな いか」という疑い。★は3番目の「間違っている」。 | Mẹo: 「AのかBんじゃない」は「AなのかBなのではないか」と疑うときの形。"
+  },
+  {
+    "id": 1106,
+    "level": "N2",
+    "part": 3,
+    "prefix": "道が",
+    "suffix": "もらった。",
+    "choices": [
+      "近くの人に",
+      "わからない",
+      "ので",
+      "教えて"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "道がわからないので近くの人に教えてもらった。",
+    "meaning": "Vì không biết đường nên tôi đã nhờ người gần đó chỉ cho.",
+    "explanation": "Mẫu: 〜ので＋〜てもらう | 「道がわからないので、近くの人に教えてもらった」が原因と授受の自然な流れ。★は3番目の「近く の人に」。 | Mẹo: 「〜てもらった」の相手は「〜に」で表す。"
+  },
+  {
+    "id": 1107,
+    "level": "N2",
+    "part": 3,
+    "prefix": "お腹が",
+    "suffix": "また食べている。",
+    "choices": [
+      "つい",
+      "のに",
+      "な",
+      "いっぱい"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "お腹がいっぱいなのについまた食べている。",
+    "meaning": "Dù bụng đã no căng mà tôi lại lỡ ăn thêm nữa.",
+    "explanation": "Mẫu: 〜なのに＋つい〜ている | 「お腹がいっぱいなのに、ついまた食べている」が逆接と無意識の動作の組み合わせ。★は3番目の 「のに」。 | Mẹo: 「いっぱいだ」＋「のに」は「いっぱいなのに」と「な」が入る。"
+  },
+  {
+    "id": 1108,
+    "level": "N2",
+    "part": 3,
+    "prefix": "今の",
+    "suffix": "責任感のある人が必要だ。",
+    "choices": [
+      "には",
+      "真面目で",
+      "彼のような",
+      "職場"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "今の職場には彼のような真面目で責任感のある人が必要だ。",
+    "meaning": "Nơi làm việc hiện tại cần người nghiêm túc và có trách nhiệm như anh ấy.",
+    "explanation": "Mẫu: 〜のような＋〜で（並列の性質） | 「今の職場には彼のような真面目で責任感のある人が必要だ」が場所と人物像の自然な修飾。★は3番 目の「彼のような」。 | Mẹo: 「〜のような＋形容詞」で人物像を具体化する。"
+  },
+  {
+    "id": 1109,
+    "level": "N2",
+    "part": 3,
+    "prefix": "彼の手",
+    "suffix": "冷たくてびっくりした。",
+    "choices": [
+      "氷みたい",
+      "に",
+      "は",
+      "本当に"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼の手は本当に氷みたいに冷たくてびっくりした。",
+    "meaning": "Tay anh ấy lạnh như băng thật, làm tôi giật mình.",
+    "explanation": "Mẫu: 〜みたいに（比喩） | 「彼の手は本当に氷みたいに冷たくてびっくりした」が比喩の定番形。★は3番目の「氷みたい」。 | Mẹo: 「みたいに」は名詞のあとに付き、副詞的に使う。"
+  },
+  {
+    "id": 1110,
+    "level": "N2",
+    "part": 3,
+    "prefix": "このケーキは",
+    "suffix": "で美味しいみたい。",
+    "choices": [
+      "見た目",
+      "も",
+      "とても",
+      "きれい"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "このケーキは見た目もとてもきれいで美味しいみたい。",
+    "meaning": "Chiếc bánh này hình như vừa trông rất đẹp vừa ngon.",
+    "explanation": "Mẫu: 〜も〜て（並列） | 「見た目もとてもきれいで美味しいみたい」が見た目と味の並列。★は3番目の「とても」。 | Mẹo: 「〜も〜で」は二つの良い点を並べるときの形。"
+  },
+  {
+    "id": 1111,
+    "level": "N2",
+    "part": 3,
+    "prefix": "この",
+    "suffix": "誰でも解ける。",
+    "choices": [
+      "問題",
+      "みたいに",
+      "なら",
+      "簡単な問題"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "この問題みたいに簡単な問題なら誰でも解ける。",
+    "meaning": "Nếu là bài đơn giản như bài này thì ai cũng giải được.",
+    "explanation": "Mẫu: 〜みたいに＋〜なら（条件） | 「この問題みたいに簡単な問題なら誰でも解ける」が比喩と条件の組み合わせ。★は3番目の「簡単な 問題」。 | Mẹo: 「〜みたいに」は「〜のような」と同じ比喩で、条件の「なら」とつながる。"
+  },
+  {
+    "id": 1112,
+    "level": "N2",
+    "part": 3,
+    "prefix": "お金が",
+    "suffix": "買えなかった。",
+    "choices": [
+      "本が",
+      "欲しい",
+      "どうしても",
+      "足りなくて"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "お金が足りなくてどうしても欲しい本が買えなかった。",
+    "meaning": "Vì không đủ tiền nên tôi đã không mua được cuốn sách mà mình rất muốn có.",
+    "explanation": "Mẫu: どうしても〜たい＋〜て（理由） | 「お金が足りなくて、どうしても欲しい本が買えなかった」が理由と強い願望の流れ。★は3番目の 「欲しい」。 | Mẹo: 「どうしても」は「どうしても欲しい」のように願望を強める副詞。"
+  },
+  {
+    "id": 1113,
+    "level": "N2",
+    "part": 3,
+    "prefix": "このドアは",
+    "suffix": "タイプのものだ。",
+    "choices": [
+      "力を入れて",
+      "少し古い",
+      "開かない",
+      "押さなければ"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "このドアは力を入れて押さなければ開かない少し古いタイプのものだ。",
+    "meaning": "Cánh cửa này là loại hơi cũ, nếu không dùng sức ấn thì không mở được.",
+    "explanation": "Mẫu: 〜なければ〜ない（条件） | 「力を入れて押さなければ開かない少し古いタイプのものだ」が条件の定番形。★は3番目の「開かな い」。 | Mẹo: 「〜なければ〜ない」は「〜なければ開かない」のように否定の結果とセット。"
+  },
+  {
+    "id": 1114,
+    "level": "N2",
+    "part": 3,
+    "prefix": "日本語",
+    "suffix": "辞書が欲しい。",
+    "choices": [
+      "電子版",
+      "を勉強する",
+      "の",
+      "ために"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "日本語を勉強するために電子版の辞書が欲しい。",
+    "meaning": "Tôi muốn có cuốn từ điển bản điện tử để học tiếng Nhật.",
+    "explanation": "Mẫu: 〜ために＋〜の（目的・修飾） | 「日本語を勉強するために電子版の辞書が欲しい」が目的と修飾の自然な順番。★は3番目の「電子 版」。 | Mẹo: 「〜ために」は動詞のあとに付き、目的を表す。"
+  },
+  {
+    "id": 1115,
+    "level": "N2",
+    "part": 3,
+    "prefix": "体調や時間の",
+    "suffix": "することに決めた。",
+    "choices": [
+      "上で",
+      "今日から",
+      "パンを朝ごはんに",
+      "都合も考えた"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "体調や時間の都合も考えた上で今日からパンを朝ごはんにすることに決めた。",
+    "meaning": "Sau khi cân nhắc cả tình trạng sức khỏe và thời gian, tôi đã quyết định từ hôm nay sẽ ăn bánh mì vào buổi sáng.",
+    "explanation": "Mẫu: 〜上で＋〜ことに決めた | 「体調や時間の都合も考えた上で、今日からパンを朝ごはんにすることに決めた」が判断の経緯と決 定。★は3番目の「今日から」。 | Mẹo: 「〜た上で」は「よく考えた上で決める」のように判断のあとに使う。"
+  },
+  {
+    "id": 1116,
+    "level": "N2",
+    "part": 3,
+    "prefix": "友達が",
+    "suffix": "読み終えてしまった。",
+    "choices": [
+      "一晩で",
+      "貸してくれた",
+      "この小説は",
+      "面白い内容の"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "友達が貸してくれた面白い内容のこの小説は一晩で読み終えてしまった。",
+    "meaning": "Cuốn tiểu thuyết có nội dung thú vị mà bạn cho mượn, tôi đã đọc xong hết trong một đêm.",
+    "explanation": "Mẫu: 〜てしまった（完了・意外） | 「友達が貸してくれた面白い内容のこの小説は一晩で読み終えてしまった」が修飾の連鎖と完了。★は 3番目の「この小説は」。 | Mẹo: 修飾語は「貸してくれた→面白い内容の→この小説は」の順に名詞に近づく。"
+  },
+  {
+    "id": 1117,
+    "level": "N2",
+    "part": 3,
+    "prefix": "先週",
+    "suffix": "壊してしまった。",
+    "choices": [
+      "ばかりの",
+      "スマートフォンを",
+      "うっかり落として",
+      "買った"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "先週買ったばかりのスマートフォンをうっかり落として壊してしまった。",
+    "meaning": "Tuần trước tôi đã vô ý làm rơi và làm hỏng chiếc điện thoại mới mua.",
+    "explanation": "Mẫu: 〜たばかりの＋うっかり〜てしまう | 「先週買ったばかりのスマートフォンをうっかり落として壊してしまった」が時間と不注意の組み合わ せ。★は3番目の「スマートフォンを」。 | Mẹo: 「〜たばかりの」は「買ったばかりのスマホ」のように名詞を修飾する。"
+  },
+  {
+    "id": 1118,
+    "level": "N2",
+    "part": 3,
+    "prefix": "駅",
+    "suffix": "お礼を言った。",
+    "choices": [
+      "までの道を",
+      "教えてくれた",
+      "おばあさんに",
+      "親切な"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "駅までの道を教えてくれた親切なおばあさんにお礼を言った。",
+    "meaning": "Tôi đã cảm ơn bà cụ tốt bụng đã chỉ đường đến nhà ga cho tôi.",
+    "explanation": "Mẫu: 〜てくれた＋〜な〜に（授受・修飾） | 「駅までの道を教えてくれた親切なおばあさんにお礼を言った」が授受と人物修飾の連鎖。★は3番目 の「親切な」。 | Mẹo: 「〜てくれた人」は「教えてくれたおばあさん」のように名詞の前に置く。"
+  },
+  {
+    "id": 1119,
+    "level": "N2",
+    "part": 3,
+    "prefix": "昨日",
+    "suffix": "美味しかった。",
+    "choices": [
+      "とてもよくて",
+      "行った",
+      "料理も",
+      "レストランのサービスが"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "昨日行ったレストランのサービスがとてもよくて料理も美味しかった。",
+    "meaning": "Nhà hàng tôi đến hôm qua phục vụ rất tốt, món ăn cũng ngon.",
+    "explanation": "Mẫu: 〜て、〜も（並列） | 「昨日行ったレストランのサービスがとてもよくて、料理も美味しかった」が二つの良い点の並列。★ は3番目の「とてもよくて」。 | Mẹo: 「〜て、〜も」は「サービスがよくて、料理も」のように二つ目を「も」で添える。"
+  },
+  {
+    "id": 1120,
+    "level": "N2",
+    "part": 3,
+    "prefix": "時間が",
+    "suffix": "美味しいと思う。",
+    "choices": [
+      "弁当は",
+      "けれど",
+      "自分で作った",
+      "かかる"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "時間がかかるけれど自分で作った弁当は美味しいと思う。",
+    "meaning": "Dù mất thời gian nhưng tôi nghĩ cơm hộp tự làm vẫn ngon.",
+    "explanation": "Mẫu: 〜けれど（逆接） | 「時間がかかるけれど、自分で作った弁当は美味しいと思う」が逆接の定番形。★は3番目の「自分で 作った」。 | Mẹo: 「〜けれど」のあとは逆の評価が来る。"
+  },
+  {
+    "id": 1121,
+    "level": "N2",
+    "part": 4,
+    "prefix": "授業中に",
+    "suffix": "よく出るらしい。",
+    "choices": [
+      "先生が",
+      "にも",
+      "文法はテスト",
+      "説明していた"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "授業中に先生が説明していた文法はテストにもよく出るらしい。",
+    "meaning": "Nghe nói ngữ pháp mà thầy đã giải thích trong giờ học cũng thường xuất hiện trong bài kiểm tra.",
+    "explanation": "Mẫu: 〜は〜にも（範囲の強調） | 「授業中に先生が説明していた文法はテストにもよく出るらしい」が修飾と範囲の強調。★は3番目の 「文法はテスト」。 | Mẹo: 「〜にも」は「授業にもテストにも」のように範囲を広げる。"
+  },
+  {
+    "id": 1122,
+    "level": "N2",
+    "part": 4,
+    "prefix": "使い方が",
+    "suffix": "操作してみた。",
+    "choices": [
+      "新しい機械を",
+      "よく",
+      "慎重に",
+      "わからない"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "使い方がよくわからない新しい機械を慎重に操作してみた。",
+    "meaning": "Tôi đã thử thao tác một cách cẩn thận chiếc máy mới mà mình không hiểu rõ cách dùng.",
+    "explanation": "Mẫu: 〜方が〜ない＋〜てみる | 「使い方がよくわからない新しい機械を慎重に操作してみた」が修飾と試しの動作。★は3番目の「新 しい機械を」。 | Mẹo: 「〜てみた」は初めての試みを表す。"
+  },
+  {
+    "id": 1123,
+    "level": "N2",
+    "part": 4,
+    "prefix": "台風が",
+    "suffix": "急いで帰宅した。",
+    "choices": [
+      "という",
+      "見て",
+      "ニュースを",
+      "近づいている"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "台風が近づいているというニュースを見て急いで帰宅した。",
+    "meaning": "Sau khi xem tin tức nói bão đang đến gần, tôi đã vội về nhà.",
+    "explanation": "Mẫu: 〜という〜を〜て（引用・情報） | 「台風が近づいているというニュースを見て、急いで帰宅した」が引用と動作の流れ。★は3番目の 「ニュースを」。 | Mẹo: 「〜というニュース」は「〜という話・知らせ」と同じ引用の形。"
+  },
+  {
+    "id": 1124,
+    "level": "N2",
+    "part": 4,
+    "prefix": "兄が",
+    "suffix": "思い出を話した。",
+    "choices": [
+      "旅行の写真を",
+      "家族で",
+      "見ながら",
+      "撮った"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "兄が撮った旅行の写真を見ながら家族で思い出を話した。",
+    "meaning": "Anh tôi vừa xem những bức ảnh du lịch anh ấy đã chụp, vừa cùng cả nhà ôn lại kỷ niệm.",
+    "explanation": "Mẫu: 〜ながら（同時進行） | 撮った là mệnh đề quan hệ bổ nghĩa cho 写真 (những bức ảnh du lịch mà anh đã chụp), 見なが ら chỉ hành động đồng thời (trong lúc xem ảnh), rồi 家族で思い出を話した (cùng cả nhà kể lại kỷ niệm) là hành động chính. | Mẹo: 〜ながら = hai hành động song song, hành động chính đứng sau (見ながら話す = vừa xem vừa kể); 家族で ở đây bổ nghĩa cho 話す, không phải cho 撮る."
+  },
+  {
+    "id": 1125,
+    "level": "N2",
+    "part": 4,
+    "prefix": "駅前の",
+    "suffix": "話し続けてしまった。",
+    "choices": [
+      "行くカフェで",
+      "よく",
+      "友達と",
+      "三時間も"
+    ],
+    "order": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "駅前のよく行くカフェで友達と三時間も話し続けてしまった。",
+    "meaning": "Ở quán cà phê quen thuộc trước ga, tôi đã lỡ nói chuyện với bạn suốt ba tiếng đồng hồ.",
+    "explanation": "Mẫu: よく〜＋〜も（頻度・数量の強調） | 「駅前のよく行くカフェで友達と三時間も話し続けてしまった」が場所と時間の強調。★は3番目の 「友達と」。 | Mẹo: 「三時間も」は「たった三時間」ではなく「なんと三時間」の驚き。"
+  },
+  {
+    "id": 1126,
+    "level": "N2",
+    "part": 4,
+    "prefix": "毎日",
+    "suffix": "披露することができた。",
+    "choices": [
+      "練習している",
+      "発表会で",
+      "うまく",
+      "ピアノの演奏を"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "毎日練習しているピアノの演奏を発表会でうまく披露することができた。",
+    "meaning": "Tôi đã có thể trình diễn một cách xuất sắc bản nhạc piano mà mình luyện tập mỗi ngày tại buổi biểu diễn.",
+    "explanation": "Mẫu: 〜を〜で〜することができた（可能の達成） | 「毎日練習しているピアノの演奏を発表会でうまく披露することができた」が修飾と達成の流れ。★は 3番目の「発表会で」。 | Mẹo: 「〜することができた」は努力の結果できたことを表す。"
+  },
+  {
+    "id": 1127,
+    "level": "N2",
+    "part": 4,
+    "prefix": "",
+    "suffix": "まで読み終えた。",
+    "choices": [
+      "頑張って",
+      "読まなければならない",
+      "夜遅く",
+      "長い資料を"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "頑張って読まなければならない長い資料を夜遅くまで読み終えた。",
+    "meaning": "Tôi đã cố gắng đọc xong hết đống tài liệu dài mà mình bắt buộc phải đọc cho đến tận khuya.",
+    "explanation": "Mẫu: 〜なければならない＋〜まで（義務・期限） | 「頑張って読まなければならない長い資料を夜遅くまで読み終えた」が義務と期限の組み合わせ。★は 3番目の「長い資料を」。 | Mẹo: 「〜まで読み終えた」は「夜遅くまで」のように期限を表す。"
+  },
+  {
+    "id": 1128,
+    "level": "N2",
+    "part": 4,
+    "prefix": "",
+    "suffix": "話をして過ごした。",
+    "choices": [
+      "隣に座っていた",
+      "おじいさんと",
+      "楽しく",
+      "電車の中で"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "電車の中で隣に座っていたおじいさんと楽しく話をして過ごした。",
+    "meaning": "Tôi đã trò chuyện vui vẻ với ông cụ ngồi cạnh trên tàu điện và trải qua thời gian như vậy.",
+    "explanation": "Mẫu: 〜と〜て過ごす（相手・様子） | 「電車の中で隣に座っていたおじいさんと楽しく話をして過ごした」が場所・相手・様子の自然な順 番。★は3番目の「おじいさんと」。 | Mẹo: 「〜と話をして過ごす」は相手を「と」で表す。"
+  },
+  {
+    "id": 1129,
+    "level": "N2",
+    "part": 4,
+    "prefix": "説明書",
+    "suffix": "簡単にできた。",
+    "choices": [
+      "機械を",
+      "組み立てたら",
+      "に書いてある",
+      "順番どおりに"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "説明書に書いてある順番どおりに機械を組み立てたら簡単にできた。",
+    "meaning": "Khi lắp ráp máy đúng theo thứ tự ghi trong sách hướng dẫn thì tôi đã làm được một cách dễ dàng.",
+    "explanation": "Mẫu: 〜に書いてある〜どおりに＋〜たら | 「説明書に書いてある順番どおりに機械を組み立てたら簡単にできた」が手順と結果の流れ。★は3番 目の「機械を」。 | Mẹo: 「〜どおりに」は「書いてあるとおりに」のように手順どおりを表す。"
+  },
+  {
+    "id": 1130,
+    "level": "N2",
+    "part": 4,
+    "prefix": "旅行中",
+    "suffix": "とてもよかった。",
+    "choices": [
+      "古いお寺の",
+      "訪れた",
+      "雰囲気が",
+      "に"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "旅行中に訪れた古いお寺の雰囲気がとてもよかった。",
+    "meaning": "Bầu không khí của ngôi chùa cổ mà tôi đã ghé thăm trong chuyến du lịch rất tuyệt.",
+    "explanation": "Mẫu: 〜中に〜た〜の〜が（修飾の連鎖） | 「旅行中に訪れた古いお寺の雰囲気がとてもよかった」が時間・修飾・主語の連鎖。★は3番目の「古 いお寺の」。 | Mẹo: 「〜中に」は「旅行中に」のように期間の中の出来事を表す。"
+  },
+  {
+    "id": 1131,
+    "level": "N2",
+    "part": 4,
+    "prefix": "大雨",
+    "suffix": "遅れて到着した。",
+    "choices": [
+      "で",
+      "ため",
+      "道が混んでいた",
+      "予定より"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "大雨で道が混んでいたため予定より遅れて到着した。",
+    "meaning": "Vì mưa lớn làm đường tắc nên tôi đã đến muộn hơn dự kiến.",
+    "explanation": "Mẫu: 〜で〜ため、〜より（原因・比較） | 「大雨で道が混んでいたため、予定より遅れて到着した」が原因と遅れの比較。★は3番目の「た め」。 | Mẹo: 「〜ため」は原因・理由を表し、「〜より」と組み合わせて比較する。"
+  },
+  {
+    "id": 1132,
+    "level": "N2",
+    "part": 4,
+    "prefix": "急いで出た",
+    "suffix": "しまった。",
+    "choices": [
+      "から",
+      "を机の上に",
+      "忘れて",
+      "必要な書類"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "急いで出たから必要な書類を机の上に忘れてしまった。",
+    "meaning": "Vì vội vàng ra khỏi nhà nên đã để quên tài liệu cần thiết trên bàn.",
+    "explanation": "Mẫu: 〜てしまう（後悔・完了） | 「急いで出たから」が理由を表し、「必要な書類を机の上に忘れてしまった」が結果になる。〜てしま うは「しまったことへの後悔」を表す。 | Mẹo: 「から」は文頭側の理由節に置く。置き忘れると因果が逆になる。"
+  },
+  {
+    "id": 1133,
+    "level": "N2",
+    "part": 4,
+    "prefix": "朝ご飯を食べ",
+    "suffix": "すいてしまった。",
+    "choices": [
+      "お腹が",
+      "学校へ行ったら",
+      "授業中に",
+      "ずに"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "朝ご飯を食べずに学校へ行ったら授業中にお腹がすいてしまった。",
+    "meaning": "Vì không ăn sáng mà đến trường nên đang trong giờ học thì bụng đã đói meo.",
+    "explanation": "Mẫu: 〜ずに、〜たら | 「食べずに」は「食べないで」の文語的表現。「学校へ行ったら授業中に〜すいた」という時間の流れ で並べる。 | Mẹo: 「ずに」は動詞ない形＋ずに。主語が同じ動作主であることに注意。"
+  },
+  {
+    "id": 1134,
+    "level": "N2",
+    "part": 4,
+    "prefix": "先生",
+    "suffix": "情報がたくさん載っていた。",
+    "choices": [
+      "に見せて",
+      "参考書には",
+      "大事な",
+      "もらった"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "先生に見せてもらった参考書には大事な情報がたくさん載っていた。",
+    "meaning": "Cuốn sách tham khảo mà tôi đã nhờ thầy cho xem chứa rất nhiều thông tin quan trọng.",
+    "explanation": "Mẫu: 〜てもらう、連体修飾 | 先生に見せてもらった là mệnh đề quan hệ bổ nghĩa cho 参考書 (cuốn sách tham khảo mà tôi đã nhờ thầy cho xem, mẫu 〜てもらう), rồi 参考書には大事な情報がたくさん載っていた: trong sách đó chứa rất nhiều thông tin quan trọng. | Mẹo: 「見せてもらった」は「見せて＋もらった」の2ピース — tách ra nghĩ sẽ dễ xếp hơn; mệnh đề quan hệ đứng trước danh từ nó bổ nghĩa."
+  },
+  {
+    "id": 1135,
+    "level": "N2",
+    "part": 4,
+    "prefix": "",
+    "suffix": "行ってきた。",
+    "choices": [
+      "妹の代わりに",
+      "体調が悪い",
+      "買い物に",
+      "スーパーへ"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "体調が悪い妹の代わりにスーパーへ買い物に行ってきた。",
+    "meaning": "Tôi đã đi siêu thị mua sắm thay cho em gái đang ốm.",
+    "explanation": "Mẫu: 〜の代わりに、〜に行く | 「体調が悪い妹」が「代わりに」の対象。「スーパーへ買い物に行く」が目的の移動を表す。 | Mẹo: 「〜の代わりに」は直前の名詞の身代わり。修飾する名詞を先に置く。"
+  },
+  {
+    "id": 1136,
+    "level": "N2",
+    "part": 4,
+    "prefix": "この写真を見ていると、",
+    "suffix": "思い出がよみがえる。",
+    "choices": [
+      "よく遊んだ",
+      "小学校の頃の",
+      "この公園で",
+      "友達と"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この写真を見ていると、小学校の頃の友達とこの公園でよく遊んだ思い出がよみがえる。",
+    "meaning": "Nhìn tấm ảnh này, những kỷ niệm hồi tiểu học thường cùng bạn bè chơi đùa ở công viên này lại ùa về.",
+    "explanation": "Mẫu: 〜と（きっかけ）、連体修飾 | この写真を見ていると nêu tình huống gợi nhớ (cứ nhìn tấm ảnh này thì…), rồi cụm bổ nghĩa cho 思い出 gồm: 小学校の頃の友達 (bạn thời tiểu học) + この公園でよく遊んだ (thường chơi ở công viên này) — danh từ chính 思い出 ở cuối cụm. | Mẹo: Cụm bổ nghĩa dài xếp theo thứ tự thời gian → đối tác → nơi chốn → hành động rồi mới tới danh từ chính."
+  },
+  {
+    "id": 1137,
+    "level": "N2",
+    "part": 4,
+    "prefix": "彼の話し方には、",
+    "suffix": "印象を受ける。",
+    "choices": [
+      "どこか",
+      "説得力がある",
+      "冷静で",
+      "落ち着いていて"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼の話し方には、どこか落ち着いていて冷静で説得力がある印象を受ける。",
+    "meaning": "Cách nói chuyện của anh ấy gây ấn tượng có gì đó điềm tĩnh, lạnh lùng và đầy sức thuyết phục.",
+    "explanation": "Mẫu: て形の並列、どこか | 「どこか〜印象を受ける」の枠組みの中に、「落ち着いていて→冷静で→説得力がある」とて形で性質 を並べる。 | Mẹo: て形の並列は「状態の軽いもの→結論的なもの」の順に置くことが多い。"
+  },
+  {
+    "id": 1138,
+    "level": "N2",
+    "part": 4,
+    "prefix": "アルバイトの経験",
+    "suffix": "仕事について改めて考えるようになった。",
+    "choices": [
+      "知った上で",
+      "を通して",
+      "自分に向いている",
+      "社会の厳しさを"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "アルバイトの経験を通して社会の厳しさを知った上で自分に向いている仕事について改めて考えるようになった。",
+    "meaning": "Qua kinh nghiệm làm thêm, sau khi biết được sự khắc nghiệt của xã hội, tôi bắt đầu suy nghĩ lại về công việc phù hợp với mình.",
+    "explanation": "Mẫu: 〜を通して、〜た上で、〜ようになる | 「経験を通して〜を知った上で」が原因・経緯。「自分に向いている仕事について考えるようになっ た」が変化の結果。 | Mẹo: 「〜た上で」は「〜した後で」の硬い表現。時系列どおりに並べる。"
+  },
+  {
+    "id": 1139,
+    "level": "N2",
+    "part": 4,
+    "prefix": "環境問題について、",
+    "suffix": "を真剣に考えるようになり、生活の中でできる小さな工夫を始めた。",
+    "choices": [
+      "うちに",
+      "自分にできることは",
+      "調べていく",
+      "何か"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "環境問題について、調べていくうちに自分にできることは何かを真剣に考えるようになり、生活の中でできる小さな工夫を始めた。",
+    "meaning": "Về vấn đề môi trường, trong quá trình tìm hiểu dần xem mình có thể làm được gì, tôi bắt đầu suy nghĩ nghiêm túc và thực hiện những thay đổi nhỏ trong cuộc sống.",
+    "explanation": "Mẫu: 疑問詞＋か、〜ていくうちに | 調べていくうちに chỉ quá trình dần dần (trong khi cứ tìm hiểu dần), rồi 自分にできることは何か là mệnh đề danh từ (mình có thể làm được gì, với 何か) làm tân ngữ của 真剣に考える. | Mẹo: 〜ていくうちに = trong quá trình dần dần thay đổi; 疑問詞＋か biến câu hỏi thành mệnh đề danh từ nối với động từ (何かを考える)."
+  },
+  {
+    "id": 1140,
+    "level": "N2",
+    "part": 4,
+    "prefix": "彼は失敗を恐れるあまり、",
+    "suffix": "自分に自信を持つべきだと思う。",
+    "choices": [
+      "本当はもっと",
+      "行動",
+      "できなくなってしまったが",
+      "何も"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼は失敗を恐れるあまり、何も行動できなくなってしまったが本当はもっと自分に自信を持つべきだと思う。",
+    "meaning": "Vì quá sợ thất bại nên anh ấy đã không thể hành động gì, nhưng thực ra anh ấy nên tự tin hơn vào bản thân.",
+    "explanation": "Mẫu: 〜あまり、〜べきだ | 「〜あまり、〜できなくなってしまったが」が逆接の前半。「本当はもっと〜べきだ」が話者の判断を 表す後半。 | Mẹo: 「〜あまり」は程度が過ぎる原因を表す。後ろには好ましくない結果が来る。"
+  },
+  {
+    "id": 1141,
+    "level": "N2",
+    "part": 4,
+    "prefix": "この高い",
+    "suffix": "売れている。",
+    "choices": [
+      "も",
+      "安いの",
+      "より",
+      "のは"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この高いのは安いのよりも売れている。",
+    "meaning": "Cái đắt này bán chạy hơn cả cái rẻ.",
+    "explanation": "Mẫu: 〜よりも（比較） | 「この高いのは」が主語、「安いのよりも」が比較対象。「〜は〜よりも売れている」で「〜よりよく 売れている」の意味になる。 | Mẹo: 「よりも」は「より＋も」。比較の基準の直後に置く。"
+  },
+  {
+    "id": 1142,
+    "level": "N2",
+    "part": 4,
+    "prefix": "発音",
+    "suffix": "好きだ。",
+    "choices": [
+      "きれいな",
+      "の",
+      "人",
+      "が"
+    ],
+    "order": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "発音のきれいな人が好きだ。",
+    "meaning": "Tôi thích những người có phát âm đẹp.（注： phương án của câu này nằm ở đầu trang 14）",
+    "explanation": "Mẫu: 連体節内の「の」（主格）、連体修飾 | 「発音のきれいな」が「人」を修飾する連体節。連体節の中では主格「が」が「の」に置き換わる。 | Mẹo: 「〜のきれいな人」＝「〜がきれいな人」。連体節内の主語は「の」になる。"
+  },
+  {
+    "id": 1143,
+    "level": "N2",
+    "part": 4,
+    "prefix": "この本",
+    "suffix": "有名だ。",
+    "choices": [
+      "は",
+      "村上春樹",
+      "の",
+      "作者の"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この本の作者の村上春樹は有名だ。",
+    "meaning": "Tác giả của cuốn sách này, Haruki Murakami, rất nổi tiếng.",
+    "explanation": "Mẫu: 「の」の連鎖 | 「この本の作者の村上春樹は」が主語。「の」で名詞を2段つなげて人物を特定する。 | Mẹo: 「の」の連鎖は「大きいもの→小さいもの」の順。逆にすると意味が変わる。"
+  },
+  {
+    "id": 1144,
+    "level": "N2",
+    "part": 4,
+    "prefix": "",
+    "suffix": "修理してください。",
+    "choices": [
+      "故障の",
+      "すぐに",
+      "は",
+      "場合"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "故障の場合はすぐに修理してください。",
+    "meaning": "Trong trường hợp bị hỏng, hãy sửa chữa ngay.",
+    "explanation": "Mẫu: 〜場合は | 「故障の場合は」が条件、「すぐに修理してください」が依頼。条件節は文頭に置く。 | Mẹo: 「場合は」は名詞＋の＋場合。条件を表す定型句として覚える。"
+  },
+  {
+    "id": 1145,
+    "level": "N2",
+    "part": 4,
+    "prefix": "先生",
+    "suffix": "いる。",
+    "choices": [
+      "黒板に",
+      "書いて",
+      "が",
+      "漢字を"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "先生が黒板に漢字を書いている。",
+    "meaning": "Thầy giáo đang viết chữ Hán lên bảng đen.",
+    "explanation": "Mẫu: 〜ている（進行） | 「先生が」が主語、「黒板に漢字を書いて」が動作、「いる」で進行形になる。 | Mẹo: 「〜ている」は「〜て＋いる」の2ピース。場所は動作の前に置く。"
+  },
+  {
+    "id": 1146,
+    "level": "N2",
+    "part": 4,
+    "prefix": "鳥が",
+    "suffix": "飛んでいった。",
+    "choices": [
+      "向こう",
+      "へ",
+      "島",
+      "の"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "鳥が島の向こうへ飛んでいった。",
+    "meaning": "Con chim đã bay về phía bên kia hòn đảo.",
+    "explanation": "Mẫu: 「の」による修飾、〜へ（方向） | 「島の向こう」が目的地。「島の＋向こう＋へ」で「島の向こう側へ」の意味になる。 | Mẹo: 「の向こう」は場所名詞を修飾する定型表現。「へ」は方向の行き先。"
+  },
+  {
+    "id": 1147,
+    "level": "N2",
+    "part": 4,
+    "prefix": "飛行機",
+    "suffix": "した。",
+    "choices": [
+      "滑走路",
+      "離陸",
+      "が",
+      "を"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "飛行機が滑走路を離陸した。",
+    "meaning": "Máy bay đã cất cánh khỏi đường băng.",
+    "explanation": "Mẫu: 「を」（出発点・経過点） | 「飛行機が」が主語、「滑走路を」が離陸の起点・経過場所。「離陸した」が動詞。 | Mẹo: 「を」は目的語だけでなく「出発する場所」にも使う（例：家を出る）。"
+  },
+  {
+    "id": 1148,
+    "level": "N2",
+    "part": 4,
+    "prefix": "父は",
+    "suffix": "行かせた。",
+    "choices": [
+      "を",
+      "旅行に",
+      "私",
+      "一人で"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "父は私を一人で旅行に行かせた。",
+    "meaning": "Bố đã cho tôi đi du lịch một mình.",
+    "explanation": "Mẫu: 〜させる（使役） | 「父は」が使役主、「私を」が使役対象、「一人で旅行に」が内容。「〜に行かせる」で許可・命令の 使役を表す。 | Mẹo: 使役文は「〜は〜を〜に〜させる」の骨格。対象の「を」を忘れやすい。"
+  },
+  {
+    "id": 1149,
+    "level": "N2",
+    "part": 4,
+    "prefix": "試験",
+    "suffix": "説明する。",
+    "choices": [
+      "始める",
+      "注意事項を",
+      "前に",
+      "を"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "試験を始める前に注意事項を説明する。",
+    "meaning": "Trước khi bắt đầu kỳ thi, (tôi) sẽ giải thích các lưu ý.",
+    "explanation": "Mẫu: 〜前に | 「試験を始める前に」が時間の条件、「注意事項を説明する」が主文。辞書形＋前にで「〜する前に」 の意味。 | Mẹo: 「前に」の前は動詞の辞書形。た形にすると「〜た後で」と混同しやすい。"
+  },
+  {
+    "id": 1150,
+    "level": "N2",
+    "part": 4,
+    "prefix": "彼は",
+    "suffix": "過ごした。",
+    "choices": [
+      "半分以上を",
+      "海外で",
+      "人生",
+      "の"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼は人生の半分以上を海外で過ごした。",
+    "meaning": "Anh ấy đã sống hơn nửa cuộc đời ở nước ngoài.",
+    "explanation": "Mẫu: 「の」による修飾、「を」（経過する時間） | 「人生の半分以上を」が「過ごした」の対象、「海外で」が場所。時間を表す名詞＋を＋過ごすの形。 | Mẹo: 「〜を過ごす」は期間を表す名詞とセット。場所は「で」で示す。"
+  },
+  {
+    "id": 1151,
+    "level": "N2",
+    "part": 4,
+    "prefix": "この",
+    "suffix": "まだ使える。",
+    "choices": [
+      "パソコン",
+      "古い",
+      "が",
+      "は"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "このパソコンは古いがまだ使える。",
+    "meaning": "Chiếc máy tính này tuy cũ nhưng vẫn dùng được.",
+    "explanation": "Mẫu: 「が」（逆接） | 「このパソコンは古い」が前半、「まだ使える」が逆接の後半。「は〜が」の対比構造。 | Mẹo: 「は」と「が」が両方ある場合、話題は「は」、逆接の接続は後ろの「が」。"
+  },
+  {
+    "id": 1152,
+    "level": "N2",
+    "part": 4,
+    "prefix": "この",
+    "suffix": "必要だ。",
+    "choices": [
+      "は",
+      "仕事",
+      "忍耐力が",
+      "に"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この仕事には忍耐力が必要だ。",
+    "meaning": "Công việc này cần có sự nhẫn nại.",
+    "explanation": "Mẫu: 〜には、〜が必要だ | Mẫu cố định 〜には〜が必要だ: この仕事には (đối với công việc này thì) + 忍耐力が必要だ (cần có sự nhẫn nại) — に và は kết thành một cụm, không tách ra. | Mẹo: 「〜には〜が必要だ」は定型句 — nhớ cả cụm に＋は đi liền, đừng tách は ra khỏi に khi xếp."
+  },
+  {
+    "id": 1153,
+    "level": "N2",
+    "part": 4,
+    "prefix": "",
+    "suffix": "がいい。",
+    "choices": [
+      "は",
+      "治安",
+      "この",
+      "地域"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この地域は治安がいい。",
+    "meaning": "Khu vực này có trị an tốt.",
+    "explanation": "Mẫu: は〜が（主題と主語） | 「この地域は」が主題、「治安が」が主語で「いい」と結びつく。は〜が構文の典型例。 | Mẹo: 「〜は〜がいい」は「〜の〜がいい」と言い換えられる。主題と主語を分ける。"
+  },
+  {
+    "id": 1154,
+    "level": "N2",
+    "part": 4,
+    "prefix": "この",
+    "suffix": "持たない。",
+    "choices": [
+      "パソコン",
+      "が",
+      "バッテリー",
+      "は"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "このパソコンはバッテリーが持たない。",
+    "meaning": "Chiếc máy tính này pin không bền.",
+    "explanation": "Mẫu: は〜が（主題と主語） | 「このパソコンは」が主題、「バッテリーが」が主語で「持たない」と結びつく。 | Mẹo: 「持たない」は「もちが悪い」の意味。主題は「は」、部分の主語は「が」。"
+  },
+  {
+    "id": 1155,
+    "level": "N2",
+    "part": 4,
+    "prefix": "母が",
+    "suffix": "きた。",
+    "choices": [
+      "の",
+      "送って",
+      "手作り",
+      "ケーキを"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "母が手作りのケーキを送ってきた。",
+    "meaning": "Mẹ đã gửi đến chiếc bánh tự tay làm.",
+    "explanation": "Mẫu: 「の」による修飾、〜てくる | 「手作りのケーキを」が目的語、「送ってきた」が「送って＋きた」でこちらへの移動を表す。 | Mẹo: 「手作りの」は「手作り＋の」。名詞を修飾するときは「の」を忘れない。"
+  },
+  {
+    "id": 1156,
+    "level": "N2",
+    "part": 4,
+    "prefix": "一番",
+    "suffix": "何？",
+    "choices": [
+      "な",
+      "食べ物",
+      "好き",
+      "は"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "一番好きな食べ物は何？",
+    "meaning": "Món ăn bạn thích nhất là gì?",
+    "explanation": "Mẫu: 一番〜な、連体修飾 | 「一番好きな」が「食べ物」を修飾する連体節。「〜は何？」で尋ねる疑問文。 | Mẹo: 「一番＋形容詞＋な＋名詞」は最上級の定型句。な形容詞は「な」を残す。"
+  },
+  {
+    "id": 1157,
+    "level": "N2",
+    "part": 4,
+    "prefix": "時間",
+    "suffix": "。",
+    "choices": [
+      "ものだ",
+      "の",
+      "の経つ",
+      "が早い"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "時間の経つのが早いものだ。",
+    "meaning": "Thời gian trôi thật nhanh.",
+    "explanation": "Mẫu: 「の」（名詞化）、〜ものだ | 「時間の経つ」が連体節、「の」で名詞化して「が早い」と結びつく。「ものだ」で感慨を表す。 | Mẹo: 「〜のが早い」は「〜するのが速い」の意味。動詞の名詞化は「の」を使う。"
+  },
+  {
+    "id": 1158,
+    "level": "N2",
+    "part": 4,
+    "prefix": "",
+    "suffix": "広い。",
+    "choices": [
+      "この",
+      "が",
+      "部屋",
+      "一番"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この部屋が一番広い。",
+    "meaning": "Căn phòng này rộng nhất.",
+    "explanation": "Mẫu: 一番＋形容詞 | 「この部屋が」が主語、「一番広い」が最上級の述語。比較対象がなくても最上級で使える。 | Mẹo: 「一番」は述語の形容詞の直前に置く。主語は「が」で示すことが多い。"
+  },
+  {
+    "id": 1159,
+    "level": "N2",
+    "part": 4,
+    "prefix": "ほとんど",
+    "suffix": "なかった。",
+    "choices": [
+      "人",
+      "の",
+      "知ら",
+      "が"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "ほとんどの人が知らなかった。",
+    "meaning": "Hầu hết mọi người đều không biết.",
+    "explanation": "Mẫu: ほとんど〜の、〜なかった | 「ほとんどの人」が主語に近い名詞句、「が」で主語を示し、「知らなかった」が述語。 | Mẹo: 「ほとんど＋の＋名詞」は「大部分の〜」の意味。副詞「ほとんど」と混同しない。"
+  },
+  {
+    "id": 1160,
+    "level": "N2",
+    "part": 4,
+    "prefix": "子供",
+    "suffix": "掃除した。",
+    "choices": [
+      "寝ている",
+      "間",
+      "が",
+      "に"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "子供が寝ている間に掃除した。",
+    "meaning": "Tôi đã dọn dẹp trong lúc đứa trẻ đang ngủ. 第五部 文の組み立て・後編 Câu 161 – 200",
+    "explanation": "Mẫu: 〜ている間に | 「子供が寝ている間」が時間の枠、「に」でその間に動作が行われたことを示す。 | Mẹo: 「〜ている間に」は継続中の動作の最中を表す。「〜た間に」とは違う。"
+  },
+  {
+    "id": 1161,
+    "level": "N2",
+    "part": 5,
+    "prefix": "朝",
+    "suffix": "眠い。",
+    "choices": [
+      "まだ",
+      "が",
+      "早く",
+      "起きた"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "朝早く起きたがまだ眠い。",
+    "meaning": "Sáng nay dậy sớm nhưng vẫn còn buồn ngủ.",
+    "explanation": "Mẫu: 「が」（逆接） | 「朝早く起きた」が前半、「まだ眠い」が逆接の後半。早く起きたのに眠いという対比。 | Mẹo: 「〜たが、まだ〜」は「〜したのにまだ〜」の意味。逆接の定型句。"
+  },
+  {
+    "id": 1162,
+    "level": "N2",
+    "part": 5,
+    "prefix": "この",
+    "suffix": "も動かせる。",
+    "choices": [
+      "ソフト",
+      "は",
+      "重い",
+      "パソコン"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "このパソコンは重いソフトも動かせる。",
+    "meaning": "Chiếc máy tính này thậm chí còn chạy được cả phần mềm nặng.",
+    "explanation": "Mẫu: 「も」（意外性）、可能動詞 | 「このパソコンは」が主題、「重いソフトも」が「〜さえも」の意味で意外性を表す。「動かせる」が 可能形。 | Mẹo: 「も」は「〜でさえ」のニュアンス。重いソフトまで動かせる＝性能が高い。"
+  },
+  {
+    "id": 1163,
+    "level": "N2",
+    "part": 5,
+    "prefix": "大切",
+    "suffix": "されてしまった。",
+    "choices": [
+      "な",
+      "書類",
+      "が",
+      "なく"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "大切書類ななくがされてしまった。",
+    "meaning": "Tài liệu quan trọng đã bị làm mất mất rồi.",
+    "explanation": "Mẫu: 〜てしまう（残念な結果）、受身 | 「大切な書類が」が主語、「なくされてしまった」が「なくす」の受身＋〜てしまうで残念な結果を表 す。 | Mẹo: 「〜されてしまった」は「〜されて＋しまった」の2ピース。後悔のニュアンスが強い。"
+  },
+  {
+    "id": 1164,
+    "level": "N2",
+    "part": 5,
+    "prefix": "引っ越し",
+    "suffix": "たいが、都合はどう？",
+    "choices": [
+      "の",
+      "手伝い",
+      "お願いし",
+      "を"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "引っ越しの手伝いをお願いしたいが、都合はどう？",
+    "meaning": "Tôi muốn nhờ giúp chuyển nhà, không biết bạn có tiện không?",
+    "explanation": "Mẫu: 〜をお願いする、〜たい | 「引っ越しの手伝いを」が依頼の内容、「お願いしたい」が希望。「都合はどう？」で相手の都合を尋 ねる。 | Mẹo: 「〜をお願いしたい」は丁寧な依頼の定型句。「を」は依頼対象の直前に置く。"
+  },
+  {
+    "id": 1165,
+    "level": "N2",
+    "part": 5,
+    "prefix": "三階",
+    "suffix": "たい。",
+    "choices": [
+      "に",
+      "行き",
+      "の",
+      "お手洗い"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "三階のお手洗いに行きたい。",
+    "meaning": "Tôi muốn đi nhà vệ sinh ở tầng ba.",
+    "explanation": "Mẫu: 〜に行きたい | 「三階のお手洗い」が目的地、「に行きたい」で移動の希望を表す。 | Mẹo: 「〜に行きたい」は「場所＋に＋動詞ます形＋たい」の形。場所は「の」でつなげる。"
+  },
+  {
+    "id": 1166,
+    "level": "N2",
+    "part": 5,
+    "prefix": "彼は",
+    "suffix": "へ向かう。",
+    "choices": [
+      "毎朝",
+      "に",
+      "駅",
+      "6時"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼は6時に駅毎朝へ向かう。",
+    "meaning": "Mỗi sáng lúc 6 giờ anh ấy đi về phía nhà ga.",
+    "explanation": "Mẫu: 「に」（時刻）、「へ」（方向） | 「毎朝6時に」が時刻、「駅へ」が方向。「〜に向かう」は「〜へ向かう」とセットで使う。 | Mẹo: 時刻は「に」、方向は「へ」。二つの助詞を混同しない。"
+  },
+  {
+    "id": 1167,
+    "level": "N2",
+    "part": 5,
+    "prefix": "取引先",
+    "suffix": "送付した。",
+    "choices": [
+      "へ",
+      "新しい",
+      "企画書",
+      "を"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "取引先へ企画書新しいを送付した。",
+    "meaning": "Tôi đã gửi bản kế hoạch mới cho đối tác.",
+    "explanation": "Mẫu: 「へ」（相手）、連体修飾 | 「取引先へ」が送付先、「新しい企画書を」が送付物。形容詞「新しい」が「企画書」を修飾する。 | Mẹo: 送付先は「へ」、送付物は「を」。形容詞は名詞の直前に置く。"
+  },
+  {
+    "id": 1168,
+    "level": "N2",
+    "part": 5,
+    "prefix": "洗濯物",
+    "suffix": "た。",
+    "choices": [
+      "を",
+      "バスケット",
+      "へ",
+      "入れ"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "洗濯物入れへバスケットをた。",
+    "meaning": "Tôi đã bỏ đồ giặt vào giỏ.",
+    "explanation": "Mẫu: 〜を〜へ入れる | 「洗濯物を」が入れるもの、「バスケットへ」が入れる場所。動詞「入れた」のます形は「入れ」＋ 「た」。 | Mẹo: 「〜を〜へ入れる」の骨格。入れるものは「を」、容器は「へ」。"
+  },
+  {
+    "id": 1169,
+    "level": "N2",
+    "part": 5,
+    "prefix": "黒板",
+    "suffix": "描いた。",
+    "choices": [
+      "に",
+      "チョーク",
+      "図形を",
+      "で"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "黒板にチョークで図形を描いた。",
+    "meaning": "Tôi đã vẽ hình bằng phấn lên bảng đen.（注： phương án của câu này nằm ở đầu trang 16）",
+    "explanation": "Mẫu: 「に」（場所）、「で」（手段） | 「黒板に」が描く場所、「チョークで」が手段、「図形を」が描く対象。三つの助詞を役割で分ける。 | Mẹo: 場所は「に」、手段・道具は「で」。「で」と「に」を入れ替えると意味が変わる。"
+  },
+  {
+    "id": 1170,
+    "level": "N2",
+    "part": 5,
+    "prefix": "早足",
+    "suffix": "着いた。",
+    "choices": [
+      "すぐに",
+      "ので",
+      "歩いた",
+      "で"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "早足で歩いたのですぐに着いた。",
+    "meaning": "Vì đi bộ nhanh nên đã đến nơi rất sớm.",
+    "explanation": "Mẫu: 〜ので（理由） | 「早足で歩いた」là lý do, nối bằng ので; すぐに bổ nghĩa cho 着いた nên đứng cuối. | Mẹo: Đừng để すぐに lên trước ので — trạng ngữ chỉ thời gian/cách thức thường đứng sát động từ chính."
+  },
+  {
+    "id": 1171,
+    "level": "N2",
+    "part": 5,
+    "prefix": "図書館",
+    "suffix": "している。",
+    "choices": [
+      "2階",
+      "勉強",
+      "の",
+      "で"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "図書館の2階で勉強している。",
+    "meaning": "Đang học ở tầng 2 của thư viện.",
+    "explanation": "Mẫu: 〜の〜で（場所） | 図書館の2階 là cụm danh từ (tầng 2 của thư viện), で chỉ nơi diễn ra hành động 勉強している. | Mẹo: の nối hai danh từ; で đứng ngay trước động từ chỉ hành động tại nơi đó."
+  },
+  {
+    "id": 1172,
+    "level": "N2",
+    "part": 5,
+    "prefix": "講演会",
+    "suffix": "を開いた。",
+    "choices": [
+      "の",
+      "話",
+      "で",
+      "専門家"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "講演会で専門家の話を開いた。",
+    "meaning": "Đã tổ chức buổi nói chuyện của chuyên gia tại hội thảo.",
+    "explanation": "Mẫu: 〜で（場所）＋〜の（修飾） | 講演会で chỉ nơi tổ chức; 専門家の話 là tân ngữ của 開いた (tổ chức buổi nói chuyện của chuyên gia). | Mẹo: Chỗ trống cuối sát を phải là danh từ — loại で và の ở vị trí đó."
+  },
+  {
+    "id": 1173,
+    "level": "N2",
+    "part": 5,
+    "prefix": "この",
+    "suffix": "一番面白い。",
+    "choices": [
+      "シリーズ",
+      "3巻",
+      "で",
+      "が"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "このシリーズで3巻が一番面白い。",
+    "meaning": "Trong series này, tập 3 là hay nhất.",
+    "explanation": "Mẫu: 〜で〜が一番〜（範囲内での比較） | このシリーズで giới hạn phạm vi so sánh, 3巻が là chủ ngữ của 一番面白い. | Mẹo: Mẫu so sánh nhất trong một nhóm: 「範囲で＋主語が＋一番＋形容詞」."
+  },
+  {
+    "id": 1174,
+    "level": "N2",
+    "part": 5,
+    "prefix": "この",
+    "suffix": "5000円だ。",
+    "choices": [
+      "は",
+      "セット",
+      "3点",
+      "で"
+    ],
+    "order": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "このセットは3点で5000円だ。",
+    "meaning": "Bộ này, 3 món giá 5000 yên.",
+    "explanation": "Mẫu: 〜点で〜円（数量と値段） | このセットは là chủ đề; 3点で5000円だ diễn tả 「3 món giá 5000 yên」. | Mẹo: で chỉ điều kiện kèm theo (số lượng) trước giá tiền."
+  },
+  {
+    "id": 1175,
+    "level": "N2",
+    "part": 5,
+    "prefix": "1キロ",
+    "suffix": "買った。",
+    "choices": [
+      "3000円",
+      "で",
+      "牛肉を",
+      "の"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "1キロの牛肉を3000円で買った。",
+    "meaning": "Đã mua 1 kg thịt bò với giá 3000 yên.",
+    "explanation": "Mẫu: 〜を〜で買う（値段） | 1キロの牛肉を là tân ngữ; 3000円で chỉ giá mua, đứng trước 買った. | Mẹo: Giá tiền đi với で, không phải を — 「3000円を買った」 là sai."
+  },
+  {
+    "id": 1176,
+    "level": "N2",
+    "part": 5,
+    "prefix": "この",
+    "suffix": "貴重な作品だ。",
+    "choices": [
+      "彫刻は",
+      "大理石",
+      "作られた",
+      "で"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "この彫刻は大理石で作られた貴重な作品だ。",
+    "meaning": "Tác phẩm điêu khắc này là tác phẩm quý được làm bằng đá cẩm thạch.",
+    "explanation": "Mẫu: 〜で作られた（受身・材料） | この彫刻は là chủ đề; 大理石で chỉ nguyên liệu, 作られた là bị động bổ nghĩa cho 作品. | Mẹo: Nguyên liệu làm ra sesuatu đi với で; tác nhân gây ra hành động mới đi với に."
+  },
+  {
+    "id": 1177,
+    "level": "N2",
+    "part": 5,
+    "prefix": "昨日",
+    "suffix": "休んだ。",
+    "choices": [
+      "で",
+      "学校",
+      "を",
+      "インフルエンザ"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "昨日インフルエンザで学校を休んだ。",
+    "meaning": "Hôm qua vì bị cúm nên đã nghỉ học.",
+    "explanation": "Mẫu: 〜で（原因）＋〜を休む | インフルエンザで chỉ nguyên nhân nghỉ; 学校を là tân ngữ của 休む. | Mẹo: Nghỉ học/nghỉ làm dùng を (学校を休む), không dùng に."
+  },
+  {
+    "id": 1178,
+    "level": "N2",
+    "part": 5,
+    "prefix": "会社",
+    "suffix": "は禁止されている。",
+    "choices": [
+      "出勤",
+      "規則で",
+      "の",
+      "私服"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "会社の規則で私服出勤は禁止されている。",
+    "meaning": "Theo quy định của công ty, việc đi làm mặc thường phục bị cấm.",
+    "explanation": "Mẫu: 〜で（根拠）＋〜は禁止されている（受身） | 会社の規則で chỉ căn cứ; 私服出勤 là chủ ngữ bị cấm. | Mẹo: 「〜で禁止されている」: で chỉ căn cứ/quy định, không phải nơi chốn."
+  },
+  {
+    "id": 1179,
+    "level": "N2",
+    "part": 5,
+    "prefix": "あと",
+    "suffix": "到着する。",
+    "choices": [
+      "が",
+      "10分",
+      "電車",
+      "で"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "あと10分で電車が到着する。",
+    "meaning": "Còn 10 phút nữa tàu sẽ đến.",
+    "explanation": "Mẫu: あと〜で（〜後に） | あと10分で diễn tả 「sau 10 phút nữa」; 電車が là chủ ngữ của 到着する. | Mẹo: あと＋時間＋で = khoảng thời gian cho tới khi việc gì xảy ra."
+  },
+  {
+    "id": 1180,
+    "level": "N2",
+    "part": 5,
+    "prefix": "部署",
+    "suffix": "を変更した。",
+    "choices": [
+      "の",
+      "予約システム",
+      "で",
+      "会議室"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "部署で会議室の予約システムを変更した。",
+    "meaning": "Tại bộ phận, đã thay đổi hệ thống đặt phòng họp.",
+    "explanation": "Mẫu: 〜で（場所）＋〜の（修飾） | 部署で chỉ nơi; 会議室の予約システム là tân ngữ của 変更した. | Mẹo: Cụm danh từ dài luôn đi trước を: 「会議室の予約システムを」 không được tách."
+  },
+  {
+    "id": 1181,
+    "level": "N2",
+    "part": 5,
+    "prefix": "1日",
+    "suffix": "飲む。",
+    "choices": [
+      "この",
+      "を",
+      "3回",
+      "薬"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "1日3回この薬を飲む。",
+    "meaning": "Uống thuốc này 3 lần một ngày.",
+    "explanation": "Mẫu: 1日〜回（頻度） | 1日3回 là tần suất; この薬を là tân ngữ của 飲む. | Mẹo: Tần suất (1日3回) đứng trước tân ngữ, sát đầu câu."
+  },
+  {
+    "id": 1182,
+    "level": "N2",
+    "part": 5,
+    "prefix": "真夜中",
+    "suffix": "。",
+    "choices": [
+      "に",
+      "急に",
+      "雨が",
+      "降り出した"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "真夜中に急に雨が降り出した。",
+    "meaning": "Nửa đêm, đột nhiên trời đổ mưa.",
+    "explanation": "Mẫu: 〜に（時刻）＋〜出す（突然の開始） | 真夜中に chỉ thời điểm; 急に雨が降り出した diễn tả mưa bất chợt bắt đầu. | Mẹo: 〜出す gắn sau động từ chỉ sự bắt đầu đột ngột (降り出す・走り出す)."
+  },
+  {
+    "id": 1183,
+    "level": "N2",
+    "part": 5,
+    "prefix": "隣の",
+    "suffix": "雑談した。",
+    "choices": [
+      "人",
+      "席の",
+      "と",
+      "軽く"
+    ],
+    "order": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "隣の席の人と軽く雑談した。",
+    "meaning": "Đã trò chuyện phiếm nhẹ nhàng với người ngồi ghế bên cạnh.",
+    "explanation": "Mẫu: 〜と〜する（相手） | 隣の席の人 là người cùng trò chuyện (đi với と); 軽く bổ nghĩa cho 雑談した. | Mẹo: と chỉ đối tác của hành động, đứng ngay trước trạng ngữ/động từ."
+  },
+  {
+    "id": 1184,
+    "level": "N2",
+    "part": 5,
+    "prefix": "彼の",
+    "suffix": "登山だ。",
+    "choices": [
+      "は",
+      "趣味",
+      "と",
+      "釣り"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼の趣味は釣りと登山だ。",
+    "meaning": "Sở thích của anh ấy là câu cá và leo núi.",
+    "explanation": "Mẫu: 〜と〜（並列） | 彼の趣味は là chủ đề; 釣りと登山 liệt kê hai sở thích. | Mẹo: Liệt kê danh từ dùng と, không dùng や khi liệt kê đầy đủ (chỉ có 2 thứ)."
+  },
+  {
+    "id": 1185,
+    "level": "N2",
+    "part": 5,
+    "prefix": "「おめでとう」",
+    "suffix": "届いた。",
+    "choices": [
+      "祝福の",
+      "メッセージ",
+      "が",
+      "と"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "「おめでとう」と祝福のメッセージが届いた。",
+    "meaning": "Tin nhắn chúc mừng “Chúc mừng” đã đến.",
+    "explanation": "Mẫu: 「〜」と〜（引用） | 「おめでとう」と là lời chúc được trích dẫn; 祝福のメッセージが là chủ ngữ của 届いた. | Mẹo: Trích dẫn nguyên văn luôn kèm と; メッセージが届く (tin nhắn đến), không dùng を."
+  },
+  {
+    "id": 1186,
+    "level": "N2",
+    "part": 5,
+    "prefix": "兄",
+    "suffix": "同じだ。",
+    "choices": [
+      "と",
+      "ほとんど",
+      "背の高さ",
+      "が"
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "兄と背の高さがほとんど同じだ。",
+    "meaning": "Chiều cao của tôi gần như giống với anh trai.",
+    "explanation": "Mẫu: 〜と〜が同じだ（比較） | Mẫu so sánh AとBが同じだ: 兄と (với anh trai) + 背の高さが (chiều cao) + ほとんど同じだ (gần như giống nhau); ほとんど bổ nghĩa cho 同じだ nên đứng ngay trước nó. | Mẹo: Mẫu so sánh giống nhau: 「Aと＋Bが＋同じだ」; ほとんど luôn đứng sát từ nó bổ nghĩa (ほとん ど同じだ)."
+  },
+  {
+    "id": 1187,
+    "level": "N2",
+    "part": 5,
+    "prefix": "貯金",
+    "suffix": "いない。",
+    "choices": [
+      "は",
+      "と",
+      "残って",
+      "10万円"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "貯金は10万円と残っていない。",
+    "meaning": "Tiền tiết kiệm còn chưa tới 10 vạn yên.",
+    "explanation": "Mẫu: 〜と〜ない（〜すら〜ない） | 貯金は là chủ đề; 10万円と残っていない nghĩa là 「ngay cả 10 vạn yên cũng không còn」. | Mẹo: 「数量＋と＋否定」= thậm chí còn chưa tới mức đó — đừng đọc と là “và”."
+  },
+  {
+    "id": 1188,
+    "level": "N2",
+    "part": 5,
+    "prefix": "じっくり",
+    "suffix": "この事件を調べた。",
+    "choices": [
+      "と",
+      "かけて",
+      "を",
+      "時間"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "じっくりと時間をかけてこの事件を調べた。",
+    "meaning": "Đã dành thời gian điều tra kỹ vụ việc này.",
+    "explanation": "Mẫu: 〜をかけて（時間を費やす） | じっくりと là trạng ngữ; 時間をかけて diễn tả việc bỏ thời gian ra điều tra. | Mẹo: じっくり đi với と thành trạng ngữ; 時間をかける là cụm cố định."
+  },
+  {
+    "id": 1189,
+    "level": "N2",
+    "part": 5,
+    "prefix": "イベント",
+    "suffix": "決まった。",
+    "choices": [
+      "と",
+      "延期",
+      "は",
+      "の会議"
+    ],
+    "order": [
+      3,
+      2,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "イベントの会議は延期と決まった。",
+    "meaning": "Đã quyết định hoãn cuộc họp sự kiện.",
+    "explanation": "Mẫu: 〜と決まる（決定） | イベントの会議は là chủ đề; 延期と決まった nghĩa là đã quyết định hoãn. | Mẹo: と決まる: nội dung quyết định đi với と, chủ ngữ quyết định thường bị lược."
+  },
+  {
+    "id": 1190,
+    "level": "N2",
+    "part": 5,
+    "prefix": "彼は",
+    "suffix": "本を読んでいく。",
+    "choices": [
+      "と",
+      "次へ",
+      "次",
+      "から"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼は次から次へと本を読んでいく。",
+    "meaning": "Anh ấy cứ đọc hết cuốn sách này đến cuốn khác.",
+    "explanation": "Mẫu: 次から次へと（次々に） | 次から次へと là quán dụng ngữ chỉ việc nối tiếp nhau không ngừng. | Mẹo: Học thuộc cả cụm 次から次へと — tách ra là sai thứ tự."
+  },
+  {
+    "id": 1191,
+    "level": "N2",
+    "part": 5,
+    "prefix": "この問題は",
+    "suffix": "、正式に解決済みとする。",
+    "choices": [
+      "関係者全員の",
+      "得た",
+      "合意を",
+      "上で"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この問題は関係者全員の合意を得た上で、正式に解決済みとする。",
+    "meaning": "Sau khi đã đạt được sự đồng thuận của tất cả những người liên quan, vấn đề này được coi là chính thức đã giải quyết.",
+    "explanation": "Mẫu: 〜た上で（〜した後で） | 関係者全員の合意を得た là việc hoàn thành trước; 上で nối với mệnh đề chính 正式に解決済みと する. | Mẹo: た上で = sau khi đã làm xong việc trước; khác với た後で ở sắc thái trang trọng, văn bản."
+  },
+  {
+    "id": 1192,
+    "level": "N2",
+    "part": 5,
+    "prefix": "",
+    "suffix": "、体力が衰えてきた感じがする。",
+    "choices": [
+      "と",
+      "ともに",
+      "取る",
+      "年を"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "年を取るとともに、体力が衰えてきた感じがする。",
+    "meaning": "Cùng với việc tuổi tác tăng lên, cảm thấy thể lực suy giảm.",
+    "explanation": "Mẫu: 〜とともに（〜につれて） | 年を取る là việc thay đổi theo thời gian; とともに diễn tả hai thay đổi song song. | Mẹo: とともに đi sau dạng từ điển (取る), không phải dạng て."
+  },
+  {
+    "id": 1193,
+    "level": "N2",
+    "part": 5,
+    "prefix": "海外勤務",
+    "suffix": "必要不可欠だ。",
+    "choices": [
+      "と",
+      "が",
+      "家族の理解",
+      "なると"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "海外勤務となると家族の理解が必要不可欠だ。",
+    "meaning": "Khi nói đến công tác nước ngoài, sự thấu hiểu của gia đình là không thể thiếu.",
+    "explanation": "Mẫu: 〜となると（〜の場合） | 海外勤務となると đặt ra tình huống giả định; 家族の理解が là chủ ngữ của 必要不可欠だ. | Mẹo: となると dùng khi nói đến trường hợp đặc biệt, khác với と (điều kiện chung)."
+  },
+  {
+    "id": 1194,
+    "level": "N2",
+    "part": 5,
+    "prefix": "あの",
+    "suffix": "、何かあったのかな。",
+    "choices": [
+      "彼が",
+      "真面目な",
+      "とは",
+      "遅刻する"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "あの真面目な彼が遅刻するとは、何かあったのかな。",
+    "meaning": "Anh ấy vốn nghiêm túc mà lại đi muộn, chắc có chuyện gì rồi.",
+    "explanation": "Mẫu: 〜とは（意外） | あの真面目な彼が là chủ ngữ; 遅刻するとは diễn tả sự ngạc nhiên trước việc trái với kỳ vọng. | Mẹo: とは sau mệnh đề thường mang sắc thái bất ngờ, ngoài dự đoán."
+  },
+  {
+    "id": 1195,
+    "level": "N2",
+    "part": 5,
+    "prefix": "兄が",
+    "suffix": "反対に、弟はとても内気だ。",
+    "choices": [
+      "の",
+      "と",
+      "社交的",
+      "な"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "兄が社交的なのと反対に、弟はとても内気だ。",
+    "meaning": "Trái ngược với anh trai vốn hòa đồng, em trai thì rất nhút nhát.",
+    "explanation": "Mẫu: 〜のと反対に（〜とは反対に） | 兄が社交的なの danh từ hóa mệnh đề; と反対に diễn tả sự đối lập với vế sau. | Mẹo: Muốn dùng と反対に thì vế trước phải danh từ hóa bằng の."
+  },
+  {
+    "id": 1196,
+    "level": "N2",
+    "part": 5,
+    "prefix": "高価な",
+    "suffix": "。",
+    "choices": [
+      "必ずしも",
+      "とは限らない",
+      "ものが",
+      "良い"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "高価なものが必ずしも良いとは限らない。",
+    "meaning": "Đồ đắt chưa chắc đã tốt.",
+    "explanation": "Mẫu: 必ずしも〜とは限らない | 高価なものが là chủ ngữ; 必ずしも良いとは限らない là mẫu phủ định một phần (không phải lúc nào cũng tốt). | Mẹo: 必ずしも luôn đi với phủ định; とは限らない = chưa chắc đã như vậy."
+  },
+  {
+    "id": 1197,
+    "level": "N2",
+    "part": 5,
+    "prefix": "彼は",
+    "suffix": "を撮影した。",
+    "choices": [
+      "向けて",
+      "カメラを",
+      "山頂に",
+      "美しい景色"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼はカメラを山頂に向けて美しい景色を撮影した。",
+    "meaning": "Anh ấy hướng máy ảnh lên đỉnh núi và chụp cảnh đẹp.",
+    "explanation": "Mẫu: 〜に向けて（方向） | カメラを山頂に向けて là cụm hướng: カメラを là đối tượng được hướng (máy ảnh), 山頂に là đích hướng (về phía đỉnh núi), động từ 向ける nối hai mảnh; rồi 美しい景色を撮影した là hành động chính. | Mẹo: 〜に向けて: đích đến đi với に, thứ được hướng đi với を — nhầm hai trợ từ này là sai cả cụm."
+  },
+  {
+    "id": 1198,
+    "level": "N2",
+    "part": 5,
+    "prefix": "大雨",
+    "suffix": "にきちんと到着した。",
+    "choices": [
+      "にも",
+      "約束の時間",
+      "彼は",
+      "かかわらず"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "大雨にもかかわらず彼は約束の時間にきちんと到着した。",
+    "meaning": "Mặc dù mưa lớn, anh ấy vẫn đến đúng giờ hẹn.",
+    "explanation": "Mẫu: 〜にもかかわらず（〜なのに） | 大雨にもかかわらず là nhượng bộ (mặc dù mưa lớn); 約束の時間に là thời điểm đến. | Mẹo: にもかかわらず mạnh hơn のに, dùng trong văn viết trang trọng; sau nó là kết quả trái kỳ vọng."
+  },
+  {
+    "id": 1199,
+    "level": "N2",
+    "part": 5,
+    "prefix": "最新の",
+    "suffix": "が作られた。",
+    "choices": [
+      "基づいて",
+      "調査データ",
+      "新しい政策",
+      "に"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "最新の調査データに基づいて新しい政策が作られた。",
+    "meaning": "Chính sách mới đã được xây dựng dựa trên dữ liệu khảo sát mới nhất.",
+    "explanation": "Mẫu: 〜に基づいて（〜をもとに） | 最新の調査データに là căn cứ; 基づいて nối với 新しい政策が作られた (bị động). | Mẹo: に基づいて tách thành に＋基づいて trong dạng điền sao — đừng ghép に vào 調査データ."
+  },
+  {
+    "id": 1200,
+    "level": "N2",
+    "part": 5,
+    "prefix": "法律",
+    "suffix": "禁止されている。",
+    "choices": [
+      "よって",
+      "20歳未満の",
+      "飲酒は",
+      "に"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "法律によって20歳未満の飲酒は禁止されている。",
+    "meaning": "Theo pháp luật, việc uống rượu của người dưới 20 tuổi bị cấm.",
+    "explanation": "Mẫu: 〜によって（根拠・原因） | 法律によって chỉ căn cứ pháp lý; 20歳未満の飲酒は là chủ ngữ bị cấm. | Mẹo: によって tách thành に＋よって trong dạng điền sao — tương tự に基づいて ở câu 199."
+  },
+  {
+    "id": 1201,
+    "level": "N2",
+    "part": 6,
+    "prefix": "地域",
+    "suffix": "大きく異なる。",
+    "choices": [
+      "正月の",
+      "が",
+      "過ごし方",
+      "によって"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "地域によって正月の過ごし方が大きく異なる。",
+    "meaning": "Cách đón Tết khác nhau rất nhiều tùy theo vùng miền.",
+    "explanation": "Mẫu: 〜によって（〜によりけり） | 地域によって chỉ yếu tố làm thay đổi; 正月の過ごし方が là chủ ngữ của 異なる. | Mẹo: によって = tùy theo; khác với で (nơi chốn) và により (văn viết của によって)."
+  },
+  {
+    "id": 1202,
+    "level": "N2",
+    "part": 6,
+    "prefix": "",
+    "suffix": "できるかもしれない。",
+    "choices": [
+      "エネルギー問題が",
+      "解決",
+      "この技術",
+      "によって"
+    ],
+    "order": [
+      2,
+      3,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この技術によってエネルギー問題が解決できるかもしれない。",
+    "meaning": "Nhờ công nghệ này, vấn đề năng lượng có thể được giải quyết.",
+    "explanation": "Mẫu: 〜によって（手段） | この技術によって chỉ phương tiện; エネルギー問題が解決できる là khả năng. | Mẹo: によって chỉ phương tiện/cách thức, khác với によって chỉ nguyên nhân ở câu 203."
+  },
+  {
+    "id": 1203,
+    "level": "N2",
+    "part": 6,
+    "prefix": "",
+    "suffix": "被害を受けた。",
+    "choices": [
+      "よって",
+      "多くの",
+      "台風に",
+      "家屋が"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "台風によって多くの家屋が被害を受けた。",
+    "meaning": "Nhiều nhà cửa đã bị thiệt hại do bão.",
+    "explanation": "Mẫu: 〜によって（原因） | 台風によって chỉ nguyên nhân gây thiệt hại; 多くの家屋が là chủ ngữ của 被害を受けた. | Mẹo: によって chỉ nguyên nhân thường đi với câu bị động/kết quả xấu (被害・影響)."
+  },
+  {
+    "id": 1204,
+    "level": "N2",
+    "part": 6,
+    "prefix": "電話は",
+    "suffix": "言われている。",
+    "choices": [
+      "と",
+      "によって",
+      "発明された",
+      "ベル"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "電話はベルによって発明されたと言われている。",
+    "meaning": "Người ta nói rằng điện thoại được phát minh bởi Bell.",
+    "explanation": "Mẫu: 〜によって（動作主・受身）＋〜と言われている | ベルによって là tác nhân của bị động 発明された; と言われている trích dẫn lời đồn/kiến thức chung. | Mẹo: Bị động có tác nhân người: dùng によって (ベルによって), không dùng に khi tác nhân là phát minh/phát kiến."
+  },
+  {
+    "id": 1205,
+    "level": "N2",
+    "part": 6,
+    "prefix": "天気予報",
+    "suffix": "大雨になるらしい。",
+    "choices": [
+      "週末は",
+      "に",
+      "と",
+      "よる"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "天気予報によると週末は大雨になるらしい。",
+    "meaning": "Theo dự báo thời tiết, cuối tuần dường như sẽ có mưa lớn.",
+    "explanation": "Mẫu: 〜によると（〜によれば） | 天気予報によると là nguồn thông tin; 週末は大雨になるらしい là nội dung dự báo. | Mẹo: によると tách thành に＋よる＋と trong dạng điền sao."
+  },
+  {
+    "id": 1206,
+    "level": "N2",
+    "part": 6,
+    "prefix": "彼は10年",
+    "suffix": "きた。",
+    "choices": [
+      "に",
+      "続けて",
+      "この研究を",
+      "わたって"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼は10年にわたってこの研究を続けてきた。",
+    "meaning": "Anh ấy đã tiếp tục nghiên cứu này suốt 10 năm.",
+    "explanation": "Mẫu: 〜にわたって（期間） | 10年にわたって chỉ khoảng thời gian kéo dài; この研究を続けてきた là hành động tiếp diễn tới nay. | Mẹo: にわたって đi với khoảng thời gian dài (10年), không dùng cho thời điểm."
+  },
+  {
+    "id": 1207,
+    "level": "N2",
+    "part": 6,
+    "prefix": "",
+    "suffix": "は特に暑い気がする。",
+    "choices": [
+      "今年の夏",
+      "に",
+      "去年",
+      "比べて"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "去年に比べて今年の夏は特に暑い気がする。",
+    "meaning": "So với năm ngoái, mùa hè năm nay cảm thấy đặc biệt nóng.",
+    "explanation": "Mẫu: 〜に比べて（比較） | 去年に比べて đặt mốc so sánh; 今年の夏は là chủ đề được nhận xét. | Mẹo: に比べて tách thành に＋比べて; mốc so sánh đứng đầu câu."
+  },
+  {
+    "id": 1208,
+    "level": "N2",
+    "part": 6,
+    "prefix": "収入",
+    "suffix": "必要がある。",
+    "choices": [
+      "に",
+      "変える",
+      "応じて",
+      "生活の仕方を"
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "収入に応じて生活の仕方を変える必要がある。",
+    "meaning": "Cần thay đổi cách sống tùy theo thu nhập.",
+    "explanation": "Mẫu: 〜に応じて（〜に合わせて） | 収入に応じて chỉ sự tương ứng; 生活の仕方を変える là việc cần làm. | Mẹo: に応じて đi sau danh từ (収入に), nghĩa “tùy theo, tương ứng với”."
+  },
+  {
+    "id": 1209,
+    "level": "N2",
+    "part": 6,
+    "prefix": "そんな",
+    "suffix": "ほうがいい。",
+    "choices": [
+      "は",
+      "危ない",
+      "しない",
+      "こと"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "そんな危ないことはしないほうがいい。",
+    "meaning": "Tốt hơn là đừng làm việc nguy hiểm như thế.",
+    "explanation": "Mẫu: 〜ないほうがいい（忠告） | そんな危ないことは là chủ đề; しないほうがいい là lời khuyên “tốt hơn là đừng làm”. | Mẹo: ないほうがいい = khuyên không nên làm; đừng nhầm với たほうがいい (nên làm)."
+  },
+  {
+    "id": 1210,
+    "level": "N2",
+    "part": 6,
+    "prefix": "",
+    "suffix": "入るのは失礼だ。",
+    "choices": [
+      "抜きで",
+      "挨拶",
+      "本題に",
+      "いきなり"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "挨拶抜きでいきなり本題に入るのは失礼だ。",
+    "meaning": "Không chào hỏi mà đi thẳng vào vấn đề chính thì thật thất lễ.",
+    "explanation": "Mẫu: 〜抜きで | 「挨拶抜きで」は cụm cố định (không chào hỏi mà…), đi với いきなり本題に入る (đi thẳng vào vấn đề chính). | Mẹo: 抜きで luôn đi sau danh từ chỉ thứ bị bỏ qua (挨拶抜きで、説明抜きで)."
+  },
+  {
+    "id": 1211,
+    "level": "N2",
+    "part": 6,
+    "prefix": "このまま",
+    "suffix": "恐れがある。",
+    "choices": [
+      "洪水になる",
+      "降り続くの",
+      "では",
+      "雨が"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "このまま雨が降り続くのでは洪水になる恐れがある。",
+    "meaning": "Cứ thế này, nếu mưa cứ tiếp tục thì e rằng sẽ thành lũ lụt.",
+    "explanation": "Mẫu: 〜のでは〜恐れがある | 雨が降り続くのでは (nếu mưa cứ tiếp tục thế này) dẫn đến dự đoán xấu 洪水になる恐れがある. | Mẹo: 恐れがある chỉ dùng cho dự đoán xấu, đừng nhầm với 可能性がある (trung tính)."
+  },
+  {
+    "id": 1212,
+    "level": "N2",
+    "part": 6,
+    "prefix": "彼が",
+    "suffix": "。",
+    "choices": [
+      "あなたのせい",
+      "のは",
+      "怒った",
+      "ではない"
+    ],
+    "order": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼が怒ったのはあなたのせいではない。",
+    "meaning": "Chuyện anh ấy giận không phải là lỗi của bạn.",
+    "explanation": "Mẫu: 〜のは〜ではない | Cấu trúc nhấn mạnh: 彼が怒ったのは (chuyện anh ấy giận) + あなたのせいではない (không phải lỗi của bạn). | Mẹo: のは…ではない dùng để phủ định nguyên nhân đang bị hiểu lầm."
+  },
+  {
+    "id": 1213,
+    "level": "N2",
+    "part": 6,
+    "prefix": "あの店の料理はもっと",
+    "suffix": "行ってみた。",
+    "choices": [
+      "と思って",
+      "美味しい",
+      "か",
+      "んじゃない"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "あの店の料理はもっと美味しいんじゃないかと思って行ってみた。",
+    "meaning": "Nghĩ rằng đồ ăn quán đó chắc sẽ ngon hơn nên tôi đã thử đến.",
+    "explanation": "Mẫu: 〜んじゃないかと思って | もっと美味しいんじゃないか (chẳng phải sẽ ngon hơn sao) + と思って行ってみた (nghĩ vậy nên đã thử đến). | Mẹo: んじゃないか diễn tả phỏng đoán nhẹ, khác với câu hỏi trực tiếp."
+  },
+  {
+    "id": 1214,
+    "level": "N2",
+    "part": 6,
+    "prefix": "有名な",
+    "suffix": "磨いた。",
+    "choices": [
+      "もとで",
+      "演技力を",
+      "監督の",
+      "彼女は"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "有名な監督のもとで彼女は演技力を磨いた。",
+    "meaning": "Dưới sự dìu dắt của đạo diễn nổi tiếng, cô ấy đã rèn luyện kỹ năng diễn xuất.",
+    "explanation": "Mẫu: 〜のもとで | 有名な監督のもとで (dưới sự dìu dắt của đạo diễn nổi tiếng) + 彼女は演技力を磨いた (cô ấy rèn luyện kỹ năng diễn xuất). | Mẹo: のもとで chỉ người thầy/bậc trên dìu dắt, không dùng cho địa điểm."
+  },
+  {
+    "id": 1215,
+    "level": "N2",
+    "part": 6,
+    "prefix": "彼は",
+    "suffix": "、全然勉強しない。",
+    "choices": [
+      "して",
+      "ゲーム",
+      "ばかり",
+      "いて"
+    ],
+    "order": [
+      1,
+      2,
+      0,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼はゲームばかりしていて、全然勉強しない。",
+    "meaning": "Cậu ấy chỉ toàn chơi game nên hoàn toàn không học hành gì.",
+    "explanation": "Mẫu: 〜ばかりしている | ゲームばかりしていて (chỉ toàn chơi game) nên 全然勉強しない (hoàn toàn không học). | Mẹo: ばかり + て-form diễn tả “chỉ toàn làm…”, mang sắc thái chê trách."
+  },
+  {
+    "id": 1216,
+    "level": "N2",
+    "part": 6,
+    "prefix": "父の病状",
+    "suffix": "、とても心配だ。",
+    "choices": [
+      "なる",
+      "ばかりで",
+      "悪く",
+      "は"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "父の病状は悪くなるばかりで、とても心配だ。",
+    "meaning": "Bệnh tình của bố chỉ ngày càng xấu đi nên tôi rất lo lắng.",
+    "explanation": "Mẫu: 〜ばかりだ | 父の病状は悪くなるばかりで (bệnh tình của bố chỉ ngày càng xấu đi) nên とても心配だ. | Mẹo: なるばかりだ = càng ngày càng…, chỉ xu hướng một chiều."
+  },
+  {
+    "id": 1217,
+    "level": "N2",
+    "part": 6,
+    "prefix": "電車の時間",
+    "suffix": "、来るはずだ。",
+    "choices": [
+      "を",
+      "が",
+      "調べた",
+      "もうすぐ"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "電車の時間を調べたが、もうすぐ来るはずだ。",
+    "meaning": "Tôi đã tra giờ tàu rồi, chắc là sắp đến rồi.",
+    "explanation": "Mẫu: 〜はずだ | 電車の時間を調べたが (đã tra giờ tàu rồi) + もうすぐ来るはずだ (chắc sắp đến rồi). | Mẹo: はずだ diễn tả suy đoán chắc chắn dựa trên căn cứ (ở đây là đã tra giờ)."
+  },
+  {
+    "id": 1218,
+    "level": "N2",
+    "part": 6,
+    "prefix": "このプロジェクト",
+    "suffix": "時間がかかった。",
+    "choices": [
+      "する",
+      "に",
+      "3年から",
+      "は"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "このプロジェクトするには3年から時間がかかった。",
+    "meaning": "Làm dự án này đã mất từ 3 năm trở lên.",
+    "explanation": "Mẫu: 〜するに時間がかかる | Cách xếp khả thi nhất theo mẫu 〜するには時間がかかる (để làm… thì mất thời gian): このプロ ジェクトするには (để làm dự án này thì) + 3年から時間がかかった (mất từ 3 năm trở lên). Tuy nhiên đề gốc thiếu を (đáng lẽ プロジェクトをする) nên câu vẫn hơi gượng — để người biên tập chính quyết trước khi in. | Mẹo: 〜するには時間がかかる = \"để làm… thì mất (bao nhiêu) thời gian\"; から ở đây chỉ mốc tối thiểu (3年以上), không phải \"từ 3 năm trước\"."
+  },
+  {
+    "id": 1219,
+    "level": "N2",
+    "part": 6,
+    "prefix": "彼は英語",
+    "suffix": "流暢に話せる。",
+    "choices": [
+      "は",
+      "もちろん",
+      "も",
+      "フランス語"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼は英語はもちろんフランス語も流暢に話せる。",
+    "meaning": "Anh ấy nói tiếng Anh thì khỏi nói, tiếng Pháp cũng nói trôi chảy.",
+    "explanation": "Mẫu: 〜はもちろん〜も | 英語はもちろん (tiếng Anh thì khỏi nói) + フランス語も流暢に話せる (tiếng Pháp cũng nói trôi chảy). | Mẹo: はもちろん〜も = “không chỉ… mà còn…”, vế sau luôn có も."
+  },
+  {
+    "id": 1220,
+    "level": "N2",
+    "part": 6,
+    "prefix": "",
+    "suffix": "、街の変化に驚いた。",
+    "choices": [
+      "地元に",
+      "帰って",
+      "ぶりに",
+      "5年"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "5年ぶりに地元に帰って、街の変化に驚いた。",
+    "meaning": "Lần đầu tiên về quê sau 5 năm, tôi đã ngạc nhiên trước sự thay đổi của phố xá.",
+    "explanation": "Mẫu: 〜ぶりに | 5年ぶりに地元に帰って (lần đầu về quê sau 5 năm) + 街の変化に驚いた. | Mẹo: Số lượng + ぶりに = lần đầu sau khoảng thời gian đó."
+  },
+  {
+    "id": 1221,
+    "level": "N2",
+    "part": 6,
+    "prefix": "彼の",
+    "suffix": "自信があるようだった。",
+    "choices": [
+      "から",
+      "ぶり",
+      "かなり",
+      "話し"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼の話しぶりからかなり自信があるようだった。",
+    "meaning": "Từ cách nói chuyện của anh ấy, dường như anh ấy khá tự tin.",
+    "explanation": "Mẫu: 〜ぶりから | 彼の話しぶりから (từ cách nói chuyện của anh ấy) + かなり自信があるようだった (dường như rất tự tin). | Mẹo: ぶり = dáng vẻ/cách thức; 〜ぶりから = suy đoán dựa trên dáng vẻ đó."
+  },
+  {
+    "id": 1222,
+    "level": "N2",
+    "part": 6,
+    "prefix": "約束は",
+    "suffix": "、いけない。",
+    "choices": [
+      "簡単に",
+      "守る",
+      "破っては",
+      "べきで"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "約束は守るべきで、簡単に破ってはいけない。",
+    "meaning": "Lời hứa thì nên giữ, không được phá vỡ một cách dễ dàng.",
+    "explanation": "Mẫu: 〜べきだ・〜てはいけない | 約束は守るべきで (lời hứa thì nên giữ) + 簡単に破ってはいけない (không được phá vỡ dễ dàng). | Mẹo: べきで nối hai mệnh đề đối lập: nên làm X, không được làm Y."
+  },
+  {
+    "id": 1223,
+    "level": "N2",
+    "part": 6,
+    "prefix": "この薬",
+    "suffix": "と思う。",
+    "choices": [
+      "飲んだ",
+      "ほうが",
+      "を",
+      "早く治る"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この薬を飲んだほうが早く治ると思う。",
+    "meaning": "Tôi nghĩ uống thuốc này thì sẽ mau khỏi hơn.",
+    "explanation": "Mẫu: 〜たほうがいい | この薬を飲んだほうが (uống thuốc này thì) + 早く治ると思う (tôi nghĩ sẽ mau khỏi). | Mẹo: たほうがいい = khuyên nhủ dựa trên so sánh, vế sau thường là dự đoán tốt hơn."
+  },
+  {
+    "id": 1224,
+    "level": "N2",
+    "part": 6,
+    "prefix": "道に迷って",
+    "suffix": "、なかった。",
+    "choices": [
+      "ほか",
+      "しまい",
+      "警察に",
+      "聞く"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "道に迷ってしまい、警察に聞くほかなかった。",
+    "meaning": "Lỡ bị lạc đường nên chẳng còn cách nào khác ngoài việc hỏi cảnh sát.",
+    "explanation": "Mẫu: 〜てしまう・〜ほかなかった | 道に迷ってしまい (lỡ bị lạc đường) + 警察に聞くほかなかった (chẳng còn cách nào ngoài hỏi cảnh sát). | Mẹo: ほかなかった = không còn lựa chọn nào khác, luôn đi với động từ."
+  },
+  {
+    "id": 1225,
+    "level": "N2",
+    "part": 6,
+    "prefix": "試験前で",
+    "suffix": "だ。",
+    "choices": [
+      "食事をする",
+      "ないほど",
+      "忙しくて",
+      "時間も"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "試験前で忙しくて食事をする時間もないほどだ。",
+    "meaning": "Trước kỳ thi bận đến mức không có cả thời gian để ăn cơm.",
+    "explanation": "Mẫu: 〜ほどだ | 試験前で忙しくて食事をする時間もないほどだ (bận đến mức không có cả thời gian ăn cơm). | Mẹo: ほどだ diễn tả mức độ cực đoan, thường đi với phủ định (〜もないほど)."
+  },
+  {
+    "id": 1226,
+    "level": "N2",
+    "part": 6,
+    "prefix": "風邪はひいたが、",
+    "suffix": "ではない。",
+    "choices": [
+      "病院",
+      "行く",
+      "ほど",
+      "に"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "風邪はひいたが、病院に行くほどではない。",
+    "meaning": "Tôi bị cảm nhưng chưa đến mức phải đi bệnh viện.",
+    "explanation": "Mẫu: 〜ほどではない | 風邪はひいたが、病院に行くほどではない (bị cảm nhưng chưa đến mức phải đi bệnh viện). | Mẹo: ほどではない = chưa đến mức…, phủ định mức độ."
+  },
+  {
+    "id": 1227,
+    "level": "N2",
+    "part": 6,
+    "prefix": "",
+    "suffix": "都市は日本にない。",
+    "choices": [
+      "東京",
+      "高い",
+      "ほど",
+      "物価が"
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "東京ほど物価が高い都市は日本にない。",
+    "meaning": "Ở Nhật không có thành phố nào có vật giá cao như Tokyo.",
+    "explanation": "Mẫu: 〜ほど〜ない | 東京ほど物価が高い都市は日本にない (không có thành phố nào ở Nhật có giá cả cao như Tokyo). | Mẹo: Aほど〜ない = không có gì… bằng A, dùng để so sánh tuyệt đối."
+  },
+  {
+    "id": 1228,
+    "level": "N2",
+    "part": 6,
+    "prefix": "子ども",
+    "suffix": "いた。",
+    "choices": [
+      "まで",
+      "こと",
+      "その事件の",
+      "を知って"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "子どもまでその事件のことを知っていた。",
+    "meaning": "Ngay cả trẻ con cũng biết chuyện vụ việc đó.",
+    "explanation": "Mẫu: 〜まで | 子どもまでその事件のことを知っていた (ngay cả trẻ con cũng biết chuyện đó). | Mẹo: まで nhấn mạnh “ngay cả đối tượng không ngờ tới nhất cũng…”."
+  },
+  {
+    "id": 1229,
+    "level": "N2",
+    "part": 6,
+    "prefix": "そんな簡単な",
+    "suffix": "聞くまでもない。",
+    "choices": [
+      "なら",
+      "わざわざ",
+      "問題",
+      "先生に"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "そんな簡単な問題ならわざわざ先生に聞くまでもない。",
+    "meaning": "Câu hỏi đơn giản như vậy thì chẳng cần phải cất công hỏi thầy.",
+    "explanation": "Mẫu: 〜までもない | そんな簡単な問題ならわざわざ先生に聞くまでもない (câu đơn giản thế thì chẳng cần cất công hỏi thầy). | Mẹo: わざわざ + までもない = không đáng phải cất công làm…"
+  },
+  {
+    "id": 1230,
+    "level": "N2",
+    "part": 6,
+    "prefix": "",
+    "suffix": "出かけてしまった。",
+    "choices": [
+      "開けた",
+      "ドア",
+      "まま",
+      "を"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "ドアを開けたまま出かけてしまった。",
+    "meaning": "Tôi đã lỡ đi ra ngoài mà để cửa mở nguyên như vậy.",
+    "explanation": "Mẫu: 〜たまま | ドアを開けたまま出かけてしまった (để cửa mở nguyên như vậy mà đi ra ngoài). | Mẹo: たまま = giữ nguyên trạng thái, thường đi với てしまう chỉ sự đãng trí."
+  },
+  {
+    "id": 1231,
+    "level": "N2",
+    "part": 6,
+    "prefix": "風",
+    "suffix": "いた。",
+    "choices": [
+      "吹かれる",
+      "歩いて",
+      "に",
+      "ままに"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "風に吹かれるままに歩いていた。",
+    "meaning": "Tôi cứ phó mặc cho gió thổi mà bước đi.",
+    "explanation": "Mẫu: 〜ままに | 風に吹かれるままに歩いていた (cứ để gió thổi mà bước đi). | Mẹo: ままに = phó mặc theo…, khác với たまま (giữ nguyên trạng thái)."
+  },
+  {
+    "id": 1232,
+    "level": "N2",
+    "part": 6,
+    "prefix": "彼は",
+    "suffix": "行動する。",
+    "choices": [
+      "のままに",
+      "聞かず",
+      "自分の考え",
+      "人の意見を"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼は人の意見を聞かず自分の考えのままに行動する。",
+    "meaning": "Anh ấy hành động theo ý mình mà không nghe ý kiến của người khác.",
+    "explanation": "Mẫu: 〜ず・〜のままに | 人の意見を聞かず (không nghe ý kiến người khác) + 自分の考えのままに行動する (hành động theo ý mình). | Mẹo: ず = phủ định cổ điển của ないで, thường đi với động từ thể hiện thái độ."
+  },
+  {
+    "id": 1233,
+    "level": "N2",
+    "part": 6,
+    "prefix": "彼女の",
+    "suffix": "に美しかった。",
+    "choices": [
+      "は",
+      "天使",
+      "歌声",
+      "みたい"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼女の歌声は天使みたいに美しかった。",
+    "meaning": "Giọng hát của cô ấy đẹp như thiên thần vậy.",
+    "explanation": "Mẫu: 〜みたいに | 彼女の歌声は天使みたいに美しかった (giọng hát của cô ấy đẹp như thiên thần). | Mẹo: みたいに + tính từ = ví von, tương đương ように nhưng khẩu ngữ hơn."
+  },
+  {
+    "id": 1234,
+    "level": "N2",
+    "part": 6,
+    "prefix": "",
+    "suffix": "に笑っていた。",
+    "choices": [
+      "に",
+      "子供",
+      "無邪気",
+      "みたい"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "子供みたいに無邪気に笑っていた。",
+    "meaning": "Cậu ấy cười hồn nhiên như trẻ con vậy.",
+    "explanation": "Mẫu: 〜みたいに | 子供みたいに無邪気に笑っていた (cười hồn nhiên như trẻ con). | Mẹo: 無邪気 là tính từ な nên みたいに + 無邪気に (thêm に)."
+  },
+  {
+    "id": 1235,
+    "level": "N2",
+    "part": 6,
+    "prefix": "A：「どうして遅れたの？」 B：「",
+    "suffix": "。」",
+    "choices": [
+      "遅れたんだ",
+      "だって",
+      "もん",
+      "電車が"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "A：「どうして遅れたの？」 B：「だって電車が遅れたんだもん。」",
+    "meaning": "Tại vì tàu điện đến muộn mà!",
+    "explanation": "Mẫu: だって〜んだもん | だって電車が遅れたんだもん (tại vì tàu điện đến muộn mà) — câu biện hộ khẩu ngữ. | Mẹo: だって〜もん là văn nói biện minh, không dùng trong văn viết trang trọng."
+  },
+  {
+    "id": 1236,
+    "level": "N2",
+    "part": 6,
+    "prefix": "あんな",
+    "suffix": "行くものか。",
+    "choices": [
+      "ひどい",
+      "二度と",
+      "店",
+      "には"
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "あんなひどい店には二度と行くものか。",
+    "meaning": "Đời nào tôi đến cái quán tệ như thế lần nữa!",
+    "explanation": "Mẫu: 〜ものか | あんなひどい店には二度と行くものか (đời nào tôi đến cái quán tệ như thế lần nữa). | Mẹo: ものか = phủ định mạnh mẽ “đời nào…”, luôn đi với 二度と."
+  },
+  {
+    "id": 1237,
+    "level": "N2",
+    "part": 6,
+    "prefix": "彼の話",
+    "suffix": "がある。",
+    "choices": [
+      "考えさせ",
+      "もの",
+      "られる",
+      "には"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼の話には考えさせられるものがある。",
+    "meaning": "Trong lời nói của anh ấy có điều gì đó khiến người ta phải suy nghĩ.",
+    "explanation": "Mẫu: 〜させられる・ものがある | 彼の話には考えさせられるものがある (lời nói của anh ấy có cái gì đó khiến người ta phải suy nghĩ). | Mẹo: させられる là thể sai khiến bị động (bị bắt phải…), ものがある = có cái gì đó."
+  },
+  {
+    "id": 1238,
+    "level": "N2",
+    "part": 6,
+    "prefix": "子供は",
+    "suffix": "いけない。",
+    "choices": [
+      "ものだ",
+      "ということを",
+      "遊ぶ",
+      "忘れては"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "子供は遊ぶものだということを忘れてはいけない。",
+    "meaning": "Không được quên rằng trẻ con vốn là để chơi đùa.",
+    "explanation": "Mẫu: 〜ものだ・〜ということ | 子供は遊ぶものだ (trẻ con vốn là để chơi) + ということを忘れてはいけない (không được quên điều đó). | Mẹo: ものだ chỉ lẽ đương nhiên/bản chất, ということ danh từ hóa cả mệnh đề."
+  },
+  {
+    "id": 1239,
+    "level": "N2",
+    "part": 6,
+    "prefix": "時間の経つのは早いものだなあ。昨日の",
+    "suffix": "、あれから10年も過ぎたのか。",
+    "choices": [
+      "のに",
+      "ように",
+      "思える",
+      "ことの"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "時間の経つのは早いものだなあ。昨日のことのように思えるのに、あれから10年も過ぎたのか。",
+    "meaning": "Cứ ngỡ như chuyện mới hôm qua, vậy mà từ đó đã 10 năm trôi qua rồi sao.",
+    "explanation": "Mẫu: 〜ように思える・〜のに | 昨日のことのように思えるのに (cứ ngỡ như chuyện mới hôm qua) + あれから10年も過ぎたのか (vậy mà đã 10 năm trôi qua sao). | Mẹo: のに diễn tả ngạc nhiên trước sự tương phản."
+  },
+  {
+    "id": 1240,
+    "level": "N2",
+    "part": 6,
+    "prefix": "学生時代",
+    "suffix": "と遊んだものだ。",
+    "choices": [
+      "は",
+      "この公園で",
+      "友達",
+      "よく"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "学生時代はよくこの公園で友達と遊んだものだ。",
+    "meaning": "Hồi còn là sinh viên, tôi thường hay chơi với bạn bè ở công viên này.",
+    "explanation": "Mẫu: 〜ものだ (hồi tưởng) | 学生時代は mở đầu chỉ thời kỳ hồi tưởng, よく chỉ tần suất của thói quen xưa, この公園で là nơi chốn, 友達と遊んだものだ khép câu với ものだ diễn tả hồi tưởng chuyện đã qua. | Mẹo: ものだ ở thì quá khứ diễn tả hồi tưởng (\"hồi đó thường…\"), khác với ものだ chỉ lẽ đương nhiên; thấy ものだ cuối câu quá khứ là nghĩ tới hồi tưởng."
+  }
+]
