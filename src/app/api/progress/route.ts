@@ -3,6 +3,40 @@ import { getSql } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
 
+let progressTablesReady = false;
+
+async function ensureProgressTables() {
+  if (progressTablesReady) return;
+  const sql = getSql();
+  if (!sql) return;
+  await sql`
+    CREATE TABLE IF NOT EXISTS user_progress (
+      user_key TEXT NOT NULL,
+      item_type TEXT NOT NULL CHECK (item_type IN ('grammar_point', 'grammar_mcq', 'vocab_mcq', 'star_order')),
+      item_id TEXT NOT NULL,
+      box INT NOT NULL DEFAULT 0,
+      attempts INT NOT NULL DEFAULT 0,
+      correct_count INT NOT NULL DEFAULT 0,
+      wrong_count INT NOT NULL DEFAULT 0,
+      is_mastered BOOLEAN NOT NULL DEFAULT FALSE,
+      is_wrong BOOLEAN NOT NULL DEFAULT FALSE,
+      next_review_at TIMESTAMPTZ,
+      updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+      PRIMARY KEY (user_key, item_type, item_id)
+    )
+  `;
+  await sql`
+    CREATE TABLE IF NOT EXISTS study_logs (
+      user_key TEXT NOT NULL,
+      study_date DATE NOT NULL,
+      total_answered INT NOT NULL DEFAULT 0,
+      total_correct INT NOT NULL DEFAULT 0,
+      PRIMARY KEY (user_key, study_date)
+    )
+  `;
+  progressTablesReady = true;
+}
+
 export async function GET(req: NextRequest) {
   const userKey = req.nextUrl.searchParams.get("userKey")?.trim() || "default";
   const sql = getSql();
@@ -11,6 +45,7 @@ export async function GET(req: NextRequest) {
   }
 
   try {
+    await ensureProgressTables();
     const [progress, logs] = await Promise.all([
       sql`
         SELECT item_type, item_id, box, attempts, correct_count, wrong_count,
@@ -40,6 +75,7 @@ export async function POST(req: NextRequest) {
   }
 
   try {
+    await ensureProgressTables();
     const body = await req.json();
     const userKey = String(body.userKey || "default").slice(0, 120);
     const itemType = String(body.item_type || "");

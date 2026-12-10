@@ -93,8 +93,7 @@ export default function N1MasterApp() {
   const [starSlots, setStarSlots] = useState<(number | null)[]>([null, null, null, null]);
   const [starChecked, setStarChecked] = useState(false);
 
-  // Admin quick add & 1-click seed state
-  const [seeding, setSeeding] = useState(false);
+  // Admin quick add state
   const [adminMsg, setAdminMsg] = useState<string | null>(null);
   const [newQ, setNewQ] = useState({
     topic_id: 1,
@@ -316,27 +315,6 @@ export default function N1MasterApp() {
 
   const currentReading: ReadingPassage | undefined = data?.readingPassages[rIndex];
   const currentStar: StarQuestionItem | undefined = data?.starQuestions?.[starIndex];
-
-  const handleSeedNeon = async () => {
-    setSeeding(true);
-    setAdminMsg("Đang khởi tạo bảng và nạp toàn bộ dữ liệu sạch lên Neon PostgreSQL...");
-    try {
-      const res = await fetch("/api/admin/seed", { method: "POST" });
-      const json = await res.json();
-      if (!res.ok) {
-        setAdminMsg(`Lỗi nạp DB: ${json.error || "Không thể nạp dữ liệu"}`);
-      } else {
-        setAdminMsg(
-          `Đã nạp thành công lên Neon DB: ${json.seeded.grammarPoints} ngữ pháp, ${json.seeded.grammarQuiz} quiz ngữ pháp, ${json.seeded.readingPassages} bài đọc, ${json.seeded.starQuestions} điền sao, ${json.seeded.vocabQuiz} từ vựng!`
-        );
-        await loadData(userKey);
-      }
-    } catch (err) {
-      setAdminMsg(err instanceof Error ? err.message : "Lỗi kết nối");
-    } finally {
-      setSeeding(false);
-    }
-  };
 
   const handleCreateQuestion = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -1286,14 +1264,9 @@ export default function N1MasterApp() {
                       </p>
                     </div>
                     <div className="flex flex-wrap gap-2">
-                      <button
-                        disabled={seeding}
-                        onClick={handleSeedNeon}
-                        className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-600 text-white hover:bg-emerald-700 disabled:opacity-50 cursor-pointer"
-                      >
-                        <Database className="w-3.5 h-3.5" />
-                        {seeding ? "Đang nạp Neon DB..." : "Khởi tạo & Nạp dữ liệu chuẩn lên Neon DB"}
-                      </button>
+                      <span className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-900">
+                        ✓ Tự đồng bộ từ GitHub (không cần bấm nạp)
+                      </span>
                       <button
                         onClick={() => loadData(userKey)}
                         className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 cursor-pointer"
