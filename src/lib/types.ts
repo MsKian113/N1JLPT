@@ -132,6 +132,26 @@ export interface TapReadingPassage {
   glossary?: string[];
 }
 
+export interface DokkaiQuestion {
+  q_num: number;
+  question: string;
+  options: string[];
+  correct_option: number; // 1..4
+  explanation?: string;
+}
+
+export interface DokkaiPassage {
+  id: number;
+  level: "N1" | "N2" | "N3";
+  category: "short" | "medium" | "long" | "comparison" | "info";
+  source: string;
+  title: string;
+  passage: string;
+  translation?: string;
+  tip?: string;
+  questions: DokkaiQuestion[];
+}
+
 export interface AppDataPayload {
   storageMode: "neon" | "json_fallback";
   starQuestions: StarQuestionItem[];

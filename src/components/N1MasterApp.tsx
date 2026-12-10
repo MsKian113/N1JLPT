@@ -33,10 +33,11 @@ import type {
 import GrammarDetailView from "./GrammarDetailView";
 import GrammarFlashcardSRS, { type SrsCardState } from "./GrammarFlashcardSRS";
 import TapReadingView from "./TapReadingView";
+import DokkaiPracticeView from "./DokkaiPracticeView";
 
 type PillarKey = "learn" | "practice" | "review";
 type LearnSubKey = "flashcard" | "browse";
-type PracticeMode = "hub" | "star" | "vocab" | "reading" | "quiz" | "tap_reading";
+type PracticeMode = "hub" | "star" | "vocab" | "reading" | "quiz" | "tap_reading" | "dokkai";
 
 const MONDAI_NAMES: Record<"N1" | "N2" | "N3", Record<number, string>> = {
   N1: {
@@ -796,211 +797,286 @@ export default function N1MasterApp() {
               </section>
             )}
 
-            {/* ==================== PILLAR 2: TRUNG TÂM LUYỆN TẬP ==================== */}
+            {/* ==================== PILLAR 2: TRUNG TÂM LUYỆN TẬP (CẤU TRÚC ĐỀ THI JLPT THẬT) ==================== */}
             {pillar === "practice" && (
-              <section className="space-y-5">
+              <section className="space-y-6">
                 {practiceMode === "hub" ? (
                   <>
                     <div className="pb-3 border-b border-[#d9e3e4] dark:border-slate-800">
                       <h2 className="text-lg font-extrabold text-[#004646] dark:text-white">
-                        Trung Tâm Luyện Tập JLPT N1
+                        Trung Tâm Luyện Tập — Cấu Trúc Đề Thi JLPT Thật
                       </h2>
                       <p className="text-xs text-[#667279] dark:text-slate-400">
-                        Chọn 1 trong 4 kỹ năng luyện tập bên dưới — tách biệt rõ ràng, dễ theo dõi tiến độ và câu sai.
+                        Sắp xếp đúng thứ tự 3 phần thi JLPT: <strong>1. 文字・語彙 (Từ vựng &amp; Kanji)</strong> → <strong>2. 文法 (Ngữ pháp)</strong> → <strong>3. 読解 (Đọc hiểu)</strong>.
                       </p>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                      {/* Card 1: Điền Sao ★ (N1 · N2 · N3) */}
-                      <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-5 flex flex-col justify-between gap-4 transition shadow-xs">
-                        <div className="space-y-2">
-                          <div className="flex items-center justify-between">
-                            <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-[#004646] text-[#27c4b5] inline-flex items-center gap-1">
-                              <Star className="w-3.5 h-3.5" /> Mondai Sắp Xếp
-                            </span>
-                            <span className="text-xs font-bold text-[#667279]">
-                              {data.starQuestions.length} câu · N1 · N2 · N3
-                            </span>
-                          </div>
-                          <h3 className="text-base font-extrabold">Điền Sao N1 · N2 · N3 (Hái Sao ★)</h3>
-                          <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
-                            Sắp xếp 4 mảnh ghép tìm vị trí ★: N1 (320), N2 (240), N3 (260). Kèm giải thích Mẫu ngữ pháp, Bản chất & Mẹo làm bài.
-                          </p>
-                        </div>
-                        <div className="space-y-2.5">
-                          <div className="flex items-center justify-between text-xs">
-                            <span className="text-[#667279]">Tổng: {data.starQuestions.length} câu</span>
-                            <span className="font-bold text-[#ed3838]">{wrongStar.size} câu sai</span>
-                          </div>
-                          <div className="flex gap-2">
-                            <button
-                              onClick={() => {
-                                setStarOnlyWrong(false);
-                                setPracticeMode("star");
-                              }}
-                              className="flex-1 py-2.5 rounded-xl text-xs font-bold bg-[#004646] hover:bg-[#003838] text-white cursor-pointer transition"
-                            >
-                              Luyện Điền Sao →
-                            </button>
-                            {wrongStar.size > 0 && (
-                              <button
-                                onClick={() => {
-                                  setStarPart(0);
-                                  setStarOnlyWrong(true);
-                                  setPracticeMode("star");
-                                }}
-                                className="px-3 py-2.5 rounded-xl text-xs font-bold border border-[#ed3838] text-[#ed3838] cursor-pointer"
-                              >
-                                Ôn sai ({wrongStar.size})
-                              </button>
-                            )}
-                          </div>
-                        </div>
+                    {/* ===== PHẦN 1: 文字・語彙 (TỪ VỰNG & CHỮ HÁN) ===== */}
+                    <div className="space-y-3">
+                      <div className="flex items-center gap-2">
+                        <span className="px-2.5 py-0.5 rounded-md text-[11px] font-black tracking-wider bg-[#004646] text-[#27c4b5] uppercase">
+                          Phần 1
+                        </span>
+                        <h3 className="text-sm font-extrabold text-[#004646] dark:text-slate-100">
+                          文字・語彙 — Từ Vựng &amp; Chữ Hán (Mondai 1–6)
+                        </h3>
                       </div>
 
-                      {/* Card 2: Từ Vựng & Kanji (N1 · N2 · N3) */}
-                      <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-5 flex flex-col justify-between gap-4 transition shadow-xs">
-                        <div className="space-y-2">
-                          <div className="flex items-center justify-between">
-                            <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-[#004646] text-[#27c4b5] inline-flex items-center gap-1">
-                              <Layers className="w-3.5 h-3.5" /> 文字・語彙
-                            </span>
-                            <span className="text-xs font-bold text-[#667279]">
-                              {data.vocabQuiz.length} câu · N1 · N2 · N3
-                            </span>
+                      <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-5 flex flex-col gap-4 transition shadow-xs">
+                        <div className="flex flex-wrap items-start justify-between gap-3">
+                          <div className="space-y-1.5 max-w-2xl">
+                            <div className="flex flex-wrap items-center gap-2">
+                              <span className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#004646] text-[#27c4b5] inline-flex items-center gap-1">
+                                <Layers className="w-3.5 h-3.5" /> 文字・語彙
+                              </span>
+                              <span className="text-xs font-bold text-[#667279]">
+                                {data.vocabQuiz.length.toLocaleString()} câu · N1 · N2 · N3
+                              </span>
+                              {wrongVocab.size > 0 && (
+                                <span className="text-xs font-bold text-[#ed3838]">
+                                  · {wrongVocab.size} câu sai
+                                </span>
+                              )}
+                            </div>
+                            <h4 className="text-base font-extrabold">
+                              Cách đọc Kanji · Chữ Hán · Điền từ · Đồng nghĩa · Dùng pháp
+                            </h4>
+                            <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
+                              N1: Mondai 1–4 (1.260 câu: 24 kỳ thi thật + 400 Kanji + 272 Đồng nghĩa) · N2: Mondai 5–6 (249 câu: Đồng nghĩa &amp; Dùng pháp) · N3: Mondai 1–2, 4–5 (658 câu: 450 Kanji + 208 Đồng nghĩa &amp; Dùng pháp).
+                            </p>
                           </div>
-                          <h3 className="text-base font-extrabold">Từ Vựng &amp; Kanji N1 · N2 · N3</h3>
-                          <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
-                            N1 (1.260 câu: Đề thi thật + 400 Kanji + 272 Đồng nghĩa), N2 (249 câu: Đồng nghĩa &amp; Dùng pháp), N3 (658 câu: 450 Kanji + Mondai 4–5).
-                          </p>
                         </div>
-                        <div className="space-y-2.5">
-                          <div className="flex items-center justify-between text-xs">
-                            <span className="text-[#667279]">Tổng: {data.vocabQuiz.length} câu</span>
-                            <span className="font-bold text-[#ed3838]">{wrongVocab.size} câu sai</span>
-                          </div>
-                          <div className="flex gap-2">
-                            <button
-                              onClick={() => {
-                                setVOnlyWrong(false);
-                                setPracticeMode("vocab");
-                              }}
-                              className="flex-1 py-2.5 rounded-xl text-xs font-bold bg-[#004646] hover:bg-[#003838] text-white cursor-pointer transition"
-                            >
-                              Chọn Mondai 1–4 →
-                            </button>
-                            {wrongVocab.size > 0 && (
+
+                        <div className="flex flex-wrap gap-2">
+                          {(["N1", "N2", "N3"] as const).map((lv) => {
+                            const cnt = data.vocabQuiz.filter((v) => (v.level || "N1") === lv).length;
+                            return (
                               <button
+                                key={lv}
                                 onClick={() => {
+                                  setVLevel(lv);
                                   setVMondai(0);
-                                  setVOnlyWrong(true);
+                                  setVOnlyWrong(false);
                                   setPracticeMode("vocab");
                                 }}
-                                className="px-3 py-2.5 rounded-xl text-xs font-bold border border-[#ed3838] text-[#ed3838] cursor-pointer"
+                                className="px-4 py-2 rounded-xl text-xs font-bold bg-[#004646] hover:bg-[#003838] text-white cursor-pointer transition"
                               >
-                                Ôn sai ({wrongVocab.size})
+                                Luyện Từ vựng {lv} ({cnt}) →
                               </button>
-                            )}
-                          </div>
-                        </div>
-                      </div>
-
-                      {/* Card 3: Bài Đọc Ngữ Pháp (5) */}
-                      <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-5 flex flex-col justify-between gap-4 transition shadow-xs">
-                        <div className="space-y-2">
-                          <div className="flex items-center justify-between">
-                            <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-[#004646] text-[#27c4b5] inline-flex items-center gap-1">
-                              <FileText className="w-3.5 h-3.5" /> 文章の文法
-                            </span>
-                            <span className="text-xs font-bold text-[#667279]">
-                              {data.readingPassages.length} bài đọc
-                            </span>
-                          </div>
-                          <h3 className="text-base font-extrabold">Bài Đọc Ngữ Pháp (Đục Lỗ)</h3>
-                          <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
-                            Luyện đọc đoạn văn hoàn chỉnh, chọn ngữ pháp phù hợp mạch văn và xem giải thích chi tiết từng ô trống.
-                          </p>
-                        </div>
-                        <button
-                          onClick={() => setPracticeMode("reading")}
-                          className="w-full py-2.5 rounded-xl text-xs font-bold bg-[#004646] hover:bg-[#003838] text-white cursor-pointer transition"
-                        >
-                          Làm bài đọc →
-                        </button>
-                      </div>
-
-                      {/* Card 4: Trắc Nghiệm Ngữ Pháp (130) */}
-                      <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-5 flex flex-col justify-between gap-4 transition shadow-xs">
-                        <div className="space-y-2">
-                          <div className="flex items-center justify-between">
-                            <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-[#004646] text-[#27c4b5] inline-flex items-center gap-1">
-                              <GraduationCap className="w-3.5 h-3.5" /> 文の文法
-                            </span>
-                            <span className="text-xs font-bold text-[#667279]">
-                              {data.grammarQuiz.length} câu · 13 chủ đề
-                            </span>
-                          </div>
-                          <h3 className="text-base font-extrabold">Trắc Nghiệm Ngữ Pháp Theo Chủ Đề</h3>
-                          <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
-                            13 bài kiểm tra bám sát 13 nhóm ngữ pháp N1, chấm điểm tức thì, dịch câu và giải thích tại sao 3 đáp án còn lại sai.
-                          </p>
-                        </div>
-                        <div className="space-y-2.5">
-                          <div className="flex items-center justify-between text-xs">
-                            <span className="text-[#667279]">Tổng: {data.grammarQuiz.length} câu</span>
-                            <span className="font-bold text-[#ed3838]">{wrongGrammar.size} câu sai</span>
-                          </div>
-                          <div className="flex gap-2">
+                            );
+                          })}
+                          {wrongVocab.size > 0 && (
                             <button
                               onClick={() => {
-                                setQOnlyWrong(false);
-                                setPracticeMode("quiz");
+                                setVMondai(0);
+                                setVOnlyWrong(true);
+                                setPracticeMode("vocab");
                               }}
-                              className="flex-1 py-2.5 rounded-xl text-xs font-bold bg-[#004646] hover:bg-[#003838] text-white cursor-pointer transition"
+                              className="px-3.5 py-2 rounded-xl text-xs font-bold border border-[#ed3838] text-[#ed3838] cursor-pointer"
                             >
-                              Luyện theo nhóm →
+                              Ôn câu sai ({wrongVocab.size})
                             </button>
-                            {wrongGrammar.size > 0 && (
-                              <button
-                                onClick={() => {
-                                  setQGroup(0);
-                                  setQOnlyWrong(true);
-                                  setPracticeMode("quiz");
-                                }}
-                                className="px-3 py-2.5 rounded-xl text-xs font-bold border border-[#ed3838] text-[#ed3838] cursor-pointer"
-                              >
-                                Ôn sai ({wrongGrammar.size})
-                              </button>
-                            )}
-                          </div>
+                          )}
                         </div>
                       </div>
                     </div>
 
-                    {/* Card 5: Đọc Dịch Chạm Hiện Nghĩa (Gạch chân) */}
-                    <div className="rounded-2xl bg-white dark:bg-[#111c20] border-2 border-[#27c4b5]/60 p-5 flex flex-wrap items-center justify-between gap-4 shadow-xs">
-                      <div className="space-y-1.5 max-w-xl">
-                        <div className="flex items-center gap-2">
-                          <span className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#004646] text-[#27c4b5]">
-                            ✨ Mới · Đọc Dịch Gạch Chân
-                          </span>
-                          <span className="text-xs font-bold text-[#667279]">
-                            {data.tapReadings?.length ?? 0} bài (N1 · N2 · N3 · N4)
-                          </span>
-                        </div>
-                        <h3 className="text-base font-extrabold">
-                          Đọc Hiểu Chạm Cụm Gạch Chân Hiện Nghĩa Tiếng Việt
+                    {/* ===== PHẦN 2: 文法 (NGỮ PHÁP — 3 MONDAI CHUẨN JLPT) ===== */}
+                    <div className="space-y-3">
+                      <div className="flex items-center gap-2">
+                        <span className="px-2.5 py-0.5 rounded-md text-[11px] font-black tracking-wider bg-[#004646] text-[#27c4b5] uppercase">
+                          Phần 2
+                        </span>
+                        <h3 className="text-sm font-extrabold text-[#004646] dark:text-slate-100">
+                          文法 — Ngữ Pháp (Chọn ngữ pháp → Điền sao ★ → Đục lỗ đoạn văn)
                         </h3>
-                        <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
-                          Bấm trực tiếp vào các cụm gạch chân đỏ trong bài đọc để xem ngay nghĩa tiếng Việt, cách đọc và nghe phát âm — kèm bản dịch toàn bài & bài học rút ra.
-                        </p>
                       </div>
-                      <button
-                        onClick={() => setPracticeMode("tap_reading")}
-                        className="px-5 py-2.5 rounded-xl text-xs font-bold bg-[#004646] hover:bg-[#003838] text-white cursor-pointer shrink-0 transition"
-                      >
-                        Mở bài đọc gạch chân →
-                      </button>
+
+                      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        {/* Mondai 2.1: 文の文法 1 — Trắc Nghiệm Ngữ Pháp */}
+                        <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-5 flex flex-col justify-between gap-4 transition shadow-xs">
+                          <div className="space-y-2">
+                            <div className="flex items-center justify-between gap-1">
+                              <span className="px-2.5 py-1 rounded-full text-[11px] font-bold bg-[#004646] text-[#27c4b5] inline-flex items-center gap-1">
+                                <GraduationCap className="w-3.5 h-3.5" /> 文の文法 1
+                              </span>
+                              <span className="text-xs font-bold text-[#667279]">
+                                {data.grammarQuiz.length} câu
+                              </span>
+                            </div>
+                            <h4 className="text-base font-extrabold">Chọn Ngữ Pháp Đúng</h4>
+                            <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
+                              Điền mẫu ngữ pháp vào chỗ trống: N1 (130 câu · 13 nhóm) &amp; N2 (110 câu). Kèm dịch câu &amp; giải thích.
+                            </p>
+                          </div>
+                          <div className="space-y-2">
+                            <div className="flex items-center justify-between text-xs">
+                              <span className="text-[#667279]">N1 · N2</span>
+                              <span className="font-bold text-[#ed3838]">{wrongGrammar.size} câu sai</span>
+                            </div>
+                            <div className="flex gap-2">
+                              <button
+                                onClick={() => {
+                                  setQOnlyWrong(false);
+                                  setPracticeMode("quiz");
+                                }}
+                                className="flex-1 py-2.5 rounded-xl text-xs font-bold bg-[#004646] hover:bg-[#003838] text-white cursor-pointer transition"
+                              >
+                                Luyện Ngữ pháp →
+                              </button>
+                              {wrongGrammar.size > 0 && (
+                                <button
+                                  onClick={() => {
+                                    setQGroup(0);
+                                    setQOnlyWrong(true);
+                                    setPracticeMode("quiz");
+                                  }}
+                                  className="px-3 py-2.5 rounded-xl text-xs font-bold border border-[#ed3838] text-[#ed3838] cursor-pointer"
+                                >
+                                  Sai ({wrongGrammar.size})
+                                </button>
+                              )}
+                            </div>
+                          </div>
+                        </div>
+
+                        {/* Mondai 2.2: 文の文法 2 — Điền Sao ★ */}
+                        <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-5 flex flex-col justify-between gap-4 transition shadow-xs">
+                          <div className="space-y-2">
+                            <div className="flex items-center justify-between gap-1">
+                              <span className="px-2.5 py-1 rounded-full text-[11px] font-bold bg-[#004646] text-[#27c4b5] inline-flex items-center gap-1">
+                                <Star className="w-3.5 h-3.5" /> 文の文法 2
+                              </span>
+                              <span className="text-xs font-bold text-[#667279]">
+                                {data.starQuestions.length} câu
+                              </span>
+                            </div>
+                            <h4 className="text-base font-extrabold">Điền Sao ★ (Sắp xếp câu)</h4>
+                            <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
+                              Sắp xếp 4 mảnh ghép tìm vị trí ★: N1 (320), N2 (240), N3 (260). Kèm giải thích Mẫu &amp; Bản chất.
+                            </p>
+                          </div>
+                          <div className="space-y-2">
+                            <div className="flex items-center justify-between text-xs">
+                              <span className="text-[#667279]">N1 · N2 · N3</span>
+                              <span className="font-bold text-[#ed3838]">{wrongStar.size} câu sai</span>
+                            </div>
+                            <div className="flex gap-2">
+                              <button
+                                onClick={() => {
+                                  setStarOnlyWrong(false);
+                                  setPracticeMode("star");
+                                }}
+                                className="flex-1 py-2.5 rounded-xl text-xs font-bold bg-[#004646] hover:bg-[#003838] text-white cursor-pointer transition"
+                              >
+                                Luyện Điền Sao →
+                              </button>
+                              {wrongStar.size > 0 && (
+                                <button
+                                  onClick={() => {
+                                    setStarPart(0);
+                                    setStarOnlyWrong(true);
+                                    setPracticeMode("star");
+                                  }}
+                                  className="px-3 py-2.5 rounded-xl text-xs font-bold border border-[#ed3838] text-[#ed3838] cursor-pointer"
+                                >
+                                  Sai ({wrongStar.size})
+                                </button>
+                              )}
+                            </div>
+                          </div>
+                        </div>
+
+                        {/* Mondai 2.3: 文章の文法 — Ngữ Pháp Đoạn Văn (Đục lỗ) */}
+                        <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-5 flex flex-col justify-between gap-4 transition shadow-xs">
+                          <div className="space-y-2">
+                            <div className="flex items-center justify-between gap-1">
+                              <span className="px-2.5 py-1 rounded-full text-[11px] font-bold bg-[#004646] text-[#27c4b5] inline-flex items-center gap-1">
+                                <FileText className="w-3.5 h-3.5" /> 文章の文法
+                              </span>
+                              <span className="text-xs font-bold text-[#667279]">
+                                {data.readingPassages.length} bài
+                              </span>
+                            </div>
+                            <h4 className="text-base font-extrabold">Ngữ Pháp Đoạn Văn (Đục lỗ)</h4>
+                            <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
+                              Đọc đoạn văn N1 hoàn chỉnh, chọn ngữ pháp phù hợp mạch văn và xem giải thích chi tiết từng ô trống.
+                            </p>
+                          </div>
+                          <button
+                            onClick={() => setPracticeMode("reading")}
+                            className="w-full py-2.5 rounded-xl text-xs font-bold bg-[#004646] hover:bg-[#003838] text-white cursor-pointer transition"
+                          >
+                            Làm bài Đục lỗ →
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* ===== PHẦN 3: 読解 (ĐỌC HIỂU JLPT) ===== */}
+                    <div className="space-y-3">
+                      <div className="flex items-center gap-2">
+                        <span className="px-2.5 py-0.5 rounded-md text-[11px] font-black tracking-wider bg-[#004646] text-[#27c4b5] uppercase">
+                          Phần 3
+                        </span>
+                        <h3 className="text-sm font-extrabold text-[#004646] dark:text-slate-100">
+                          読解 — Đọc Hiểu JLPT (Đoản văn · Trung văn · Trường văn · So sánh · Tìm thông tin)
+                        </h3>
+                      </div>
+
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        {/* Card 3.1: Đọc Hiểu JLPT chuẩn (242 bài · 327 câu) */}
+                        <div className="rounded-2xl bg-white dark:bg-[#111c20] border-2 border-[#004646]/30 dark:border-[#27c4b5]/40 hover:border-[#27c4b5] p-5 flex flex-col justify-between gap-4 transition shadow-xs">
+                          <div className="space-y-2">
+                            <div className="flex items-center justify-between gap-2">
+                              <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-[#004646] text-[#27c4b5]">
+                                🆕 読解 JLPT Chuẩn
+                              </span>
+                              <span className="text-xs font-bold text-[#667279]">
+                                242 bài · 327 câu (N1 · N2)
+                              </span>
+                            </div>
+                            <h4 className="text-base font-extrabold">
+                              Đọc Hiểu N1 &amp; N2 (Tổng hợp · Tettei · Shinkanzen)
+                            </h4>
+                            <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
+                              Đủ 5 dạng bài thi thật: Đoản văn (短文), Trung văn (中文), Trường văn (長文), So sánh A/B (統合理解), Tìm thông tin (情報検索). Kèm bản dịch, giải mã 4 đáp án &amp; mẹo phản xạ 30s.
+                            </p>
+                          </div>
+                          <button
+                            onClick={() => setPracticeMode("dokkai")}
+                            className="w-full py-2.5 rounded-xl text-xs font-bold bg-[#004646] hover:bg-[#003838] text-white cursor-pointer transition"
+                          >
+                            Luyện Đọc Hiểu JLPT →
+                          </button>
+                        </div>
+
+                        {/* Card 3.2: Bổ trợ Đọc dịch chạm gạch chân hiện nghĩa */}
+                        <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-5 flex flex-col justify-between gap-4 transition shadow-xs">
+                          <div className="space-y-2">
+                            <div className="flex items-center justify-between gap-2">
+                              <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-[#f7f4ed] dark:bg-slate-800 text-[#004646] dark:text-[#27c4b5]">
+                                ✨ Bổ trợ Đọc Dịch
+                              </span>
+                              <span className="text-xs font-bold text-[#667279]">
+                                {data.tapReadings?.length ?? 0} bài (N1–N4)
+                              </span>
+                            </div>
+                            <h4 className="text-base font-extrabold">
+                              Đọc Hiểu Chạm Gạch Chân Hiện Nghĩa Tiếng Việt
+                            </h4>
+                            <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
+                              Chạm trực tiếp vào 625 cụm gạch chân đỏ để xem nghĩa tiếng Việt, cách đọc &amp; nghe phát âm — kèm bản dịch toàn bài &amp; bài học rút ra.
+                            </p>
+                          </div>
+                          <button
+                            onClick={() => setPracticeMode("tap_reading")}
+                            className="w-full py-2.5 rounded-xl text-xs font-bold bg-[#004646] hover:bg-[#003838] text-white cursor-pointer transition"
+                          >
+                            Mở bài đọc gạch chân →
+                          </button>
+                        </div>
+                      </div>
                     </div>
                   </>
                 ) : (
@@ -1010,8 +1086,11 @@ export default function N1MasterApp() {
                       onClick={() => setPracticeMode("hub")}
                       className="inline-flex items-center gap-1.5 text-xs font-bold text-[#004646] dark:text-[#27c4b5] hover:underline cursor-pointer"
                     >
-                      <ArrowLeft className="w-4 h-4" /> Quay lại Trung Tâm Luyện Tập
+                      <ArrowLeft className="w-4 h-4" /> Quay lại Trung Tâm Luyện Tập (Cấu trúc JLPT)
                     </button>
+
+                    {/* PRACTICE MODE F: ĐỌC HIỂU JLPT CHUẨN (242 BÀI) */}
+                    {practiceMode === "dokkai" && <DokkaiPracticeView />}
 
                     {/* PRACTICE MODE E: ĐỌC DỊCH CHẠM HIỆN NGHĨA */}
                     {practiceMode === "tap_reading" && (
