@@ -1,0 +1,1872 @@
+[
+  {
+    "id": 1001,
+    "level": "N2",
+    "group_id": 1,
+    "question_number": 1,
+    "question": "先生が教室に入ってきた（ ）、みんなが急に静かになった。",
+    "options": [
+      "次第",
+      "とたん",
+      "最中",
+      "以来"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "先生が教室に入ってきたとたん、みんなが急に静かになった。",
+    "translation": "Thầy giáo vừa bước vào lớp là mọi người liền im bặt.",
+    "explanation": "Vế sau là sự việc bất ngờ xảy ra ngay sau khi hành động ở vế trước hoàn tất (thể た), nên chọn 「とたん」. 「次第 」 đi với V ます và vế sau là ý chí; 「最中」 phải đi với V ている hoặc N の; 「以 来」 phải đi với V て."
+  },
+  {
+    "id": 1002,
+    "level": "N2",
+    "group_id": 1,
+    "question_number": 2,
+    "question": "空港に着き（ ）、すぐにお電話いたします。",
+    "options": [
+      "とたん",
+      "次第",
+      "たびに",
+      "最中に"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "空港に着き次第 、すぐにお電話いたします。",
+    "translation": "Tôi sẽ gọi điện ngay khi đến sân bay.",
+    "explanation": "Vế sau là ý chí hướng về tương lai (お電話いたします) và động từ ở dạng V ます, nên chọn 「次第 」. 「とたん」 chỉ dùng với thể た và vế sau không có ý chí; 「たびに」 đi với V る; 「最中に」 đi với V ている."
+  },
+  {
+    "id": 1003,
+    "level": "N2",
+    "group_id": 1,
+    "question_number": 3,
+    "question": "先日ご来店いただいた（ ）、お忘れ物がございましたのでご連絡いたしました。",
+    "options": [
+      "次第",
+      "以来",
+      "際に",
+      "うちに"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "先日ご来店いただいた際に、お忘れ物がございましたのでご連絡いたしました。",
+    "translation": "Hôm trước khi quý khách ghé cửa hàng có để quên đồ, nên chúng tôi xin liên lạc.",
+    "explanation": "Cần cách nói trang trọng chỉ thời điểm của một hành động cụ thể (ご来店いただいた), nên chọn 「際に」. 「次第 」 đi với V ます; 「以来」 phải là 「て以来」; 「うちに」 chỉ khoảng thời gian trạng thái còn tiếp diễn, không hợp với hành động đã hoàn tất."
+  },
+  {
+    "id": 1004,
+    "level": "N2",
+    "group_id": 1,
+    "question_number": 4,
+    "question": "料理が冷めない（ ）、早く召し上がってください。",
+    "options": [
+      "たびに",
+      "以来",
+      "最中に",
+      "うちに"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "料理が冷めないうちに、早く召し上がってください。",
+    "translation": "Xin hãy dùng sớm khi món ăn còn chưa nguội.",
+    "explanation": "「冷めない」 + 「うちに」 nghĩa là làm việc gì đó trước khi trạng thái thay đổi, nên chọn 「う ちに」. Ba phương án còn lại không nối được với thể ない theo cách này và không có nghĩa \"tranh thủ\"."
+  },
+  {
+    "id": 1005,
+    "level": "N2",
+    "group_id": 1,
+    "question_number": 5,
+    "question": "彼は新しい携帯電話を買う（ ）、私に自慢げに見せに来る。",
+    "options": [
+      "たびに",
+      "とたん",
+      "以来",
+      "次第"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "彼は新しい携帯電話を買うたびに、私に自慢げに見せに来る。",
+    "translation": "Mỗi lần mua điện thoại mới, anh ấy lại đến khoe với tôi.",
+    "explanation": "Việc lặp đi lặp lại mỗi lần A xảy ra nên chọn 「たびに」 (V る + たびに). 「とたん」 đi với thể た và chỉ xảy ra một lần; 「以来」 đi với V て; 「次第 」 đi với V ます. 17"
+  },
+  {
+    "id": 1006,
+    "level": "N2",
+    "group_id": 1,
+    "question_number": 6,
+    "question": "日本に来て（ ）、一度も国へ帰っていない。",
+    "options": [
+      "次第",
+      "とたん",
+      "以来",
+      "最中"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "日本に来て以来、一度も国へ帰っていない。",
+    "translation": "Từ khi đến Nhật đến giờ tôi chưa về nước lần nào.",
+    "explanation": "Mốc ở quá khứ và trạng thái kéo dài đến hiện tại (一度も～ていない) nên chọn 「て以来」. 「次第 」 đi với V ます; 「とたん」 đi với thể た; 「最中」 đi với V ている."
+  },
+  {
+    "id": 1007,
+    "level": "N2",
+    "group_id": 1,
+    "question_number": 7,
+    "question": "新しい会社を設立する（ ）、多くの書類を準備しなければならなかった。",
+    "options": [
+      "最中に",
+      "に際して",
+      "以来",
+      "とたん"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "新しい会社を設立するに際して、多くの書類を準備しなければならなかった。",
+    "translation": "Khi thành lập công ty mới, chúng tôi đã phải chuẩn bị rất nhiều giấy tờ.",
+    "explanation": "Đây là việc trọng đại và vế sau nói về sự chuẩn bị, nên chọn 「に際して」 (V る + に際して). 「最中に」 phải đi với V ている; 「以来」 phải đi với V て; 「とたん」 phải đi với thể た."
+  },
+  {
+    "id": 1008,
+    "level": "N2",
+    "group_id": 1,
+    "question_number": 8,
+    "question": "発車のベルが鳴る（ ）、彼は電車に飛び乗った。",
+    "options": [
+      "たびに",
+      "以来",
+      "最中に",
+      "か鳴らないかのうちに"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "発車のベルが鳴るか鳴らないかのうちに、彼は電車に飛び乗った。",
+    "translation": "Chuông báo tàu chạy vừa reo là anh ấy đã nhảy lên tàu.",
+    "explanation": "Chuông chưa kịp reo xong thì hành động B đã xảy ra, ghép theo mẫu 「V る + か + V ない + かのうちに」. 「たびに」 diễn tả việc lặp lại, không hợp với một sự việc xảy ra một lần; 「以来」 phải đi với V て; 「最中に」 phải đi với V ている."
+  },
+  {
+    "id": 1009,
+    "level": "N2",
+    "group_id": 1,
+    "question_number": 9,
+    "question": "大事な試験の（ ）、突然、携帯電話が鳴り出してしまった。",
+    "options": [
+      "次第",
+      "以来",
+      "最中に",
+      "とたん"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "大事な試験の最中に、突然、携帯電話が鳴り出してしまった。",
+    "translation": "Đang giữa kỳ thi quan trọng thì điện thoại bỗng đổ chuông.",
+    "explanation": "「N の最中に」 nghĩa là đúng lúc A đang diễn ra thì có chuyện bất ngờ gây phiền, nên chọn 「最中に」. 「次第 」 và 「以来」 không đi trực tiếp với 「試験の」 theo nghĩa này; 「とたん」 phải đi với thể た."
+  },
+  {
+    "id": 1010,
+    "level": "N2",
+    "group_id": 1,
+    "question_number": 10,
+    "question": "母が入院した（ ）、私は毎日の食事に気をつけるようになった。",
+    "options": [
+      "たびに",
+      "ことをきっかけに",
+      "以来",
+      "最中に"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "母が入院したことをきっかけに、私は毎日の食事に気をつけるようになった。",
+    "translation": "Nhờ chuyện mẹ nhập viện mà tôi bắt đầu chú ý đến bữa ăn hằng ngày.",
+    "explanation": "Một sự kiện trở thành cơ hội làm thay đổi thói quen (ようになった) nên chọn 「ことをきっか けに」. 「たびに」 phải đi với V る và chỉ việc lặp lại; 「以来」 phải đi với V て; 「最中に」 phải đi với V ている. 18"
+  },
+  {
+    "id": 1011,
+    "level": "N2",
+    "group_id": 2,
+    "question_number": 1,
+    "question": "彼は日本語（ ）、中国語も話せる。",
+    "options": [
+      "に過ぎず",
+      "ばかりか",
+      "ばかりだ",
+      "に限って"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "彼は日本語ばかりか、中国語も話せる。",
+    "translation": "Anh ấy không những nói được tiếng Nhật mà còn nói được tiếng Trung.",
+    "explanation": "Vế sau thêm điều nặng hơn bằng 「も」 nên chọn 「ばかりか」. 「に過ぎず」 là \"chỉ là\" (hạ thấp); 「ばかりだ」 đi với động từ chỉ thay đổi xấu; 「に限って」 là \"chỉ riêng\"."
+  },
+  {
+    "id": 1012,
+    "level": "N2",
+    "group_id": 2,
+    "question_number": 2,
+    "question": "この店は料理がおいしい（ ）、値段も安い。",
+    "options": [
+      "ばかりに",
+      "に限って",
+      "に過ぎず",
+      "うえに"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "この店は料理がおいしいうえに、値段も安い。",
+    "translation": "Quán này món ăn vừa ngon lại còn rẻ.",
+    "explanation": "Cộng thêm một đặc điểm cùng hướng tích cực, đi với mệnh đề 「おいしい」 nên chọn 「う えに」. 「ばかりに」 nêu nguyên nhân gây hậu quả xấu; 「に限って」 và 「に過ぎず」 đi với danh từ."
+  },
+  {
+    "id": 1013,
+    "level": "N2",
+    "group_id": 2,
+    "question_number": 3,
+    "question": "社長（ ）、社員全員がパーティーに参加した。",
+    "options": [
+      "に限って",
+      "に過ぎず",
+      "をはじめ",
+      "ばかりだ"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "社長をはじめ、社員全員がパーティーに参加した。",
+    "translation": "Bắt đầu từ giám đốc, toàn thể nhân viên đều tham dự bữa tiệc.",
+    "explanation": "Nêu đại diện tiêu biểu (社長) của cả nhóm (社員全員) nên chọn 「をはじめ」. 「に限って」 là \"chỉ riêng\"; 「に過ぎず」 là hạ thấp; 「ばかりだ」 đi với động từ."
+  },
+  {
+    "id": 1014,
+    "level": "N2",
+    "group_id": 2,
+    "question_number": 4,
+    "question": "山田さん（ ）、そんなひどいことをするはずがない。",
+    "options": [
+      "に限って",
+      "に加えて",
+      "ばかりか",
+      "はもちろん"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "山田さんに限って、そんなひどいことをするはずがない。",
+    "translation": "Anh Yamada thì không đời nào làm chuyện tồi tệ như thế.",
+    "explanation": "Thể hiện niềm tin về một người cụ thể, vế sau là 「はずがない」 nên chọn 「に限って」. Các phương án còn lại là mẫu cộng thêm hoặc mở rộng, không hợp với vế phủ định mang tính tin tưởng."
+  },
+  {
+    "id": 1015,
+    "level": "N2",
+    "group_id": 2,
+    "question_number": 5,
+    "question": "連休（ ）、交通渋滞はほぼ毎週のように起きている。",
+    "options": [
+      "に限って",
+      "に過ぎず",
+      "に限らず",
+      "をはじめ"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "連休に限らず、交通渋滞はほぼ毎週のように起きている。",
+    "translation": "Không chỉ vào kỳ nghỉ dài, tình trạng kẹt xe hầu như tuần nào cũng xảy ra.",
+    "explanation": "Phạm vi được mở rộng ra cả những lúc khác (毎週のように) nên chọn 「に限らず」. 「に限 って」 là giới hạn nên mâu thuẫn với vế sau; 「に過ぎず」 và 「をはじめ」 không hợp nghĩa."
+  },
+  {
+    "id": 1016,
+    "level": "N2",
+    "group_id": 2,
+    "question_number": 6,
+    "question": "私はただのアルバイト（ ）、会社の方針を決める立場にはありません。",
+    "options": [
+      "さえ",
+      "に過ぎず",
+      "ばかりか",
+      "に限り"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "私はただのアルバイトに過ぎず、会社の方針を決める立場にはありません。",
+    "translation": "Tôi chỉ là nhân viên làm thêm, không ở vị trí quyết định phương châm của công ty.",
+    "explanation": "Tự hạ thấp mình (\"chỉ là\") nên chọn 「に過ぎず」. 「さえ」 nêu ví dụ cực đoan; 「ばかりか」 là \"không những ... mà còn\"; 「に限り」 là \"chỉ giới hạn với\". 31"
+  },
+  {
+    "id": 1017,
+    "level": "N2",
+    "group_id": 2,
+    "question_number": 7,
+    "question": "悲しすぎて、涙 （ ）出なかった。",
+    "options": [
+      "ばかり",
+      "ほど",
+      "に限り",
+      "さえ"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "悲しすぎて、涙さえ出なかった。",
+    "translation": "Buồn quá đến nước mắt cũng không chảy ra được.",
+    "explanation": "Ví dụ cực đoan (\"ngay cả nước mắt\") kèm vế phủ định nên chọn 「さえ」. 「ばかり」 là \"toàn là\"; 「ほど」 không tạo được nghĩa \"ngay cả\"; 「に限り」 không đi với danh từ này theo nghĩa đó."
+  },
+  {
+    "id": 1018,
+    "level": "N2",
+    "group_id": 2,
+    "question_number": 8,
+    "question": "弟は遊んで（ ）いて、少しも勉強しない。",
+    "options": [
+      "さえ",
+      "ばかり",
+      "ばかりか",
+      "に限り"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "弟は遊んでばかりいて、少しも勉強しない。",
+    "translation": "Em trai tôi cứ chơi mãi, chẳng chịu học chút nào.",
+    "explanation": "Dạng 「V てばかりいる」 nghĩa là cứ làm mãi một việc, sắc thái trách móc, nên chọn 「ばか り」. Các phương án còn lại không đi với 「遊んで＋いる」 theo nghĩa này."
+  },
+  {
+    "id": 1019,
+    "level": "N2",
+    "group_id": 2,
+    "question_number": 9,
+    "question": "台風（ ）、地震まで発生し、街は大きな被害を受けた。",
+    "options": [
+      "に限って",
+      "に加えて",
+      "に過ぎず",
+      "をはじめ"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "台風に加えて、地震まで発生し、街は大きな被害を受けた。",
+    "translation": "Thêm vào bão, động đất cũng xảy ra, khiến thành phố chịu thiệt hại lớn.",
+    "explanation": "Cộng thêm một yếu tố mới cùng hướng tiêu cực nên chọn 「に加えて」. 「に限って」 là giới hạn; 「に過ぎず」 là hạ thấp; 「をはじめ」 là nêu đại diện của nhóm, không hợp với \"まで発生し\"."
+  },
+  {
+    "id": 1020,
+    "level": "N2",
+    "group_id": 2,
+    "question_number": 10,
+    "question": "この映画は子ども（ ）、大人にも人気がある。",
+    "options": [
+      "に限って",
+      "に過ぎず",
+      "ばかり",
+      "はもちろん"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "この映画は子どもはもちろん、大人にも人気がある。",
+    "translation": "Bộ phim này trẻ con đương nhiên thích, người lớn cũng yêu thích.",
+    "explanation": "A là điều hiển nhiên, B (大人にも) là điều thêm vào nên chọn 「はもちろん」. 「に限って」 mâu thuẫn với vế sau vì giới hạn đối tượng; 「に過ぎず」 là hạ thấp; 「ばかり」 không tạo được cấu trúc mở rộng với 「にも」. 32"
+  },
+  {
+    "id": 1021,
+    "level": "N2",
+    "group_id": 3,
+    "question_number": 1,
+    "question": "調査の結果 （ ）、新しい制度が作られた。",
+    "options": [
+      "に基づいて",
+      "によると",
+      "にわたって",
+      "を通じて"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "調査の結果に基づいて、新しい制度が作られた。",
+    "translation": "Dựa trên kết quả điều tra, một chế độ mới đã được xây dựng.",
+    "explanation": "Lấy kết quả điều tra làm căn cứ để làm việc B nên chọn 「に基づいて」. 「によると」 phải kết thúc bằng dạng truyền đạt (そうだ・らしい); 「にわたって」 chỉ phạm vi dài rộng; 「を通じて」 là thông qua."
+  },
+  {
+    "id": 1022,
+    "level": "N2",
+    "group_id": 3,
+    "question_number": 2,
+    "question": "兄は自分が失敗した経験（ ）、この本を書いた。",
+    "options": [
+      "にわたって",
+      "をもとに",
+      "によると",
+      "に応じて"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "兄は自分が失敗した経験をもとに、この本を書いた。",
+    "translation": "Anh tôi đã viết cuốn sách này dựa trên kinh nghiệm thất bại của mình.",
+    "explanation": "Dùng kinh nghiệm làm chất liệu để tạo ra tác phẩm mới nên chọn 「をもとに」. 「にわたっ て」 chỉ khoảng dài; 「によると」 là nguồn tin truyền đạt; 「に応じて」 là điều chỉnh theo mức độ, nhu cầu."
+  },
+  {
+    "id": 1023,
+    "level": "N2",
+    "group_id": 3,
+    "question_number": 3,
+    "question": "説明書（ ）、家具を組み立てた。",
+    "options": [
+      "によると",
+      "にわたって",
+      "からすると",
+      "のとおりに"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "説明書のとおりに、家具を組み立てた。",
+    "translation": "Tôi đã lắp đồ nội thất đúng theo sách hướng dẫn.",
+    "explanation": "Làm giống hệt như chỉ dẫn trong sách nên chọn 「のとおりに」. 「によると」 phải kết thúc bằng dạng truyền đạt; 「にわたって」 chỉ phạm vi; 「からすると」 là căn cứ để phán đoán."
+  },
+  {
+    "id": 1024,
+    "level": "N2",
+    "group_id": 3,
+    "question_number": 4,
+    "question": "会社の方針 （ ）、新しい事業計画を立てた。",
+    "options": [
+      "を通じて",
+      "にわたって",
+      "に沿って",
+      "によると"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "会社の方針に沿って、新しい事業計画を立てた。",
+    "translation": "Chúng tôi đã lập kế hoạch kinh doanh mới theo đúng phương châm của công ty.",
+    "explanation": "Làm đúng theo phương châm, đường hướng nên chọn 「に沿って」. 「を通じて」 là thông qua hoặc suốt; 「にわたって」 chỉ phạm vi; 「によると」 là nguồn tin."
+  },
+  {
+    "id": 1025,
+    "level": "N2",
+    "group_id": 3,
+    "question_number": 5,
+    "question": "お客様のご要望（ ）、サイズをお選びいただけます。",
+    "options": [
+      "にわたって",
+      "に応じて",
+      "によると",
+      "のとおり"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "お客様のご要望に応じて、サイズをお選びいただけます。",
+    "translation": "Quý khách có thể chọn kích cỡ tùy theo yêu cầu.",
+    "explanation": "Điều chỉnh B (chọn kích cỡ) cho hợp với nhu cầu A nên chọn 「に応じて」. 「にわたって」 chỉ phạm vi dài rộng; 「によると」 là nguồn tin; 「のとおり」 là làm giống hệt. 45"
+  },
+  {
+    "id": 1026,
+    "level": "N2",
+    "group_id": 3,
+    "question_number": 6,
+    "question": "国（ ）、結婚に関する習慣は大きく違う。",
+    "options": [
+      "によって",
+      "を通じて",
+      "に沿って",
+      "に基づいて"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "国によって、結婚に関する習慣は大きく違う。",
+    "translation": "Tùy từng nước mà phong tục liên quan đến hôn nhân khác nhau rất nhiều.",
+    "explanation": "Mỗi trường hợp A khác nhau thì B khác nhau nên chọn 「によって」. 「を通じて」 là thông qua hoặc suốt; 「に沿って」 là làm theo đường hướng; 「に基づいて」 là dựa trên căn cứ."
+  },
+  {
+    "id": 1027,
+    "level": "N2",
+    "group_id": 3,
+    "question_number": 7,
+    "question": "天気予報（ ）、明日は台風が上陸するそうだ。",
+    "options": [
+      "に応じて",
+      "をもとに",
+      "によると",
+      "に沿って"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "天気予報によると、明日は台風が上陸するそうだ。",
+    "translation": "Theo dự báo thời tiết, ngày mai bão sẽ đổ bộ.",
+    "explanation": "Nêu nguồn tin rồi truyền đạt bằng 「そうだ」 nên chọn 「によると」. 「に応じて」 là điều chỉnh theo tình hình; 「をもとに」 là lấy làm chất liệu; 「に沿って」 là làm theo đường hướng."
+  },
+  {
+    "id": 1028,
+    "level": "N2",
+    "group_id": 3,
+    "question_number": 8,
+    "question": "彼の話し方（ ）、まだ私に怒っているようだ。",
+    "options": [
+      "を通じて",
+      "にわたって",
+      "のとおり",
+      "からすると"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "彼の話し方からすると、まだ私に怒っているようだ。",
+    "translation": "Xét từ cách nói chuyện của anh ấy thì có vẻ vẫn còn giận tôi.",
+    "explanation": "Lấy cách nói chuyện làm căn cứ để suy đoán nên chọn 「からすると」. 「を通じて」 là thông qua hoặc suốt; 「にわたって」 chỉ phạm vi; 「のとおり」 là làm đúng như."
+  },
+  {
+    "id": 1029,
+    "level": "N2",
+    "group_id": 3,
+    "question_number": 9,
+    "question": "この祭りは、三日間（ ）盛大に行われる。",
+    "options": [
+      "に応じて",
+      "にわたって",
+      "によると",
+      "に基づいて"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "この祭りは、三日間にわたって盛大に行われる。",
+    "translation": "Lễ hội này được tổ chức long trọng suốt ba ngày.",
+    "explanation": "Sự việc kéo dài suốt một khoảng thời gian (三日間) nên chọn 「にわたって」. 「に応じて」 là điều chỉnh theo nhu cầu; 「によると」 là nguồn tin; 「に基づいて」 là dựa trên căn cứ."
+  },
+  {
+    "id": 1030,
+    "level": "N2",
+    "group_id": 3,
+    "question_number": 10,
+    "question": "友人（ ）、今の会社を紹介してもらった。",
+    "options": [
+      "に沿って",
+      "によると",
+      "を通じて",
+      "のとおり"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "友人を通じて、今の会社を紹介してもらった。",
+    "translation": "Tôi được giới thiệu vào công ty hiện tại thông qua một người bạn.",
+    "explanation": "Người bạn đóng vai trò trung gian nên chọn 「を通じて」. 「に沿って」 là làm đúng theo; 「によると」 là nguồn tin truyền đạt; 「のとおり」 là làm giống hệt. 46"
+  },
+  {
+    "id": 1031,
+    "level": "N2",
+    "group_id": 4,
+    "question_number": 1,
+    "question": "先生（ ）、失礼なことを言ってはいけない。",
+    "options": [
+      "について",
+      "に対して",
+      "にとって",
+      "として"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "先生に対して、失礼なことを言ってはいけない。",
+    "translation": "Không được nói những điều thất lễ với thầy cô.",
+    "explanation": "Hành động (nói) hướng tới đối tượng là thầy cô nên chọn 「に対して」. 「について」 là chủ đề; 「にとって」 là lập trường người đánh giá; 「として」 là tư cách."
+  },
+  {
+    "id": 1032,
+    "level": "N2",
+    "group_id": 4,
+    "question_number": 2,
+    "question": "遺産 （ ）、兄弟が裁判で争っている。",
+    "options": [
+      "をめぐって",
+      "にとって",
+      "として",
+      "にしては"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "遺産をめぐって、兄弟が裁判で争っている。",
+    "translation": "Anh em đang kiện tụng tranh giành nhau về di sản.",
+    "explanation": "Có tranh cãi xoay quanh một vấn đề trung tâm nên chọn 「をめぐって」. Các lựa chọn còn lại không có nghĩa \"xoay quanh vấn đề tranh cãi\"."
+  },
+  {
+    "id": 1033,
+    "level": "N2",
+    "group_id": 4,
+    "question_number": 3,
+    "question": "私（ ）、この仕事は人生で一番大切なものだ。",
+    "options": [
+      "に対して",
+      "について",
+      "にとって",
+      "をめぐって"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "私にとって、この仕事は人生で一番大切なものだ。",
+    "translation": "Đối với tôi, công việc này là điều quan trọng nhất đời.",
+    "explanation": "Nêu lập trường của người cảm nhận để đánh giá giá trị nên chọn 「にとって」. 「に対して」 là hướng hành động tới đối tượng; 「について」 là chủ đề; 「をめぐって」 là tranh cãi."
+  },
+  {
+    "id": 1034,
+    "level": "N2",
+    "group_id": 4,
+    "question_number": 4,
+    "question": "彼は医者（ ）、地域の人々に信頼されている。",
+    "options": [
+      "にとって",
+      "として",
+      "に関して",
+      "に対して"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "彼は医者として、地域の人々に信頼されている。",
+    "translation": "Với tư cách là bác sĩ, anh ấy được người dân trong vùng tin cậy.",
+    "explanation": "Chỉ tư cách, vai trò nên chọn 「として」. 「にとって」 là lập trường người đánh giá; 「に関 して」 là chủ đề; 「に対して」 là đối tượng."
+  },
+  {
+    "id": 1035,
+    "level": "N2",
+    "group_id": 4,
+    "question_number": 5,
+    "question": "この件（ ）、後ほど担当者からご説明いたします。",
+    "options": [
+      "にしては",
+      "にとって",
+      "として",
+      "に関しまして"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "この件に関しまして、後ほど担当者からご説明いたします。",
+    "translation": "Về việc này, lát nữa người phụ trách sẽ giải thích.",
+    "explanation": "Nêu chủ đề một cách trang trọng nên chọn 「に関しまして」(dạng lịch sự của 「に関して」). Các lựa chọn còn lại không chỉ chủ đề."
+  },
+  {
+    "id": 1036,
+    "level": "N2",
+    "group_id": 4,
+    "question_number": 6,
+    "question": "旅行の話（ ）、来月友達と台湾へ行くんです。",
+    "options": [
+      "といえば",
+      "にとって",
+      "をめぐって",
+      "にしては"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "旅行の話といえば、来月友達と台湾へ行くんです。",
+    "translation": "Nhắc đến chuyện du lịch mới nhớ, tháng sau tôi sẽ cùng bạn đi Đài Loan.",
+    "explanation": "Nắm lấy chủ đề trong hội thoại để liên tưởng nên chọn 「といえば」. Các lựa chọn còn lại không có chức năng chuyển chủ đề. 59"
+  },
+  {
+    "id": 1037,
+    "level": "N2",
+    "group_id": 4,
+    "question_number": 7,
+    "question": "彼は初心者（ ）、ずいぶん上手にギターを弾く。",
+    "options": [
+      "にとって",
+      "に対して",
+      "をめぐって",
+      "にしては"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "彼は初心者にしては、ずいぶん上手にギターを弾く。",
+    "translation": "So với một người mới bắt đầu thì anh ấy chơi guitar rất giỏi.",
+    "explanation": "Kết quả khác với kỳ vọng từ tiêu chuẩn \"người mới\" nên chọn 「にしては」. Các lựa chọn còn lại không diễn tả sự trái với kỳ vọng."
+  },
+  {
+    "id": 1038,
+    "level": "N2",
+    "group_id": 4,
+    "question_number": 8,
+    "question": "この店は値段が高い（ ）、あまりおいしくない。",
+    "options": [
+      "によって",
+      "わりに",
+      "として",
+      "について"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "この店は値段が高いわりに、あまりおいしくない。",
+    "translation": "Quán này so với giá đắt thì không ngon lắm.",
+    "explanation": "Mức độ trái với kỳ vọng suy ra từ giá cả nên chọn 「わりに」 (đứng sau tính từ い). Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1039,
+    "level": "N2",
+    "group_id": 4,
+    "question_number": 9,
+    "question": "兄が活発な（ ）、弟はとてもおとなしい。",
+    "options": [
+      "にとって",
+      "のに対して",
+      "に関して",
+      "として"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "兄が活発なのに対して、弟はとてもおとなしい。",
+    "translation": "Anh trai thì hoạt bát, trái lại em trai rất hiền.",
+    "explanation": "Đối chiếu hai vế trái ngược nên chọn 「のに対して」. Các lựa chọn còn lại không dùng để đối chiếu."
+  },
+  {
+    "id": 1040,
+    "level": "N2",
+    "group_id": 4,
+    "question_number": 10,
+    "question": "残念な（ ）、台風で花火大会が中止になった。",
+    "options": [
+      "ことに",
+      "ものを",
+      "にとって",
+      "について"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "残念なことに、台風で花火大会が中止になった。",
+    "translation": "Thật đáng tiếc, lễ hội pháo hoa đã bị hủy vì bão.",
+    "explanation": "Từ chỉ cảm xúc rồi nêu sự việc nên chọn 「ことに」(残念なことに). Các lựa chọn còn lại không tạo thành cấu trúc bày tỏ cảm xúc trước sự việc. 60"
+  },
+  {
+    "id": 1041,
+    "level": "N2",
+    "group_id": 5,
+    "question_number": 1,
+    "question": "先生が丁寧に教えてくれた（ ）、試験に合格できた。",
+    "options": [
+      "せいで",
+      "おかげで",
+      "ばかりに",
+      "ものだから"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "先生が丁寧に教えてくれたおかげで、試験に合格できた。",
+    "translation": "Nhờ thầy dạy tận tình mà tôi đã thi đỗ.",
+    "explanation": "Kết quả tốt, biết ơn nguyên nhân nên chọn 「おかげで」. Các lựa chọn còn lại dùng cho kết quả xấu hoặc biện hộ."
+  },
+  {
+    "id": 1042,
+    "level": "N2",
+    "group_id": 5,
+    "question_number": 2,
+    "question": "電車が遅れた（ ）、会議に遅刻してしまった。",
+    "options": [
+      "おかげで",
+      "せいで",
+      "だけに",
+      "からには"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "電車が遅れたせいで、会議に遅刻してしまった。",
+    "translation": "Vì tàu trễ nên tôi bị muộn cuộc họp.",
+    "explanation": "Kết quả xấu kèm đổ lỗi nên chọn 「せいで」. 「おかげで」 là kết quả tốt; 「だけに」 là kết quả tương xứng; 「からには」 dẫn tới quyết tâm."
+  },
+  {
+    "id": 1043,
+    "level": "N2",
+    "group_id": 5,
+    "question_number": 3,
+    "question": "台風が近づいている（ ）、飛行機が欠航になった。",
+    "options": [
+      "ために",
+      "ものだから",
+      "ばかりに",
+      "からには"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "台風が近づいているために、飛行機が欠航になった。",
+    "translation": "Vì bão đang tới gần nên chuyến bay đã bị hủy.",
+    "explanation": "Nguyên nhân khách quan, văn viết nên chọn 「ために」. 「ものだから」 là biện hộ; 「ばか りに」 là hối tiếc; 「からには」 là nghĩa vụ."
+  },
+  {
+    "id": 1044,
+    "level": "N2",
+    "group_id": 5,
+    "question_number": 4,
+    "question": "彼は専門家（ ）、この問題にとても詳しい。",
+    "options": [
+      "のおかげで",
+      "のせいで",
+      "だけに",
+      "ばかりに"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "彼は専門家だけに、この問題にとても詳しい。",
+    "translation": "Anh ấy là chuyên gia nên quả đúng là rất am hiểu vấn đề này.",
+    "explanation": "Kết quả tương xứng với đặc điểm (chuyên gia) nên chọn 「だけに」. Các lựa chọn còn lại không có nghĩa \"đúng như kỳ vọng\"."
+  },
+  {
+    "id": 1045,
+    "level": "N2",
+    "group_id": 5,
+    "question_number": 5,
+    "question": "この川は流れが速い（ ）、「暴れ川」と呼ばれている。",
+    "options": [
+      "ことから",
+      "ばかりに",
+      "せいで",
+      "ものだから"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "この川は流れが速いことから、「暴れ川」と呼ばれている。",
+    "translation": "Vì dòng chảy xiết nên con sông này được gọi là \"sông dữ\".",
+    "explanation": "Nêu căn cứ cho tên gọi nên chọn 「ことから」. Các lựa chọn còn lại không giải thích nguồn gốc tên gọi."
+  },
+  {
+    "id": 1046,
+    "level": "N2",
+    "group_id": 5,
+    "question_number": 6,
+    "question": "寝坊した（ ）、遅れてしまいました。すみません。",
+    "options": [
+      "せいで",
+      "ものですから",
+      "からには",
+      "おかげで"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "寝坊したものですから、遅れてしまいました。すみません。",
+    "translation": "Vì tôi ngủ quên nên đến muộn. Xin lỗi anh/chị.",
+    "explanation": "Biện hộ khi xin lỗi nên chọn 「ものですから」. 「せいで」 là đổ lỗi; 「からには」 dẫn đến nghĩa vụ; 「おかげで」 là kết quả tốt. 73"
+  },
+  {
+    "id": 1047,
+    "level": "N2",
+    "group_id": 5,
+    "question_number": 7,
+    "question": "緊張の（ ）、頭が真っ白になってしまった。",
+    "options": [
+      "おかげで",
+      "ように",
+      "あまり",
+      "ばかりに"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "緊張のあまり、頭が真っ白になってしまった。",
+    "translation": "Vì quá căng thẳng nên đầu óc tôi trở nên trống rỗng.",
+    "explanation": "Cảm xúc quá mạnh dẫn đến kết quả bất thường nên chọn 「あまり」(N のあまり). Các lựa chọn còn lại không đi với 「の」 theo nghĩa này."
+  },
+  {
+    "id": 1048,
+    "level": "N2",
+    "group_id": 5,
+    "question_number": 8,
+    "question": "学生である（ ）、勉強を第一に考えるべきだ。",
+    "options": [
+      "せいで",
+      "以上",
+      "ばかりに",
+      "ために"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "学生である以上、勉強を第一に考えるべきだ。",
+    "translation": "Đã là học sinh thì nên đặt việc học lên hàng đầu.",
+    "explanation": "Đã là tình huống A thì có nghĩa vụ B nên chọn 「以上」. Các lựa chọn còn lại không dẫn đến nghĩa vụ."
+  },
+  {
+    "id": 1049,
+    "level": "N2",
+    "group_id": 5,
+    "question_number": 9,
+    "question": "やると決めた（ ）、最後まで頑張るつもりだ。",
+    "options": [
+      "ばかりに",
+      "せいで",
+      "おかげで",
+      "からには"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "やると決めたからには、最後まで頑張るつもりだ。",
+    "translation": "Đã quyết làm thì tôi định cố gắng đến cùng.",
+    "explanation": "Đã vào tình thế A thì phải làm B đến cùng nên chọn 「からには」. Các lựa chọn còn lại là nguyên nhân kết quả xấu hoặc tốt."
+  },
+  {
+    "id": 1050,
+    "level": "N2",
+    "group_id": 5,
+    "question_number": 10,
+    "question": "うそをついた（ ）、友達に信じてもらえなくなった。",
+    "options": [
+      "おかげで",
+      "ばかりに",
+      "ものだから",
+      "からには"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "うそをついたばかりに、友達に信じてもらえなくなった。",
+    "translation": "Chỉ vì nói dối mà tôi không còn được bạn tin nữa.",
+    "explanation": "Chỉ một nguyên nhân dẫn đến kết quả xấu kèm hối tiếc nên chọn 「ばかりに」. 「おかげで」 là kết quả tốt; 「ものだから」 là biện hộ; 「からには」 là nghĩa vụ. 74"
+  },
+  {
+    "id": 1051,
+    "level": "N2",
+    "group_id": 6,
+    "question_number": 1,
+    "question": "年をとる（ ）、体力が落ちてきた。",
+    "options": [
+      "ばかり",
+      "につれて",
+      "かたわら",
+      "反面"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "年をとるにつれて、体力が落ちてきた。",
+    "translation": "Càng lớn tuổi thì thể lực càng giảm.",
+    "explanation": "Biến đổi tự nhiên song song nên chọn 「につれて」. Các lựa chọn còn lại không diễn tả biến đổi tỷ lệ."
+  },
+  {
+    "id": 1052,
+    "level": "N2",
+    "group_id": 6,
+    "question_number": 2,
+    "question": "先生の指示（ ）、実験を進めてください。",
+    "options": [
+      "につれて",
+      "とともに",
+      "にしたがって",
+      "かたわら"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "先生の指示にしたがって、実験を進めてください。",
+    "translation": "Hãy tiến hành thí nghiệm theo chỉ dẫn của thầy.",
+    "explanation": "Làm theo chỉ dẫn nên chọn 「にしたがって」. 「につれて」 chỉ biến đổi tự nhiên; 「ととも に」 là cùng với; 「かたわら」 là nghề phụ."
+  },
+  {
+    "id": 1053,
+    "level": "N2",
+    "group_id": 6,
+    "question_number": 3,
+    "question": "科学の進歩（ ）、生活はとても便利になった。",
+    "options": [
+      "かたわら",
+      "とともに",
+      "反面",
+      "に対して"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "科学の進歩とともに、生活はとても便利になった。",
+    "translation": "Cùng với tiến bộ khoa học, cuộc sống trở nên tiện lợi.",
+    "explanation": "Biến đổi song song, trang trọng nên chọn 「とともに」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1054,
+    "level": "N2",
+    "group_id": 6,
+    "question_number": 4,
+    "question": "人口の増加（ ）、交通問題が深刻になった。",
+    "options": [
+      "に伴って",
+      "かたわら",
+      "とたん",
+      "つつ"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "人口の増加に伴って、交通問題が深刻になった。",
+    "translation": "Cùng với dân số tăng, vấn đề giao thông trở nên nghiêm trọng.",
+    "explanation": "Thay đổi lớn kéo theo thay đổi khác nên chọn 「に伴って」. Các lựa chọn còn lại không có nghĩa \"kéo theo\"."
+  },
+  {
+    "id": 1055,
+    "level": "N2",
+    "group_id": 6,
+    "question_number": 5,
+    "question": "練習すれば（ ）、上手になる。",
+    "options": [
+      "するほど",
+      "するから",
+      "するまで",
+      "するより"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "練習すればするほど、上手になる。",
+    "translation": "Càng luyện tập thì càng giỏi.",
+    "explanation": "Mẫu 「ば～ほど」 yêu cầu lặp lại động từ nên chọn 「するほど」. Các lựa chọn còn lại không tạo thành cấu trúc này."
+  },
+  {
+    "id": 1056,
+    "level": "N2",
+    "group_id": 6,
+    "question_number": 6,
+    "question": "インターネットは便利な（ ）、危険もある。",
+    "options": [
+      "一方",
+      "おかげ",
+      "せい",
+      "とおり"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "インターネットは便利な一方、危険もある。",
+    "translation": "Internet tiện lợi nhưng mặt khác cũng có nguy hiểm.",
+    "explanation": "Hai mặt song song nên chọn 「一方」. Các lựa chọn còn lại không có nghĩa này. 87"
+  },
+  {
+    "id": 1057,
+    "level": "N2",
+    "group_id": 6,
+    "question_number": 7,
+    "question": "この車はデザインがいい（ ）、燃費が悪い。",
+    "options": [
+      "かたわら",
+      "反面",
+      "とたん",
+      "つつある"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "この車はデザインがいい反面、燃費が悪い。",
+    "translation": "Chiếc xe này thiết kế đẹp nhưng mặt khác tốn xăng.",
+    "explanation": "Cùng một đối tượng có hai mặt trái ngược nên chọn 「反面」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1058,
+    "level": "N2",
+    "group_id": 6,
+    "question_number": 8,
+    "question": "彼は会社で働く（ ）、小説を書き続けている。",
+    "options": [
+      "反面",
+      "とたん",
+      "かたわら",
+      "ばかりに"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "彼は会社で働くかたわら、小説を書き続けている。",
+    "translation": "Anh ấy vừa làm ở công ty vừa tiếp tục viết tiểu thuyết.",
+    "explanation": "Hai hoạt động lâu dài, có chính phụ nên chọn 「かたわら」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1059,
+    "level": "N2",
+    "group_id": 6,
+    "question_number": 9,
+    "question": "日本では、高齢化が進み（ ）。",
+    "options": [
+      "つつある",
+      "ばかりだ",
+      "ほどだ",
+      "ながらだ"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "日本では、高齢化が進みつつある。",
+    "translation": "Ở Nhật Bản, già hóa dân số đang dần tiến triển.",
+    "explanation": "Quá trình thay đổi đang tiến triển nên chọn 「つつある」(đi với thể ます bỏ ます). Các lựa chọn còn lại không đúng cấu trúc."
+  },
+  {
+    "id": 1060,
+    "level": "N2",
+    "group_id": 6,
+    "question_number": 10,
+    "question": "ベルが鳴る（ ）、学生たちが立ち上がった。",
+    "options": [
+      "反面",
+      "以上",
+      "かたわら",
+      "と同時に"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "ベルが鳴ると同時に、学生たちが立ち上がった。",
+    "translation": "Chuông vừa reo thì các sinh viên đồng loạt đứng dậy.",
+    "explanation": "Hai sự việc xảy ra cùng lúc nên chọn 「と同時に」. Các lựa chọn còn lại không chỉ sự đồng thời. 88"
+  },
+  {
+    "id": 1061,
+    "level": "N2",
+    "group_id": 7,
+    "question_number": 1,
+    "question": "宝くじが当たった（ ）、何を買いたいですか。",
+    "options": [
+      "としたら",
+      "ものなら",
+      "ようでは",
+      "てはじめて"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "宝くじが当たったとしたら、何を買いたいですか。",
+    "translation": "Nếu giả sử trúng xổ số thì bạn muốn mua gì?",
+    "explanation": "Đặt giả định rồi hỏi nên chọn 「としたら」. Các lựa chọn còn lại không phải giả định để suy nghĩ."
+  },
+  {
+    "id": 1062,
+    "level": "N2",
+    "group_id": 7,
+    "question_number": 2,
+    "question": "もう一度やり直せる（ ）、やり直したい。",
+    "options": [
+      "としたら",
+      "ものなら",
+      "限り",
+      "ようでは"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "もう一度やり直せるものなら、やり直したい。",
+    "translation": "Nếu có thể làm lại thì tôi muốn làm lại.",
+    "explanation": "Ước muốn về việc khó xảy ra nên chọn 「ものなら」. Các lựa chọn còn lại không có sắc thái này."
+  },
+  {
+    "id": 1063,
+    "level": "N2",
+    "group_id": 7,
+    "question_number": 3,
+    "question": "実際に食べてみない（ ）、味は分からない。",
+    "options": [
+      "ことには",
+      "ものなら",
+      "たところで",
+      "てはじめて"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "実際に食べてみないことには、味は分からない。",
+    "translation": "Nếu không ăn thử thật thì không biết vị.",
+    "explanation": "Điều kiện tiên quyết, vế sau phủ định nên chọn 「ことには」. Các lựa chọn còn lại không có cấu trúc này."
+  },
+  {
+    "id": 1064,
+    "level": "N2",
+    "group_id": 7,
+    "question_number": 4,
+    "question": "毎日遅刻する（ ）、信頼されないよ。",
+    "options": [
+      "ようでは",
+      "ものなら",
+      "たところで",
+      "限り"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "毎日遅刻するようでは、信頼されないよ。",
+    "translation": "Nếu ngày nào cũng đi muộn thì sẽ không được tin tưởng.",
+    "explanation": "Phê phán tình trạng xấu nên chọn 「ようでは」. Các lựa chọn còn lại không phù hợp."
+  },
+  {
+    "id": 1065,
+    "level": "N2",
+    "group_id": 7,
+    "question_number": 5,
+    "question": "時間（ ）あれば、旅行に行きたい。",
+    "options": [
+      "さえ",
+      "ばかり",
+      "だけ",
+      "ほど"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "時間さえあれば、旅行に行きたい。",
+    "translation": "Chỉ cần có thời gian là tôi muốn đi du lịch.",
+    "explanation": "Điều kiện tối thiểu nên chọn 「さえ」(さえ～ば). Các lựa chọn còn lại không tạo thành cấu trúc này."
+  },
+  {
+    "id": 1066,
+    "level": "N2",
+    "group_id": 7,
+    "question_number": 6,
+    "question": "たとえ失敗した（ ）、あきらめない。",
+    "options": [
+      "としても",
+      "ものなら",
+      "ことには",
+      "限り"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "たとえ失敗したとしても、あきらめない。",
+    "translation": "Dù có thất bại thì tôi cũng không bỏ cuộc.",
+    "explanation": "Nhượng bộ giả định nên chọn 「としても」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1067,
+    "level": "N2",
+    "group_id": 7,
+    "question_number": 7,
+    "question": "いくら謝った（ ）、許してもらえないだろう。",
+    "options": [
+      "ところで",
+      "ものなら",
+      "限り",
+      "はじめて"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "いくら謝ったところで、許してもらえないだろう。",
+    "translation": "Dù có xin lỗi bao nhiêu thì có lẽ cũng không được tha thứ.",
+    "explanation": "Hành động vô ích nên chọn 「ところで」(たところで). Các lựa chọn còn lại không có nghĩa này. 101"
+  },
+  {
+    "id": 1068,
+    "level": "N2",
+    "group_id": 7,
+    "question_number": 8,
+    "question": "本人が謝らない（ ）、許すつもりはない。",
+    "options": [
+      "とすれば",
+      "ものなら",
+      "限り",
+      "としても"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "本人が謝らない限り、許すつもりはない。",
+    "translation": "Chừng nào đương sự chưa xin lỗi thì tôi không có ý định tha thứ.",
+    "explanation": "Điều kiện chưa thay đổi nên chọn 「限り」(ない限り). Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1069,
+    "level": "N2",
+    "group_id": 7,
+    "question_number": 9,
+    "question": "私が生きている（ ）、あなたを守ります。",
+    "options": [
+      "ものなら",
+      "としても",
+      "たところで",
+      "限り"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "私が生きている限り、あなたを守ります。",
+    "translation": "Chừng nào tôi còn sống, tôi sẽ bảo vệ bạn.",
+    "explanation": "Chừng nào điều kiện còn tiếp tục nên chọn 「限り」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1070,
+    "level": "N2",
+    "group_id": 7,
+    "question_number": 10,
+    "question": "親になって（ ）、親の気持ちが分かった。",
+    "options": [
+      "ところで",
+      "はじめて",
+      "ものなら",
+      "ようでは"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "親になってはじめて、親の気持ちが分かった。",
+    "translation": "Chỉ khi làm cha mẹ tôi mới hiểu tâm trạng của cha mẹ.",
+    "explanation": "Chỉ sau khi trải qua mới nhận ra nên chọn 「はじめて」. Các lựa chọn còn lại không có nghĩa này. 102"
+  },
+  {
+    "id": 1071,
+    "level": "N2",
+    "group_id": 8,
+    "question_number": 1,
+    "question": "雨（ ）、多くの人が集まった。",
+    "options": [
+      "にもかかわらず",
+      "のおかげで",
+      "ばかりに",
+      "ものだから"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "雨にもかかわらず、多くの人が集まった。",
+    "translation": "Mặc dù trời mưa nhưng rất nhiều người đã tụ tập.",
+    "explanation": "Kết quả trái kỳ vọng, trang trọng nên chọn 「にもかかわらず」. Các lựa chọn còn lại là nguyên nhân."
+  },
+  {
+    "id": 1072,
+    "level": "N2",
+    "group_id": 8,
+    "question_number": 2,
+    "question": "車を買った（ ）、乗る時間がない。",
+    "options": [
+      "ものの",
+      "ばかりに",
+      "からには",
+      "せいで"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "車を買ったものの、乗る時間がない。",
+    "translation": "Tuy đã mua xe nhưng tôi không có thời gian đi.",
+    "explanation": "Thừa nhận A nhưng thực tế chưa như kỳ vọng nên chọn 「ものの」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1073,
+    "level": "N2",
+    "group_id": 8,
+    "question_number": 3,
+    "question": "春（ ）、まだ朝晩は寒い。",
+    "options": [
+      "とあれば",
+      "とはいえ",
+      "ともなると",
+      "とあって"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "春とはいえ、まだ朝晩は寒い。",
+    "translation": "Tuy nói là mùa xuân nhưng sáng tối vẫn lạnh.",
+    "explanation": "Thừa nhận rồi phản biện nên chọn 「とはいえ」. Các lựa chọn còn lại không có nghĩa nhượng bộ này."
+  },
+  {
+    "id": 1074,
+    "level": "N2",
+    "group_id": 8,
+    "question_number": 4,
+    "question": "知っている（ ）、教えてくれない。",
+    "options": [
+      "くせに",
+      "おかげで",
+      "ものだから",
+      "あまり"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "知っているくせに、教えてくれない。",
+    "translation": "Biết thừa rồi mà lại không chịu nói.",
+    "explanation": "Phê phán, bất mãn nên chọn 「くせに」. Các lựa chọn còn lại không có sắc thái này."
+  },
+  {
+    "id": 1075,
+    "level": "N2",
+    "group_id": 8,
+    "question_number": 5,
+    "question": "悪いと知り（ ）、うそをついてしまった。",
+    "options": [
+      "つつ",
+      "ものの",
+      "ばかりに",
+      "ために"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "悪いと知りつつ、うそをついてしまった。",
+    "translation": "Biết là sai nhưng vẫn nói dối.",
+    "explanation": "Biết mà vẫn làm, kèm áy náy nên chọn 「つつ」. Các lựa chọn còn lại không đi với thể ます như vậy."
+  },
+  {
+    "id": 1076,
+    "level": "N2",
+    "group_id": 8,
+    "question_number": 6,
+    "question": "日本語が話せる（ ）、挨拶程度だ。",
+    "options": [
+      "といっても",
+      "だけに",
+      "ばかりに",
+      "ことから"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "日本語が話せるといっても、挨拶程度だ。",
+    "translation": "Nói là nói được tiếng Nhật nhưng chỉ ở mức chào hỏi.",
+    "explanation": "Hạ thấp mức độ thực tế nên chọn 「といっても」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1077,
+    "level": "N2",
+    "group_id": 8,
+    "question_number": 7,
+    "question": "理由があった（ ）、暴力は許されない。",
+    "options": [
+      "ものだから",
+      "にせよ",
+      "せいで",
+      "ために"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "理由があったにせよ、暴力は許されない。",
+    "translation": "Dù có lý do đi nữa thì bạo lực cũng không thể chấp nhận.",
+    "explanation": "Nhượng bộ kèm phê phán nên chọn 「にせよ」. Các lựa chọn còn lại là nguyên nhân. 114"
+  },
+  {
+    "id": 1078,
+    "level": "N2",
+    "group_id": 8,
+    "question_number": 8,
+    "question": "彼は優しい（ ）、気が弱いのだ。",
+    "options": [
+      "というより",
+      "ばかりか",
+      "わりに",
+      "ことから"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "彼は優しいというより、気が弱いのだ。",
+    "translation": "Anh ấy thà nói là nhút nhát hơn là hiền.",
+    "explanation": "Chọn cách diễn đạt chính xác hơn nên chọn 「というより」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1079,
+    "level": "N2",
+    "group_id": 8,
+    "question_number": 9,
+    "question": "この仕事は給料がいい（ ）、残業が多い。",
+    "options": [
+      "かわりに",
+      "おかげで",
+      "せいで",
+      "ばかりに"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "この仕事は給料がいいかわりに、残業が多い。",
+    "translation": "Công việc này lương cao nhưng bù lại làm thêm nhiều.",
+    "explanation": "Bù trừ ưu và nhược nên chọn 「かわりに」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1080,
+    "level": "N2",
+    "group_id": 8,
+    "question_number": 10,
+    "question": "彼は子ども（ ）、大人のような考え方をする。",
+    "options": [
+      "ながら",
+      "ばかりに",
+      "ことから",
+      "ものだから"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "彼は子どもながら、大人のような考え方をする。",
+    "translation": "Cậu bé tuy là trẻ con nhưng suy nghĩ như người lớn.",
+    "explanation": "Hai điều mâu thuẫn trong cùng một chủ thể nên chọn 「ながら」. Các lựa chọn còn lại không có nghĩa này. 115"
+  },
+  {
+    "id": 1081,
+    "level": "N2",
+    "group_id": 9,
+    "question_number": 1,
+    "question": "台風のため、試合を中止（ ）。",
+    "options": [
+      "せざるをえない",
+      "するわけにはいかない",
+      "しようがない",
+      "しかねる"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "台風のため、試合を中止せざるをえない。",
+    "translation": "Vì bão nên đành phải hủy trận đấu.",
+    "explanation": "Hoàn cảnh bắt buộc, không có lựa chọn nên chọn 「せざるをえない」. Các lựa chọn còn lại không có nghĩa \"đành phải\"."
+  },
+  {
+    "id": 1082,
+    "level": "N2",
+    "group_id": 9,
+    "question_number": 2,
+    "question": "明日は試験だから、勉強し（ ）。",
+    "options": [
+      "ないわけにはいかない",
+      "かねない",
+      "ようがない",
+      "え(得)ない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "明日は試験だから、勉強しないわけにはいかない。",
+    "translation": "Ngày mai thi nên không thể không học.",
+    "explanation": "Trách nhiệm hoàn cảnh nên chọn 「ないわけにはいかない」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1083,
+    "level": "N2",
+    "group_id": 9,
+    "question_number": 3,
+    "question": "車で来たので、お酒を飲む（ ）。",
+    "options": [
+      "わけにはいかない",
+      "ようがない",
+      "しかない",
+      "ざるをえない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "車で来たので、お酒を飲むわけにはいかない。",
+    "translation": "Vì đi xe đến nên không thể uống rượu.",
+    "explanation": "Không thể vì hoàn cảnh đạo lý nên chọn 「わけにはいかない」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1084,
+    "level": "N2",
+    "group_id": 9,
+    "question_number": 4,
+    "question": "住所が分からないので、連絡の（ ）。",
+    "options": [
+      "しようがない",
+      "しかねる",
+      "せざるをえない",
+      "せずにはいられない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "住所が分からないので、連絡のしようがない。",
+    "translation": "Vì không biết địa chỉ nên không có cách nào liên lạc.",
+    "explanation": "Hết cách do thiếu thông tin nên chọn 「しようがない」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1085,
+    "level": "N2",
+    "group_id": 9,
+    "question_number": 5,
+    "question": "ご要望には応じ（ ）ので、ご了承ください。",
+    "options": [
+      "かねます",
+      "かねません",
+      "ようがない",
+      "ずにはいられない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "ご要望には応じかねますので、ご了承ください。",
+    "translation": "Chúng tôi khó đáp ứng yêu cầu, xin quý khách thông cảm.",
+    "explanation": "Từ chối lịch sự nên chọn 「かねます」. 「かねません」 có nghĩa \"có thể xảy ra điều xấu\"."
+  },
+  {
+    "id": 1086,
+    "level": "N2",
+    "group_id": 9,
+    "question_number": 6,
+    "question": "そんな運転をしていると、事故を起こし（ ）。",
+    "options": [
+      "かねない",
+      "かねる",
+      "ようがない",
+      "ざるをえない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "そんな運転をしていると、事故を起こしかねない。",
+    "translation": "Cứ lái xe như thế thì có thể gây tai nạn.",
+    "explanation": "Khả năng điều xấu nên chọn 「かねない」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1087,
+    "level": "N2",
+    "group_id": 9,
+    "question_number": 7,
+    "question": "そのようなことは、十分あり（ ）。",
+    "options": [
+      "得る",
+      "かねる",
+      "ざるをえない",
+      "ようがない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "そのようなことは、十分あり得る。",
+    "translation": "Những việc như thế hoàn toàn có thể xảy ra.",
+    "explanation": "Khả năng khách quan nên chọn 「得る」(あり得る). Các lựa chọn còn lại không có nghĩa này. 126"
+  },
+  {
+    "id": 1088,
+    "level": "N2",
+    "group_id": 9,
+    "question_number": 8,
+    "question": "人の悪口を言う（ ）ではない。",
+    "options": [
+      "べき",
+      "かねる",
+      "わけ",
+      "しか"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "人の悪口を言うべきではない。",
+    "translation": "Không nên nói xấu người khác.",
+    "explanation": "Điều không nên làm nên chọn 「べき」(べきではない). Các lựa chọn còn lại không đi với 「で はない」 theo nghĩa này."
+  },
+  {
+    "id": 1089,
+    "level": "N2",
+    "group_id": 9,
+    "question_number": 9,
+    "question": "悲しい話を聞いて、泣か（ ）いられなかった。",
+    "options": [
+      "ずには",
+      "ないわけには",
+      "ざるを",
+      "ようが"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "悲しい話を聞いて、泣かずにはいられなかった。",
+    "translation": "Nghe câu chuyện buồn, tôi không kìm được nước mắt.",
+    "explanation": "Cảm xúc mạnh không kìm được nên chọn 「ずには」(泣かずにはいられない). Các lựa chọn còn lại không ghép được với 「いられなかった」."
+  },
+  {
+    "id": 1090,
+    "level": "N2",
+    "group_id": 9,
+    "question_number": 10,
+    "question": "気になって、確かめ（ ）はいられない。",
+    "options": [
+      "ないでは",
+      "ざるを",
+      "かねて",
+      "ようが"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "気になって、確かめないでははいられない。",
+    "translation": "Cứ băn khoăn nên không thể không xác nhận.",
+    "explanation": "Không kìm được nên chọn 「ないでは」(確かめないではいられない). Các lựa chọn còn lại không ghép được. 127"
+  },
+  {
+    "id": 1091,
+    "level": "N2",
+    "group_id": 10,
+    "question_number": 1,
+    "question": "あの店はいつも込んでいるから、おいしい（ ）。",
+    "options": [
+      "に違いない",
+      "ことはない",
+      "わけがない",
+      "かねない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "あの店はいつも込んでいるから、おいしいに違いない。",
+    "translation": "Quán đó lúc nào cũng đông nên chắc chắn là ngon.",
+    "explanation": "Tin chắc dựa trên căn cứ nên chọn 「に違いない」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1092,
+    "level": "N2",
+    "group_id": 10,
+    "question_number": 2,
+    "question": "台風が近づいており、大雨になる（ ）。",
+    "options": [
+      "おそれがある",
+      "わけがない",
+      "べきだ",
+      "というものではない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "台風が近づいており、大雨になるおそれがある。",
+    "translation": "Bão đang tới gần, có nguy cơ mưa lớn.",
+    "explanation": "Nguy cơ điều xấu, văn viết nên chọn 「おそれがある」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1093,
+    "level": "N2",
+    "group_id": 10,
+    "question_number": 3,
+    "question": "彼は十年間日本に住んでいたから、日本語が上手な（ ）。",
+    "options": [
+      "わけだ",
+      "わけがない",
+      "ざるをえない",
+      "かねない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "彼は十年間日本に住んでいたから、日本語が上手なわけだ。",
+    "translation": "Anh ấy sống ở Nhật mười năm, thảo nào giỏi tiếng Nhật.",
+    "explanation": "Kết luận hợp lý nên chọn 「わけだ」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1094,
+    "level": "N2",
+    "group_id": 10,
+    "question_number": 4,
+    "question": "こんなに難しい問題が、私に解ける（ ）。",
+    "options": [
+      "わけがない",
+      "わけだ",
+      "べきだ",
+      "ようがある"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "こんなに難しい問題が、私に解けるわけがない。",
+    "translation": "Bài khó thế này thì không đời nào tôi giải được.",
+    "explanation": "Phủ nhận mạnh nên chọn 「わけがない」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1095,
+    "level": "N2",
+    "group_id": 10,
+    "question_number": 5,
+    "question": "高ければいい（ ）。",
+    "options": [
+      "というものではない",
+      "わけがない",
+      "かねない",
+      "ざるをえない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "高ければいいというものではない。",
+    "translation": "Không hẳn cứ đắt là tốt.",
+    "explanation": "Phản bác quan niệm chung nên chọn 「というものではない」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1096,
+    "level": "N2",
+    "group_id": 10,
+    "question_number": 6,
+    "question": "冬は風邪をひき（ ）だ。",
+    "options": [
+      "がち",
+      "気味",
+      "っぽい",
+      "げ"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "冬は風邪をひきがちだ。",
+    "translation": "Mùa đông hay bị cảm.",
+    "explanation": "Xu hướng lặp lại nên chọn 「がち」. 「気味」 là trạng thái nhất thời; 「っぽい」 và 「げ」 không đi với dạng này."
+  },
+  {
+    "id": 1097,
+    "level": "N2",
+    "group_id": 10,
+    "question_number": 7,
+    "question": "最近、疲れ（ ）で、仕事に集中できない。",
+    "options": [
+      "がち",
+      "気味",
+      "っぽい",
+      "げ"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "最近、疲れ気味で、仕事に集中できない。",
+    "translation": "Dạo này hơi mệt nên không tập trung làm việc được.",
+    "explanation": "Trạng thái nhẹ, nhất thời nên chọn 「気味」. 「がち」 là xu hướng lặp lại. 140"
+  },
+  {
+    "id": 1098,
+    "level": "N2",
+    "group_id": 10,
+    "question_number": 8,
+    "question": "父は怒り（ ）て、すぐ大声を出す。",
+    "options": [
+      "っぽく",
+      "げに",
+      "気味に",
+      "がちに"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "父は怒りっぽくて、すぐ大声を出す。",
+    "translation": "Bố tôi hay cáu, dễ quát tháo.",
+    "explanation": "Tính hay cáu nên chọn 「っぽく」(怒りっぽくて). Các lựa chọn còn lại không ghép tự nhiên với 怒り."
+  },
+  {
+    "id": 1099,
+    "level": "N2",
+    "group_id": 10,
+    "question_number": 9,
+    "question": "彼女は悲し（ ）な顔で窓の外を見ていた。",
+    "options": [
+      "げ",
+      "っぽ",
+      "がち",
+      "気味"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "彼女は悲しげな顔で窓の外を見ていた。",
+    "translation": "Cô ấy nhìn ra cửa sổ với vẻ mặt buồn bã.",
+    "explanation": "Biểu hiện cảm xúc bên ngoài nên chọn 「げ」(悲しげな顔). Các lựa chọn còn lại không ghép với 悲し theo nghĩa này."
+  },
+  {
+    "id": 1100,
+    "level": "N2",
+    "group_id": 10,
+    "question_number": 10,
+    "question": "彼はまるで何も知らない（ ）話している。",
+    "options": [
+      "かのように",
+      "ことから",
+      "ばかりに",
+      "わけだ"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "彼はまるで何も知らないかのように話している。",
+    "translation": "Anh ấy nói như thể chẳng biết gì cả.",
+    "explanation": "So sánh với tình huống không có thật nên chọn 「かのように」. Các lựa chọn còn lại không có nghĩa này. 141"
+  },
+  {
+    "id": 1101,
+    "level": "N2",
+    "group_id": 11,
+    "question_number": 1,
+    "question": "まだ時間があるから、急ぐ（ ）。",
+    "options": [
+      "ことはない",
+      "ものか",
+      "ほかない",
+      "にほかならない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "まだ時間があるから、急ぐことはない。",
+    "translation": "Vẫn còn thời gian nên không cần phải vội.",
+    "explanation": "Khuyên không cần thiết nên chọn 「ことはない」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1102,
+    "level": "N2",
+    "group_id": 11,
+    "question_number": 2,
+    "question": "簡単な問題だから、説明する（ ）。",
+    "options": [
+      "までもない",
+      "ずにはいられない",
+      "ほかない",
+      "てたまらない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "簡単な問題だから、説明するまでもない。",
+    "translation": "Là câu hỏi đơn giản nên không cần phải giải thích.",
+    "explanation": "Quá hiển nhiên nên chọn 「までもない」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1103,
+    "level": "N2",
+    "group_id": 11,
+    "question_number": 3,
+    "question": "子どものころは、よくここで遊んだ（ ）。",
+    "options": [
+      "ものだ",
+      "ことだ",
+      "ほかない",
+      "ものか"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "子どものころは、よくここで遊んだものだ。",
+    "translation": "Hồi nhỏ tôi thường chơi ở đây.",
+    "explanation": "Hồi tưởng, cảm thán nên chọn 「ものだ」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1104,
+    "level": "N2",
+    "group_id": 11,
+    "question_number": 4,
+    "question": "あんな人に、頼む（ ）。",
+    "options": [
+      "ものか",
+      "ことだ",
+      "までもない",
+      "ほかない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "あんな人に、頼むものか。",
+    "translation": "Đời nào tôi lại nhờ người như thế.",
+    "explanation": "Phủ định mạnh bằng cảm xúc nên chọn 「ものか」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1105,
+    "level": "N2",
+    "group_id": 11,
+    "question_number": 5,
+    "question": "日本語が上手になりたければ、毎日話す（ ）。",
+    "options": [
+      "ことだ",
+      "ものか",
+      "までもない",
+      "ほかない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "日本語が上手になりたければ、毎日話すことだ。",
+    "translation": "Muốn giỏi tiếng Nhật thì hãy nói mỗi ngày.",
+    "explanation": "Lời khuyên mạnh nên chọn 「ことだ」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1106,
+    "level": "N2",
+    "group_id": 11,
+    "question_number": 6,
+    "question": "試験の結果が気になっ（ ）。",
+    "options": [
+      "てならない",
+      "ことはない",
+      "までもない",
+      "ほかない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "試験の結果が気になってならない。",
+    "translation": "Tôi lo lắng không chịu nổi về kết quả thi.",
+    "explanation": "Cảm xúc tự phát mạnh nên chọn 「てならない」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1107,
+    "level": "N2",
+    "group_id": 11,
+    "question_number": 7,
+    "question": "暑く（ ）。",
+    "options": [
+      "てたまらない",
+      "ことはない",
+      "ものか",
+      "までもない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "暑くてたまらない。",
+    "translation": "Nóng không chịu nổi.",
+    "explanation": "Cảm giác không chịu nổi nên chọn 「てたまらない」. Các lựa chọn còn lại không có nghĩa này."
+  },
+  {
+    "id": 1108,
+    "level": "N2",
+    "group_id": 11,
+    "question_number": 8,
+    "question": "電車が止まったので、歩いて帰る（ ）。",
+    "options": [
+      "ほかない",
+      "ものか",
+      "までもない",
+      "てたまらない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "電車が止まったので、歩いて帰るほかない。",
+    "translation": "Tàu ngừng chạy nên chỉ còn cách đi bộ về.",
+    "explanation": "Không còn lựa chọn khác nên chọn 「ほかない」. Các lựa chọn còn lại không có nghĩa này. 153"
+  },
+  {
+    "id": 1109,
+    "level": "N2",
+    "group_id": 11,
+    "question_number": 9,
+    "question": "彼が成功したのは、努力したからに（ ）。",
+    "options": [
+      "ほかならない",
+      "決まっている",
+      "ことはない",
+      "までもない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "彼が成功したのは、努力したからにほかならない。",
+    "translation": "Anh ấy thành công chính là vì đã nỗ lực.",
+    "explanation": "Khẳng định nguyên nhân duy nhất nên chọn 「ほかならない」(からにほかならない). Các lựa chọn còn lại không ghép được."
+  },
+  {
+    "id": 1110,
+    "level": "N2",
+    "group_id": 11,
+    "question_number": 10,
+    "question": "あんなに練習したのだから、勝つ（ ）。",
+    "options": [
+      "に決まっている",
+      "ことはない",
+      "までもない",
+      "ものか"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "あんなに練習したのだから、勝つに決まっている。",
+    "translation": "Đã luyện tập nhiều như thế thì chắc chắn thắng.",
+    "explanation": "Khẳng định chắc chắn nên chọn 「に決まっている」. Các lựa chọn còn lại không có nghĩa này. 154"
+  }
+]

@@ -5,6 +5,7 @@ export interface GrammarExample {
 
 export interface GrammarPoint {
   id: number;
+  level?: "N1" | "N2" | "N3" | "N4" | "N5";
   group_id: number;
   group_name: string;
   pattern: string;
@@ -30,6 +31,7 @@ export interface QuestionExplanation {
 
 export interface GrammarQuizItem {
   id: number;
+  level?: "N1" | "N2" | "N3" | "N4" | "N5";
   group_id: number;
   question_number?: number;
   question: string;

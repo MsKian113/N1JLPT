@@ -76,6 +76,7 @@ export default function N1MasterApp() {
   const [stats, setStats] = useState({ answered: 0, correct: 0 });
 
   // Grammar browse filters
+  const [gLevel, setGLevel] = useState<"N1" | "N2">("N1");
   const [gGroup, setGGroup] = useState<number>(0);
   const [gSearch, setGSearch] = useState("");
   const [gOnlyUnmastered, setGOnlyUnmastered] = useState(false);
@@ -89,7 +90,8 @@ export default function N1MasterApp() {
   const [starSlots, setStarSlots] = useState<(number | null)[]>([null, null, null, null]);
   const [starChecked, setStarChecked] = useState(false);
 
-  // Grammar quiz (130) state
+  // Grammar quiz (N1: 130, N2: 110) state
+  const [qLevel, setQLevel] = useState<"N1" | "N2">("N1");
   const [qGroup, setQGroup] = useState<number>(0);
   const [qOnlyWrong, setQOnlyWrong] = useState(false);
   const [qOrder, setQOrder] = useState<number[]>([]);
@@ -316,20 +318,34 @@ export default function N1MasterApp() {
     void persistProgress({ item_type: type, item_id: id, is_correct: isCorrect });
   };
 
-  // Distinct grammar groups
-  const grammarGroups = useMemo(() => {
+  // Grammar points scoped to active level (N1 or N2)
+  const levelGrammarPoints = useMemo(() => {
     if (!data) return [];
+    return data.grammarPoints.filter((g) => (g.level || "N1") === gLevel);
+  }, [data, gLevel]);
+
+  const grammarGroups = useMemo(() => {
     const map = new Map<number, string>();
-    for (const g of data.grammarPoints) {
+    for (const g of levelGrammarPoints) {
       if (!map.has(g.group_id)) map.set(g.group_id, g.group_name);
     }
     return Array.from(map.entries()).sort((a, b) => a[0] - b[0]);
-  }, [data]);
+  }, [levelGrammarPoints]);
+
+  const quizGroups = useMemo(() => {
+    if (!data) return [];
+    const map = new Map<number, string>();
+    for (const g of data.grammarPoints) {
+      if ((g.level || "N1") === qLevel && !map.has(g.group_id)) {
+        map.set(g.group_id, g.group_name);
+      }
+    }
+    return Array.from(map.entries()).sort((a, b) => a[0] - b[0]);
+  }, [data, qLevel]);
 
   const filteredGrammar = useMemo(() => {
-    if (!data) return [];
     const q = gSearch.trim().toLowerCase();
-    return data.grammarPoints.filter((g) => {
+    return levelGrammarPoints.filter((g) => {
       if (gGroup !== 0 && g.group_id !== gGroup) return false;
       if (gOnlyUnmastered && masteredGrammar.has(g.id)) return false;
       if (!q) return true;
@@ -339,7 +355,7 @@ export default function N1MasterApp() {
         (g.explanation || "").toLowerCase().includes(q)
       );
     });
-  }, [data, gGroup, gSearch, gOnlyUnmastered, masteredGrammar]);
+  }, [levelGrammarPoints, gGroup, gSearch, gOnlyUnmastered, masteredGrammar]);
 
   // Star order pool (rebuild only when data/filter changes)
   useEffect(() => {
@@ -372,6 +388,7 @@ export default function N1MasterApp() {
       return;
     }
     const pool = data.grammarQuiz.filter((item) => {
+      if ((item.level || "N1") !== qLevel) return false;
       if (qGroup !== 0 && item.group_id !== qGroup) return false;
       if (qOnlyWrong && !wrongGrammar.has(item.id)) return false;
       return true;
@@ -380,7 +397,7 @@ export default function N1MasterApp() {
     setQIndex(0);
     setQSelected(null);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data, qGroup, qOnlyWrong]);
+  }, [data, qLevel, qGroup, qOnlyWrong]);
 
   const currentGrammarQuiz: GrammarQuizItem | undefined = useMemo(() => {
     if (!data || qOrder.length === 0) return undefined;
@@ -556,10 +573,36 @@ export default function N1MasterApp() {
               <section className="space-y-5">
                 {!activeGrammarId && (
                   <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[#d9e3e4] dark:border-slate-800">
-                    <div>
-                      <h2 className="text-lg font-extrabold text-[#004646] dark:text-white">
-                        Kho 130 Mẫu Ngữ Pháp N1
-                      </h2>
+                    <div className="space-y-1">
+                      <div className="flex flex-wrap items-center gap-2">
+                        <h2 className="text-lg font-extrabold text-[#004646] dark:text-white">
+                          Kho Ngữ Pháp {gLevel} ({levelGrammarPoints.length} mẫu)
+                        </h2>
+                        <div className="inline-flex rounded-lg p-0.5 bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800">
+                          {(["N1", "N2"] as const).map((lv) => {
+                            const cnt = data.grammarPoints.filter(
+                              (g) => (g.level || "N1") === lv
+                            ).length;
+                            return (
+                              <button
+                                key={lv}
+                                onClick={() => {
+                                  setGLevel(lv);
+                                  setGGroup(0);
+                                  setActiveGrammarId(null);
+                                }}
+                                className={`px-2.5 py-1 rounded-md text-xs font-bold transition cursor-pointer ${
+                                  gLevel === lv
+                                    ? "bg-[#004646] text-[#27c4b5]"
+                                    : "text-[#667279] hover:text-[#004646]"
+                                }`}
+                              >
+                                {lv} ({cnt})
+                              </button>
+                            );
+                          })}
+                        </div>
+                      </div>
                       <p className="text-xs text-[#667279] dark:text-slate-400">
                         Học bằng Flashcard SRS lặp lại ngắt quãng kiểu Quizlet hoặc tra cứu chi tiết từng mẫu.
                       </p>
@@ -583,7 +626,7 @@ export default function N1MasterApp() {
                             : "text-[#667279] dark:text-slate-400 hover:text-[#004646]"
                         }`}
                       >
-                        📖 Tra cứu 130 mẫu
+                        📖 Tra cứu ({levelGrammarPoints.length})
                       </button>
                     </div>
                   </div>
@@ -593,14 +636,18 @@ export default function N1MasterApp() {
                   (() => {
                     const activeGrammar = data.grammarPoints.find((g) => g.id === activeGrammarId);
                     if (!activeGrammar) return null;
-                    const idxInAll = data.grammarPoints.findIndex((g) => g.id === activeGrammar.id);
-                    const prevGrammar = idxInAll > 0 ? data.grammarPoints[idxInAll - 1] : undefined;
+                    const activeLv = activeGrammar.level || "N1";
+                    const sameLevelList = data.grammarPoints.filter(
+                      (g) => (g.level || "N1") === activeLv
+                    );
+                    const idxInAll = sameLevelList.findIndex((g) => g.id === activeGrammar.id);
+                    const prevGrammar = idxInAll > 0 ? sameLevelList[idxInAll - 1] : undefined;
                     const nextGrammar =
-                      idxInAll >= 0 && idxInAll < data.grammarPoints.length - 1
-                        ? data.grammarPoints[idxInAll + 1]
+                      idxInAll >= 0 && idxInAll < sameLevelList.length - 1
+                        ? sameLevelList[idxInAll + 1]
                         : undefined;
                     const groupQuizzes = data.grammarQuiz.filter(
-                      (q) => q.group_id === activeGrammar.group_id
+                      (q) => (q.level || "N1") === activeLv && q.group_id === activeGrammar.group_id
                     );
                     const relatedQuiz =
                       groupQuizzes[(activeGrammar.id - 1) % Math.max(1, groupQuizzes.length)];
@@ -620,6 +667,7 @@ export default function N1MasterApp() {
                         onToggleMastered={toggleMastered}
                         onPracticeGroup={(groupId) => {
                           setActiveGrammarId(null);
+                          setQLevel(activeLv === "N2" ? "N2" : "N1");
                           setQGroup(groupId);
                           setQOnlyWrong(false);
                           setPillar("practice");
@@ -633,7 +681,7 @@ export default function N1MasterApp() {
                   })()
                 ) : learnSub === "flashcard" ? (
                   <GrammarFlashcardSRS
-                    grammarPoints={data.grammarPoints}
+                    grammarPoints={levelGrammarPoints}
                     grammarGroups={grammarGroups}
                     srsMap={srsMap}
                     onRateSrs={handleRateSrs}
@@ -659,7 +707,9 @@ export default function N1MasterApp() {
                         onChange={(e) => setGGroup(Number(e.target.value))}
                         className="px-3 py-2 text-sm rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800 max-w-xs"
                       >
-                        <option value={0}>Tất cả 13 chủ đề ({data.grammarPoints.length})</option>
+                        <option value={0}>
+                          Tất cả {grammarGroups.length} chủ đề {gLevel} ({levelGrammarPoints.length})
+                        </option>
                         {grammarGroups.map(([id, name]) => (
                           <option key={id} value={id}>
                             Nhóm {id}: {name}
@@ -679,6 +729,7 @@ export default function N1MasterApp() {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
                       {filteredGrammar.map((g: GrammarPoint) => {
                         const isMastered = masteredGrammar.has(g.id);
+                        const displayNum = g.id > 1000 ? g.id - 1000 : g.id;
                         return (
                           <div
                             key={g.id}
@@ -691,7 +742,7 @@ export default function N1MasterApp() {
                             <div className="space-y-1.5">
                               <div className="flex items-center justify-between gap-2">
                                 <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#e6f0f2] dark:bg-[#133133] text-[#004646] dark:text-[#27c4b5]">
-                                  N1 · #{String(g.id).padStart(3, "0")} · Nhóm {g.group_id}
+                                  {g.level || "N1"} · #{String(displayNum).padStart(3, "0")} · Nhóm {g.group_id}
                                 </span>
                                 <button
                                   onClick={(e) => {
@@ -1149,18 +1200,38 @@ export default function N1MasterApp() {
                       </div>
                     )}
 
-                    {/* PRACTICE MODE B: TRẮC NGHIỆM NGỮ PHÁP (130) */}
+                    {/* PRACTICE MODE B: TRẮC NGHIỆM NGỮ PHÁP (N1 + N2) */}
                     {practiceMode === "quiz" && (
                       <div className="space-y-4">
                         <div className="flex flex-wrap gap-2 items-center justify-between bg-white dark:bg-[#111c20] p-3 rounded-2xl border border-[#d9e3e4] dark:border-slate-800">
                           <div className="flex flex-wrap gap-2 items-center">
+                            <div className="inline-flex rounded-lg p-0.5 bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800">
+                              {(["N1", "N2"] as const).map((lv) => (
+                                <button
+                                  key={lv}
+                                  onClick={() => {
+                                    setQLevel(lv);
+                                    setQGroup(0);
+                                  }}
+                                  className={`px-2.5 py-1 rounded-md text-xs font-bold cursor-pointer ${
+                                    qLevel === lv
+                                      ? "bg-[#004646] text-[#27c4b5]"
+                                      : "text-[#667279]"
+                                  }`}
+                                >
+                                  {lv}
+                                </button>
+                              ))}
+                            </div>
                             <select
                               value={qGroup}
                               onChange={(e) => setQGroup(Number(e.target.value))}
                               className="px-3 py-1.5 text-xs font-semibold rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800"
                             >
-                              <option value={0}>Tất cả chủ đề ({data.grammarQuiz.length} câu)</option>
-                              {grammarGroups.map(([id, name]) => (
+                              <option value={0}>
+                                Tất cả chủ đề {qLevel} ({qOrder.length} câu)
+                              </option>
+                              {quizGroups.map(([id, name]) => (
                                 <option key={id} value={id}>
                                   Nhóm {id}: {name}
                                 </option>

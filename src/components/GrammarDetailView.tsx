@@ -86,10 +86,10 @@ export default function GrammarDetailView({
           <div className="flex items-start gap-4">
             <div className="hidden sm:flex flex-col items-center justify-center shrink-0">
               <span className="text-5xl font-extrabold tracking-tight text-[#27c4b5] leading-none">
-                N1
+                {grammar.level || "N1"}
               </span>
               <span className="text-[11px] font-semibold text-white/70 mt-1">
-                #{String(grammar.id).padStart(3, "0")}
+                #{String(grammar.id > 1000 ? grammar.id - 1000 : grammar.id).padStart(3, "0")}
               </span>
             </div>
 
@@ -99,7 +99,7 @@ export default function GrammarDetailView({
                 className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#27c4b5] hover:text-white transition cursor-pointer"
               >
                 <ArrowLeft className="w-3.5 h-3.5" />
-                N1 · Nhóm {grammar.group_id} — Quay lại danh sách
+                {grammar.level || "N1"} · Nhóm {grammar.group_id} — Quay lại danh sách
               </button>
 
               <h2 className="font-jp text-3xl sm:text-5xl font-bold tracking-tight text-white leading-snug">
@@ -127,12 +127,14 @@ export default function GrammarDetailView({
         <article className="space-y-5 min-w-0">
           {/* Taxonomy Pills */}
           <div className="flex flex-wrap items-center gap-2 text-xs font-semibold">
-            <span className="px-2.5 py-1 rounded-full bg-[#004646] text-white">N1</span>
+            <span className="px-2.5 py-1 rounded-full bg-[#004646] text-white">
+              {grammar.level || "N1"}
+            </span>
             <span className="px-3 py-1 rounded-full bg-[#e6f0f2] dark:bg-[#112a2b] text-[#004646] dark:text-[#7ee2d7]">
               Nhóm {grammar.group_id}: {grammar.group_name}
             </span>
             <span className="px-3 py-1 rounded-full bg-[#f7f4ed] dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-[#d9e3e4] dark:border-slate-700">
-              Mẫu #{grammar.id} / 130
+              Mẫu #{grammar.id > 1000 ? grammar.id - 1000 : grammar.id}
             </span>
           </div>
 

@@ -248,7 +248,7 @@ export default function GrammarFlashcardSRS({
               <div className="[grid-area:1/1] backface-hidden rounded-2xl bg-white dark:bg-[#111c20] border-2 border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] shadow-sm p-4 sm:p-6 flex flex-col justify-between min-h-[250px] sm:min-h-[280px]">
                 <div className="flex items-center justify-between gap-2">
                   <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#004646] text-[#27c4b5]">
-                    N1 · #{String(currentCard.id).padStart(3, "0")} · Nhóm {currentCard.group_id}
+                    {currentCard.level || "N1"} · #{String(currentCard.id > 1000 ? currentCard.id - 1000 : currentCard.id).padStart(3, "0")} · Nhóm {currentCard.group_id}
                   </span>
                   <div className="flex items-center gap-1.5">
                     <button

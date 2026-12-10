@@ -26,10 +26,27 @@ let cachedFallback: {
 
 export function loadFallbackData() {
   if (!cachedFallback) {
+    const gN1 = readJsonFile<GrammarPoint[]>("grammar_n1.json").map((g) => ({
+      ...g,
+      level: "N1" as const,
+    }));
+    const gN2 = readJsonFile<GrammarPoint[]>("grammar_n2.json").map((g) => ({
+      ...g,
+      level: "N2" as const,
+    }));
+    const qN1 = readJsonFile<GrammarQuizItem[]>("grammar_n1_quiz.json").map((q) => ({
+      ...q,
+      level: "N1" as const,
+    }));
+    const qN2 = readJsonFile<GrammarQuizItem[]>("grammar_n2_quiz.json").map((q) => ({
+      ...q,
+      level: "N2" as const,
+    }));
+
     cachedFallback = {
       starQuestions: readJsonFile<StarQuestionItem[]>("star_n1.json"),
-      grammarPoints: readJsonFile<GrammarPoint[]>("grammar_n1.json"),
-      grammarQuiz: readJsonFile<GrammarQuizItem[]>("grammar_n1_quiz.json"),
+      grammarPoints: [...gN1, ...gN2],
+      grammarQuiz: [...qN1, ...qN2],
       readingPassages: readJsonFile<ReadingPassage[]>("grammar_n1_reading.json"),
       tapReadings: readJsonFile<TapReadingPassage[]>("tap_reading.json"),
       vocabQuiz: readJsonFile<VocabQuizItem[]>("vocab_n1_quiz.json"),
