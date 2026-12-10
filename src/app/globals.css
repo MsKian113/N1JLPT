@@ -2,10 +2,26 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+:root {
+  --teal: #004646;
+  --teal-deep: #003838;
+  --mint: #27c4b5;
+  --mint-soft: #e6f0f2;
+  --coral: #ed3838;
+  --coral-soft: #ffebeb;
+  --cream: #f7f4ed;
+  --canvas: #f8fbfa;
+  --line: #d9e3e4;
+}
+
 body {
-  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  font-family: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
 }
 
 .font-jp {
-  font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  font-family: "Shippori Mincho B1", "Zen Kaku Gothic New", "Hiragino Mincho ProN", serif;
+}
+
+.font-jp-sans {
+  font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", sans-serif;
 }
