@@ -611,62 +611,46 @@ export default function N1MasterApp() {
           <>
             {/* ==================== PILLAR 1: HỌC NGỮ PHÁP (130 MẪU) ==================== */}
             {pillar === "learn" && (
-              <section className="space-y-5">
+              <section className="space-y-3.5">
                 {!activeGrammarId && (
-                  <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[#d9e3e4] dark:border-slate-800">
-                    <div className="space-y-1">
-                      <div className="flex flex-wrap items-center gap-2">
-                        <h2 className="text-lg font-extrabold text-[#004646] dark:text-white">
-                          Kho Ngữ Pháp {gLevel} ({levelGrammarPoints.length} mẫu)
-                        </h2>
-                        <div className="inline-flex rounded-lg p-0.5 bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800">
-                          {(["N3", "N2", "N1"] as const).map((lv) => {
-                            const cnt = data.grammarPoints.filter(
-                              (g) => (g.level || "N1") === lv
-                            ).length;
-                            return (
-                              <button
-                                key={lv}
-                                onClick={() => {
-                                  setGLevel(lv);
-                                  setGGroup(0);
-                                  setActiveGrammarId(null);
-                                }}
-                                className={`px-2.5 py-1 rounded-md text-xs font-bold transition cursor-pointer ${
-                                  gLevel === lv
-                                    ? "bg-[#004646] text-[#27c4b5]"
-                                    : "text-[#667279] hover:text-[#004646]"
-                                }`}
-                              >
-                                {lv} ({cnt})
-                              </button>
-                            );
-                          })}
-                        </div>
-                      </div>
+                  <div className="max-w-[820px] mx-auto flex items-center justify-between gap-2">
+                    <div className="inline-flex rounded-xl p-0.5 bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800">
+                      {(["N3", "N2", "N1"] as const).map((lv) => {
+                        const cnt = data.grammarPoints.filter(
+                          (g) => (g.level || "N1") === lv
+                        ).length;
+                        return (
+                          <button
+                            key={lv}
+                            onClick={() => {
+                              setGLevel(lv);
+                              setGGroup(0);
+                              setActiveGrammarId(null);
+                            }}
+                            className={`px-2 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-bold transition cursor-pointer whitespace-nowrap ${
+                              gLevel === lv
+                                ? "bg-[#004646] text-[#27c4b5]"
+                                : "text-[#667279] hover:text-[#004646]"
+                            }`}
+                          >
+                            {lv} ({cnt})
+                          </button>
+                        );
+                      })}
                     </div>
-                    <div className="inline-flex rounded-xl p-1 bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800">
-                      <button
-                        onClick={() => setLearnSub("flashcard")}
-                        className={`px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
-                          learnSub === "flashcard"
-                            ? "bg-[#004646] text-white"
-                            : "text-[#667279] dark:text-slate-400 hover:text-[#004646]"
-                        }`}
-                      >
-                        🗂️ Flashcard SRS
-                      </button>
-                      <button
-                        onClick={() => setLearnSub("browse")}
-                        className={`px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
-                          learnSub === "browse"
-                            ? "bg-[#004646] text-white"
-                            : "text-[#667279] dark:text-slate-400 hover:text-[#004646]"
-                        }`}
-                      >
-                        📖 Tra cứu ({levelGrammarPoints.length})
-                      </button>
-                    </div>
+
+                    <button
+                      onClick={() =>
+                        setLearnSub((prev) => (prev === "browse" ? "flashcard" : "browse"))
+                      }
+                      className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-[11px] sm:text-xs font-bold transition cursor-pointer border whitespace-nowrap shrink-0 ${
+                        learnSub === "browse"
+                          ? "bg-[#004646] text-white border-[#004646]"
+                          : "bg-white dark:bg-[#111c20] text-[#004646] dark:text-[#27c4b5] border-[#d9e3e4] dark:border-slate-800 hover:bg-[#e6f0f2]"
+                      }`}
+                    >
+                      {learnSub === "browse" ? "← Flashcard" : "📖 Tra cứu"}
+                    </button>
                   </div>
                 )}
 
