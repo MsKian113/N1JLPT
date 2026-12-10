@@ -142,7 +142,7 @@ export default function GrammarFlashcardSRS({
   );
 
   const handleRate = (rating: SrsRating) => {
-    if (!currentCard || !revealed) return;
+    if (!currentCard) return;
     const preview = previewNextSrs(srsMap[currentCard.id], rating);
     onRateSrs(currentCard.id, rating);
 
@@ -187,7 +187,7 @@ export default function GrammarFlashcardSRS({
     setShowHint(false);
   };
 
-  // Keyboard shortcuts (ngầm): Space/Enter lật thẻ, 1-4 chấm điểm
+  // Keyboard shortcuts (ngầm): Space/Enter lật thẻ, 1-4 chấm điểm ngay cả khi chưa lật
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (
@@ -200,11 +200,14 @@ export default function GrammarFlashcardSRS({
       if (e.code === "Space" || e.key === "Enter") {
         e.preventDefault();
         setRevealed((r) => !r);
-      } else if (revealed) {
-        if (e.key === "1") handleRate("again");
-        if (e.key === "2") handleRate("hard");
-        if (e.key === "3") handleRate("good");
-        if (e.key === "4") handleRate("easy");
+      } else if (e.key === "1") {
+        handleRate("again");
+      } else if (e.key === "2") {
+        handleRate("hard");
+      } else if (e.key === "3") {
+        handleRate("good");
+      } else if (e.key === "4") {
+        handleRate("easy");
       }
     };
     window.addEventListener("keydown", onKey);
@@ -396,7 +399,7 @@ export default function GrammarFlashcardSRS({
 
                 {!revealed && (
                   <div className="mt-8 text-xs font-medium text-[#94a3b8] dark:text-slate-500">
-                    Chạm vào thẻ để lật xem nghĩa &amp; ví dụ
+                    Chạm thẻ để lật · hoặc chấm điểm luôn bên dưới
                   </div>
                 )}
               </div>
@@ -449,53 +452,51 @@ export default function GrammarFlashcardSRS({
             </section>
           </div>
 
-          {/* 4 Dynamic Anki SRS Rating Buttons (ghim cố định đáy màn hình mobile, 1 hàng 4 nút) */}
-          {revealed && (
-            <div className="sticky bottom-2 z-30 bg-white/95 dark:bg-[#0f172a]/95 backdrop-blur-md p-2 rounded-2xl border border-[#e2e8f0] dark:border-slate-700 shadow-lg sm:static sm:bg-transparent sm:backdrop-blur-none sm:p-0 sm:border-0 sm:shadow-none">
-              <div className="grid grid-cols-4 gap-1.5 sm:gap-2.5">
-                <button
-                  onClick={() => handleRate("again")}
-                  className="bg-white dark:bg-[#1e293b] border-[1.5px] border-[#fda4af] hover:-translate-y-0.5 rounded-xl sm:rounded-[14px] py-2 sm:py-3 px-1 sm:px-2 text-center cursor-pointer transition shadow-xs"
-                >
-                  <div className="text-xs sm:text-[15px] font-extrabold text-[#e11d48]">Lại</div>
-                  <div className="text-[10px] sm:text-[11px] font-semibold text-[#64748b] dark:text-slate-400 whitespace-nowrap">
-                    {nextIntervals.again}
-                  </div>
-                </button>
-                <button
-                  onClick={() => handleRate("hard")}
-                  className="bg-white dark:bg-[#1e293b] border-[1.5px] border-[#fdba74] hover:-translate-y-0.5 rounded-xl sm:rounded-[14px] py-2 sm:py-3 px-1 sm:px-2 text-center cursor-pointer transition shadow-xs"
-                >
-                  <div className="text-xs sm:text-[15px] font-extrabold text-[#ea580c]">Khó</div>
-                  <div className="text-[10px] sm:text-[11px] font-semibold text-[#64748b] dark:text-slate-400 whitespace-nowrap">
-                    {nextIntervals.hard}
-                  </div>
-                </button>
-                <button
-                  onClick={() => handleRate("good")}
-                  className="bg-white dark:bg-[#1e293b] border-[1.5px] border-[#5eead4] hover:-translate-y-0.5 rounded-xl sm:rounded-[14px] py-2 sm:py-3 px-1 sm:px-2 text-center cursor-pointer transition shadow-xs"
-                >
-                  <div className="text-xs sm:text-[15px] font-extrabold text-[#0f766e] dark:text-teal-300">
-                    Tốt
-                  </div>
-                  <div className="text-[10px] sm:text-[11px] font-semibold text-[#64748b] dark:text-slate-400 whitespace-nowrap">
-                    {nextIntervals.good}
-                  </div>
-                </button>
-                <button
-                  onClick={() => handleRate("easy")}
-                  className="bg-white dark:bg-[#1e293b] border-[1.5px] border-[#93c5fd] hover:-translate-y-0.5 rounded-xl sm:rounded-[14px] py-2 sm:py-3 px-1 sm:px-2 text-center cursor-pointer transition shadow-xs"
-                >
-                  <div className="text-xs sm:text-[15px] font-extrabold text-[#2563eb] dark:text-blue-400">
-                    Dễ
-                  </div>
-                  <div className="text-[10px] sm:text-[11px] font-semibold text-[#64748b] dark:text-slate-400 whitespace-nowrap">
-                    {nextIntervals.easy}
-                  </div>
-                </button>
-              </div>
+          {/* 4 Dynamic Anki SRS Rating Buttons (luôn hiển thị ở cả mặt trước & mặt sau, ghim đáy mobile) */}
+          <div className="sticky bottom-2 z-30 bg-white/95 dark:bg-[#0f172a]/95 backdrop-blur-md p-2 rounded-2xl border border-[#e2e8f0] dark:border-slate-700 shadow-lg sm:static sm:bg-transparent sm:backdrop-blur-none sm:p-0 sm:border-0 sm:shadow-none">
+            <div className="grid grid-cols-4 gap-1.5 sm:gap-2.5">
+              <button
+                onClick={() => handleRate("again")}
+                className="bg-white dark:bg-[#1e293b] border-[1.5px] border-[#fda4af] hover:-translate-y-0.5 rounded-xl sm:rounded-[14px] py-2 sm:py-3 px-1 sm:px-2 text-center cursor-pointer transition shadow-xs"
+              >
+                <div className="text-xs sm:text-[15px] font-extrabold text-[#e11d48]">Lại</div>
+                <div className="text-[10px] sm:text-[11px] font-semibold text-[#64748b] dark:text-slate-400 whitespace-nowrap">
+                  {nextIntervals.again}
+                </div>
+              </button>
+              <button
+                onClick={() => handleRate("hard")}
+                className="bg-white dark:bg-[#1e293b] border-[1.5px] border-[#fdba74] hover:-translate-y-0.5 rounded-xl sm:rounded-[14px] py-2 sm:py-3 px-1 sm:px-2 text-center cursor-pointer transition shadow-xs"
+              >
+                <div className="text-xs sm:text-[15px] font-extrabold text-[#ea580c]">Khó</div>
+                <div className="text-[10px] sm:text-[11px] font-semibold text-[#64748b] dark:text-slate-400 whitespace-nowrap">
+                  {nextIntervals.hard}
+                </div>
+              </button>
+              <button
+                onClick={() => handleRate("good")}
+                className="bg-white dark:bg-[#1e293b] border-[1.5px] border-[#5eead4] hover:-translate-y-0.5 rounded-xl sm:rounded-[14px] py-2 sm:py-3 px-1 sm:px-2 text-center cursor-pointer transition shadow-xs"
+              >
+                <div className="text-xs sm:text-[15px] font-extrabold text-[#0f766e] dark:text-teal-300">
+                  Tốt
+                </div>
+                <div className="text-[10px] sm:text-[11px] font-semibold text-[#64748b] dark:text-slate-400 whitespace-nowrap">
+                  {nextIntervals.good}
+                </div>
+              </button>
+              <button
+                onClick={() => handleRate("easy")}
+                className="bg-white dark:bg-[#1e293b] border-[1.5px] border-[#93c5fd] hover:-translate-y-0.5 rounded-xl sm:rounded-[14px] py-2 sm:py-3 px-1 sm:px-2 text-center cursor-pointer transition shadow-xs"
+              >
+                <div className="text-xs sm:text-[15px] font-extrabold text-[#2563eb] dark:text-blue-400">
+                  Dễ
+                </div>
+                <div className="text-[10px] sm:text-[11px] font-semibold text-[#64748b] dark:text-slate-400 whitespace-nowrap">
+                  {nextIntervals.easy}
+                </div>
+              </button>
             </div>
-          )}
+          </div>
 
           {toastMsg && (
             <p className="text-center text-xs font-bold text-[#0f766e] dark:text-teal-300">
