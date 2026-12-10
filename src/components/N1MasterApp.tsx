@@ -243,7 +243,7 @@ export default function N1MasterApp() {
     setLoading(true);
     setError(null);
     try {
-      const dataRes = await fetch("/api/data?v=20260410b", { cache: "no-cache" });
+      const dataRes = await fetch("/api/data?v=20260410c", { cache: "no-cache" });
       if (!dataRes.ok) throw new Error("Không tải được dữ liệu từ API");
       const payload: AppDataPayload = await dataRes.json();
       setData(payload);
@@ -628,7 +628,7 @@ export default function N1MasterApp() {
                           Kho Ngữ Pháp {gLevel} ({levelGrammarPoints.length} mẫu)
                         </h2>
                         <div className="inline-flex rounded-lg p-0.5 bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800">
-                          {(["N1", "N2", "N3"] as const).map((lv) => {
+                          {(["N3", "N2", "N1"] as const).map((lv) => {
                             const cnt = data.grammarPoints.filter(
                               (g) => (g.level || "N1") === lv
                             ).length;
@@ -887,7 +887,7 @@ export default function N1MasterApp() {
                         </div>
 
                         <div className="flex flex-wrap gap-2">
-                          {(["N1", "N2", "N3"] as const).map((lv) => {
+                          {(["N3", "N2", "N1"] as const).map((lv) => {
                             const cnt = data.vocabQuiz.filter((v) => (v.level || "N1") === lv).length;
                             return (
                               <button
@@ -1142,7 +1142,7 @@ export default function N1MasterApp() {
                         <div className="flex flex-wrap gap-2 items-center justify-between bg-white dark:bg-[#111c20] p-3 rounded-2xl border border-[#d9e3e4] dark:border-slate-800">
                           <div className="flex flex-wrap gap-2 items-center">
                             <div className="inline-flex rounded-lg p-0.5 bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800">
-                              {(["N1", "N2", "N3"] as const).map((lv) => {
+                              {(["N3", "N2", "N1"] as const).map((lv) => {
                                 const cnt = data.starQuestions.filter(
                                   (s) => (s.level || "N1") === lv
                                 ).length;
@@ -1423,7 +1423,7 @@ export default function N1MasterApp() {
                         <div className="flex flex-wrap gap-2 items-center justify-between bg-white dark:bg-[#111c20] p-3 rounded-2xl border border-[#d9e3e4] dark:border-slate-800">
                           <div className="flex flex-wrap gap-2 items-center">
                             <div className="inline-flex rounded-lg p-0.5 bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800">
-                              {(["N1", "N2"] as const).map((lv) => (
+                              {(["N2", "N1"] as const).map((lv) => (
                                 <button
                                   key={lv}
                                   onClick={() => {
@@ -1733,7 +1733,7 @@ export default function N1MasterApp() {
                         <div className="flex flex-wrap gap-2 items-center justify-between bg-white dark:bg-[#111c20] p-3 rounded-2xl border border-[#d9e3e4] dark:border-slate-800">
                           <div className="flex flex-wrap gap-2 items-center">
                             <div className="inline-flex rounded-lg p-0.5 bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800">
-                              {(["N1", "N2", "N3"] as const).map((lv) => {
+                              {(["N3", "N2", "N1"] as const).map((lv) => {
                                 const cnt = data.vocabQuiz.filter(
                                   (v) => (v.level || "N1") === lv
                                 ).length;

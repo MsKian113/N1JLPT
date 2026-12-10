@@ -167,7 +167,7 @@ export default function GrammarFlashcardSRS({
           <select
             value={groupFilter}
             onChange={(e) => setGroupFilter(Number(e.target.value))}
-            className="px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-[#f8fafc] dark:bg-[#0b1120] border border-[#e2e8f0] dark:border-slate-700 text-slate-800 dark:text-slate-100 max-w-[230px]"
+            className="w-full sm:w-auto sm:min-w-[280px] sm:max-w-[460px] px-3 py-1.5 text-xs font-semibold rounded-lg bg-[#f8fafc] dark:bg-[#0b1120] border border-[#e2e8f0] dark:border-slate-700 text-slate-800 dark:text-slate-100"
           >
             <option value={0}>Tất cả ({grammarPoints.length} mẫu)</option>
             {grammarGroups.map(([id, name]) => (
@@ -177,7 +177,7 @@ export default function GrammarFlashcardSRS({
             ))}
           </select>
 
-          <label className="flex items-center gap-1.5 text-xs font-semibold text-[#64748b] dark:text-slate-300 cursor-pointer select-none">
+          <label className="flex items-center gap-1.5 text-xs font-semibold text-[#64748b] dark:text-slate-300 cursor-pointer select-none shrink-0">
             <input
               type="checkbox"
               checked={dueOnly}
@@ -282,15 +282,13 @@ export default function GrammarFlashcardSRS({
                 </div>
               </div>
 
-              {/* FRONT (Big centered title before reveal; compact title header after reveal) */}
+              {/* FRONT (Tap to flip front <-> back) */}
               <div
-                onClick={() => {
-                  if (!revealed) setRevealed(true);
-                }}
+                onClick={() => setRevealed((r) => !r)}
                 className={
                   revealed
-                    ? "px-5 sm:px-7 pt-4 pb-1 text-center"
-                    : "flex-1 flex flex-col items-center justify-center px-6 py-10 text-center cursor-pointer"
+                    ? "px-5 sm:px-7 pt-4 pb-1 text-center cursor-pointer select-none"
+                    : "flex-1 flex flex-col items-center justify-center px-6 py-10 text-center cursor-pointer select-none"
                 }
               >
                 <div
@@ -306,9 +304,15 @@ export default function GrammarFlashcardSRS({
                     Công thức: {currentCard.structure.split("\n").filter(Boolean).join(" ／ ")}
                   </div>
                 )}
+
+                {!revealed && (
+                  <div className="mt-8 text-xs font-medium text-[#94a3b8] dark:text-slate-500">
+                    Chạm vào thẻ để lật xem nghĩa &amp; ví dụ
+                  </div>
+                )}
               </div>
 
-              {/* BACK (3-Tier Anki Layout after Reveal) */}
+              {/* BACK (3-Tier Anki Layout after Flip) */}
               {revealed && (
                 <div className="px-5 sm:px-7 pt-2 pb-6 flex-1 flex flex-col gap-3.5">
                   {/* Tier 1: Core Meaning + Formula Chip */}
@@ -356,80 +360,57 @@ export default function GrammarFlashcardSRS({
             </section>
           </div>
 
-          {/* 2-Step Bottom Action Area */}
-          <div className="space-y-2">
-            {!revealed ? (
+          {/* 4 SRS Rating Buttons (shown after flipping the card) */}
+          {revealed && (
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
               <button
-                onClick={() => setRevealed(true)}
-                className="w-full py-3.5 px-4 rounded-[14px] bg-[#0f766e] hover:bg-[#0d5c56] text-white text-sm sm:text-[15px] font-bold shadow-[0_6px_16px_rgba(15,118,110,0.25)] cursor-pointer transition"
+                onClick={() => handleRate("again")}
+                className="relative bg-white dark:bg-[#1e293b] border-[1.5px] border-[#fda4af] hover:-translate-y-0.5 rounded-[14px] py-3 px-2 text-center cursor-pointer transition shadow-xs"
               >
-                Hiện đáp án (Phím Space)
+                <div className="text-[15px] font-extrabold text-[#e11d48]">Lại</div>
+                <div className="text-[11px] font-semibold text-[#64748b] dark:text-slate-400">
+                  &lt; 1 phút
+                </div>
               </button>
-            ) : (
-              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-                <button
-                  onClick={() => handleRate("again")}
-                  className="relative bg-white dark:bg-[#1e293b] border-[1.5px] border-[#fda4af] hover:-translate-y-0.5 rounded-[14px] py-3 px-2 text-center cursor-pointer transition shadow-xs"
-                >
-                  <span className="absolute top-1.5 right-2 text-[10px] font-bold text-[#64748b] border border-[#e2e8f0] dark:border-slate-600 rounded px-1">
-                    1
-                  </span>
-                  <div className="text-[15px] font-extrabold text-[#e11d48] mt-0.5">Lại</div>
-                  <div className="text-[11px] font-semibold text-[#64748b] dark:text-slate-400">
-                    &lt; 1 phút
-                  </div>
-                </button>
-                <button
-                  onClick={() => handleRate("hard")}
-                  className="relative bg-white dark:bg-[#1e293b] border-[1.5px] border-[#fdba74] hover:-translate-y-0.5 rounded-[14px] py-3 px-2 text-center cursor-pointer transition shadow-xs"
-                >
-                  <span className="absolute top-1.5 right-2 text-[10px] font-bold text-[#64748b] border border-[#e2e8f0] dark:border-slate-600 rounded px-1">
-                    2
-                  </span>
-                  <div className="text-[15px] font-extrabold text-[#ea580c] mt-0.5">Khó</div>
-                  <div className="text-[11px] font-semibold text-[#64748b] dark:text-slate-400">
-                    10 phút
-                  </div>
-                </button>
-                <button
-                  onClick={() => handleRate("good")}
-                  className="relative bg-white dark:bg-[#1e293b] border-[1.5px] border-[#5eead4] hover:-translate-y-0.5 rounded-[14px] py-3 px-2 text-center cursor-pointer transition shadow-xs"
-                >
-                  <span className="absolute top-1.5 right-2 text-[10px] font-bold text-[#64748b] border border-[#e2e8f0] dark:border-slate-600 rounded px-1">
-                    3
-                  </span>
-                  <div className="text-[15px] font-extrabold text-[#0f766e] dark:text-teal-300 mt-0.5">
-                    Tốt
-                  </div>
-                  <div className="text-[11px] font-semibold text-[#64748b] dark:text-slate-400">
-                    1 ngày
-                  </div>
-                </button>
-                <button
-                  onClick={() => handleRate("easy")}
-                  className="relative bg-white dark:bg-[#1e293b] border-[1.5px] border-[#93c5fd] hover:-translate-y-0.5 rounded-[14px] py-3 px-2 text-center cursor-pointer transition shadow-xs"
-                >
-                  <span className="absolute top-1.5 right-2 text-[10px] font-bold text-[#64748b] border border-[#e2e8f0] dark:border-slate-600 rounded px-1">
-                    4
-                  </span>
-                  <div className="text-[15px] font-extrabold text-[#2563eb] dark:text-blue-400 mt-0.5">
-                    Dễ
-                  </div>
-                  <div className="text-[11px] font-semibold text-[#64748b] dark:text-slate-400">
-                    4–30 ngày
-                  </div>
-                </button>
-              </div>
-            )}
+              <button
+                onClick={() => handleRate("hard")}
+                className="relative bg-white dark:bg-[#1e293b] border-[1.5px] border-[#fdba74] hover:-translate-y-0.5 rounded-[14px] py-3 px-2 text-center cursor-pointer transition shadow-xs"
+              >
+                <div className="text-[15px] font-extrabold text-[#ea580c]">Khó</div>
+                <div className="text-[11px] font-semibold text-[#64748b] dark:text-slate-400">
+                  10 phút
+                </div>
+              </button>
+              <button
+                onClick={() => handleRate("good")}
+                className="relative bg-white dark:bg-[#1e293b] border-[1.5px] border-[#5eead4] hover:-translate-y-0.5 rounded-[14px] py-3 px-2 text-center cursor-pointer transition shadow-xs"
+              >
+                <div className="text-[15px] font-extrabold text-[#0f766e] dark:text-teal-300">
+                  Tốt
+                </div>
+                <div className="text-[11px] font-semibold text-[#64748b] dark:text-slate-400">
+                  1 ngày
+                </div>
+              </button>
+              <button
+                onClick={() => handleRate("easy")}
+                className="relative bg-white dark:bg-[#1e293b] border-[1.5px] border-[#93c5fd] hover:-translate-y-0.5 rounded-[14px] py-3 px-2 text-center cursor-pointer transition shadow-xs"
+              >
+                <div className="text-[15px] font-extrabold text-[#2563eb] dark:text-blue-400">
+                  Dễ
+                </div>
+                <div className="text-[11px] font-semibold text-[#64748b] dark:text-slate-400">
+                  4–30 ngày
+                </div>
+              </button>
+            </div>
+          )}
 
-            <p className="text-center text-[11px] text-[#64748b] dark:text-slate-400">
-              {toastMsg ? (
-                <span className="font-bold text-[#0f766e] dark:text-teal-300">{toastMsg}</span>
-              ) : (
-                "Phím tắt: Space hiện đáp án · 1–4 chấm điểm SRS"
-              )}
+          {toastMsg && (
+            <p className="text-center text-xs font-bold text-[#0f766e] dark:text-teal-300">
+              {toastMsg}
             </p>
-          </div>
+          )}
         </div>
       )}
     </div>

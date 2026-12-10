@@ -26,7 +26,7 @@ export default function TapReadingView({ passages }: Props) {
 
   const levels = useMemo(() => {
     const s = new Set(passages.map((p) => p.level));
-    return ["ALL", ...["N1", "N2", "N3", "N4"].filter((l) => s.has(l as TapReadingPassage["level"]))];
+    return ["ALL", ...["N4", "N3", "N2", "N1"].filter((l) => s.has(l as TapReadingPassage["level"]))];
   }, [passages]);
 
   if (!current) {

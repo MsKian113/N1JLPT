@@ -177,7 +177,7 @@ export default function DokkaiPracticeView() {
         <div className="flex flex-wrap gap-2 items-center">
           {/* Level switcher */}
           <div className="inline-flex rounded-lg p-0.5 bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800">
-            {(["N1", "N2"] as const).map((lv) => {
+            {(["N2", "N1"] as const).map((lv) => {
               const cnt = passages.filter((p) => p.level === lv).length;
               return (
                 <button
