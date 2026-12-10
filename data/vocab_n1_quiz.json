@@ -10980,5 +10980,233 @@
     "explanation": "Câu 4 dùng chuẩn vì phân biệt đối xử hay bắt nạt người khác thì tuyệt đối không được tha thứ, đúng nghĩa của 断 じて〜ない。Câu 1 sai vì không nhớ nổi chuyện hôm đó thì nói まったく覚えていない, còn 断じて chỉ dùng khi khẳng định dứt khoát một điều không được phép. Câu 2 sai vì đẩy mãi mà cửa không mở thì nói どうしても開かな かった, còn 断じて không dùng cho việc cửa nặng. Câu 3 là bẫy vì 'suốt thời trẻ không ốm lần nào' nghe như hợp với 断じて〜ない, nhưng 断じて nói về ý chí phủ định chứ không dùng cho sự việc đã xảy ra trong quá khứ, nên phải nói 一度も風邪をひかなかった.",
     "note": "CÂU KHÓ — Phương án 3 '断じて風邪をひくこともなかった' rất dễ nhầm vì 断じて〜ない cũng mang nghĩa 'tuyệt đối không', nhưng 断じて chỉ dùng khi nói ý chí/quyết tâm phủ định, không dùng cho sự việc đã xảy ra trong quá khứ; đáp án đúng là 4. 解答一覧 Bảng đáp án tổng hợp theo từng kỳ thi. Dấu ※ đánh dấu câu có ghi chú kiểm định (xem 検品注記). 問題1 解答一覧 138 câu",
     "grammar_analysis": "• Thể bị động / khả năng (受身・可能形): Diễn tả trạng thái bị tác động hoặc khách quan.\n• Vị ngữ thể phủ định: Nhấn mạnh sự không tồn tại hoặc không thực hiện hành động/trạng thái."
+  },
+  {
+    "mondai": 1,
+    "exam_period": "07/2010",
+    "q_num": 1,
+    "target_word": "繁盛",
+    "question": "駅前の店はどこも【繁盛】している。",
+    "options": [
+      "びんしょう",
+      "びんじょう",
+      "はんしょう",
+      "はんじょう"
+    ],
+    "correct_option": 4,
+    "translation": "làm ăn phát đạt, lúc nào cũng đông khách",
+    "explanation": "繁盛 đọc là はんじょう, vì 繁 đọc はん và 盛 đọc じょう. Phương án 1 và 2 sai ở âm đầu của 繁, còn phương án 3 sai ở âm cuối của 盛.",
+    "note": "",
+    "grammar_analysis": "",
+    "id": 579
+  },
+  {
+    "mondai": 1,
+    "exam_period": "07/2010",
+    "q_num": 2,
+    "target_word": "契約",
+    "question": "【契約】の内容については、こちらの書類をご覧ください。",
+    "options": [
+      "せいやく",
+      "けいやく",
+      "こうやく",
+      "ようやく"
+    ],
+    "correct_option": 2,
+    "translation": "hợp đồng",
+    "explanation": "契約 đọc là けいやく, vì 契 đọc けい và 約 đọc やく. Phương án 1 sai ở âm đầu của 契, còn phương án 3 và 4 cũng sai ở âm đầu của 契.",
+    "note": "",
+    "grammar_analysis": "",
+    "id": 580
+  },
+  {
+    "mondai": 1,
+    "exam_period": "07/2010",
+    "q_num": 3,
+    "target_word": "潤って",
+    "question": "この国は、昔から貿易によって【潤って】きた。",
+    "options": [
+      "もうかって",
+      "まかなって",
+      "あきなって",
+      "うるおって"
+    ],
+    "correct_option": 4,
+    "translation": "trở nên sung túc, được nuôi dưỡng nhờ buôn bán",
+    "explanation": "潤う đọc là うるおう, nên dạng て là うるおって. Phương án 1 là cách đọc của 儲かる, còn phương án 2 và 3 là cách đọc của 賄う và 商う.",
+    "note": "",
+    "grammar_analysis": "",
+    "id": 581
+  },
+  {
+    "mondai": 1,
+    "exam_period": "07/2010",
+    "q_num": 4,
+    "target_word": "手薄",
+    "question": "警備が【手薄】なところがないか調べた。",
+    "options": [
+      "しゅうす",
+      "しゅはく",
+      "てうす",
+      "てはく"
+    ],
+    "correct_option": 3,
+    "translation": "mỏng, sơ sài, thiếu người canh giữ",
+    "explanation": "手薄 đọc là てうす, vì 手 đọc て và 薄 đọc うす. Phương án 1 và 2 sai vì đọc 手 thành しゅ, còn phương án 4 sai ở âm cuối của 薄.",
+    "note": "",
+    "grammar_analysis": "",
+    "id": 582
+  },
+  {
+    "mondai": 1,
+    "exam_period": "07/2010",
+    "q_num": 5,
+    "target_word": "壊されて",
+    "question": "開発のために古いビルが次々と【壊されて】いる。",
+    "options": [
+      "こわされて",
+      "くずされて",
+      "たおされて",
+      "つぶされて"
+    ],
+    "correct_option": 1,
+    "translation": "bị phá dỡ, bị phá hỏng",
+    "explanation": "壊す đọc là こわす, nên dạng bị động là こわされる. Phương án 2 là cách đọc của 崩す, còn phương án 3 và 4 là cách đọc của 倒す và 潰す.",
+    "note": "",
+    "grammar_analysis": "",
+    "id": 583
+  },
+  {
+    "mondai": 1,
+    "exam_period": "07/2010",
+    "q_num": 6,
+    "target_word": "華々しく",
+    "question": "オリンピックが【華々しく】開幕した。",
+    "options": [
+      "はなばなしく",
+      "おもおもしく",
+      "ものものしく",
+      "そうぞうしく"
+    ],
+    "correct_option": 1,
+    "translation": "rực rỡ, tưng bừng",
+    "explanation": "華々しい đọc là はなばなしい, nên dạng phó từ là はなばなしく. Phương án 2 và 3 là cách đọc của 重々しい và 物々しい, còn phương án 4 không phải cách đọc của chữ 華.",
+    "note": "",
+    "grammar_analysis": "",
+    "id": 584
+  },
+  {
+    "mondai": 1,
+    "exam_period": "12/2010",
+    "q_num": 1,
+    "target_word": "本筋",
+    "question": "話が【本筋】からそれてしまった。",
+    "options": [
+      "もとすじ",
+      "もときん",
+      "ほんすじ",
+      "ほんきん"
+    ],
+    "correct_option": 3,
+    "translation": "mạch chính của câu chuyện, vấn đề cốt lõi",
+    "explanation": "本筋 đọc là ほんすじ, vì 本 đọc ほん và 筋 đọc すじ. Phương án 1 sai ở âm đầu của 本, còn phương án 2 và 4 sai ở âm cuối của 筋.",
+    "note": "",
+    "grammar_analysis": "",
+    "id": 585
+  },
+  {
+    "mondai": 1,
+    "exam_period": "12/2010",
+    "q_num": 2,
+    "target_word": "伴奏",
+    "question": "友人にピアノの【伴奏】を頼まれた。",
+    "options": [
+      "はんそう",
+      "ばんそう",
+      "はんそ",
+      "ばんそ"
+    ],
+    "correct_option": 2,
+    "translation": "đệm đàn, chơi nhạc đệm",
+    "explanation": "伴奏 đọc là ばんそう, vì 伴 đọc ばん và 奏 đọc そう. Phương án 1 sai ở âm đầu của 伴, còn phương án 3 và 4 sai ở âm cuối của 奏.",
+    "note": "",
+    "grammar_analysis": "",
+    "id": 586
+  },
+  {
+    "mondai": 1,
+    "exam_period": "12/2010",
+    "q_num": 3,
+    "target_word": "推理",
+    "question": "名探偵の【推理】で事件は無事に解決した。",
+    "options": [
+      "しんり",
+      "すいり",
+      "どうり",
+      "ろんり"
+    ],
+    "correct_option": 2,
+    "translation": "suy luận, suy đoán",
+    "explanation": "推理 đọc là すいり, vì 推 đọc すい và 理 đọc り. Phương án 1 sai ở âm đầu của 推, còn phương án 3 và 4 cũng sai ở âm đầu của 推.",
+    "note": "",
+    "grammar_analysis": "",
+    "id": 587
+  },
+  {
+    "mondai": 1,
+    "exam_period": "12/2010",
+    "q_num": 4,
+    "target_word": "極めて",
+    "question": "先日の会議では、【極めて】重要な問題が話し合われた。",
+    "options": [
+      "きわめて",
+      "あらためて",
+      "つとめて",
+      "つきつめて"
+    ],
+    "correct_option": 1,
+    "translation": "vô cùng, hết sức",
+    "explanation": "極めて đọc là きわめて, vì 極める đọc きわめる. Phương án 2 là cách đọc của 改めて, còn phương án 3 và 4 là cách đọc của 努めて và 突き詰めて.",
+    "note": "",
+    "grammar_analysis": "",
+    "id": 588
+  },
+  {
+    "mondai": 1,
+    "exam_period": "12/2010",
+    "q_num": 5,
+    "target_word": "練って",
+    "question": "もう少しアイディアを【練って】からお話しします。",
+    "options": [
+      "けずって",
+      "つのって",
+      "ほって",
+      "ねって"
+    ],
+    "correct_option": 4,
+    "translation": "trau chuốt, suy nghĩ kỹ ý tưởng",
+    "explanation": "練る đọc là ねる, nên dạng て là ねって. Phương án 1 là cách đọc của 削る, còn phương án 2 và 3 là cách đọc của 募る và 掘る.",
+    "note": "",
+    "grammar_analysis": "",
+    "id": 589
+  },
+  {
+    "mondai": 1,
+    "exam_period": "12/2010",
+    "q_num": 6,
+    "target_word": "締めた",
+    "question": "靴のひもを【締めた】。",
+    "options": [
+      "からめた",
+      "ゆるめた",
+      "はめた",
+      "しめた"
+    ],
+    "correct_option": 4,
+    "translation": "buộc chặt dây giày",
+    "explanation": "締める đọc là しめる, nên dạng quá khứ là しめた. Phương án 1 là cách đọc của 絡める, còn phương án 2 và 3 là cách đọc của 緩める và 嵌める.",
+    "note": "",
+    "grammar_analysis": "",
+    "id": 590
   }
 ]
