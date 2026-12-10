@@ -1,0 +1,4162 @@
+[
+  {
+    "id": 2001,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 1",
+    "q_num": 26,
+    "target_word": "きつい",
+    "question": "今回の仕事はとても【きつい】。",
+    "options": [
+      "大変だ",
+      "簡単だ",
+      "つまらない",
+      "おもしろい"
+    ],
+    "correct_option": 1,
+    "translation": "vất vả, nặng nhọc (Công việc lần này rất vất vả.)",
+    "explanation": "きつい (vất vả, nặng nhọc, chật) đồng nghĩa với 大変だ (vất vả, khó khăn). Các đáp án khác: 簡単だ (đơn giản), つまらない (nhàm chán), おもしろい (thú vị).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2002,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 1",
+    "q_num": 27,
+    "target_word": "くたびれた",
+    "question": "今日はとても【くたびれた】。",
+    "options": [
+      "いそがしかった",
+      "つかれた",
+      "はずかしかった",
+      "こまった"
+    ],
+    "correct_option": 2,
+    "translation": "mệt lử, kiệt sức (Hôm nay tôi rất mệt.)",
+    "explanation": "くたびれる (mệt lả, mệt nhoài) đồng nghĩa với つかれる (mệt). Ghi chú từ đồng nghĩa: ぐたぐた (mệt rã rời).",
+    "note": "ぐたぐた",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2003,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 1",
+    "q_num": 28,
+    "target_word": "明けたら",
+    "question": "休みが【明けたら】、また連絡します。",
+    "options": [
+      "とれたら",
+      "きまったら",
+      "おわったら",
+      "はじまったら"
+    ],
+    "correct_option": 3,
+    "translation": "kết thúc, hết (Khi kỳ nghỉ kết thúc, tôi sẽ liên lạc lại.)",
+    "explanation": "明ける (あける) mang nghĩa kết thúc một khoảng thời gian/mùa/kỳ nghỉ, đồng nghĩa với おわる (kết thúc). Ví dụ: 休みが明ける (hết kỳ nghỉ), 梅雨が明ける (kết thúc mùa mưa), 夜が明ける (kết thúc buổi đêm = rạng sáng).",
+    "note": "梅雨が明ける: kết thúc mùa mưa; 夜が明ける: kết thúc buổi đêm = rạng sáng",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2004,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 1",
+    "q_num": 29,
+    "target_word": "混雑している",
+    "question": "この店はいつも【混雑している】。",
+    "options": [
+      "客があまりいない",
+      "品物があまりない",
+      "客がたくさんいる",
+      "品物がたくさんある"
+    ],
+    "correct_option": 3,
+    "translation": "đông đúc, chen chúc (Cửa hàng này lúc nào cũng đông khách.)",
+    "explanation": "混雑する (こんざつする: đông đúc, hỗn tạp) đồng nghĩa với 客がたくさんいる (có rất nhiều khách).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2005,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 1",
+    "q_num": 30,
+    "target_word": "単純",
+    "question": "このスポーツのルールは【単純】だ。",
+    "options": [
+      "よく知られている",
+      "わかりやすい",
+      "あまり知られていない",
+      "わかりにくい"
+    ],
+    "correct_option": 2,
+    "translation": "đơn thuần, đơn giản, dễ hiểu (Luật của môn thể thao này rất đơn giản.)",
+    "explanation": "単純 (たんじゅん: đơn thuần, đơn giản, dễ hiểu) đồng nghĩa với わかりやすい (dễ hiểu).",
+    "note": "đơn thuần, dễ hiểu",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2006,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 2",
+    "q_num": 26,
+    "target_word": "通勤して",
+    "question": "わたしは妻と一緒に【通勤して】います。",
+    "options": [
+      "仕事に行って",
+      "勉強に行って",
+      "買い物に行って",
+      "散歩に行って"
+    ],
+    "correct_option": 1,
+    "translation": "đi làm (Tôi đi làm cùng với vợ.)",
+    "explanation": "通勤する (つうきんする: đi làm hàng ngày) đồng nghĩa với 仕事に行く (đi làm).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2007,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 2",
+    "q_num": 27,
+    "target_word": "おそろしい",
+    "question": "とても【おそろしい】経験をした。",
+    "options": [
+      "たのしい",
+      "うれしい",
+      "はずかしい",
+      "こわい"
+    ],
+    "correct_option": 4,
+    "translation": "đáng sợ, kinh khủng (Tôi đã có một trải nghiệm rất đáng sợ.)",
+    "explanation": "おそろしい (恐ろしい: đáng sợ, kinh hoàng) đồng nghĩa với こわい (sợ hãi, đáng sợ).",
+    "note": "恐ろしい",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2008,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 2",
+    "q_num": 28,
+    "target_word": "わけ",
+    "question": "先生に【わけ】を話した。",
+    "options": [
+      "アイディア",
+      "ルール",
+      "理由",
+      "秘密"
+    ],
+    "correct_option": 3,
+    "translation": "lý do, nguyên nhân (Tôi đã nói lý do với giáo viên.)",
+    "explanation": "わけ (訳: lý do, nguyên nhân) đồng nghĩa với 理由 (りゆう: lý do). Từ liên quan: 言い訳 (いいわけ: lời bào chữa, biện minh).",
+    "note": "言い訳",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2009,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 2",
+    "q_num": 29,
+    "target_word": "へった",
+    "question": "最近、この川は水が【へった】気がする。",
+    "options": [
+      "多くなった",
+      "少なくなった",
+      "きれいになった",
+      "きたなくなった"
+    ],
+    "correct_option": 2,
+    "translation": "giảm đi, ít đi (Gần đây tôi có cảm giác nước ở con sông này đã cạn/giảm đi.)",
+    "explanation": "へる (減る: giảm đi) đồng nghĩa với 少なくなる (trở nên ít đi).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2010,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 2",
+    "q_num": 30,
+    "target_word": "やりなおした",
+    "question": "実験がうまくいかなかったので、【やりなおした】。",
+    "options": [
+      "やり方を調べた",
+      "やり方を教わった",
+      "もう一度やった",
+      "やるのを途中でやめた"
+    ],
+    "correct_option": 3,
+    "translation": "làm lại (Vì thí nghiệm không suôn sẻ nên tôi đã làm lại.)",
+    "explanation": "やりなおす (やり直す: làm lại) đồng nghĩa với もう一度やる (làm lại thêm một lần nữa).",
+    "note": "やり直す làm lại",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2011,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 4",
+    "q_num": 26,
+    "target_word": "共通点",
+    "question": "これらのやり方には、【共通点】があります。",
+    "options": [
+      "悪いところ",
+      "いいところ",
+      "違うところ",
+      "同じところ"
+    ],
+    "correct_option": 4,
+    "translation": "điểm chung (Những cách làm này có điểm chung.)",
+    "explanation": "共通点 (きょうつうてん: điểm chung) đồng nghĩa với 同じところ (điểm giống nhau).",
+    "note": "điểm chung",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2012,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 4",
+    "q_num": 27,
+    "target_word": "整理",
+    "question": "書類をみんなで【整理】した。",
+    "options": [
+      "数えた",
+      "片付けた",
+      "運んだ",
+      "探した"
+    ],
+    "correct_option": 2,
+    "translation": "sắp xếp, chỉnh lý (Mọi người đã cùng nhau sắp xếp tài liệu.)",
+    "explanation": "整理する (せいりする: sắp xếp, phân loại gọn gàng) đồng nghĩa với 片付ける (かたづける: dọn dẹp, sắp xếp).",
+    "note": "sắp xếp",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2013,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 4",
+    "q_num": 28,
+    "target_word": "ぜったい",
+    "question": "田中さんは【ぜったい】に来ると思います。",
+    "options": [
+      "すぐに",
+      "たぶん",
+      "かならず",
+      "あとから"
+    ],
+    "correct_option": 3,
+    "translation": "nhất định, tuyệt đối (Tôi nghĩ anh Tanaka nhất định sẽ đến.)",
+    "explanation": "ぜったいに (絶対に: tuyệt đối, nhất định) đồng nghĩa với かならず (chắc chắn, nhất định). Lưu ý: たぶん thường đi với ～だろう (có lẽ).",
+    "note": "絶対に; たぶん～だろう",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2014,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 4",
+    "q_num": 29,
+    "target_word": "ないしょにして",
+    "question": "このことは、【ないしょにして】ください。",
+    "options": [
+      "だれにも話さないで",
+      "いろいろな人に話して",
+      "早く忘れて",
+      "忘れないで"
+    ],
+    "correct_option": 1,
+    "translation": "giữ bí mật (Chuyện này xin hãy giữ bí mật.)",
+    "explanation": "ないしょにする (内緒にする: giữ bí mật) đồng nghĩa với だれにも話さない (không nói với ai cả).",
+    "note": "内緒（ないしょ）",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2015,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 4",
+    "q_num": 30,
+    "target_word": "気に入っている",
+    "question": "このＣＤの中で一番【気に入っている】曲はこれです。",
+    "options": [
+      "人気がある",
+      "よく覚えている",
+      "好きな",
+      "楽しい"
+    ],
+    "correct_option": 3,
+    "translation": "ưa thích, ưng ý (Trong chiếc CD này, bài hát tôi thích nhất là bài này.)",
+    "explanation": "気に入る (きにいる: ưng ý, yêu thích) đồng nghĩa với 好きな (thích).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2016,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 5",
+    "q_num": 26,
+    "target_word": "サイズ",
+    "question": "これと同じ【サイズ】の皿はありますか。",
+    "options": [
+      "大きさ",
+      "値段",
+      "色",
+      "形"
+    ],
+    "correct_option": 1,
+    "translation": "kích thước, cỡ (Có cái đĩa nào cùng kích thước với cái này không?)",
+    "explanation": "サイズ (kích thước) đồng nghĩa với 大きさ (độ lớn). Các đáp án khác: 値段 (giá cả), 色 (màu sắc), 形 (hình dạng).",
+    "note": "サイズ: kích thước; 大きさ: độ lớn",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2017,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 5",
+    "q_num": 27,
+    "target_word": "注文しました",
+    "question": "サラダはもう【注文しました】か。",
+    "options": [
+      "作りましたか",
+      "たのみましたか",
+      "食べましたか",
+      "はこびましたか"
+    ],
+    "correct_option": 2,
+    "translation": "đặt món, gọi món (Bạn đã gọi món salad chưa?)",
+    "explanation": "注文する (ちゅうもんする: đặt hàng, gọi món) đồng nghĩa với たのむ (nhờ, gọi món ăn).",
+    "note": "nhờ món ăn",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2018,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 5",
+    "q_num": 28,
+    "target_word": "たしかめて",
+    "question": "すみませんが、もう一回【たしかめて】くれませんか。",
+    "options": [
+      "コピーして",
+      "メモして",
+      "メールして",
+      "チェックして"
+    ],
+    "correct_option": 4,
+    "translation": "kiểm tra lại, xác nhận lại (Xin lỗi, bạn có thể kiểm tra lại một lần nữa giúp tôi được không?)",
+    "explanation": "たしかめる (確かめる: xác nhận, kiểm chứng) đồng nghĩa với チェックする (kiểm tra, check).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2019,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 5",
+    "q_num": 29,
+    "target_word": "このごろ",
+    "question": "山田さんは【このごろ】忙しそうですね。",
+    "options": [
+      "ずっと",
+      "いつも",
+      "まだ",
+      "さいきん"
+    ],
+    "correct_option": 4,
+    "translation": "dạo gần đây (Anh Yamada dạo gần đây trông có vẻ bận rộn nhỉ.)",
+    "explanation": "このごろ (dạo này, gần đây) đồng nghĩa với さいきん (最近: gần đây). Phân biệt với この間 (hôm nọ).",
+    "note": "この間 hôm nọ",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2020,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 5",
+    "q_num": 30,
+    "target_word": "しゃべって",
+    "question": "さっきからあの子ばかり【しゃべって】いる。",
+    "options": [
+      "騒いで",
+      "話して",
+      "答えて",
+      "遊んで"
+    ],
+    "correct_option": 2,
+    "translation": "nói chuyện, tán gẫu (Từ nãy đến giờ toàn thấy đứa bé kia nói chuyện.)",
+    "explanation": "しゃべる (nói chuyện, tán gẫu) đồng nghĩa với 話す (nói chuyện). Lưu ý đáp án 1: 騒ぐ (さわぐ: làm ồn).",
+    "note": "騒ぐ（さわぐ）làm ồn",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2021,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 6",
+    "q_num": 26,
+    "target_word": "さっき",
+    "question": "山口さんなら【さっき】帰りましたよ。",
+    "options": [
+      "すぐに",
+      "ずっと前に",
+      "やっと",
+      "少し前に"
+    ],
+    "correct_option": 4,
+    "translation": "vừa mới nãy, lúc nãy (Nếu là anh Yamaguchi thì anh ấy vừa về lúc nãy rồi.)",
+    "explanation": "さっき (lúc nãy, mới đây) đồng nghĩa với 少し前に (một lúc trước). Phân biệt với ずっと前に = かつて (đã lâu trước đây).",
+    "note": "ずっと前に＝かつて (đã lâu trước đây)",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2022,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 6",
+    "q_num": 27,
+    "target_word": "おかしな",
+    "question": "隣の部屋から【おかしな】音が聞こえる。",
+    "options": [
+      "いろいろな",
+      "にぎやかな",
+      "へんな",
+      "大きな"
+    ],
+    "correct_option": 3,
+    "translation": "kỳ lạ, khác thường (Có tiếng động kỳ lạ phát ra từ phòng bên cạnh.)",
+    "explanation": "おかしな (kỳ lạ, buồn cười) đồng nghĩa với へんな (変な: kỳ lạ). Lưu ý: にぎやかな (náo nhiệt, =騒ぐ).",
+    "note": "にぎやかな＝騒ぐ",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2023,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 6",
+    "q_num": 28,
+    "target_word": "たちました",
+    "question": "あれから約１週間【たちました】。",
+    "options": [
+      "過ぎました",
+      "かかりました",
+      "待ちました",
+      "続けました"
+    ],
+    "correct_option": 1,
+    "translation": "trôi qua (Từ lúc đó đến nay đã trôi qua khoảng 1 tuần.)",
+    "explanation": "たつ (経つ: thời gian trôi qua) đồng nghĩa với 過ぎる (すぎる: trôi qua).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2024,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 6",
+    "q_num": 29,
+    "target_word": "あわてて",
+    "question": "山本さんは【あわてて】出ていきましたよ。",
+    "options": [
+      "困ったようすで",
+      "急いだようすで",
+      "疲れたようすで",
+      "怒ったようすで"
+    ],
+    "correct_option": 2,
+    "translation": "vội vã, hốt hoảng (Anh Yamamoto đã vội vã đi ra ngoài rồi.)",
+    "explanation": "あわてる (慌てる: vội vàng, luống cuống) đồng nghĩa với 急いだようすで (với vẻ vội vã). Lưu ý: 怒る (おこる: giận dữ), 怒り (いかり: cơn giận).",
+    "note": "怒る（おこる）giận dữ; 怒り（いかり）cơn giận",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2025,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 6",
+    "q_num": 30,
+    "target_word": "カーブしている",
+    "question": "道が【カーブしている】ので、気をつけてください。",
+    "options": [
+      "曲がっている",
+      "坂になっている",
+      "暗くなっている",
+      "狭くなっている"
+    ],
+    "correct_option": 1,
+    "translation": "cong, uốn lượn, gấp khúc (Đường cong/gấp khúc nên hãy cẩn thận.)",
+    "explanation": "カーブする (uốn cong, gấp khúc) đồng nghĩa với 曲がる (まがる: rẽ, cong).",
+    "note": "gấp khúc",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2026,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 7",
+    "q_num": 26,
+    "target_word": "すべて",
+    "question": "小林部長には【すべて】報告しました。",
+    "options": [
+      "最初に",
+      "全部",
+      "もう",
+      "だいたい"
+    ],
+    "correct_option": 2,
+    "translation": "tất cả, toàn bộ (Tôi đã báo cáo tất cả với trưởng phòng Kobayashi.)",
+    "explanation": "すべて (全て: tất cả, toàn bộ) đồng nghĩa với 全部 (ぜんぶ: toàn bộ).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2027,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 7",
+    "q_num": 27,
+    "target_word": "手段",
+    "question": "何か別の【手段】はありますか。",
+    "options": [
+      "アイディア",
+      "サービス",
+      "やり方",
+      "お知らせ"
+    ],
+    "correct_option": 3,
+    "translation": "phương pháp, cách thức, biện pháp (Có cách thức/biện pháp nào khác không?)",
+    "explanation": "手段 (しゅだん: thủ đoạn, phương pháp, cách thức) đồng nghĩa với やり方 (cách làm). Ghi chú mở rộng: 記念を思い出す (nhớ lại kỷ niệm), アイディアを思いつく (nảy ra ý tưởng), 思いやる (thông cảm).",
+    "note": "記念を思い出す; アイディアを思いつく; 思いやる thông cảm",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2028,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 7",
+    "q_num": 28,
+    "target_word": "くたびれた",
+    "question": "昨日は本当に【くたびれた】。",
+    "options": [
+      "疲れた",
+      "困った",
+      "眠かった",
+      "恥ずかしかった"
+    ],
+    "correct_option": 1,
+    "translation": "mệt lử (Hôm qua tôi thực sự rất mệt.)",
+    "explanation": "くたびれる (mệt mỏi, kiệt sức) đồng nghĩa với 疲れる (つかれる: mệt).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2029,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 7",
+    "q_num": 30,
+    "target_word": "次第に",
+    "question": "薬を飲んだら、熱は【次第に】下がってきた。",
+    "options": [
+      "すぐに",
+      "どんどん",
+      "やっと",
+      "少しずつ"
+    ],
+    "correct_option": 4,
+    "translation": "dần dần, từng chút một (Sau khi uống thuốc, cơn sốt đã dần dần hạ xuống.)",
+    "explanation": "次第に (しだいに: dần dần) = だんだん = 少しずつ (từng chút một). Phân biệt với どんどん (ào ào, nhanh chóng liên tục).",
+    "note": "次第に（しだい）＝だんだん＝すこしずつ; どんどん: ào ào",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2030,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 8",
+    "q_num": 26,
+    "target_word": "きまり",
+    "question": "この【きまり】について、みなさんはどう思いますか。",
+    "options": [
+      "料金",
+      "技術",
+      "結果",
+      "規則"
+    ],
+    "correct_option": 4,
+    "translation": "quy tắc, quy định (Mọi người nghĩ sao về quy định này?)",
+    "explanation": "きまり (決まり: quy định, quy tắc) đồng nghĩa với 規則 (きそく: quy tắc). Lưu ý cách đọc đáp án 2: 技術 (ぎじゅつ: kỹ thuật).",
+    "note": "技術（ぎじゅつ）",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2031,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 8",
+    "q_num": 27,
+    "target_word": "不安",
+    "question": "一人でこの山に登るのは【不安】だ。",
+    "options": [
+      "心配だ",
+      "寂しい",
+      "危険だ",
+      "つまらない"
+    ],
+    "correct_option": 1,
+    "translation": "bất an, lo lắng (Leo ngọn núi này một mình thật đáng lo.)",
+    "explanation": "不安だ (ふあんだ: bất an, lo lắng) đồng nghĩa với 心配だ (しんぱいだ: lo lắng).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2032,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 8",
+    "q_num": 28,
+    "target_word": "まなんでいる",
+    "question": "リーさんは日本の絵画を【まなんでいる】そうです。",
+    "options": [
+      "紹介している",
+      "たくさん飾っている",
+      "勉強している",
+      "たくさん持っている"
+    ],
+    "correct_option": 3,
+    "translation": "đang học (Nghe nói bạn Lee đang học hội họa Nhật Bản.)",
+    "explanation": "まなぶ (学ぶ: học tập) đồng nghĩa với 勉強する (べんきょうする: học).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2033,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 8",
+    "q_num": 29,
+    "target_word": "まったく",
+    "question": "教室には人が【まったく】いなかった。",
+    "options": [
+      "あまり",
+      "ぜんぜん",
+      "まだ",
+      "もう"
+    ],
+    "correct_option": 2,
+    "translation": "hoàn toàn không (Trong lớp học hoàn toàn không có ai cả.)",
+    "explanation": "まったく～ない (hoàn toàn không) đồng nghĩa với ぜんぜん～ない (全然～ない: hoàn toàn không).",
+    "note": "まったく～ない＝ぜんぜん～ない",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2034,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 8",
+    "q_num": 30,
+    "target_word": "延期",
+    "question": "今日の講演会は【延期】になった。",
+    "options": [
+      "後の別の日にやることになった",
+      "始まるのが予定より早くなった",
+      "終わるのが予定より遅くなった",
+      "後の別の日に続けることになった"
+    ],
+    "correct_option": 1,
+    "translation": "trì hoãn, hoãn lại (Buổi diễn thuyết hôm nay đã bị hoãn lại.)",
+    "explanation": "延期 (えんき: trì hoãn, dời sang ngày khác) đồng nghĩa với 後の別の日にやることになった (được chuyển sang làm vào một ngày khác sau đó). Phân biệt với 延長 (えんちょう: kéo dài).",
+    "note": "延期 trì hoãn; 延長 kéo dài",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2035,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 9",
+    "q_num": 26,
+    "target_word": "絶対",
+    "question": "【絶対】会いに来てくださいね。",
+    "options": [
+      "いつでも",
+      "すぐに",
+      "また",
+      "必ず"
+    ],
+    "correct_option": 4,
+    "translation": "nhất định, chắc chắn (Nhất định hãy đến gặp tôi nhé.)",
+    "explanation": "絶対 (ぜったい: tuyệt đối, nhất định) đồng nghĩa với 必ず (かならず: nhất định, chắc chắn).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2036,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 9",
+    "q_num": 27,
+    "target_word": "逆",
+    "question": "山口さんは【逆】のほうに行きましたよ。",
+    "options": [
+      "反対",
+      "外",
+      "遠",
+      "奥"
+    ],
+    "correct_option": 1,
+    "translation": "ngược lại, hướng ngược lại (Anh Yamaguchi đã đi về phía ngược lại rồi.)",
+    "explanation": "逆 (ぎゃく: ngược lại) đồng nghĩa với 反対 (はんたい: ngược lại, đối diện).",
+    "note": "逆（ぎゃく）",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2037,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 9",
+    "q_num": 28,
+    "target_word": "信じている",
+    "question": "みんな木村さんの話を【信じている】。",
+    "options": [
+      "面白いと思っている",
+      "面白くないと思っている",
+      "本当だと思っている",
+      "本当じゃないと思っている"
+    ],
+    "correct_option": 3,
+    "translation": "tin tưởng (Mọi người đều tin câu chuyện của anh Kimura.)",
+    "explanation": "信じる (しんじる: tin tưởng) đồng nghĩa với 本当だと思う (cho là sự thật).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2038,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 9",
+    "q_num": 29,
+    "target_word": "おしまい",
+    "question": "今日の実験は【おしまい】です。",
+    "options": [
+      "終わり",
+      "初めて",
+      "簡単",
+      "成功"
+    ],
+    "correct_option": 1,
+    "translation": "kết thúc, xong (Thí nghiệm hôm nay đến đây là kết thúc.)",
+    "explanation": "おしまい (kết thúc, hết) đồng nghĩa với 終わり (おわり: kết thúc).",
+    "note": "おしまい＝おわり",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2039,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 9",
+    "q_num": 30,
+    "target_word": "まぶしくて",
+    "question": "【まぶしくて】看板の字がよく見えません。",
+    "options": [
+      "小さすぎて",
+      "暗すぎて",
+      "薄すぎて",
+      "明るすぎて"
+    ],
+    "correct_option": 4,
+    "translation": "chói mắt (Vì chói quá nên không nhìn rõ chữ trên biển hiệu.)",
+    "explanation": "まぶしい (chói lòa, chói mắt) đồng nghĩa với 明るすぎて (quá sáng). Lưu ý cặp từ trái nghĩa: 濃い (こい: đậm) ≠ 薄い (うすい: nhạt).",
+    "note": "濃い≠薄い",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2040,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 10",
+    "q_num": 26,
+    "target_word": "団体で",
+    "question": "旅行中は【団体で】移動した。",
+    "options": [
+      "一人で",
+      "グループで",
+      "歩いて",
+      "タクシーで"
+    ],
+    "correct_option": 2,
+    "translation": "Trong suốt chuyến du lịch, chúng tôi di chuyển theo đoàn.",
+    "explanation": "団体で (だんたいで - theo đoàn, theo tập thể) đồng nghĩa với グループで (theo nhóm).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2041,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 10",
+    "q_num": 27,
+    "target_word": "しゃべらないで",
+    "question": "ここでは【しゃべらないで】ください。",
+    "options": [
+      "騒がないで",
+      "食べないで",
+      "遊ばないで",
+      "話さないで"
+    ],
+    "correct_option": 4,
+    "translation": "Xin đừng nói chuyện ở đây.",
+    "explanation": "しゃべる (nói chuyện, tán gẫu) đồng nghĩa với 話す (はなす - nói chuyện).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2042,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 10",
+    "q_num": 28,
+    "target_word": "退屈だった",
+    "question": "今日は【退屈だった】。",
+    "options": [
+      "楽しかった",
+      "つまらなかった",
+      "忙しかった",
+      "静かだった"
+    ],
+    "correct_option": 2,
+    "translation": "Hôm nay thật nhàm chán.",
+    "explanation": "退屈 (たいくつ - buồn chán, nhàm chán) đồng nghĩa với つまらない.",
+    "note": "たいくつ",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2043,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 10",
+    "q_num": 29,
+    "target_word": "多少",
+    "question": "このレストランは、【多少】うるさいが、料理はおいしい。",
+    "options": [
+      "いつも",
+      "とても",
+      "ちょっと",
+      "ときどき"
+    ],
+    "correct_option": 3,
+    "translation": "Nhà hàng này hơi ồn ào một chút nhưng đồ ăn ngon.",
+    "explanation": "多少 (たしょう - một chút, ít nhiều) đồng nghĩa với ちょっと.",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2044,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 10",
+    "q_num": 30,
+    "target_word": "駆けてきた",
+    "question": "子どもたちがこちらに【駆けてきた】。",
+    "options": [
+      "走ってきた",
+      "登ってきた",
+      "入ってきた",
+      "集まってきた"
+    ],
+    "correct_option": 1,
+    "translation": "Lũ trẻ chạy lao về phía này.",
+    "explanation": "駆ける (かける - lao ra, chạy nhanh) đồng nghĩa với 走る (はしる - chạy).",
+    "note": "駆ける（かける）lao ra",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2045,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 11",
+    "q_num": 26,
+    "target_word": "整理した",
+    "question": "倉庫を【整理した】。",
+    "options": [
+      "調べた",
+      "借りた",
+      "片付けた",
+      "直した"
+    ],
+    "correct_option": 3,
+    "translation": "Tôi đã sắp xếp, dọn dẹp nhà kho.",
+    "explanation": "整理する (せいりする - sắp xếp, chỉnh lý) đồng nghĩa với 片付ける (かたづける - dọn dẹp).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2046,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 11",
+    "q_num": 27,
+    "target_word": "おかしな",
+    "question": "とても【おかしな】話を聞きました。",
+    "options": [
+      "怖い",
+      "有名な",
+      "うれしい",
+      "変な"
+    ],
+    "correct_option": 4,
+    "translation": "Tôi đã nghe một câu chuyện rất kỳ lạ.",
+    "explanation": "おかしな (kỳ lạ, khác thường) đồng nghĩa với 変な (へんな).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2047,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 11",
+    "q_num": 28,
+    "target_word": "済ませて",
+    "question": "早く【済ませて】ください。",
+    "options": [
+      "使わせて",
+      "終わらせて",
+      "見せて",
+      "帰らせて"
+    ],
+    "correct_option": 2,
+    "translation": "Hãy mau làm xong đi.",
+    "explanation": "済む (すむ - kết thúc) → 済ませる (làm cho xong) đồng nghĩa với 終わらせる.",
+    "note": "済む（すむ）kết thúc",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2048,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 11",
+    "q_num": 29,
+    "target_word": "欠点",
+    "question": "このパソコンには何か【欠点】がありますか。",
+    "options": [
+      "よくないところ",
+      "いいところ",
+      "好きなところ",
+      "好きじゃないところ"
+    ],
+    "correct_option": 1,
+    "translation": "Chiếc máy tính này có khuyết điểm nào không?",
+    "explanation": "欠点 (けってん - khuyết điểm, điểm yếu) đồng nghĩa với よくないところ (điểm không tốt).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2049,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 11",
+    "q_num": 30,
+    "target_word": "そのまま",
+    "question": "先生に言われたことを【そのまま】書きました。",
+    "options": [
+      "何も変えないで",
+      "自分の言葉で",
+      "急いで",
+      "少し後で"
+    ],
+    "correct_option": 1,
+    "translation": "Tôi đã viết nguyên xi những gì thầy giáo nói.",
+    "explanation": "そのまま (giữ nguyên như vậy) đồng nghĩa với 何も変えないで (không thay đổi gì cả).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2050,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 12",
+    "q_num": 26,
+    "target_word": "さまざまな",
+    "question": "今日の会議では【さまざまな】意見が出た。",
+    "options": [
+      "とくべつな",
+      "すばらしい",
+      "いろいろな",
+      "あたらしい"
+    ],
+    "correct_option": 3,
+    "translation": "Trong cuộc họp hôm nay đã có nhiều ý kiến đa dạng được đưa ra.",
+    "explanation": "さまざまな (đa dạng, nhiều loại) đồng nghĩa với いろいろな.",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2051,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 12",
+    "q_num": 27,
+    "target_word": "報告して",
+    "question": "できるだけ早めに【報告して】ください。",
+    "options": [
+      "頼んで",
+      "知らせて",
+      "尋ねて",
+      "探して"
+    ],
+    "correct_option": 2,
+    "translation": "Xin hãy báo cáo sớm nhất có thể.",
+    "explanation": "報告する (ほうこくする - báo cáo) đồng nghĩa với 知らせる (thông báo). Phân biệt: 頼む (nhờ vả), 尋ねる (たずねる - hỏi thăm, ghé thăm), 探す (さがす - tìm kiếm).",
+    "note": "頼む; 尋ねる（たずねる）hỏi thăm, ghé thăm; 探す（さがす）",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2052,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 12",
+    "q_num": 28,
+    "target_word": "絶対に",
+    "question": "山田さんは【絶対に】来ると思います。",
+    "options": [
+      "あとで",
+      "すぐに",
+      "たぶん",
+      "かならず"
+    ],
+    "correct_option": 4,
+    "translation": "Tôi nghĩ anh Yamada chắc chắn sẽ đến.",
+    "explanation": "絶対に (ぜったいに - tuyệt đối, chắc chắn) đồng nghĩa với かならず (nhất định).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2053,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 12",
+    "q_num": 29,
+    "target_word": "おしまい",
+    "question": "この話は【おしまい】です。",
+    "options": [
+      "おわり",
+      "すごい",
+      "はじめて",
+      "おもしろい"
+    ],
+    "correct_option": 1,
+    "translation": "Câu chuyện này đến đây là kết thúc.",
+    "explanation": "おしまい (kết thúc, hết) đồng nghĩa với おわり.",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2054,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 12",
+    "q_num": 30,
+    "target_word": "学校をサボってしまった",
+    "question": "先週、【学校をサボってしまった】。",
+    "options": [
+      "病気になって学校をやめてしまった。",
+      "病気になって学校を休んでしまった。",
+      "あそびたくて学校をやめてしまった。",
+      "あそびたくて学校を休んでしまった。"
+    ],
+    "correct_option": 4,
+    "translation": "Tuần trước tôi đã trốn học.",
+    "explanation": "学校をサボる (trốn học, cúp học) đồng nghĩa với あそびたくて学校を休む (vì muốn đi chơi nên nghỉ học).",
+    "note": "trốn học",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2055,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 13",
+    "q_num": 26,
+    "target_word": "欠点",
+    "question": "それがこの辞書の【欠点】なんです。",
+    "options": [
+      "すきなところ",
+      "いいところ",
+      "きらいなところ",
+      "わるいところ"
+    ],
+    "correct_option": 4,
+    "translation": "Đó chính là khuyết điểm của cuốn từ điển này.",
+    "explanation": "欠点 (けってん - khuyết điểm) đồng nghĩa với わるいところ (điểm xấu, điểm chưa tốt).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2056,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 13",
+    "q_num": 27,
+    "target_word": "翌年",
+    "question": "彼が留学したのは、大学卒業の【翌年】です。",
+    "options": [
+      "前の前の年",
+      "次の次の年",
+      "前の年",
+      "次の年"
+    ],
+    "correct_option": 4,
+    "translation": "Anh ấy đi du học vào năm kế tiếp sau khi tốt nghiệp đại học.",
+    "explanation": "翌年 (よくねん - năm sau, năm tới) đồng nghĩa với 次の年.",
+    "note": "năm tới",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2057,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 13",
+    "q_num": 28,
+    "target_word": "スケジュール",
+    "question": "来週の会議の【スケジュール】について連絡があった。",
+    "options": [
+      "準備",
+      "予定",
+      "場所",
+      "資料"
+    ],
+    "correct_option": 2,
+    "translation": "Đã có liên lạc về lịch trình của cuộc họp tuần tới.",
+    "explanation": "スケジュール (lịch trình) đồng nghĩa với 予定 (よてい - dự định, lịch trình).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2058,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 13",
+    "q_num": 29,
+    "target_word": "らくな",
+    "question": "彼には【らくな】仕事を頼んだ。",
+    "options": [
+      "だいじな",
+      "こまかい",
+      "かんたんな",
+      "あたらしい"
+    ],
+    "correct_option": 3,
+    "translation": "Tôi đã giao cho anh ấy một công việc nhẹ nhàng, đơn giản.",
+    "explanation": "らくな (nhẹ nhàng, dễ dàng) đồng nghĩa với かんたんな (đơn giản).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2059,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 13",
+    "q_num": 30,
+    "target_word": "さっき",
+    "question": "田中さんから【さっき】電話がありましたよ。",
+    "options": [
+      "ずっと前に",
+      "少し前に",
+      "何回か",
+      "何回も"
+    ],
+    "correct_option": 2,
+    "translation": "Vừa nãy anh Tanaka có gọi điện thoại đấy.",
+    "explanation": "さっき (vừa nãy, lúc nãy) đồng nghĩa với 少し前に (một lúc trước). Phân biệt: 何回か (vài lần), 何回も (nhiều lần).",
+    "note": "何回か: vài lần; 何回も: nhiều lần",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2060,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 14",
+    "q_num": 26,
+    "target_word": "あきらめなかった",
+    "question": "何度失敗しても、彼女は【あきらめなかった】。",
+    "options": [
+      "気にしなかった",
+      "やめようとしなかった",
+      "怒らなかった",
+      "謝ろうとしなかった"
+    ],
+    "correct_option": 2,
+    "translation": "Dù thất bại bao nhiêu lần, cô ấy vẫn không bỏ cuộc.",
+    "explanation": "あきらめる (bỏ cuộc, từ bỏ) → あきらめなかった đồng nghĩa với やめようとしなかった (không có ý định dừng lại/từ bỏ).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2061,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 14",
+    "q_num": 27,
+    "target_word": "年中",
+    "question": "あのスーパーは、【年中】、セールをしている。",
+    "options": [
+      "最近",
+      "ときどき",
+      "いつも",
+      "前から"
+    ],
+    "correct_option": 3,
+    "translation": "Siêu thị đó giảm giá quanh năm.",
+    "explanation": "年中 (ねんじゅう - quanh năm, suốt năm) đồng nghĩa với いつも (luôn luôn).",
+    "note": "年中（ねんじゅう）＝ いつも",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2062,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 14",
+    "q_num": 28,
+    "target_word": "うばわれて",
+    "question": "相手の選手にボールを【うばわれて】しまった。",
+    "options": [
+      "入れられて",
+      "止められて",
+      "打たれて",
+      "取られて"
+    ],
+    "correct_option": 4,
+    "translation": "Tôi đã bị tuyển thủ đối phương cướp mất bóng.",
+    "explanation": "奪う (うばう - tước đoạt, cướp) → うばわれて đồng nghĩa với 取られて (bị lấy mất).",
+    "note": "奪う（うばう）tước đoạt",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2063,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 14",
+    "q_num": 29,
+    "target_word": "そっと",
+    "question": "もう会議が始まっていますから、【そっと】中に入ってください。",
+    "options": [
+      "後ろから",
+      "急いで",
+      "静かに",
+      "一人ずつ"
+    ],
+    "correct_option": 3,
+    "translation": "Vì cuộc họp đã bắt đầu rồi nên xin hãy khe khẽ đi vào trong.",
+    "explanation": "そっと (khe khẽ, nhẹ nhàng; còn có nghĩa 'mặc kệ') đồng nghĩa với 静かに (lặng lẽ, yên lặng).",
+    "note": "khe khẽ, mặc kệ. 子供が寝ているので、そっと部屋に入ってください。(Khe khẽ) / 泣いている彼をそっとしてください。すぐに元気になるから。(Mặc kệ)",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2064,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 14",
+    "q_num": 30,
+    "target_word": "まぶしくて",
+    "question": "【まぶしくて】ポスターの字がよく見えない。",
+    "options": [
+      "明るすぎて",
+      "遠すぎて",
+      "薄すぎて",
+      "小さすぎて"
+    ],
+    "correct_option": 1,
+    "translation": "Chói mắt quá nên không nhìn rõ chữ trên áp phích.",
+    "explanation": "まぶしい (chói mắt, lóa mắt) đồng nghĩa với 明るすぎる (quá sáng).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2065,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 15",
+    "q_num": 26,
+    "target_word": "キッチン",
+    "question": "高橋さんの家は【キッチン】が広くていいですね。",
+    "options": [
+      "玄関",
+      "台所",
+      "部屋",
+      "廊下"
+    ],
+    "correct_option": 2,
+    "translation": "Nhà anh Takahashi có căn bếp rộng thật thích nhỉ.",
+    "explanation": "キッチン (nhà bếp) đồng nghĩa với 台所 (だいどころ).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2066,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 15",
+    "q_num": 27,
+    "target_word": "位置",
+    "question": "机の【位置】を確認しておいてください。",
+    "options": [
+      "値段",
+      "場所",
+      "数",
+      "色"
+    ],
+    "correct_option": 2,
+    "translation": "Xin hãy xác nhận trước vị trí của cái bàn.",
+    "explanation": "位置 (いち - vị trí) đồng nghĩa với 場所 (ばしょ - chỗ, địa điểm).",
+    "note": "vị trí",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2067,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 15",
+    "q_num": 28,
+    "target_word": "売り切れた",
+    "question": "その商品は【売り切れた】。",
+    "options": [
+      "全部売れた",
+      "全部売れなかった",
+      "だんだん売れなくなってきた",
+      "よく売れるようになってきた"
+    ],
+    "correct_option": 1,
+    "translation": "Sản phẩm đó đã bán hết sạch rồi.",
+    "explanation": "売り切れる (うりきれる - bán hết sạch) đồng nghĩa với 全部売れる (bán hết toàn bộ).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2068,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 15",
+    "q_num": 29,
+    "target_word": "わけ",
+    "question": "今度、【わけ】を教えてください。",
+    "options": [
+      "計画",
+      "意見",
+      "規則",
+      "理由"
+    ],
+    "correct_option": 4,
+    "translation": "Lần tới hãy cho tôi biết lý do nhé.",
+    "explanation": "わけ (lý do, nguyên nhân) đồng nghĩa với 理由 (りゆう).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2069,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 15",
+    "q_num": 30,
+    "target_word": "回収",
+    "question": "今からアンケートを【回収】します。",
+    "options": [
+      "渡す",
+      "贈る",
+      "集める",
+      "始める"
+    ],
+    "correct_option": 3,
+    "translation": "Bây giờ tôi sẽ thu lại phiếu khảo sát.",
+    "explanation": "回収する (かいしゅうする - thu thập, thu hồi) đồng nghĩa với 集める (あつめる - thu gom, tập hợp).",
+    "note": "thu thập, thu hồi",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2070,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 16",
+    "q_num": 26,
+    "target_word": "きつい",
+    "question": "この仕事は【きつい】です。",
+    "options": [
+      "簡単",
+      "つまらない",
+      "楽しい",
+      "大変"
+    ],
+    "correct_option": 4,
+    "translation": "Công việc này rất vất vả.",
+    "explanation": "きつい (nặng nhọc, vất vả) đồng nghĩa với 大変 (たいへん).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2071,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 16",
+    "q_num": 27,
+    "target_word": "案",
+    "question": "それはいい【案】ですね。",
+    "options": [
+      "チャンス",
+      "サービス",
+      "アイディア",
+      "ニュース"
+    ],
+    "correct_option": 3,
+    "translation": "Đó là một đề án/ý tưởng hay đấy nhỉ.",
+    "explanation": "案 (あん - đề án, phương án) đồng nghĩa với アイディア (ý tưởng).",
+    "note": "đề án",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2072,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 16",
+    "q_num": 29,
+    "target_word": "約１０キロ",
+    "question": "荷物の重さは、【約１０キロ】でした。",
+    "options": [
+      "１０キロ以上",
+      "１０キロ以下",
+      "ちょうど１０キロ",
+      "だいたい１０キロ"
+    ],
+    "correct_option": 4,
+    "translation": "Trọng lượng hành lý vào khoảng 10 kg.",
+    "explanation": "約 (やく - khoảng, xấp xỉ) đồng nghĩa với だいたい (đại khái, khoảng).",
+    "note": "khoảng",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2073,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 16",
+    "q_num": 30,
+    "target_word": "指導",
+    "question": "山田さんはこの機械の使い方を【指導】しています。",
+    "options": [
+      "考えています",
+      "習っています",
+      "教えています",
+      "調べています"
+    ],
+    "correct_option": 3,
+    "translation": "Anh Yamada đang hướng dẫn cách sử dụng chiếc máy này.",
+    "explanation": "指導 (しどう - chỉ đạo, dạy, hướng dẫn) đồng nghĩa với 教える (おしえる - dạy, chỉ bảo).",
+    "note": "指導（しどう）chỉ đạo, dạy",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2074,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 17",
+    "q_num": 26,
+    "target_word": "得意な",
+    "question": "山本さんが【得意な】料理は何ですか。",
+    "options": [
+      "つくってみたい",
+      "食べたい",
+      "一番好きな",
+      "上手にできる"
+    ],
+    "correct_option": 4,
+    "translation": "Món ăn sở trường của chị Yamamoto là gì?",
+    "explanation": "得意な (とくいな - giỏi, sở trường) đồng nghĩa với 上手にできる (có thể làm giỏi).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2075,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 17",
+    "q_num": 27,
+    "target_word": "短気です",
+    "question": "わたしの弟は【短気です】。",
+    "options": [
+      "すぐ忘れます",
+      "すぐ怒ります",
+      "すぐ泣きます",
+      "すぐ心配します"
+    ],
+    "correct_option": 2,
+    "translation": "Em trai tôi rất nóng tính.",
+    "explanation": "短気 (たんき - nóng tính) đồng nghĩa với すぐ怒る (rất nhanh nổi giận).",
+    "note": "nóng tính",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2076,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 17",
+    "q_num": 28,
+    "target_word": "疑っている",
+    "question": "小林さんは、その話を【疑っている】ようだ。",
+    "options": [
+      "本当ではないと思っている",
+      "本当だと思っている",
+      "よく知らない",
+      "よく知っている"
+    ],
+    "correct_option": 1,
+    "translation": "Có vẻ như anh Kobayashi đang nghi ngờ câu chuyện đó.",
+    "explanation": "疑う (うたがう - nghi ngờ) đồng nghĩa với 本当ではないと思っている (nghĩ rằng không phải sự thật).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2077,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 17",
+    "q_num": 29,
+    "target_word": "機会",
+    "question": "【機会】があれば、やってみたいです。",
+    "options": [
+      "サービス",
+      "アルバイト",
+      "チャンス",
+      "アイディア"
+    ],
+    "correct_option": 3,
+    "translation": "Nếu có cơ hội, tôi muốn thử làm.",
+    "explanation": "機会 (きかい - cơ hội, dịp) đồng nghĩa với チャンス (cơ hội).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2078,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 17",
+    "q_num": 30,
+    "target_word": "あいかわらず",
+    "question": "田中さんは【あいかわらず】忙しいらしいよ。",
+    "options": [
+      "前と同じで",
+      "前と違って",
+      "わたしと同じで",
+      "わたしと違って"
+    ],
+    "correct_option": 1,
+    "translation": "Nghe nói anh Tanaka vẫn bận rộn như mọi khi đấy.",
+    "explanation": "あいかわらず (từ trước đến nay không đổi, vẫn như xưa) đồng nghĩa với 前と同じで (giống như trước đây).",
+    "note": "từ trước đến nay thì (không đổi)",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2079,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 18",
+    "q_num": 26,
+    "target_word": "かがやいて",
+    "question": "水の表面が【かがやいて】います。",
+    "options": [
+      "止まって",
+      "揺れて",
+      "汚れて",
+      "光って"
+    ],
+    "correct_option": 4,
+    "translation": "Bề mặt nước đang lấp lánh tỏa sáng.",
+    "explanation": "輝く (かがやく - tỏa sáng, lấp lánh) đồng nghĩa với 光る (ひかる - phát sáng).",
+    "note": "輝く（かがやく）＝ 光る（ひかる）",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2080,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 18",
+    "q_num": 27,
+    "target_word": "がっかりした",
+    "question": "その知らせを聞いたとき、わたしはとても【がっかりした】。",
+    "options": [
+      "残念だと思った",
+      "うれしかった",
+      "驚いた",
+      "安心した"
+    ],
+    "correct_option": 1,
+    "translation": "Khi nghe tin báo đó, tôi đã rất thất vọng.",
+    "explanation": "がっかりする (thất vọng) đồng nghĩa với 残念だと思う (cảm thấy đáng tiếc).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2081,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 18",
+    "q_num": 28,
+    "target_word": "当然",
+    "question": "留学生活に不安は【当然】ありました。",
+    "options": [
+      "いろいろ",
+      "少し",
+      "もちろん",
+      "いつも"
+    ],
+    "correct_option": 3,
+    "translation": "Trong cuộc sống du học đương nhiên là có những nỗi lo lắng.",
+    "explanation": "当然 (とうぜん - đương nhiên, dĩ nhiên) đồng nghĩa với もちろん (tất nhiên).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2082,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 18",
+    "q_num": 29,
+    "target_word": "あまりました",
+    "question": "パーティーの料理が【あまりました】。",
+    "options": [
+      "多すぎて残りました",
+      "少し足りませんでした",
+      "とてもおいしかったです",
+      "そんなにおいしくなかったです"
+    ],
+    "correct_option": 1,
+    "translation": "Đồ ăn của bữa tiệc bị thừa lại.",
+    "explanation": "あまる (余る - thừa lại, dư ra) đồng nghĩa với 多すぎて残る (quá nhiều nên còn sót lại).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2083,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 18",
+    "q_num": 30,
+    "target_word": "横断禁止",
+    "question": "ここは【横断禁止】です。",
+    "options": [
+      "座ってはいけません",
+      "渡ってはいけません",
+      "走ってはいけません",
+      "入ってはいけません"
+    ],
+    "correct_option": 2,
+    "translation": "Ở đây cấm băng qua đường.",
+    "explanation": "横断禁止 (おうだんきんし - cấm băng qua đường) đồng nghĩa với 渡ってはいけません (không được băng qua). Ghi chú: 横断歩道 (vạch kẻ sang đường), 横断 (băng qua).",
+    "note": "横断歩道; 横断",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2084,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 19",
+    "q_num": 26,
+    "target_word": "協力して",
+    "question": "前田さんも【協力して】ください。",
+    "options": [
+      "急いで",
+      "決めて",
+      "手伝って",
+      "がんばって"
+    ],
+    "correct_option": 3,
+    "translation": "Anh Maeda cũng hãy hợp tác / giúp đỡ nhé.",
+    "explanation": "協力する (hợp tác, giúp sức) gần nghĩa nhất với 手伝う (giúp đỡ). Các đáp án khác: 急いで (nhanh lên), 決めて (quyết định), がんばって (cố gắng).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2085,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 19",
+    "q_num": 27,
+    "target_word": "スケジュール",
+    "question": "この仕事の【スケジュール】を教えてください。",
+    "options": [
+      "規則",
+      "やり方",
+      "結果",
+      "予定"
+    ],
+    "correct_option": 4,
+    "translation": "Hãy cho tôi biết lịch trình của công việc này.",
+    "explanation": "スケジュール (lịch trình, kế hoạch) đồng nghĩa với 予定 (dự định, lịch trình). Các đáp án khác: 規則 (quy tắc), やり方 (cách làm), 結果 (kết quả).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2086,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 19",
+    "q_num": 28,
+    "target_word": "約１万円",
+    "question": "食事代は【約１万円】でした。",
+    "options": [
+      "だいたい１万円",
+      "ちょうど１万円",
+      "１万円以上",
+      "１万円以下"
+    ],
+    "correct_option": 1,
+    "translation": "Tiền ăn khoảng 1 man yên.",
+    "explanation": "約 (khoảng, xấp xỉ) đồng nghĩa với だいたい (đại khái, khoảng chừng). Các đáp án khác: ちょうど (vừa đúng), 以上 (trở lên), 以下 (trở xuống).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2087,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 19",
+    "q_num": 29,
+    "target_word": "どなられた",
+    "question": "高橋さんに【どなられた】。",
+    "options": [
+      "大声で怒られた",
+      "小声で怒られた",
+      "大声で笑われた",
+      "小声で笑われた"
+    ],
+    "correct_option": 1,
+    "translation": "Tôi đã bị anh Takahashi quát mắng.",
+    "explanation": "どなる (怒鳴る: gào thét, giận dữ quát lớn) đồng nghĩa với 大声で怒る (giận dữ la mắng bằng giọng lớn).",
+    "note": "怒鳴る（どなる） gào thét, giận dữ",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2088,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 19",
+    "q_num": 30,
+    "target_word": "あらゆる",
+    "question": "中島さんは【あらゆる】質問に丁寧に答えた。",
+    "options": [
+      "一つの",
+      "全部の",
+      "難しい",
+      "簡単な"
+    ],
+    "correct_option": 2,
+    "translation": "Anh Nakajima đã trả lời lịch sự mọi câu hỏi.",
+    "explanation": "あらゆる (tất cả, mọi) đồng nghĩa với 全部の (toàn bộ, tất cả). Ví dụ: あらゆる人 (tất cả con người), あらゆるもの (tất cả đồ vật).",
+    "note": "あらゆる人 tất cả con người / あらゆるもの tất cả đồ vật",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2089,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 20",
+    "q_num": 26,
+    "target_word": "指導して",
+    "question": "山口さんに【指導して】もらいました。",
+    "options": [
+      "教えて",
+      "探して",
+      "調べて",
+      "決めて"
+    ],
+    "correct_option": 1,
+    "translation": "Tôi đã được anh Yamaguchi chỉ bảo / hướng dẫn.",
+    "explanation": "指導する (chỉ đạo, hướng dẫn) gần nghĩa nhất với 教える (dạy, chỉ bảo). Các đáp án khác: 探す (tìm kiếm), 調べる (tra cứu), 決める (quyết định).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2090,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 20",
+    "q_num": 27,
+    "target_word": "トレーニング",
+    "question": "もっと【トレーニング】をしたほうがいい。",
+    "options": [
+      "準備",
+      "競争",
+      "質問",
+      "練習"
+    ],
+    "correct_option": 4,
+    "translation": "Nên luyện tập nhiều hơn nữa.",
+    "explanation": "トレーニング (training: rèn luyện, luyện tập) đồng nghĩa với 練習 (luyện tập). Ghi chú: 競争 (cạnh tranh).",
+    "note": "競争 cạnh tranh",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2091,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 20",
+    "q_num": 28,
+    "target_word": "手段",
+    "question": "どんな【手段】があるか考えてみた。",
+    "options": [
+      "連絡",
+      "楽しみ",
+      "やり方",
+      "理由"
+    ],
+    "correct_option": 3,
+    "translation": "Tôi đã thử nghĩ xem có biện pháp / cách làm nào không.",
+    "explanation": "手段 (phương tiện, biện pháp, cách thức) gần nghĩa nhất với やり方 (cách làm).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2092,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 20",
+    "q_num": 29,
+    "target_word": "ぺらぺら",
+    "question": "リーさんは日本語が【ぺらぺら】です。",
+    "options": [
+      "あまり書けません",
+      "上手に書けます",
+      "あまり話せません",
+      "上手に話せます"
+    ],
+    "correct_option": 4,
+    "translation": "Anh Lee nói tiếng Nhật rất lưu loát.",
+    "explanation": "ぺらぺら (nói ngoại ngữ trôi chảy, lưu loát) đồng nghĩa với 上手に話せます (có thể nói giỏi).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2093,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 20",
+    "q_num": 30,
+    "target_word": "ようやく",
+    "question": "その歌手は【ようやく】有名になった。",
+    "options": [
+      "とても",
+      "やっと",
+      "なぜか",
+      "やっぱり"
+    ],
+    "correct_option": 2,
+    "translation": "Ca sĩ đó cuối cùng cũng đã trở nên nổi tiếng.",
+    "explanation": "ようやく (cuối cùng cũng, rốt cuộc) đồng nghĩa với やっと (cuối cùng ~). Ghi chú thêm: やっぱり (quả nhiên là ~).",
+    "note": "やっと: cuối cùng ~ / やっぱり: quả nhiên là ~",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2094,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 21",
+    "q_num": 26,
+    "target_word": "感謝",
+    "question": "鈴木さんへ【感謝】の手紙を送った。",
+    "options": [
+      "お願い",
+      "お礼",
+      "お見舞い",
+      "お知らせ"
+    ],
+    "correct_option": 2,
+    "translation": "Tôi đã gửi thư cảm ơn đến anh Suzuki.",
+    "explanation": "感謝（かんしゃ: cảm tạ, biết ơn）đồng nghĩa với お礼 (lời cảm ơn). Ghi chú: お見舞い (thăm bệnh).",
+    "note": "感謝（かんしゃ） / お見舞い: thăm bệnh",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2095,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 21",
+    "q_num": 27,
+    "target_word": "キッチン",
+    "question": "子どもたちは【キッチン】にいます。",
+    "options": [
+      "廊下",
+      "居間",
+      "玄関",
+      "台所"
+    ],
+    "correct_option": 4,
+    "translation": "Lũ trẻ đang ở trong nhà bếp.",
+    "explanation": "キッチン (kitchen: nhà bếp) đồng nghĩa với 台所 (nhà bếp). Các đáp án khác: 廊下 (hành lang), 居間 (phòng khách), 玄関 (lối vào nhà).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2096,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 21",
+    "q_num": 28,
+    "target_word": "不安",
+    "question": "【不安】なので、私は行かないことにした。",
+    "options": [
+      "時間がない",
+      "お金がない",
+      "危険な",
+      "心配な"
+    ],
+    "correct_option": 4,
+    "translation": "Vì cảm thấy bất an nên tôi quyết định không đi.",
+    "explanation": "不安 (bất an, lo lắng) đồng nghĩa với 心配な (lo lắng).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2097,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 21",
+    "q_num": 29,
+    "target_word": "ぺこぺこ",
+    "question": "おなかが【ぺこぺこ】だ。",
+    "options": [
+      "痛い",
+      "すいている",
+      "かゆい",
+      "いっぱい"
+    ],
+    "correct_option": 2,
+    "translation": "Bụng đói cồn cào.",
+    "explanation": "おなかがぺこぺこ (đói meo, đói cồn cào) đồng nghĩa với おなかがすいている (đói bụng). Ghi chú: かゆい (ngứa).",
+    "note": "かゆい: ngứa",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2098,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 21",
+    "q_num": 30,
+    "target_word": "黙って",
+    "question": "兄は【黙って】ずっと漫画を読んでいる。",
+    "options": [
+      "何も話さないで",
+      "何も食べないで",
+      "勉強しないで",
+      "寝ないで"
+    ],
+    "correct_option": 1,
+    "translation": "Anh trai tôi cứ im lặng đọc truyện tranh suốt.",
+    "explanation": "黙って（だまって: im lặng, không nói gì）đồng nghĩa với 何も話さないで (không nói chuyện gì cả).",
+    "note": "黙って（だまって）",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2099,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 22",
+    "q_num": 26,
+    "target_word": "価格",
+    "question": "電車で【価格】を聞いてみた。",
+    "options": [
+      "結果",
+      "返事",
+      "都合",
+      "値段"
+    ],
+    "correct_option": 4,
+    "translation": "Tôi đã thử hỏi giá cả.",
+    "explanation": "価格 (giá cả) đồng nghĩa với 値段 (giá tiền). Các đáp án khác: 結果 (kết quả), 返事 (hồi âm), 都合 (sự thuận tiện).",
+    "note": "giá cả",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2100,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 22",
+    "q_num": 27,
+    "target_word": "らくな",
+    "question": "これは【らくな】仕事ではない。",
+    "options": [
+      "安全な",
+      "危険な",
+      "簡単な",
+      "大変な"
+    ],
+    "correct_option": 3,
+    "translation": "Đây không phải là công việc nhàn hạ / dễ dàng.",
+    "explanation": "らくな (楽な: nhàn hạ, dễ dàng, thoải mái) gần nghĩa nhất với 簡単な (đơn giản, dễ dàng).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2101,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 22",
+    "q_num": 28,
+    "target_word": "回収します",
+    "question": "この用紙はあとで【回収します】。",
+    "options": [
+      "あつめます",
+      "おくります",
+      "わたします",
+      "すてます"
+    ],
+    "correct_option": 1,
+    "translation": "Tờ giấy này sau đó sẽ được thu lại.",
+    "explanation": "回収する (thu hồi, thu lại) đồng nghĩa với あつめます (thu gom, tập hợp lại).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2102,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 22",
+    "q_num": 29,
+    "target_word": "めい",
+    "question": "私の【めい】はみんな海外に住んでいます。",
+    "options": [
+      "兄弟の娘",
+      "兄弟の息子",
+      "両親の姉",
+      "両親の兄"
+    ],
+    "correct_option": 1,
+    "translation": "Các cháu gái của tôi đều đang sống ở nước ngoài.",
+    "explanation": "めい (姪: cháu gái, con gái của anh/chị/em) đồng nghĩa với 兄弟の娘. Phân biệt: おい (cháu trai), めい (cháu gái), いとこ (anh chị em họ; ghi chú đỏ ghi nhầm là 'cháu').",
+    "note": "おい cháu trai / めい cháu gái / いとこ cháu",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2103,
+    "level": "N3",
+    "mondai": 4,
+    "exam_period": "Đề 22",
+    "q_num": 30,
+    "target_word": "おこづかい",
+    "question": "おばあちゃんから【おこづかい】をもらった。",
+    "options": [
+      "お菓子",
+      "お金",
+      "おもちゃ",
+      "おみやげ"
+    ],
+    "correct_option": 2,
+    "translation": "Tôi đã nhận được tiền tiêu vặt từ bà.",
+    "explanation": "おこづかい (お小遣い: tiền tiêu vặt) gần nghĩa nhất với お金 (tiền).",
+    "note": "tiền tiêu vặt",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2104,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2010",
+    "q_num": 31,
+    "target_word": "落ち着く",
+    "question": "Chọn câu dùng từ 「落ち着く」 đúng nhất:",
+    "options": [
+      "電車が駅に落ち着いたら電話をください。",
+      "この商品は人気がなくて、棚にずっと落ち着いている。",
+      "家のかぎが穴に落ち着いた。",
+      "火事のとき落ち着いて行動しよう。"
+    ],
+    "correct_option": 4,
+    "translation": "Khi có hỏa hoạn hãy bình tĩnh hành động.",
+    "explanation": "落ち着く nghĩa là bình tĩnh (câu 4 đúng). Câu 1 sai, phải dùng 着いたら (đến nơi); câu 2 sai, dùng 置いてある (đặt để); câu 3 sai, dùng はまる (bị kẹt).",
+    "note": "落ち着く: bình tĩnh / 1: 着いたら / 2: 置いて / 3: はまる bị kẹt",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2105,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2010",
+    "q_num": 32,
+    "target_word": "はかる",
+    "question": "Chọn câu dùng từ 「はかる」 đúng nhất:",
+    "options": [
+      "りんごの数をはかってみたら、１７個あった。",
+      "小麦粉やバターをきちんとはかってケーキを作った。",
+      "この宿題は一時間ぐらいで終わるとはかっています。",
+      "先月の生活費を電卓ではかった。"
+    ],
+    "correct_option": 2,
+    "translation": "Tôi đã cân đo bột mì và bơ cẩn thận rồi làm bánh ngọt.",
+    "explanation": "はかる nghĩa là đo đạc, cân đong (câu 2 đúng). Câu 1 phải dùng 数える (đếm); câu 3 sai (ước đoán không dùng はかる); câu 4 phải dùng 計算する (tính toán).",
+    "note": "2: đo đạc / 1: 数える / 4: 計算する",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2106,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2010",
+    "q_num": 33,
+    "target_word": "ユーモア",
+    "question": "Chọn câu dùng từ 「ユーモア」 đúng nhất:",
+    "options": [
+      "私は映画が好きでユーモアした映画をよく見る。",
+      "木村さんはユーモアがあって、いっしょにいると楽しい。",
+      "きのう友達が貸してくれた本はとてもユーモアだった。",
+      "彼はユーモアに自己紹介をして、名前を覚えてもらった。"
+    ],
+    "correct_option": 2,
+    "translation": "Anh Kimura có khiếu hài hước nên ở cùng rất vui.",
+    "explanation": "ユーモア là danh từ (sự hài hước), thường dùng cụm ユーモアがある (câu 2 đúng). Câu 1 nên dùng コメディ (hài kịch); câu 3 nên dùng 面白い (thú vị); câu 4 nên dùng 独特に (một cách độc đáo).",
+    "note": "1: コメディ / 3: 面白い / 4: 独特に độc đáo",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2107,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2010",
+    "q_num": 34,
+    "target_word": "未来",
+    "question": "Chọn câu dùng từ 「未来」 đúng nhất:",
+    "options": [
+      "地球の未来のために環境問題について考えよう。",
+      "山本さんは未来は何になりたいですか。",
+      "いつ来られるか、未来の都合を教えてください。",
+      "未来の今ごろ、大学が建つ予定です。"
+    ],
+    "correct_option": 1,
+    "translation": "Hãy suy nghĩ về vấn đề môi trường vì tương lai của Trái Đất.",
+    "explanation": "未来 chỉ tương lai xa, mang tính khách quan/rộng lớn (câu 1 đúng). Câu 2 chỉ nghề nghiệp cá nhân nên dùng 将来 (tương lai gần, chủ quan); câu 3 nên dùng いい都合; câu 4 không dùng 未来の今ごろ.",
+    "note": "未来 tương lai xa, khách quan / 将来 tương lai gần, chủ quan / 3: いい都合",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2108,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2010",
+    "q_num": 35,
+    "target_word": "そっくり",
+    "question": "Chọn câu dùng từ 「そっくり」 đúng nhất:",
+    "options": [
+      "父は毎朝そっくりの時間に会社に行きます。",
+      "私にそっくりのサイズの服が見つかった。",
+      "私と祖母の誕生日はそっくりです。",
+      "夫と息子は顔だけでなく声までそっくりです。"
+    ],
+    "correct_option": 4,
+    "translation": "Chồng và con trai tôi không chỉ khuôn mặt mà đến cả giọng nói cũng giống nhau như đúc.",
+    "explanation": "そっくり nghĩa là giống như đúc (dùng cho ngoại hình, giọng nói, tính cách - câu 4 đúng). Câu 1 và 3 nên dùng 同じ (giống nhau); câu 2 nên dùng ぴったり (vừa vặn).",
+    "note": "2: ぴったり / 4: giống như đúc",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2109,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2011",
+    "q_num": 31,
+    "target_word": "ころぶ",
+    "question": "Chọn câu dùng từ 「ころぶ」 đúng nhất:",
+    "options": [
+      "今日は疲れたので、早めにベッドにころんだ。",
+      "仕事が入ったので、旅行の計画がころんでしまった。",
+      "台風で庭の木がころんだ。",
+      "階段でころんでけがをした。"
+    ],
+    "correct_option": 4,
+    "translation": "Tôi bị ngã ở cầu thang và bị thương.",
+    "explanation": "ころぶ (転ぶ: ngã, té) dùng cho người bị trượt/vấp ngã (câu 4 đúng). Câu 1 phải dùng ベッドで横になる (nằm); câu 2 phải dùng キャンセル (hủy bỏ); câu 3 cây đổ phải dùng 倒れた.",
+    "note": "1: ベッドで横になる nằm / 2: キャンセル huỷ bỏ / 3: 倒れた / 4: 転ぶ ngã",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2110,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2011",
+    "q_num": 32,
+    "target_word": "指示",
+    "question": "Chọn câu dùng từ 「指示」 đúng nhất:",
+    "options": [
+      "「この書類、３０部コピーしておいて」と秘書に指示した。",
+      "「この作文を見ていただけませんか」と先生に指示した。",
+      "「あした映画を見に行こうよ」と友達に指示した。",
+      "「トイレはどこにありますか」と店員に指示した。"
+    ],
+    "correct_option": 1,
+    "translation": "Tôi đã chỉ thị cho thư ký: 'Hãy photo sẵn 30 bản tài liệu này'.",
+    "explanation": "指示（しじ: chỉ thị, ra lệnh cho cấp dưới）dùng đúng ở câu 1. Câu 2 phải dùng 頼んだ (nhờ); câu 3 phải dùng 誘った (rủ); câu 4 phải dùng 聞いた (hỏi).",
+    "note": "1: しじ chỉ thị / 2: 頼んだ たのんだ nhờ / 3: 誘った さそった rủ / 4: 聞いた hỏi",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2111,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2011",
+    "q_num": 33,
+    "target_word": "見送る",
+    "question": "Chọn câu dùng từ 「見送る」 đúng nhất:",
+    "options": [
+      "毎日かならずメールを見送るようにしている。",
+      "何ページか見送ってみたが、むずかしくてわからなかった。",
+      "電車の窓から景色を見送るのが好きだ。",
+      "国に帰る友人を空港まで見送った。"
+    ],
+    "correct_option": 4,
+    "translation": "Tôi đã ra tận sân bay tiễn người bạn về nước.",
+    "explanation": "見送る nghĩa là tiễn đưa ai đó (câu 4 đúng). Câu 1 dùng 送る (gửi); câu 2 dùng 調べた / 読んでみた (tìm kiếm / đọc thử); câu 3 dùng ながめる (ngắm nhìn).",
+    "note": "1: 送る gửi / 2: 調べた tìm kiếm / 3: ながめる ngắm / 4: tiễn",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2112,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2011",
+    "q_num": 34,
+    "target_word": "植える",
+    "question": "Chọn câu dùng từ 「植える」 đúng nhất:",
+    "options": [
+      "近所の公園にはいろいろな花が植えてある。",
+      "ケーキにいちごやクリームをたくさん植えた。",
+      "この空港は海に土を植えて作られた。",
+      "道に電灯を植えたので明るくなった。"
+    ],
+    "correct_option": 1,
+    "translation": "Ở công viên gần nhà có trồng rất nhiều loại hoa.",
+    "explanation": "植える nghĩa là trồng (cây, hoa) vào đất (câu 1 đúng). Câu 2 dùng つける / のせる; câu 3 dùng 入れて (đổ/cho vào); câu 4 dùng 立てる (dựng lên).",
+    "note": "2: つける / 3: 入れて / 4: 立てる dựng",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2113,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2011",
+    "q_num": 35,
+    "target_word": "正直",
+    "question": "Chọn câu dùng từ 「正直」 đúng nhất:",
+    "options": [
+      "小川さんは正直な人で、決してうそは言いません。",
+      "この商品の正直な使い方をこれから説明します。",
+      "これは正直な話なのに、だれも信じてくれません。",
+      "正直な距離は分かりませんが、１０キロぐらいだと思います。"
+    ],
+    "correct_option": 1,
+    "translation": "Anh Ogawa là người trung thực, tuyệt đối không bao giờ nói dối.",
+    "explanation": "正直 nghĩa là trung thực, thật thà (câu 1 đúng). Câu 2 dùng 正しい (đúng đắn); câu 3 dùng 本当の (có thật); câu 4 dùng 正確な (chính xác).",
+    "note": "2: 正しい / 3: 本当の / 4: 正確な chính xác",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2114,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2012",
+    "q_num": 31,
+    "target_word": "緊張",
+    "question": "Chọn câu dùng từ 「緊張」 đúng nhất:",
+    "options": [
+      "初めて雪を見て、うれしくて胸が緊張した。",
+      "夏休みは、あそびの計画がとても緊張している。",
+      "新しいパソコンは使い方が緊張していて、うまく使えない人が多い。",
+      "テレビのインタビューを受けて、とても緊張した。"
+    ],
+    "correct_option": 4,
+    "translation": "Nhận phỏng vấn trên truyền hình nên tôi đã rất căng thẳng / hồi hộp.",
+    "explanation": "緊張する＝どきどきする (căng thẳng, hồi hộp - câu 4 đúng). Câu 1 nên dùng わくわく (háo hức); câu 2 sai ngữ cảnh; câu 3 nên dùng 複雑で (phức tạp).",
+    "note": "1: わくわく háo hức / 3: 複雑で / 4: 緊張する＝どきどきする",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2115,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2012",
+    "q_num": 32,
+    "target_word": "暗記",
+    "question": "Chọn câu dùng từ 「暗記」 đúng nhất:",
+    "options": [
+      "このすばらしい景色をずっと暗記しておきたいです。",
+      "教科書に載っている文は、すべて暗記しています。",
+      "高校のクラスメートだった田中さんを暗記していますか。",
+      "借りた本をどこにしまったか、暗記していません。"
+    ],
+    "correct_option": 2,
+    "translation": "Những câu văn trong sách giáo khoa tôi đều đã học thuộc lòng tất cả.",
+    "explanation": "暗記 nghĩa là học thuộc lòng (từ vựng, câu văn, công thức - câu 2 đúng). Câu 1 không dùng 暗記 (ghi chú: ながめる / 覚えておきたい); câu 3 và 4 nhớ người/việc phải dùng 覚える.",
+    "note": "1: ながめる / 2: học thuộc lòng / 3: 覚える",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2116,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2012",
+    "q_num": 33,
+    "target_word": "通り過ぎる",
+    "question": "Chọn câu dùng từ 「通り過ぎる」 đúng nhất:",
+    "options": [
+      "店の看板に気づかず、いつのまにか前を通り過ぎていた。",
+      "高校生の息子がとうとう父の身長を通り過ぎた。",
+      "中村選手は山口選手を通り過ぎて、１位でゴールに入った。",
+      "夜の１０時を通り過ぎていたので、レストランは閉まっていた。"
+    ],
+    "correct_option": 1,
+    "translation": "Không để ý biển hiệu của quán nên lúc nào không hay tôi đã đi qua mất.",
+    "explanation": "通り過ぎる nghĩa là đi ngang qua / đi lố qua địa điểm nào đó (câu 1 đúng). Câu 2 vượt qua chiều cao dùng こえる; câu 3 vượt mặt trong cuộc đua dùng 追い越す（おいこす）; câu 4 quá giờ dùng 過ぎる.",
+    "note": "1: vượt quá / 2: こえる vượt qua / 3: 追い越す（おいこす） vươn lên dẫn đầu / 4: 過ぎる quá",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2117,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2012",
+    "q_num": 34,
+    "target_word": "訪問",
+    "question": "Chọn câu dùng từ 「訪問」 đúng nhất:",
+    "options": [
+      "就職活動のために、先輩の会社を訪問しました。",
+      "友人から結婚式の招待の手紙が訪問しました。",
+      "週末はいつも家族で海を訪問しています。",
+      "突然海外旅行のチャンスが訪問しました。"
+    ],
+    "correct_option": 1,
+    "translation": "Vì hoạt động tìm việc nên tôi đã đến thăm công ty của đàn anh.",
+    "explanation": "訪問 nghĩa là đến thăm hỏi (nhà ai, công ty, tổ chức - câu 1 đúng). Câu 2 thư đến dùng 届く; câu 3 đi biển chơi dùng 行く; câu 4 cơ hội đến dùng 来る／訪れる（おとずれる）.",
+    "note": "1: thăm hỏi / 2: 届く đến / 4: 来る／訪れる（おとずれる）～ đến",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2118,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2012",
+    "q_num": 35,
+    "target_word": "翻訳",
+    "question": "Chọn câu dùng từ 「翻訳」 đúng nhất:",
+    "options": [
+      "この漢字をひらがなに翻訳してください。",
+      "長い文章を短くわかりやすい文章に翻訳するのは難しい。",
+      "この小説は十以上の言語に翻訳されている。",
+      "「生産」はほかのことばに翻訳すれば「物を作る」ということです。"
+    ],
+    "correct_option": 3,
+    "translation": "Cuốn tiểu thuyết này đã được dịch sang hơn 10 ngôn ngữ.",
+    "explanation": "翻訳 nghĩa là biên dịch / phiên dịch từ ngôn ngữ này sang ngôn ngữ khác (câu 3 đúng). Câu 1 đổi chữ dùng 変えて; câu 2 tóm tắt dùng まとめる; câu 4 diễn đạt cách khác dùng 言い換える.",
+    "note": "1: 変えて / 2: まとめる tóm tắt / 3: phiên dịch / 4: 言い換える nói cách khác ~",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2119,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2013",
+    "q_num": 31,
+    "target_word": "建設",
+    "question": "Chọn câu dùng từ 「建設」 đúng nhất:",
+    "options": [
+      "この本棚は自分たちで建設したものです。",
+      "公園にやっとベンチが建設されました。",
+      "ここに新しい空港が建設される予定です。",
+      "この工場では船を建設しています。"
+    ],
+    "correct_option": 3,
+    "translation": "Ở đây dự kiến sẽ xây dựng một sân bay mới.",
+    "explanation": "建設 (xây dựng) dùng cho các công trình quy mô lớn như sân bay, tòa nhà, đường sá (空港が建設される - câu 3 đúng). Không dùng cho giá sách (作る), ghế băng (設置する), hay tàu thuyền (建造する/作る).",
+    "note": "空港が建設",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2120,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2013",
+    "q_num": 32,
+    "target_word": "身につける",
+    "question": "Chọn câu dùng từ 「身につける」 đúng nhất:",
+    "options": [
+      "田中さんは、将来は海外で働きたいという希望を身につけている。",
+      "林さんはこの村に学校を作り、多くの人の尊敬を身につけた。",
+      "専門学校でいろいろな技術を身につけて、いい会社に入りたい。",
+      "新しいクラス全員の顔と名前を身につけるのに２日かかった。"
+    ],
+    "correct_option": 3,
+    "translation": "Tôi muốn trau dồi nhiều kỹ năng ở trường chuyên môn rồi vào một công ty tốt.",
+    "explanation": "身につける nghĩa là có được, học được kỹ năng, kiến thức (skill, kiến thức) như 技術を身につける (câu 3 đúng). Câu 1 dùng 希望を抱く（いだく: ôm mộng/ước mơ）; câu 2 dùng 尊敬を集める/得る; câu 4 dùng 覚える.",
+    "note": "1: 希望を抱く（いだく） ôm mộng / 3: có được, học được (skill, kiến thức)",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2121,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2013",
+    "q_num": 33,
+    "target_word": "発生",
+    "question": "Chọn câu dùng từ 「発生」 đúng nhất:",
+    "options": [
+      "この二つの洗剤を混ぜると危険なガスが発生するので、気をつけてください。",
+      "この大学からは、有名な研究者がたくさん発生している。",
+      "駅の周りには、この２、３年の間に発生した店がたくさんあります。",
+      "春になると、この木には白い花がたくさん発生します。"
+    ],
+    "correct_option": 1,
+    "translation": "Nếu trộn hai loại chất tẩy rửa này sẽ phát sinh khí độc nguy hiểm nên hãy cẩn thận.",
+    "explanation": "発生 (phát sinh) dùng cho hiện tượng tự nhiên, khí gas, sự cố, dịch bệnh (ガスが発生する - câu 1 đúng). Câu 2 dùng 研究者が生まれる; câu 3 dùng できた店; câu 4 dùng 花が咲く.",
+    "note": "発生 phát sinh / 2: 研究者が生まれる / 3: できた店 / 4: 花が咲く",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2122,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2013",
+    "q_num": 34,
+    "target_word": "にぎる",
+    "question": "Chọn câu dùng từ 「にぎる」 đúng nhất:",
+    "options": [
+      "袋がひもで固くにぎってあったので、なかなか開かなかった。",
+      "ロープを強くにぎっていたせいで、手が赤くなってしまった。",
+      "この料理は、はしを使うとにぎりにくいので、スプーンで食べよう。",
+      "資料がばらばらにならないようにクリップでにぎった。"
+    ],
+    "correct_option": 2,
+    "translation": "Vì nắm chặt sợi dây thừng nên tay tôi đã đỏ ửng lên.",
+    "explanation": "にぎる nghĩa là nắm chặt trong lòng bàn tay (câu 2 đúng). Câu 1 buộc dây dùng しばる; câu 3 gắp đồ ăn bằng đũa dùng つかむ; câu 4 kẹp giấy bằng ghim dùng はさめる/とめる.",
+    "note": "1: しばる buộc / 2: nắm chặt / 3: つかむ gắp (đồ ăn) / 4: はさめる kẹp lại",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2123,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2013",
+    "q_num": 35,
+    "target_word": "だるい",
+    "question": "Chọn câu dùng từ 「だるい」 đúng nhất:",
+    "options": [
+      "楽しみにしていたコンサートが中止になってだるかったです。",
+      "空がだるそうだから、雨が降らないうちに家に帰りましょう。",
+      "朝から熱があって体がだるかったので、会社を休みました。",
+      "旅行の間、窓を全部閉めておいたせいで、部屋がだるい。"
+    ],
+    "correct_option": 3,
+    "translation": "Từ sáng đã bị sốt và cơ thể uể oải nên tôi đã nghỉ làm.",
+    "explanation": "だるい dùng để chỉ cơ thể mệt mỏi, uể oải, rã rời (câu 3 đúng). Câu 1 dùng がっかりした (tiếc, thất vọng); câu 2 dùng 曇る (âm u); câu 4 dùng 暗い / 蒸し暑い.",
+    "note": "1: がっかりした tiếc / 2: 曇る / 4: 暗い",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2124,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2014",
+    "q_num": 31,
+    "target_word": "内容",
+    "question": "Chọn câu dùng từ 「内容」 đúng nhất:",
+    "options": [
+      "中村さんの頭の内容は、来月の結婚のことでいっぱいです。",
+      "この薬には、頭痛に特によく効く内容が入っています。",
+      "このジュースの内容は、りんごとバナナと牛乳です。",
+      "このメールの内容は、まだ誰にも話さないでください。"
+    ],
+    "correct_option": 4,
+    "translation": "Nội dung của email này xin đừng nói với ai vội nhé.",
+    "explanation": "内容 (nội dung) dùng cho thông tin, văn bản, email, câu chuyện (câu 4 đúng). Câu 1 dùng 考え (suy nghĩ); câu 2 dùng 成分 (thành phần); câu 3 dùng 中身（なかみ: bên trong）/ 材料.",
+    "note": "1: 考え / 2: 成分 thành phần / 3: 中身（なかみ） bên trong",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2125,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2014",
+    "q_num": 32,
+    "target_word": "発展",
+    "question": "Chọn câu dùng từ 「発展」 đúng nhất:",
+    "options": [
+      "この町は海に近く、外国との貿易によって発展してきた。",
+      "毎日ピアノの練習をしているが、なかなか発展しない。",
+      "工事が始まって３か月になり、ビルもずいぶん発展してきた。",
+      "留学していた息子が帰ってきたが、発展していてうれしかった。"
+    ],
+    "correct_option": 1,
+    "translation": "Thị trấn này gần biển và đã phát triển nhờ thương mại với nước ngoài.",
+    "explanation": "発展 (phát triển) dùng cho kinh tế, thành phố, xã hội, khoa học (câu 1 đúng). Câu 2 tiến bộ kỹ năng dùng 上達する（じょうたつ）; câu 3 công trình hoàn thành dùng できた; câu 4 con cái trưởng thành dùng 成長.",
+    "note": "1: phát triển / 2: 上達する（じょうたつ） giỏi / 3: できた / 4: 成長",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2126,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2014",
+    "q_num": 33,
+    "target_word": "伝わる",
+    "question": "Chọn câu dùng từ 「伝わる」 đúng nhất:",
+    "options": [
+      "高校時代の友人から久しぶりに手紙が伝わった。",
+      "妹の風邪が伝わったみたいで、熱が出てきた。",
+      "事故で電車が止まったらしく、たくさんの人がバスに伝わってきた。",
+      "この技術は、約２００年前に外国から伝わったそうです。"
+    ],
+    "correct_option": 4,
+    "translation": "Nghe nói kỹ thuật này đã được truyền từ nước ngoài vào khoảng 200 năm trước.",
+    "explanation": "伝わる (được truyền đạt, truyền bá - tự động từ của 伝える) dùng cho văn hóa, kỹ thuật, tin tức, cảm xúc (câu 4 đúng). Câu 1 thư đến dùng 届く; câu 2 lây cảm dùng うつる / 風邪を引く; câu 3 chuyển xe dùng 乗り換えた.",
+    "note": "伝える truyền đạt／伝わる được truyền đạt / 1: 届く / 2: 風邪を引く / 3: 乗り換えた",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2127,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2014",
+    "q_num": 34,
+    "target_word": "どなる",
+    "question": "Chọn câu dùng từ 「どなる」 đúng nhất:",
+    "options": [
+      "時計がどなる音で目が覚めた。",
+      "そんなにどならなくても、ちゃんと聞こえるよ。",
+      "庭で犬がどなっていて、うるさい。",
+      "急に空が曇ってきて、雷がどなり始めた。"
+    ],
+    "correct_option": 2,
+    "translation": "Không cần gào to như thế đâu, tôi vẫn nghe rõ mà.",
+    "explanation": "どなる (gào thét, quát lớn) chỉ dùng cho người (câu 2 đúng). Câu 1 đồng hồ kêu dùng 鳴る; câu 3 chó sủa dùng ほえる; câu 4 sấm kêu dùng 鳴り始める.",
+    "note": "どなる gào thét / 1: 鳴る / 3: ほえる sủa / 4: 鳴り",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2128,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2014",
+    "q_num": 35,
+    "target_word": "期限",
+    "question": "Chọn câu dùng từ 「期限」 đúng nhất:",
+    "options": [
+      "このテレビは最近音が出ないときがあるので、そろそろ期限だと思う。",
+      "東京行きの新幹線は期限より１０分遅れて出発した。",
+      "指定の期限までに代金の振り込みがない場合、注文はキャンセルされます。",
+      "駅に４時に集まる約束だったのに、期限になっても誰も来ない。"
+    ],
+    "correct_option": 3,
+    "translation": "Trường hợp không chuyển khoản tiền hàng trước thời hạn quy định, đơn đặt hàng sẽ bị hủy.",
+    "explanation": "期限 (kỳ hạn, thời hạn chót) dùng đúng ở câu 3. Câu 1 TV sắp hỏng dùng 寿命 / 故障 (hư hỏng); câu 2 lịch tàu dùng 予定 / スケジュール (lịch trình); câu 4 đến giờ hẹn dùng 時間になる.",
+    "note": "1: 故障 hư hỏng / 2: スケジュール lịch trình / 4: 時間になる đến giờ",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2129,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2015",
+    "q_num": 31,
+    "target_word": "移動",
+    "question": "Chọn câu dùng từ 「移動」 đúng nhất:",
+    "options": [
+      "そのニュースはインターネットで世界中に移動しました。",
+      "名前を呼ばれた人は、隣の部屋に移動してください。",
+      "時計の針が移動していなかったので、電池を交換した。",
+      "妹の風邪がわたしにも移動して、せきが出ます。"
+    ],
+    "correct_option": 2,
+    "translation": "di chuyển",
+    "explanation": "「移動」nghĩa là di chuyển từ nơi này sang nơi khác (隣の部屋に移動する). Câu 1 dùng 流れる, câu 3 dùng 動いていない, câu 4 dùng 感染（かんせん）(truyền nhiễm).",
+    "note": "1: 流れる; 3: 動いていない; 4: 感染（かんせん）truyền nhiễm",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2130,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2015",
+    "q_num": 32,
+    "target_word": "預ける",
+    "question": "Chọn câu dùng từ 「預ける」 đúng nhất:",
+    "options": [
+      "ホテルに着いたが、まだ部屋に入れなかったので、受付に荷物を預けて出かけた。",
+      "このアパートの大家さんは、安い家賃で学生に部屋を預けているらしい。",
+      "晩ご飯で残った料理は、冷蔵庫に預けておいて、あした食べましょう。",
+      "今朝財布に1万円預けたが、たくさん買い物をして、ほとんど使ってしまった。"
+    ],
+    "correct_option": 1,
+    "translation": "gửi",
+    "explanation": "「預ける」nghĩa là gửi nhờ ai/nơi nào giữ hộ (受付に荷物を預ける). Câu 2 dùng 貸す (cho thuê, cho vay), câu 3 dùng しまう／保存する, câu 4 dùng 入れる.",
+    "note": "2: 貸す cho thuê, cho vay; 3: しまう／保存する; 4: 入れる",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2131,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2015",
+    "q_num": 33,
+    "target_word": "新鮮",
+    "question": "Chọn câu dùng từ 「新鮮」 đúng nhất:",
+    "options": [
+      "このロケットは新鮮な技術が使われています。",
+      "今日発売の新鮮なCDを買いに行った。",
+      "駅前のスーパーでは新鮮な野菜を売っている。",
+      "彼は先週入ったばかりの新鮮な社員です。"
+    ],
+    "correct_option": 3,
+    "translation": "tươi mới, tươi sống",
+    "explanation": "「新鮮」dùng cho thực phẩm tươi sống (新鮮な野菜). Câu 1 dùng 先進 (tiên tiến), câu 2 dùng 新作（しんさく）(mới được chế tác), câu 4 dùng 新入社員（しんにゅうしゃいん）.",
+    "note": "1: 先進 tiên tiến; 2: 新作（しんさく）mới được chế tác; 4: 新入社員（しんにゅうしゃいん）",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2132,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2015",
+    "q_num": 34,
+    "target_word": "清潔",
+    "question": "Chọn câu dùng từ 「清潔」 đúng nhất:",
+    "options": [
+      "歌っている子どもの声がとても清潔で、感動した。",
+      "この島にはほとんど人が来ないので、清潔な自然がまだ残っている。",
+      "仕事の後にプールで泳いで、清潔な気持ちになった。",
+      "このホテルは古いが、部屋はよく掃除されていて清潔だ。"
+    ],
+    "correct_option": 4,
+    "translation": "sạch sẽ",
+    "explanation": "「清潔」nghĩa là sạch sẽ, hợp vệ sinh (部屋はよく掃除されていて清潔だ). Câu 1 dùng 純粋（じゅんすい）(ngây thơ), câu 3 dùng すっきり (sảng khoái).",
+    "note": "1: 純粋（じゅんすい）ngây thơ; 3: すっきり sảng khoái",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2133,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2015",
+    "q_num": 35,
+    "target_word": "混ぜる",
+    "question": "Chọn câu dùng từ 「混ぜる」 đúng nhất:",
+    "options": [
+      "今回のアルバイト代と貯金を混ぜれば、旅行に行けそうだ。",
+      "赤と白の絵の具を混ぜて、ピンク色を作った。",
+      "田中さんと山本の力を混ぜれば、この試合に勝てるはずだ。",
+      "A銀行とB銀行を混ぜて、新しい銀行を作った。"
+    ],
+    "correct_option": 2,
+    "translation": "trộn lẫn",
+    "explanation": "「混ぜる」nghĩa là trộn lẫn hai hay nhiều chất/màu với nhau (赤と白の絵の具を混ぜる). Câu 1 và 3 dùng 合わせる, câu 4 dùng 合併（がっぺい）(sát nhập).",
+    "note": "1: 合わせる; 3: 合わせる; 4: 合併（がっぺい）sát nhập",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2134,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2016",
+    "q_num": 31,
+    "target_word": "性格",
+    "question": "Chọn câu dùng từ 「性格」 đúng nhất:",
+    "options": [
+      "明るい性格の歌を聞くと、元気になる。",
+      "わたしは、子どものころから走るのが速い性格だった。",
+      "わたしと妹は、おしゃべり好きな性格が似ている。",
+      "静かな性格のレストランで、ゆっくり食事をした。"
+    ],
+    "correct_option": 3,
+    "translation": "tính cách",
+    "explanation": "「性格」nghĩa là tính cách của con người (おしゃべり好きな性格が似ている). Câu 1 dùng メロディ (giai điệu), câu 2 dùng 強み／長所 (sở trường), câu 4 dùng 雰囲気 (bầu không khí).",
+    "note": "1: メロディ giai điệu; 2: 強み／長所 sở trường; 4: 雰囲気 bầu không khí",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2135,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2016",
+    "q_num": 32,
+    "target_word": "募集",
+    "question": "Chọn câu dùng từ 「募集」 đúng nhất:",
+    "options": [
+      "駅前のスーパーで、アルバイトを募集している。",
+      "わたしの趣味は、古い切手を募集することです。",
+      "この資料は後で募集しますので、持ち帰らないでください。",
+      "部屋のごみを募集して、ごみ箱に捨てた。"
+    ],
+    "correct_option": 1,
+    "translation": "tuyển dụng",
+    "explanation": "「募集」nghĩa là tuyển dụng, kêu gọi tham gia (アルバイトを募集している). Câu 2 dùng 集める, câu 3 dùng まとめる (tổng hợp, tóm tắt), câu 4 dùng 収集（しゅうしゅう）(thu thập).",
+    "note": "2: 集める; 3: まとめる tổng hợp, tóm tắt; 4: 収集（しゅうしゅう）thu thập",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2136,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2016",
+    "q_num": 33,
+    "target_word": "似合う",
+    "question": "Chọn câu dùng từ 「似合う」 đúng nhất:",
+    "options": [
+      "何回も練習したのに、みんなとダンスの動きが似合わない。",
+      "話し合いのとき、わたしと高橋さんはいつも意見が似合わない。",
+      "水曜日ならみんなの予定が似合うので、その日に海に行きましょう。",
+      "その白い帽子、池田さんによく似合っていますね。"
+    ],
+    "correct_option": 4,
+    "translation": "hợp (quần áo, giày dép, mũ nón)",
+    "explanation": "「似合う」nghĩa là hợp (quần áo, giày dép, mũ nón), khác với「合う」(phù hợp). Câu 1 dùng 一致（いっち）しない, câu 2 dùng 違う, câu 3 dùng 空いている.",
+    "note": "似合う hợp (quần áo, giày dép, mũ nón); 合う phù hợp; 1: 一致（いっち）しない; 2: 違う; 3: 空いている",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2137,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2016",
+    "q_num": 34,
+    "target_word": "消費",
+    "question": "Chọn câu dùng từ 「消費」 đúng nhất:",
+    "options": [
+      "わたしたちは、電気などのエネルギーを大量に消費して生活している。",
+      "今日中に消費しなければならない仕事がたくさんある。",
+      "一度消費されたパソコンの中の情報を、前と同じ状態に戻すことは難しい。",
+      "食べた物が胃の中で消費されるには、時間がかかる。"
+    ],
+    "correct_option": 1,
+    "translation": "tiêu phí, tiêu hao",
+    "explanation": "「消費」nghĩa là tiêu phí, tiêu hao năng lượng/tiền bạc (電気などのエネルギーを大量に消費する). Câu 2 dùng 完成しなければならない, câu 3 dùng キャンセルされる, câu 4 dùng 消化（しょうか）(tiêu hoá).",
+    "note": "2: 完成しなければならない; 3: キャンセルされる; 4: 消化（しょうか）tiêu hoá",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2138,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2016",
+    "q_num": 35,
+    "target_word": "空(から)",
+    "question": "Chọn câu dùng từ 「空(から)」 đúng nhất:",
+    "options": [
+      "砂糖や牛乳を入れた紅茶もおいしいけど、わたしは空の紅茶のほうが好きです。",
+      "飲み終わって空になったペットボトルは、ここに入れてください。",
+      "来週は予定がいっぱいで、空の日が一日もない。",
+      "こんな仕事の経験は空なので、わからないことが多い。"
+    ],
+    "correct_option": 2,
+    "translation": "trống rỗng",
+    "explanation": "「空(から)」nghĩa là trống rỗng, hết bên trong (飲み終わって空になったペットボトル). Câu 1 dùng うすい, câu 3 dùng 空いている日, câu 4 dùng 経験がない.",
+    "note": "1: うすい; 3: 空いている日; 4: 経験がない",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2139,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2017",
+    "q_num": 31,
+    "target_word": "分類",
+    "question": "Chọn câu dùng từ 「分類」 đúng nhất:",
+    "options": [
+      "日本は、春、夏、秋、冬に季節が分類されている。",
+      "品物の代金を3回に分類して払うことにした。",
+      "図書館の本は、内容によって分類され、番号が付けられている。",
+      "ここの道路は、歩道と車道が分類されている。"
+    ],
+    "correct_option": 3,
+    "translation": "phân loại",
+    "explanation": "「分類」nghĩa là phân loại theo nội dung/tiêu chí (内容によって分類される). Câu 1 và 4 dùng 分かれる (được phân chia), câu 2 dùng 分割（ぶんかつ）(chia nhỏ tiền hàng).",
+    "note": "1: 分かれる được phân chia; 2: 代金 tiền hàng, 分割（ぶんかつ）chia; 4: 分かれる được phân chia",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2140,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2017",
+    "q_num": 32,
+    "target_word": "引き受ける",
+    "question": "Chọn câu dùng từ 「引き受ける」 đúng nhất:",
+    "options": [
+      "友人からのアドバイスを引き受けて、考えを変えた。",
+      "この店の料理は、いろいろな国の料理の特徴を引き受けている。",
+      "弟の風邪を引き受けたようで、わたしも熱が出てきた。",
+      "先輩から頼まれた仕事を引き受けることにした。"
+    ],
+    "correct_option": 4,
+    "translation": "tiếp nhận",
+    "explanation": "「引き受ける」nghĩa là tiếp nhận, đảm nhận công việc được nhờ (先輩から頼まれた仕事を引き受ける). Câu 1 dùng アドバイスをもらう, câu 2 dùng 特徴がある, câu 3 dùng 風邪を引く.",
+    "note": "1: アドバイスをもらう; 2: 特徴がある; 3: 風邪を引く",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2141,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2017",
+    "q_num": 33,
+    "target_word": "滞在",
+    "question": "Chọn câu dùng từ 「滞在」 đúng nhất:",
+    "options": [
+      "あの湖には珍しい鳥が滞在しているらしい。",
+      "このホテルには、以前、有名な作家が滞在していたそうだ。",
+      "バス停にバスが滞在していたので、あわててバス停に向かった。",
+      "雨がやむまで、喫茶店に滞在することにした。"
+    ],
+    "correct_option": 2,
+    "translation": "trú tại, lưu tại (ngắn)",
+    "explanation": "「滞在（たいざい）」nghĩa là trú tại, lưu lại tạm thời ở khách sạn/địa phương (ホテルに滞在する). Câu 1 dùng 住む, câu 3 dùng 止まる, câu 4 dùng 喫茶店に寄る（よる）(ghé vào ~).",
+    "note": "たいざい trú tại/ lưu tại (ngắn); 1: 住む; 3: 止まる; 4: 喫茶店に寄る（よる）ghé vào ~",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2142,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2017",
+    "q_num": 34,
+    "target_word": "どきどき",
+    "question": "Chọn câu dùng từ 「どきどき」 đúng nhất:",
+    "options": [
+      "先週、大勢の人の前でスピーチをしたとき、緊張で胸がどきどきした。",
+      "部屋がとても静かなので、時計のどきどきする音が聞こえる。",
+      "気温の低い所にずっといると、だんだん体がどきどきしてくる。",
+      "強い風で、店の看板がどきどきしているのが見える。"
+    ],
+    "correct_option": 1,
+    "translation": "hồi hộp, tim đập thình thịch",
+    "explanation": "「どきどき」(= 緊張する) diễn tả cảm giác tim đập nhanh vì hồi hộp (緊張で胸がどきどきした). Câu 2 dùng 動く, câu 3 dùng からから (khô), câu 4 dùng ゆらゆら (đung đưa).",
+    "note": "どきどき=緊張する; 胸がどきどきした; 2: 動く; 3: からから khô; 4: ゆらゆら đung đưa",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2143,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2017",
+    "q_num": 35,
+    "target_word": "かれる",
+    "question": "Chọn câu dùng từ 「かれる」 đúng nhất:",
+    "options": [
+      "火が強すぎて、肉が黒くかれてしまった。",
+      "一週間以上も水をやるのを忘れたので、庭の花がかれてしまった。",
+      "この機械はとても古いから、いろいろな所がかれて動かない。",
+      "暖かくなってきたので、雪はすっかりかれたようだ。"
+    ],
+    "correct_option": 2,
+    "translation": "héo (cây cối, hoa)",
+    "explanation": "「かれる（枯れる）」nghĩa là cây cối, hoa lá bị héo úa (庭の花がかれてしまった). Câu 1 dùng こげる (bị cháy), câu 3 dùng 故障して, câu 4 dùng 溶ける (tan chảy).",
+    "note": "1: こげる bị cháy; 3: 故障して; 4: 溶ける tan chảy",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2144,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2018",
+    "q_num": 31,
+    "target_word": "距離",
+    "question": "Chọn câu dùng từ 「距離」 đúng nhất:",
+    "options": [
+      "東京から京都までの距離は何キロメートルか調べてみた。",
+      "ズボンの距離を少し短くしてもらった。",
+      "オリンピックは4年に1回の距離で開かれる。",
+      "私と弟は5歳の距離があるので、弟はまだ中学生だ。"
+    ],
+    "correct_option": 1,
+    "translation": "khoảng cách, cự ly, độ dài",
+    "explanation": "「距離」nghĩa là khoảng cách, cự ly địa lý (東京から京都までの距離). Câu 2 dùng 長さ, câu 3 dùng 間隔（かんかく）(cách), câu 4 dùng 5歳の差 (chênh).",
+    "note": "2: 長さ; 3: 間隔（かんかく）cách; 4: 5歳の差 chênh",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2145,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2018",
+    "q_num": 32,
+    "target_word": "活動",
+    "question": "Chọn câu dùng từ 「活動」 đúng nhất:",
+    "options": [
+      "雪のせいで列車の活動が止まっているらしい。",
+      "このスーパーの活動は夜9時までです。",
+      "いろいろな国の文化を子どもたちに紹介する活動に参加した。",
+      "走る前に足や腰の活動をすると、けがをしにくいそうだ。"
+    ],
+    "correct_option": 3,
+    "translation": "hoạt động",
+    "explanation": "「活動」nghĩa là hoạt động có mục đích của cá nhân/tổ chức (紹介する活動に参加した). Câu 1 dùng 動き (chuyển động), câu 2 dùng 営業時間 (thời gian mở cửa), câu 4 dùng ストレッチ (khởi động).",
+    "note": "1: 動き chuyển động; 2: 営業時間 thời gian mở cửa; 4: ストレッチ khởi động",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2146,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2018",
+    "q_num": 33,
+    "target_word": "盛ん",
+    "question": "Chọn câu dùng từ 「盛ん」 đúng nhất:",
+    "options": [
+      "最近勉強が盛んだったので、昨日のテストはよくできた。",
+      "このテレビは古いから、故障が盛んになってきた。",
+      "弟は写真をとるのが盛んで、いつもカメラを持っている。",
+      "私の学校はスポーツが盛んで、みんないろいろなスポーツをしている。"
+    ],
+    "correct_option": 4,
+    "translation": "thịnh vượng, phát triển",
+    "explanation": "「盛ん（さかん）」nghĩa là thịnh vượng, phát triển mạnh (スポーツが盛んな学校). Câu 1 dùng 集中した, câu 2 dùng 大きく, câu 3 dùng 趣味.",
+    "note": "さかん thịnh vượng, phát triển; スポーツが盛んな学校; 1: 集中した; 2: 大きく; 3: 趣味",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2147,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2018",
+    "q_num": 34,
+    "target_word": "区別",
+    "question": "Chọn câu dùng từ 「区別」 đúng nhất:",
+    "options": [
+      "卒業したら、同級生たちは大学や就職など区別して進みます。",
+      "意味のよく似ていることばを区別して覚えるのは難しい。",
+      "石川さんにはずっと会っていないから、今会っても区別できないかもしれない。",
+      "私の国は、2本の大きな川でほかの国と区別されています。"
+    ],
+    "correct_option": 2,
+    "translation": "phân biệt",
+    "explanation": "「区別」nghĩa là phân biệt sự khác nhau (意味のよく似ていることばを区別して覚える). Câu 1 dùng 迷って, câu 3 dùng 気がつかない (không nhận ra), câu 4 dùng 分けられる (được chia cắt).",
+    "note": "1: 迷って; 3: 気がつかない không nhận ra; 4: 分けられる được chia cắt",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2148,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2018",
+    "q_num": 35,
+    "target_word": "追いつく",
+    "question": "Chọn câu dùng từ 「追いつく」 đúng nhất:",
+    "options": [
+      "棚の一番上の本を取りたいが、手が追いつかない。",
+      "道が渋滞していて、会議の時間に追いつかなかった。",
+      "5時間以上登って、ついに山の最も高い所に追いついた。",
+      "妹より後に家を出たが、駅の近くで追いついた。"
+    ],
+    "correct_option": 4,
+    "translation": "đuổi kịp",
+    "explanation": "「追いつく」nghĩa là đuổi kịp ai đó đi trước (駅の近くで追いついた). Câu 1 dùng 手が届かない (ko với tới), câu 2 dùng 間に合わない, câu 3 dùng 着いた (ついに = cuối cùng).",
+    "note": "1: 手が届かない ko với tới; 2: 間に合わない; 3: ついに cuối cùng, 着いた; 追い越す（おいこす）đuổi xong vượt qua mặt / 追い出す đuổi đi / 追いつく đuổi kịp",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2149,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2019",
+    "q_num": 31,
+    "target_word": "報告",
+    "question": "Chọn câu dùng từ 「報告」 đúng nhất:",
+    "options": [
+      "テレビの天気予報で明日の天気の報告をしている。",
+      "リーさんから、クラスのみんなで博物館に行こうという報告があった。",
+      "けんかをした友人から電話があって、会って謝りたいという報告をされた。",
+      "アンケートの結果について、今日の会議で報告があった。"
+    ],
+    "correct_option": 4,
+    "translation": "báo cáo",
+    "explanation": "「報告」nghĩa là báo cáo kết quả, tình hình (会議で報告があった). Câu 1 dùng 知らせ／放送 (phát sóng), câu 2 dùng 誘い.",
+    "note": "1: 知らせ／放送 phát sóng; 2: 誘い",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2150,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2019",
+    "q_num": 32,
+    "target_word": "満員",
+    "question": "Chọn câu dùng từ 「満員」 đúng nhất:",
+    "options": [
+      "アルバイト店員を募集したが、なかなか満員にならない。",
+      "この駅の近くの道はいつも満員で、とても歩きにくい。",
+      "参加者が満員になったので、会話を始めます。",
+      "会場は満員で、座れない人もたくさんいた。"
+    ],
+    "correct_option": 4,
+    "translation": "đầy người",
+    "explanation": "「満員」nghĩa là đầy người, chật kín chỗ (会場は満員で). Câu 1 dùng 足りない, câu 2 dùng 混雑 (hỗn tạp), câu 3 dùng 定員になった (đã đủ số người quy định).",
+    "note": "1: 足りない; 2: 混雑 hỗn tạp; 3: 定員になった đã đủ số người quy định",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2151,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2019",
+    "q_num": 33,
+    "target_word": "かき混ぜる",
+    "question": "Chọn câu dùng từ 「かき混ぜる」 đúng nhất:",
+    "options": [
+      "日本語の文章は漢字とひらがながかき混ぜられている。",
+      "牛乳に卵と砂糖を入れたら、よくかき混ぜてください。",
+      "大事な手紙を古い本などにかき混ぜて捨ててしまった。",
+      "このクラスにはいろいろな国の留学生がかき混ぜられている。"
+    ],
+    "correct_option": 2,
+    "translation": "khuấy",
+    "explanation": "「かき混ぜる」nghĩa là khuấy đều nguyên liệu/chất lỏng (牛乳に卵と砂糖を入れてよくかき混ぜる). Câu 1 dùng 書かれる, câu 3 dùng しまった.",
+    "note": "1: 書かれる; 3: しまった",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2152,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2019",
+    "q_num": 34,
+    "target_word": "発生",
+    "question": "Chọn câu dùng từ 「発生」 đúng nhất:",
+    "options": [
+      "この工場から、多くの新しい商品が発生している。",
+      "海の近くに新しいホテルがたくさん発生している。",
+      "火災が発生したときのために、みんなで避難訓練をした。",
+      "その映画を見て、日本に対する興味が発生した。"
+    ],
+    "correct_option": 3,
+    "translation": "phát sinh, xảy ra",
+    "explanation": "「発生」dùng khi sự cố, hỏa hoạn xảy ra (火災が発生した). Câu 1 ghi chú 郵送, câu 2 dùng できた, câu 4 dùng 興味が深まる（ふかまる）(sâu).",
+    "note": "1: 郵送; 2: できた; 4: 興味が深まる（ふかまる）sâu",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2153,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2019",
+    "q_num": 35,
+    "target_word": "お互いに",
+    "question": "Chọn câu dùng từ 「お互いに」 đúng nhất:",
+    "options": [
+      "あの夫婦は、どんなときでもお互いに協力し合って生きてきた。",
+      "昨日、お互いにエレベーターに乗った人は、小学校の時の先生だった。",
+      "学校で風邪が流行していて、クラスメートはお互いに授業を休んでいる。",
+      "イチゴのケーキとチョコのケーキはお互いにおいしそうで、選べない。"
+    ],
+    "correct_option": 1,
+    "translation": "cùng nhau, lẫn nhau",
+    "explanation": "「お互いに（おたがいに）」nghĩa là lẫn nhau, cùng nhau (お互いに協力し合って). Câu 2 dùng 一緒に, câu 4 dùng 両方（りょうほう）(cả 2).",
+    "note": "おたがいに cùng nhau; お互いに協力し合って; 2: 一緒に; 4: 両方（りょうほう）cả 2",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2154,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2021",
+    "q_num": 31,
+    "target_word": "オーバー",
+    "question": "Chọn câu dùng từ 「オーバー」 đúng nhất:",
+    "options": [
+      "飛行機の出発時間がオーバーになった。",
+      "安いのがなくて、1万円もオーバーしてしまった。",
+      "考えすぎて、頭がオーバーになった。",
+      "料理がオーバーして、もう食べられない。"
+    ],
+    "correct_option": 1,
+    "translation": "lố, quá (over)",
+    "explanation": "「オーバー」nghĩa là vượt quá giới hạn, lố thời gian (飛行機の出発時間がオーバーになった). Câu 2 dùng 1万円もする, câu 3 dùng 頭痛（ずつう）.",
+    "note": "over: lố, quá; 2: 1万円もする; 3: 頭痛（ずつう）",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2155,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2021",
+    "q_num": 32,
+    "target_word": "欠点",
+    "question": "Chọn câu dùng từ 「欠点」 đúng nhất:",
+    "options": [
+      "ここは景色のいい場所だが、駅から遠いという欠点がある。",
+      "栄養に欠点が出ないように、食事のメニューを考えている。",
+      "ガードレールにぶつけて、車に欠点がついてしまった。",
+      "メールを送る前に、メールアドレスに欠点がないか確認した。"
+    ],
+    "correct_option": 1,
+    "translation": "khuyết điểm",
+    "explanation": "「欠点」nghĩa là khuyết điểm, điểm chưa tốt (駅から遠いという欠点がある). Câu 2 dùng 差が出る (chênh lệch), câu 3 dùng 傷, câu 4 dùng ミス.",
+    "note": "2: 差が出る chênh lệch; 3: 傷; 4: ミス",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2156,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2021",
+    "q_num": 33,
+    "target_word": "親しい",
+    "question": "Chọn câu dùng từ 「親しい」 đúng nhất:",
+    "options": [
+      "私は学生のころ、数学より理科の方が親しかった。",
+      "彼女はとても親しい道を教えてくれた。",
+      "久しぶりに友達と会って、親しかった。",
+      "引っ越してきたばかりで、近くにまだ親しい人はいない。"
+    ],
+    "correct_option": 4,
+    "translation": "thân thiết",
+    "explanation": "「親しい（したしい）」nghĩa là thân thiết về mối quan hệ người với người (近くにまだ親しい人はいない). Câu 1 dùng 上手, câu 2 dùng 短い, câu 3 dùng 楽しかった.",
+    "note": "したしい thân thiết; 1: 上手; 2: 短い; 3: 楽しかった",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2157,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2021",
+    "q_num": 34,
+    "target_word": "詰める",
+    "question": "Chọn câu dùng từ 「詰める」 đúng nhất:",
+    "options": [
+      "明日帰国するので、かばんに洋服やお土産を詰めた。",
+      "テーブルに食器を2枚詰めて、朝食の準備をした。",
+      "忘れないように、大切なことをノートに詰めた。",
+      "ジャケットのポケットに手を詰めて、切符を出した。"
+    ],
+    "correct_option": 1,
+    "translation": "nhét",
+    "explanation": "「詰める」nghĩa là nhét, xếp đầy đồ vào túi/vali (かばんに洋服やお土産を詰めた). Câu 2 dùng 食器を出す, câu 3 dùng ノートに書く, câu 4 dùng 入れる.",
+    "note": "2: 食器を出す; 3: ノートに書く; 4: 入れる",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2158,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "7/2021",
+    "q_num": 35,
+    "target_word": "支給",
+    "question": "Chọn câu dùng từ 「支給」 đúng nhất:",
+    "options": [
+      "母の誕生日に、何かプレゼントを支給しようと思う。",
+      "これから先生にレポートを支給しに行くつもりだ。",
+      "この会社は、家から会社までの交通費を支給してくれる。",
+      "買い物のとき、お釣りを支給してもらいのを忘れた。"
+    ],
+    "correct_option": 3,
+    "translation": "chu cấp, chi",
+    "explanation": "「支給（しきゅう）」nghĩa là công ty/cơ quan chu cấp, chi trả tiền hoặc vật phẩm (交通費を支給してくれる). Câu 1 dùng 贈る（おくる）, câu 2 dùng 先生にレポートを出す／提出（ていしゅつ）する, câu 4 dùng お釣りを返す (đưa lại tiền lẻ).",
+    "note": "しきゅう chu cấp/ chi; 1: 贈る（おくる）; 2: 先生にレポートを出す／提出（ていしゅつ）する; 4: お釣りを返す đưa lại tiền lẻ",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2159,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2011",
+    "q_num": 31,
+    "target_word": "断る",
+    "question": "Chọn câu dùng từ 「断る」 đúng nhất:",
+    "options": [
+      "半年前にタバコを断ってから、体の調子がよくなりました。",
+      "彼は働いた会社を断ってお店を始めました。",
+      "どんなに大変でも、医師になるという夢は断らないでください。",
+      "ほかに約束があったので、パーティーの誘いを断りました。"
+    ],
+    "correct_option": 4,
+    "translation": "từ chối",
+    "explanation": "「断る」nghĩa là từ chối lời mời, đề nghị (パーティーの誘いを断りました). Câu 1 dùng タバコをやめる, câu 2 dùng 会社をやめる, câu 3 dùng あきらめないでください.",
+    "note": "1: タバコをやめる; 2: 会社をやめる; 3: あきらめないでください",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2160,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2011",
+    "q_num": 32,
+    "target_word": "ゆるい",
+    "question": "Chọn câu dùng từ 「ゆるい」 đúng nhất:",
+    "options": [
+      "朝の電車はこんでいたが、帰りはゆるかった。",
+      "ズボンがゆるいので、ベルトをきつくしめた。",
+      "今回の旅行は荷物が少ないので、スーツケースがまだゆるい。",
+      "この家は、夫婦二人で住むなら十分ゆるいです。"
+    ],
+    "correct_option": 2,
+    "translation": "lỏng lẻo",
+    "explanation": "「ゆるい」nghĩa là lỏng lẻo, rộng (ズボンがゆるい). Câu 1 dùng 空いていた（すいていた）, câu 3 dùng 軽い, câu 4 dùng 快適（かいてき）(thoải mái).",
+    "note": "1: 空いていた（すいていた）; 3: 軽い; 4: 快適（かいてき）thoải mái",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2161,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2011",
+    "q_num": 33,
+    "target_word": "性格",
+    "question": "Chọn câu dùng từ 「性格」 đúng nhất:",
+    "options": [
+      "短気の性格の人は、この仕事にはあまり向かない。",
+      "雨のせいで、今日はグランドの性格がよくない。",
+      "この車の性格は電気で走る点だ。",
+      "あの人はその日の性格で言うことが変わる。"
+    ],
+    "correct_option": 1,
+    "translation": "tính cách",
+    "explanation": "「性格」nghĩa là tính cách của người (短気の性格 = tính cách nóng tính). Câu 4 dùng その日の気持ちで.",
+    "note": "短気: nóng tính; 4: その日の気持ちで",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2162,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2011",
+    "q_num": 34,
+    "target_word": "受け入れる",
+    "question": "Chọn câu dùng từ 「受け入れる」 đúng nhất:",
+    "options": [
+      "わたしの大学では、毎年大勢の留学生を受け入れています。",
+      "入口でパンフレットを受け入れてから席にお座りください。",
+      "チケットのお申し込みは電話で受け入れています。",
+      "最新の技術を受け入れた製品について説明してもらいました。"
+    ],
+    "correct_option": 1,
+    "translation": "tiếp nhận (du học sinh)",
+    "explanation": "「受け入れる」nghĩa là tiếp nhận, đón nhận (大勢の留学生を受け入れる). Câu 2 dùng 受ける, câu 3 dùng 受け取る (tiếp nhận đơn, giấy tờ), câu 4 dùng 導入する（どうにゅう）(áp dụng).",
+    "note": "tiếp nhận (du học sinh); 2: 受ける; 3: 受け取る tiếp nhận (đơn, giấy tờ); 4: 導入する（どうにゅう）áp dụng",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2163,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2011",
+    "q_num": 35,
+    "target_word": "そろそろ",
+    "question": "Chọn câu dùng từ 「そろそろ」 đúng nhất:",
+    "options": [
+      "もう10分以上待っているのに、バスがそろそろ来ない。",
+      "最近洗濯機の調子がよくなかったが、昨日そろそろ壊れた。",
+      "以前から探していた本が、そろそろ見つかった。",
+      "仕事が残っているけど、そろそろ12時なので昼休みにしよう。"
+    ],
+    "correct_option": 4,
+    "translation": "sắp sửa",
+    "explanation": "「そろそろ」nghĩa là sắp sửa đến lúc (そろそろ12時なので). Câu 1 dùng なかなか〜ない, câu 2 dùng ついに／とうとう (cuối cùng), câu 3 dùng やっと (cuối cùng).",
+    "note": "1: なかなか〜ない; 2: ついに／とうとう cuối cùng; 3: やっと cuối cùng",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2164,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2012",
+    "q_num": 31,
+    "target_word": "募集",
+    "question": "Chọn câu dùng từ 「募集」 đúng nhất:",
+    "options": [
+      "授業の説明のために、新入生を1番教室に募集した。",
+      "わたしの趣味は、いろいろな国のコインを募集することです。",
+      "スピーチ大会の参加者を募集しています。",
+      "この市では週2回、ごみを募集しています。"
+    ],
+    "correct_option": 3,
+    "translation": "tuyển dụng, kêu gọi tham gia",
+    "explanation": "「募集」nghĩa là kêu gọi, tuyển người tham gia (参加者を募集しています). Câu 1 dùng 集合する, câu 2 dùng 収集（しゅうしゅう）する, câu 4 dùng 回収（かいしゅう）する.",
+    "note": "1: 集合する; 2: 収集（しゅうしゅう）する; 4: 回収（かいしゅう）する",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2165,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2012",
+    "q_num": 32,
+    "target_word": "空",
+    "question": "Chọn câu dùng từ 「空」 đúng nhất:",
+    "options": [
+      "来週は忙しくて、空の日が一日もない。",
+      "あの人の話は内容が空なので、聞いてもつまらない。",
+      "林さんは忙しいみたいで、いつ行っても家が空だ。",
+      "飲み終わって空になったビンはここに置いてください。"
+    ],
+    "correct_option": 4,
+    "translation": "trống rỗng",
+    "explanation": "「空（から）」nghĩa là trống rỗng, hết bên trong (飲み終わって空になったビン).",
+    "note": "から trống rỗng",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2166,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2012",
+    "q_num": 33,
+    "target_word": "活動",
+    "question": "Chọn câu dùng từ 「活動」 đúng nhất:",
+    "options": [
+      "この団体は、日本文化を紹介するために、文化教室を開くなどの活動をしている。",
+      "休みの日は、息子たちが掃除や洗濯などの活動を手伝ってくれる。",
+      "修理が終わったようで、エレベーターの活動がまた始まった。",
+      "近所でビルの建設工事が行われているので、トラックの活動が多くなった。"
+    ],
+    "correct_option": 1,
+    "translation": "hoạt động",
+    "explanation": "「活動」dùng cho hoạt động của tổ chức, đoàn thể (文化教室を開くなどの活動をしている). Câu 2 dùng 家事, câu 3 dùng 動き (hoạt động máy móc), câu 4 dùng 運行（うんこう）(vận hành).",
+    "note": "hoạt động (chạy nhảy); 2: 家事; 3: 動き hoạt động (máy móc); 4: 運行（うんこう）vận hành",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2167,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2012",
+    "q_num": 34,
+    "target_word": "行き先",
+    "question": "Chọn câu dùng từ 「行き先」 đúng nhất:",
+    "options": [
+      "メールの行き先を間違えて、別の人に送ってしまった。",
+      "仕事中に外出するときは、必ず誰かに行き先を伝えておいてください。",
+      "道に迷ってしまったんですが、駅はこの行き先であっていますか。",
+      "この川は行き先で二つに分かれて、それぞれ別の湖に注いでいる。"
+    ],
+    "correct_option": 3,
+    "translation": "đích đến",
+    "explanation": "「行き先」nghĩa là đích đến, nơi đi tới. Câu 1 dùng あて先 (địa chỉ gửi), câu 4 dùng 流れで. (Lưu ý: trên tài liệu khoanh đỏ câu 3, đáp án chuẩn JLPT 12/2012 là câu 2).",
+    "note": "1: あて先 địa chỉ gửi; 4: 流れで (Trên trang khoanh 3, đáp án chuẩn JLPT là 2)",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2168,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2012",
+    "q_num": 35,
+    "target_word": "経由",
+    "question": "Chọn câu dùng từ 「経由」 đúng nhất:",
+    "options": [
+      "この公園の中を経由するとちょっと近道になる。",
+      "このバスは市役所を経由して駅へ向かいます。",
+      "田中さんは会社員を経由して大学に入った。",
+      "会議は昼休みを経由して午後まで続いた。"
+    ],
+    "correct_option": 2,
+    "translation": "quá cảnh, đi qua (địa điểm)",
+    "explanation": "「経由（けいゆ）」nghĩa là quá cảnh, đi qua địa điểm trung gian (市役所を経由して駅へ向かいます). Câu 4 dùng パスして (pass/nghỉ).",
+    "note": "けいゆ quá cảnh/ đi qua (địa điểm); 4: パスして pass (nghỉ)",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2169,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2013",
+    "q_num": 31,
+    "target_word": "早退",
+    "question": "Chọn câu dùng từ 「早退」 đúng nhất:",
+    "options": [
+      "ストーリーがあまり面白くなかったので、映画館を早退した。",
+      "けがのため、佐藤選手が試合の途中で早退した。",
+      "今日は、夕方病院に行かなければいけないので、会社を早退した。",
+      "入院は1週間の予定だったが、5日で早退することができた。"
+    ],
+    "correct_option": 3,
+    "translation": "về sớm",
+    "explanation": "「早退」nghĩa là về sớm khỏi công ty hoặc trường học (会社を早退した). Câu 1 dùng 出る, câu 2 dùng 出た, câu 4 dùng 退院.",
+    "note": "1: 出る; 2: 出た; 4: 退院",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2170,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2013",
+    "q_num": 32,
+    "target_word": "進歩",
+    "question": "Chọn câu dùng từ 「進歩」 đúng nhất:",
+    "options": [
+      "この畑はよく日が当たるので、野菜がよく進歩する。",
+      "科学技術が進歩して、人々の生活は便利になりました。",
+      "ジョギングを始めてから、ずいぶん体力が進歩した気がする。",
+      "毎日一生懸命勉強したので、日本語の成績がかなり進歩しました。"
+    ],
+    "correct_option": 2,
+    "translation": "tiến bộ",
+    "explanation": "「進歩」nghĩa là tiến bộ (科学技術が進歩して). Câu 1 dùng 生える, câu 3 dùng 強くなる, câu 4 dùng 成績が上がる.",
+    "note": "1: 生える; 3: 強くなる; 4: 成績が上がる",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2171,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2013",
+    "q_num": 33,
+    "target_word": "余る",
+    "question": "Chọn câu dùng từ 「余る」 đúng nhất:",
+    "options": [
+      "レポートの締め切りまであと3日しか余っていない。",
+      "薬を飲んだら少しよくなったが、まだ熱が余っている。",
+      "さっき掃除をしたので、部屋にはごみが余っていない。",
+      "授業を欠席した人がいたので、資料が何人分か余っている。"
+    ],
+    "correct_option": 4,
+    "translation": "dư",
+    "explanation": "「余る（あまる）」nghĩa là dư, thừa ra (資料が何人分か余っている). Câu 1 dùng しかない, câu 2 dùng 下がらない, câu 3 dùng なくなった.",
+    "note": "あまる dư; 1: しかない; 2: 下がらない; 3: なくなった",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2172,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2013",
+    "q_num": 34,
+    "target_word": "効果",
+    "question": "Chọn câu dùng từ 「効果」 đúng nhất:",
+    "options": [
+      "友人が手伝ってくれた効果で、引っ越しが早く終わった。",
+      "最近目が悪くなってきたのは、年をとった効果だろうか。",
+      "広告の効果があったようで、今月はお客さんが多かった。",
+      "昨日の疲れの効果が出たらしく、今朝はなかなか起きられなかった。"
+    ],
+    "correct_option": 3,
+    "translation": "hiệu quả",
+    "explanation": "「効果」nghĩa là hiệu quả (広告の効果があった). Câu 1 dùng おかげで, câu 2 dùng せいか, câu 4 bỏ 効果.",
+    "note": "1: おかげで; 2: せいか; 4: bỏ 効果",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2173,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2013",
+    "q_num": 35,
+    "target_word": "こぼす",
+    "question": "Chọn câu dùng từ 「こぼす」 đúng nhất:",
+    "options": [
+      "机の上にジュースをこぼして、ノートを汚してしまいました。",
+      "今日は気温が高くて、みんな汗をこぼしながら電車を待っていました。",
+      "おじぎをしたら、ポケットの中の携帯電話をこぼしてしまった。",
+      "クリップが取れて、書類を床にこぼしてしまった。"
+    ],
+    "correct_option": 1,
+    "translation": "làm đổ (nước)",
+    "explanation": "「こぼす」nghĩa là làm đổ chất lỏng (机の上にジュースをこぼす). Câu 2 dùng 汗をかく, câu 3 và 4 dùng 落とした (おじぎ = cúi chào).",
+    "note": "làm đổ (nước); 2: 汗をかく; 3: おじぎ cúi chào, 落とした; 4: 落とした",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2174,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2014",
+    "q_num": 31,
+    "target_word": "たまる",
+    "question": "Chọn câu dùng từ 「たまる」 đúng nhất:",
+    "options": [
+      "鈴木先生の講演を聞くために、学生たちが会場にたまりました。",
+      "もう少しお金がたまったら、旅行に行こうと思います。",
+      "その小説はテレビで紹介されてから、急に人気がたまったそうです。",
+      "新しい道路ができてから、周りに店がたまりました。"
+    ],
+    "correct_option": 2,
+    "translation": "tích luỹ",
+    "explanation": "「たまる (貯まる)」 dùng cho tiền bạc, vật chất tích luỹ dần (お金がたまる, 貯まる→貯金). Câu 1, 4 dùng 集まる (tập trung); câu 3 dùng 人気が集まる (sự yêu thích được tập hợp).",
+    "note": "貯まる→貯金; 1,4: 集まる; 3: 人気が集まる sự yêu thích được tập hợp",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2175,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2014",
+    "q_num": 32,
+    "target_word": "縮小",
+    "question": "Chọn câu dùng từ 「縮小」 đúng nhất:",
+    "options": [
+      "ここは病院ですから、もう少し声を縮小してください。",
+      "作文を何度も書き直していたら消しゴムが縮小してしまいました。",
+      "この写真はちょっと大きいので、コピーするときに少し縮小してください。",
+      "そのゲームでは何度も遊んだので、もう興味が縮小しました。"
+    ],
+    "correct_option": 3,
+    "translation": "thu nhỏ, rút lại, co lại, làm ngắn",
+    "explanation": "「縮小 (しゅくしょう)」 nghĩa là thu nhỏ kích thước/quy mô (dùng đúng khi photo thu nhỏ ảnh). Câu 1 dùng 小さくして; câu 2 ghi chú にぶい (cùn); câu 4 dùng なくなった.",
+    "note": "縮む（ちぢむ）; 1: 小さくして; 2: にぶい cùn; 4: なくなった",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2176,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2014",
+    "q_num": 33,
+    "target_word": "制限",
+    "question": "Chọn câu dùng từ 「制限」 đúng nhất:",
+    "options": [
+      "安全のため、この乗り物に乗れる人数には１０人までという制限があります。",
+      "この宿題の制限はあしたなので、急いでやらないといけません。",
+      "昨日のマラソン大会は頑張りましたが、体力の制限で最後まで走れませんでした。",
+      "日本に来てまだ一か月なので、日本語の制限があってあまりしゃべれません。"
+    ],
+    "correct_option": 1,
+    "translation": "hạn chế (số lượng quy định)",
+    "explanation": "「制限 (せいげん)」 chỉ sự hạn chế, giới hạn theo quy định (１０人までという制限). Câu 2 dùng 締め切り (hạn nộp); câu 3 dùng 体力の限界 (giới hạn thể lực/hết sức); câu 4 dùng 日本語にわからないことがあって.",
+    "note": "2: 締め切り; 3: 体力の限界 giới hạn (hết sức); 4: 日本語にわからないことがあって",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2177,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2014",
+    "q_num": 34,
+    "target_word": "話しかける",
+    "question": "Chọn câu dùng từ 「話しかける」 đúng nhất:",
+    "options": [
+      "会場に入ったら、最初に受付で名前と予約番号を話しかけてください。",
+      "外国を旅行したとき、列車の中で近くの人にその国の言葉で話しかけてみた。",
+      "これから来週の予定について話しかけますから、よく聞いてください。",
+      "留学生に、日本に来てびっくりしたことを話しかけてもらいました。"
+    ],
+    "correct_option": 2,
+    "translation": "bắt chuyện",
+    "explanation": "「話しかける」 nghĩa là chủ động bắt chuyện với ai đó (近くの人に話しかけてみた). Câu 1 dùng 伝えて (truyền đạt/báo); câu 3 dùng 説明する (giải thích); câu 4 dùng 語る (かたる - kể chuyện).",
+    "note": "1: 伝えて; 3: 説明する; 4: 語る（かたる）kể chuyện; 物語 truyện cổ tích",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2178,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2014",
+    "q_num": 35,
+    "target_word": "離す",
+    "question": "Chọn câu dùng từ 「離す」 đúng nhất:",
+    "options": [
+      "電気がつかなくなったので、電球を離して新しいものと交換しました。",
+      "シャワーを浴びる前に腕時計を離した後、どこに置いたか忘れてしまいました。",
+      "床に細かいゴミが落ちていたので、掃除機で離しました。",
+      "その容器は燃えやすいので、火からもっと離して置いてください。"
+    ],
+    "correct_option": 4,
+    "translation": "rời xa, cách xa",
+    "explanation": "「離す (はなす)」 nghĩa là đặt/giữ cách xa ra (火からもっと離して置く). Câu 1 dùng 取って (tháo/lấy ra); câu 2 dùng 外す (tháo đồng hồ); câu 3 dùng 掃除 (dọn dẹp).",
+    "note": "1: 取って; 2: 外す; 3: 掃除",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2179,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2015",
+    "q_num": 31,
+    "target_word": "修理",
+    "question": "Chọn câu dùng từ 「修理」 đúng nhất:",
+    "options": [
+      "友達とけんかをしてしまったので、謝って関係を修理したい。",
+      "授業中、先生に日本語の発音を修理してもらった。",
+      "洗濯機が動かなくなってしまったので、修理してください。",
+      "手にけがをしたので、病院に行って医者に修理してもらった。"
+    ],
+    "correct_option": 3,
+    "translation": "sửa chữa (máy móc, đồ vật)",
+    "explanation": "「修理 (しゅうり)」 chỉ dùng để sửa chữa máy móc, đồ vật bị hỏng (洗濯機を修理する). Không dùng cho mối quan hệ (関係), phát âm (発音) hay vết thương (医者に治してもらう).",
+    "note": "sửa chữa (máy móc, đồ vật)",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2180,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2015",
+    "q_num": 32,
+    "target_word": "親しい",
+    "question": "Chọn câu dùng từ 「親しい」 đúng nhất:",
+    "options": [
+      "森さんとは去年まで話したことがなかったが、一緒に食事をしてから親しくなった。",
+      "会社に入って１か月たって、最近やっと新しい仕事に親しくなった。",
+      "友達からもらったこのコートは、暖かいしデザインもいいので、とても親しい。",
+      "わたしの子どもは毎日車の本を見ているので、車の種類にとても親しい。"
+    ],
+    "correct_option": 1,
+    "translation": "thân thiết",
+    "explanation": "「親しい (したしい)」 dùng cho mối quan hệ thân thiết giữa người với người (森さんと親しくなった). Không dùng cho công việc (慣れる), đồ vật (コート) hay am hiểu kiến thức (詳しい).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2181,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2015",
+    "q_num": 33,
+    "target_word": "締め切り",
+    "question": "Chọn câu dùng từ 「締め切り」 đúng nhất:",
+    "options": [
+      "この電車は次の駅が締め切りなので、そこから先に行くにはバスしかありません。",
+      "このドラマが好きで毎週見ていたが、今日で締め切りなので寂しい。",
+      "マラソンの選手たちは、４０キロメートル先の締め切りに向かって走り出した。",
+      "スピーチ大会に申し込む人は、明日が締め切りなので忘れないようにしてください。"
+    ],
+    "correct_option": 4,
+    "translation": "hạn chót, thời hạn nộp/đăng ký",
+    "explanation": "「締め切り (しめきり)」 là hạn chót đăng ký/nộp (明日が締め切り). Câu 1 dùng 終電／終点; câu 2 dùng 最終話 (tập cuối); câu 3 ghi chú レース (đường đua).",
+    "note": "1: 終電／終点; 2: 最終話 tập cuối; 3: レース đường đua",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2182,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2015",
+    "q_num": 34,
+    "target_word": "ゆでる",
+    "question": "Chọn câu dùng từ 「ゆでる」 đúng nhất:",
+    "options": [
+      "寝る前に熱いお風呂に入って、体をゆでた。",
+      "お湯の入った鍋に野菜を入れて、５分ゆでた。",
+      "寒かったので、ストーブをつけて部屋をゆでた。",
+      "お茶が冷めてしまったので、電子レンジでゆでて飲んだ。"
+    ],
+    "correct_option": 2,
+    "translation": "luộc",
+    "explanation": "「ゆでる」 nghĩa là luộc thực phẩm trong nước sôi (鍋に野菜を入れて５分ゆでた). Không dùng để làm ấm cơ thể, làm ấm phòng hay hâm trà bằng lò vi sóng.",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2183,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2015",
+    "q_num": 35,
+    "target_word": "渋滞",
+    "question": "Chọn câu dùng từ 「渋滞」 đúng nhất:",
+    "options": [
+      "バスの中はたくさんの人で渋滞していて、乗ることができなかった。",
+      "この道は、朝の通勤時間になると渋滞して、車が前に進まない。",
+      "今週は出張や会議が多くて、スケジュールが渋滞している。",
+      "一度にたくさんのことを説明されたので、頭の中が渋滞してしまった。"
+    ],
+    "correct_option": 2,
+    "translation": "kẹt xe",
+    "explanation": "「渋滞 (じゅうたい)」 dùng cho giao thông bị kẹt xe, ùn tắc (道が渋滞する). Câu 1 dùng 混雑 (đông đúc); câu 3 ghi chú 綿密（めんみつ - dày đặc）; câu 4 dùng 混乱 (rối loạn).",
+    "note": "1: 混雑; 3: 綿密（めんみつ）dày đặc; 4: 混乱",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2184,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2016",
+    "q_num": 31,
+    "target_word": "急",
+    "question": "Chọn câu dùng từ 「急」 đúng nhất:",
+    "options": [
+      "この料理は電子レンジを使って急にできるので、とても簡単だ。",
+      "あと10分で電車が出発してしまうので、急に駅に向かった。",
+      "部屋から急に人が飛び出してきたので、ぶつかりそうになった。",
+      "新しいゲームを買ったので、家に帰って急にやってみた。"
+    ],
+    "correct_option": 3,
+    "translation": "đột ngột",
+    "explanation": "「急に (きゅうに)」 diễn tả sự việc xảy ra đột ngột, bất ngờ (部屋から急に人が飛び出してきた). Các câu 1, 2, 4 mang nghĩa nhanh chóng/vội vàng/lập tức (すぐに, 急いで) nên sai.",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2185,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2016",
+    "q_num": 32,
+    "target_word": "沸騰",
+    "question": "Chọn câu dùng từ 「沸騰」 đúng nhất:",
+    "options": [
+      "今日は朝からどんどん暑くなり、昼には気温が沸騰した。",
+      "鍋のお湯が沸騰したら、とうふを入れて火を少し弱くしてください。",
+      "昼ごろから具合が悪くなり、夕方熱が沸騰したので病院へ行った。",
+      "このストーブは沸騰するのが早いので、すぐに部屋が暖かくなる。"
+    ],
+    "correct_option": 2,
+    "translation": "sôi sùng sục",
+    "explanation": "「沸騰 (ふっとう)」 dùng cho nước/chất lỏng sôi sùng sục (鍋のお湯が沸騰する). Không dùng cho nhiệt độ không khí, cơn sốt hay lò sưởi.",
+    "note": "沸騰（ふっとう）sôi sùng sục",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2186,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2016",
+    "q_num": 33,
+    "target_word": "まげる",
+    "question": "Chọn câu dùng từ 「まげる」 đúng nhất:",
+    "options": [
+      "今朝は寒かったので、マフラーを首にまげて出かけた。",
+      "けがは良くなったが、腕を伸ばしたりまげたりすると、まだ少し痛む。",
+      "一つのパンを半分にまげて、二人で分けて食べた。",
+      "シャツをきちんとまげたら、たんすの引き出しにしまってください。"
+    ],
+    "correct_option": 2,
+    "translation": "gập, uốn cong",
+    "explanation": "「まげる (曲げる)」 nghĩa là gập, co duỗi tay chân hoặc uốn cong vật (腕を伸ばしたりまげたりする). Câu 1 dùng つけて; câu 3 dùng わけて; câu 4 dùng たたむ (gấp đồ).",
+    "note": "1: つけて; 3: わけて; 4: たたむ gấp đồ",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2187,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2016",
+    "q_num": 34,
+    "target_word": "出張",
+    "question": "Chọn câu dùng từ 「出張」 đúng nhất:",
+    "options": [
+      "営業のため、来週一週間、課長とアメリカに出張します。",
+      "仕事を辞めたら、家族とゆっくり海外に出張したいと思う。",
+      "わたしは毎朝9時に会社に出張し、残業はしないで家に帰る。",
+      "あしたは子どもの運動会に出張するので、仕事を休みます。"
+    ],
+    "correct_option": 1,
+    "translation": "đi công tác",
+    "explanation": "「出張 (しゅっちょう)」 là đi công tác vì công việc (課長とアメリカに出張します). Không dùng cho đi du lịch (旅行), đi làm hằng ngày (出勤) hay dự hội thao (参加).",
+    "note": "",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2188,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2016",
+    "q_num": 35,
+    "target_word": "慰める",
+    "question": "Chọn câu dùng từ 「慰める」 đúng nhất:",
+    "options": [
+      "祖母は古い物でも捨てないで、長い間慰めて使っている。",
+      "試合を見ながら、優勝を願って一生懸命選手を慰めた。",
+      "仕事で失敗してしまったが、友人が慰めてくれたので元気が出た。",
+      "弟が希望の大学に合格したので、家族で外食をして慰めた。"
+    ],
+    "correct_option": 3,
+    "translation": "an ủi",
+    "explanation": "「慰める (なぐさめる)」 nghĩa là an ủi người đang buồn bã hoặc thất bại (友人が慰めてくれた). Không dùng cho giữ gìn đồ vật, cổ vũ (応援する) hay chúc mừng (祝う).",
+    "note": "慰める（なぐさめる）an ủi",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2189,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2017",
+    "q_num": 31,
+    "target_word": "減少",
+    "question": "Chọn câu dùng từ 「減少」 đúng nhất:",
+    "options": [
+      "わたしが勤めている高校では、図書室の利用者がかなり減少している。",
+      "セールで値段が減少したので、欲しかった服を数枚買った。",
+      "今学期は熱心に勉強したのに、前の学期より成績が減少してしまった。",
+      "この図は大きすぎるので、半分に減少してコピーしてください。"
+    ],
+    "correct_option": 1,
+    "translation": "giảm thiểu (số lượng)",
+    "explanation": "「減少 (げんしょう)」 dùng cho sự giảm xuống về số lượng (図書室の利用者がかなり減少している). Câu 2, 3 dùng 下がる (giá/thành tích hạ xuống); câu 4 dùng 小さくする (thu nhỏ).",
+    "note": "2: 下がる; 3: 下がる; 4: 小さくする",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2190,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2017",
+    "q_num": 32,
+    "target_word": "身につける",
+    "question": "Chọn câu dùng từ 「身につける」 đúng nhất:",
+    "options": [
+      "山下さんはたくさんの友人を身につけている。",
+      "今回の留学では多くの知識を身につけることができたと思う。",
+      "わたしは栄養を身につけているので、とても健康だ。",
+      "毎朝、犬を身につけてこの公園を散歩している。"
+    ],
+    "correct_option": 2,
+    "translation": "học, có được (kỹ năng, kiến thức)",
+    "explanation": "「身につける」 dùng khi học hỏi, tiếp thu được kiến thức, kỹ năng (知識を身につける). Câu 1 dùng 友人ができる; câu 3 dùng 気をつける (chú ý); câu 4 dùng 連れる (dắt theo).",
+    "note": "1: 友人ができる; 3: 気をつける chú ý; 4: 連れる",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2191,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2017",
+    "q_num": 33,
+    "target_word": "中古",
+    "question": "Chọn câu dùng từ 「中古」 đúng nhất:",
+    "options": [
+      "この会社では、働きはじめて3年目の社員は十分に中古として頼られている。",
+      "この情報はもう中古なので、最新のニュースが知りたい。",
+      "新しい冷蔵庫は高いので先輩から中古をもらったが、問題なく使えそうだ。",
+      "高校を卒業して10年もたち、同級生たちとの友情も中古になってしまった。"
+    ],
+    "correct_option": 3,
+    "translation": "cũ (đồ đạc)",
+    "explanation": "「中古 (ちゅうこ)」 chỉ đồ vật đã qua sử dụng (先輩から中古をもらった). Không dùng cho nhân viên (câu 1: 先輩), thông tin (câu 2: 聞いた) hay tình bạn (câu 4).",
+    "note": "1: 先輩; 2: 聞いた",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2192,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2017",
+    "q_num": 34,
+    "target_word": "断る",
+    "question": "Chọn câu dùng từ 「断る」 đúng nhất:",
+    "options": [
+      "みんなに反対されたが、わたしは自分の夢を断らなかった。",
+      "誰もそのうわさを断らないので、本当のことなのかもしれない。",
+      "わたしは40歳のとき、勤めていた会社を断って、農業を始めた。",
+      "友人に映画に行こうと言われたが、用事があるので誘いを断った。"
+    ],
+    "correct_option": 4,
+    "translation": "từ chối",
+    "explanation": "「断る (ことわる)」 nghĩa là từ chối lời mời, đề nghị (誘いを断った). Câu 1 dùng あきらめない (không từ bỏ); câu 2 ghi chú 信じる; câu 3 dùng やめて (nghỉ việc).",
+    "note": "1: あきらめない; 2: 信じる; 3: やめて",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2193,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2017",
+    "q_num": 35,
+    "target_word": "受取る",
+    "question": "Chọn câu dùng từ 「受取る」 đúng nhất:",
+    "options": [
+      "父親は走ってきた子どもを両手で受取った。",
+      "わたしの家では毎年ホームステイの学生を受取っています。",
+      "送ってくださった資料は、本日確かに受取りました。",
+      "隣にいた人が倒れそうになったので、腕を受取ってあげた。"
+    ],
+    "correct_option": 3,
+    "translation": "nhận, lấy",
+    "explanation": "「受取る (うけとる)」 dùng khi nhận đồ vật, tài liệu, tiền bạc... (資料は本日確かに受取りました). Câu 1 dùng だく (ôm); câu 2 dùng 学生を受け入れる (nhận/đón tiếp); câu 4 dùng 腕をにぎる (nắm lại, giữ lại).",
+    "note": "1: だく ôm; 2: 学生を受け入れる nhận (đón tiếp); 4: 腕をにぎる nắm lại, giữ lại",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2194,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2018",
+    "q_num": 31,
+    "target_word": "建築",
+    "question": "Chọn câu dùng từ 「建築」 đúng nhất:",
+    "options": [
+      "有名な画家によって建築された絵がデパートの入り口に飾られていた。",
+      "昨日見学した工場では、毎日自動車が100台以上建築されているそうだ。",
+      "この会社が人気があるのは、働きやすい環境が建築されているからだ。",
+      "この図書館は50年前に建築されたそうで、現在修理が行われている。"
+    ],
+    "correct_option": 4,
+    "translation": "kiến trúc, xây dựng (công trình, nhà cửa)",
+    "explanation": "「建築 (けんちく)」 chỉ việc xây dựng nhà cửa, công trình (図書館は50年前に建築された). Câu 1 dùng 描く (えがく - vẽ); câu 2 ghi chú 運行 (vận hành); câu 3 dùng 環境が整える (ととのえる - hoàn thiện).",
+    "note": "1: 描く（えがく）vẽ; 2: 運行 vận hành; 3: 環境が整える（ととのえる）hoàn thiện",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2195,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2018",
+    "q_num": 32,
+    "target_word": "埋める",
+    "question": "Chọn câu dùng từ 「埋める」 đúng nhất:",
+    "options": [
+      "この子はまだ2歳なのに、上手にシャツのボタンを埋めた。",
+      "私の家では、生ごみは庭に穴を掘って埋めている。",
+      "花壇に埋めたばらの木にもうすぐ花が咲きそうだ。",
+      "店で箱にケーキを六つ埋めてもらって、家に持って帰った。"
+    ],
+    "correct_option": 2,
+    "translation": "lấp, chôn",
+    "explanation": "「埋める (うめる)」 nghĩa là chôn, lấp xuống đất (穴を掘って埋める - đào lỗ rồi lấp). Câu 1 dùng ボタンをつける; câu 3 ghi chú 飾る (かざる - trang trí); câu 4 dùng 入れて.",
+    "note": "1: ボタンをつける; 2: 穴を掘る đào lỗ; 3: 飾る（かざる）trang trí; 4: 入れて",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2196,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2018",
+    "q_num": 33,
+    "target_word": "重大",
+    "question": "Chọn câu dùng từ 「重大」 đúng nhất:",
+    "options": [
+      "両親は慣れない町で、重大な苦労をして私たちを育ててくれた。",
+      "K社のパソコンに重大な問題が見つかり、回収することになったらしい。",
+      "重大な時間を使ってアンケートに協力してくださり、ありがとうございました。",
+      "今年の夏休みは、私にとって重大な思い出となりました。"
+    ],
+    "correct_option": 2,
+    "translation": "trọng đại, to lớn, nghiêm trọng",
+    "explanation": "「重大 (じゅうだい)」 dùng cho vấn đề, sự cố nghiêm trọng, trọng đại (重大な問題). Câu 3 dùng 多くの時間; câu 4 dùng 貴重（きちょう）な思い出 (kỷ niệm quý giá).",
+    "note": "3: 多くの時間; 4: 貴重（きちょう）な思い出 quý giá",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2197,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2018",
+    "q_num": 34,
+    "target_word": "延期",
+    "question": "Chọn câu dùng từ 「延期」 đúng nhất:",
+    "options": [
+      "台風が来るので、明日の試合は来週に延期するそうだ。",
+      "今朝は具合が悪かったので、会社に行く時間を少し延期した。",
+      "いつもより延期して勉強したので、今回のテストはよくできた。",
+      "スピーチの時間は5分という決まりですから、延期しないでください。"
+    ],
+    "correct_option": 1,
+    "translation": "trì hoãn",
+    "explanation": "「延期 (えんき)」 là trì hoãn, dời lịch trình sang ngày sau (明日の試合は来週に延期する). Câu 2 dùng 時間に遅れる; câu 3 dùng 早くから (sớm); câu 4 dùng 伸ばす (kéo dài).",
+    "note": "2: 時間に遅れる; 3: 早くから sớm; 4: 伸ばす kéo dài",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2198,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2018",
+    "q_num": 35,
+    "target_word": "知り合う",
+    "question": "Chọn câu dùng từ 「知り合う」 đúng nhất:",
+    "options": [
+      "林さんに手を振ったけれど、林さんは知り合わなかった。",
+      "木村さんが優勝したことは、テレビのニュースで知り合った。",
+      "佐藤さんとは、10年前に旅行先で知り合った。",
+      "この機械は説明をよく読んで知り合ってから使ってください。"
+    ],
+    "correct_option": 3,
+    "translation": "quen biết",
+    "explanation": "「知り合う (しりあう)」 dùng khi hai người gặp gỡ và quen biết nhau (佐藤さんとは10年前に旅行先で知り合った). Câu 1 dùng 反応しない (はんのう); câu 2 dùng 知った; câu 4 dùng 慣れて.",
+    "note": "1: 反応しない（はんのう）; 2: 知った; 4: 慣れて",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2199,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2019",
+    "q_num": 31,
+    "target_word": "健康",
+    "question": "Chọn câu dùng từ 「健康」 đúng nhất:",
+    "options": [
+      "弟の成績がいつもより健康だったので、両親は喜んだ。",
+      "そふは毎日運動をしているから、今までとても健康だ。",
+      "前にある大きなビルは、古いけど健康だそうだ。",
+      "最近パソコンが健康ではないみたいなので、ときどき変な音がする。"
+    ],
+    "correct_option": 2,
+    "translation": "sức khoẻ, khoẻ mạnh",
+    "explanation": "「健康 (けんこう)」 dùng cho sức khoẻ con người (今までとても健康だ). Câu 1 dùng 上がる (tăng); câu 3 dùng 頑丈 (がんじょう - vững chắc); câu 4 dùng 動きが良くない.",
+    "note": "1: 上がる tăng; 3: 頑丈（がんじょう）vững chắc; 4: 動きが良くない",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2200,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2019",
+    "q_num": 32,
+    "target_word": "参加",
+    "question": "Chọn câu dùng từ 「参加」 đúng nhất:",
+    "options": [
+      "高橋さんは今度の留学ゼミナーに参加しますか。",
+      "林の中に参加したら、涼しくて気持ちがいいですよ。",
+      "昨日タクシーに乗ったとき、渋滞に参加してしまった。",
+      "猫が私の家族に参加しました。"
+    ],
+    "correct_option": 1,
+    "translation": "tham gia",
+    "explanation": "「参加 (さんか)」 nghĩa là tham gia sự kiện, hội thảo (留学ゼミナーに参加する). Câu 2 dùng 行った; câu 3 dùng 渋滞にはまる (mắc kẹt); câu 4 dùng 家族のメンバーになった.",
+    "note": "2: 行った; 3: 渋滞にはまる mắc kẹt; 4: 家族のメンバーになった",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2201,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2019",
+    "q_num": 33,
+    "target_word": "中旬",
+    "question": "Chọn câu dùng từ 「中旬」 đúng nhất:",
+    "options": [
+      "その本は本棚の中旬にあります。",
+      "今日のサッカーは試合の中旬に点に入りました。",
+      "来月の中旬に国へ帰るつもりです。",
+      "私は三人兄弟の中旬です。"
+    ],
+    "correct_option": 3,
+    "translation": "trung tuần (ngày 10~20 của 1 tháng)",
+    "explanation": "「中旬 (ちゅうじゅん)」 chỉ khoảng ngày 10~20 của một tháng (来月の中旬). Câu 1 dùng 本棚の真ん中 (ở giữa); câu 2 dùng 試合の半 (なかば - nửa); câu 4 dùng thứ tự 長男 → 次男 → 末っ子.",
+    "note": "1: 本棚の真ん中 ở giữa; 2: 試合の半（なかば）nửa; 4: 長男 → 次男 → 末っ子",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2202,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2019",
+    "q_num": 34,
+    "target_word": "落ち着く",
+    "question": "Chọn câu dùng từ 「落ち着く」 đúng nhất:",
+    "options": [
+      "この店は人気があるので、朝早くから店の前に大勢の人が落ち着いている。",
+      "買った本が袋に入ったまま、床に落ち着いている。",
+      "好きな音楽を聞いているとき、気持ちが落ち着いている。",
+      "祭りの後はいつも道にゴミがたくさん落ち着いている。"
+    ],
+    "correct_option": 3,
+    "translation": "bình tĩnh, thư thái, lắng dịu",
+    "explanation": "「落ち着く (おちつく)」 dùng khi tâm trạng bình tĩnh, thư thái (気持ちが落ち着いている). Câu 1 dùng 並んでいる; câu 2 dùng 落ちる; câu 4 dùng ゴミが散らかる (ちらかる - xả bừa bãi).",
+    "note": "1: 並んでいる; 2: 落ちる; 4: ゴミが散らかる（ちらかる）xã bừa bãi",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2203,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2019",
+    "q_num": 35,
+    "target_word": "ほえる",
+    "question": "Chọn câu dùng từ 「ほえる」 đúng nhất:",
+    "options": [
+      "祖父の家の近くの森は、いろいろな種類の鳥がほえている。",
+      "夜になると、隣さんの犬がほえていて、うるさい。",
+      "私は毎晩、目覚まし時計がほえる音で起きる。",
+      "この店は、いつもにぎやかな音楽がほえている。"
+    ],
+    "correct_option": 2,
+    "translation": "sủa (chó)",
+    "explanation": "「ほえる (吠える)」 là chó sủa (犬がほえている). Câu 1 dùng 鳥が鳴る; câu 3 dùng 鳴る; câu 4 dùng 音楽が流れる (chạy nhạc).",
+    "note": "1: 鳥が鳴る; 3: 鳴る; 4: 音楽が流れる chạy nhạc ~",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2204,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2020",
+    "q_num": 31,
+    "target_word": "割引",
+    "question": "Chọn câu dùng từ 「割引」 đúng nhất:",
+    "options": [
+      "若者が都会に出ていくので、村の人口が割引になっている。",
+      "この美術館は団体で見学を申し込むと、料金が割引になる。",
+      "ジョギングを始めてから、体重が少し割引になってきた。",
+      "最近、仕事が忙しくて、眠る時間が割引になっている。"
+    ],
+    "correct_option": 2,
+    "translation": "giảm giá",
+    "explanation": "「割引 (わりびき)」 dùng cho việc giảm giá tiền, phí (料金が割引になる). Câu 1 dùng 減少≠増加; câu 3 dùng 体重が減る; câu 4 dùng 時間を削る (けずる - cắt bớt thời gian, chuốt, gọt).",
+    "note": "1: 減少≠増加; 3: 体重が減る; 4: 時間を削る（けずる）cắt bớt thời gian, chuốt, gọt",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2205,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2020",
+    "q_num": 32,
+    "target_word": "気づく",
+    "question": "Chọn câu dùng từ 「気づく」 đúng nhất:",
+    "options": [
+      "この絵を見ると、ふるさとの景色に気づいて、懐かしくなる。",
+      "隣の部屋がにぎやかで、昨日の夜は声に気づいて眠れなかった。",
+      "家に着いたとき、電車に忘れ物をしたことに気づいた。",
+      "来月から始まる大学生活に気づくと、とても楽しみだ。"
+    ],
+    "correct_option": 3,
+    "translation": "nhận ra",
+    "explanation": "「気づく (きづく)」 là nhận ra, phát hiện ra (電車に忘れ物をしたことに気づいた). Câu 1 dùng 気色を思い出して; câu 2 dùng 声に影響される (えいきょう - bị ảnh hưởng); câu 4 dùng 思うと.",
+    "note": "1: 気色を思い出して; 2: 声に影響される（えいきょう）bị ảnh hưởng; 4: 思うと",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2206,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2020",
+    "q_num": 33,
+    "target_word": "栄養",
+    "question": "Chọn câu dùng từ 「栄養」 đúng nhất:",
+    "options": [
+      "栄養が足りないと風邪をひきやすくなるから、食事には気をつけている。",
+      "わたしの会社は新商品の発売が成功し、どんどん栄養が増えている。",
+      "この飛行機は、スピードは速いが、とても多くの栄養がかかる。",
+      "大学の講義は難しいけど、栄養が多いので、がんばっています。"
+    ],
+    "correct_option": 1,
+    "translation": "dinh dưỡng",
+    "explanation": "「栄養 (えいよう)」 nghĩa là dinh dưỡng (栄養が足りないと風邪をひきやすくなる). Câu 2 ghi chú ブランド名 (danh tiếng); câu 3 ghi chú 騒音 (そうおん - tiếng ồn); câu 4 dùng 内容.",
+    "note": "2: ブランド名 danh tiếng; 3: 騒音（そうおん）tiếng ồn; 4: 内容",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2207,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2020",
+    "q_num": 34,
+    "target_word": "ふらふら",
+    "question": "Chọn câu dùng từ 「ふらふら」 đúng nhất:",
+    "options": [
+      "暑い日が続いたので、畑の野菜がふらふらだ。",
+      "熱があるから、立って歩くと少し体がふらふらする。",
+      "今日はピアノを一日中弾いていたので、指がふらふらだ。",
+      "緊張して声がふらふらしたから、うまくスピーチできなかった。"
+    ],
+    "correct_option": 2,
+    "translation": "loạng choạng, chóng mặt (めまいがする)",
+    "explanation": "「ふらふら」 diễn tả trạng thái chóng mặt, người loạng choạng (体がふらふらする = めまいがする). Câu 1 dùng 枯れる (bị héo); câu 3 dùng だるい (bủn rủn); câu 4 ghi chú 声がゆらゆら (run rẩy).",
+    "note": "めまいがする; 1: 枯れる bị héo; 3: だるい bủn rủn; 4: 声がゆらゆら run rẩy",
+    "grammar_analysis": ""
+  },
+  {
+    "id": 2208,
+    "level": "N3",
+    "mondai": 5,
+    "exam_period": "12/2020",
+    "q_num": 35,
+    "target_word": "滞在",
+    "question": "Chọn câu dùng từ 「滞在」 đúng nhất:",
+    "options": [
+      "特急電車は、出発の10分前からホームに滞在している。",
+      "少し疲れたので、しばらく喫茶店に滞在しませんか。",
+      "わたしの車は、来週まで修理のため工場に滞在しています。",
+      "あしたから一週間、仕事で東京に滞在します。"
+    ],
+    "correct_option": 4,
+    "translation": "trú tại (trọ lại 1,2 ngày)",
+    "explanation": "「滞在 (たいざい)」 dùng cho người lưu trú, trọ lại một nơi trong thời gian ngắn (仕事で東京に滞在します). Câu 1 dùng ホームに着いた; câu 2 dùng 喫茶店に寄る (ghé vào); câu 3 dùng 工場に預けて (gửi ~).",
+    "note": "trú tại (trọ lại 1,2 ngày); 1: ホームに着いた; 2: 喫茶店に寄る ghé vào; 3: 工場に預けて gửi ~",
+    "grammar_analysis": ""
+  }
+]

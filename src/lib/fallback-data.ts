@@ -47,13 +47,22 @@ export function loadFallbackData() {
       level: "N2" as const,
     }));
 
+    const vN1 = readJsonFile<VocabQuizItem[]>("vocab_n1_quiz.json").map((v) => ({
+      ...v,
+      level: "N1" as const,
+    }));
+    const vN3 = readJsonFile<VocabQuizItem[]>("vocab_n3_quiz.json").map((v) => ({
+      ...v,
+      level: "N3" as const,
+    }));
+
     cachedFallback = {
       starQuestions: readJsonFile<StarQuestionItem[]>("star_n1.json"),
       grammarPoints: [...gN1, ...gN2, ...gN3],
       grammarQuiz: [...qN1, ...qN2],
       readingPassages: readJsonFile<ReadingPassage[]>("grammar_n1_reading.json"),
       tapReadings: readJsonFile<TapReadingPassage[]>("tap_reading.json"),
-      vocabQuiz: readJsonFile<VocabQuizItem[]>("vocab_n1_quiz.json"),
+      vocabQuiz: [...vN1, ...vN3],
     };
   }
   return cachedFallback;

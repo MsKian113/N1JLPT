@@ -103,7 +103,8 @@ export default function N1MasterApp() {
   const [rAnswers, setRAnswers] = useState<Record<number, number>>({});
   const [rChecked, setRChecked] = useState(false);
 
-  // Vocab quiz (590) state
+  // Vocab quiz (N1: 590, N3: 208) state
+  const [vLevel, setVLevel] = useState<"N1" | "N3">("N1");
   const [vMondai, setVMondai] = useState<number>(0);
   const [vOnlyWrong, setVOnlyWrong] = useState(false);
   const [vOrder, setVOrder] = useState<number[]>([]);
@@ -412,6 +413,7 @@ export default function N1MasterApp() {
       return;
     }
     const pool = data.vocabQuiz.filter((item) => {
+      if ((item.level || "N1") !== vLevel) return false;
       if (vMondai !== 0 && item.mondai !== vMondai) return false;
       if (vOnlyWrong && !wrongVocab.has(item.id)) return false;
       return true;
@@ -420,7 +422,7 @@ export default function N1MasterApp() {
     setVIndex(0);
     setVSelected(null);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data, vMondai, vOnlyWrong]);
+  }, [data, vLevel, vMondai, vOnlyWrong]);
 
   const currentVocabQuiz: VocabQuizItem | undefined = useMemo(() => {
     if (!data || vOrder.length === 0) return undefined;
@@ -1471,22 +1473,54 @@ export default function N1MasterApp() {
                       </div>
                     )}
 
-                    {/* PRACTICE MODE D: TỪ VỰNG (590) */}
+                    {/* PRACTICE MODE D: TỪ VỰNG (N1 + N3) */}
                     {practiceMode === "vocab" && (
                       <div className="space-y-4">
                         <div className="flex flex-wrap gap-2 items-center justify-between bg-white dark:bg-[#111c20] p-3 rounded-2xl border border-[#d9e3e4] dark:border-slate-800">
                           <div className="flex flex-wrap gap-2 items-center">
+                            <div className="inline-flex rounded-lg p-0.5 bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800">
+                              {(["N1", "N3"] as const).map((lv) => {
+                                const cnt = data.vocabQuiz.filter(
+                                  (v) => (v.level || "N1") === lv
+                                ).length;
+                                return (
+                                  <button
+                                    key={lv}
+                                    onClick={() => {
+                                      setVLevel(lv);
+                                      setVMondai(0);
+                                    }}
+                                    className={`px-2.5 py-1 rounded-md text-xs font-bold cursor-pointer ${
+                                      vLevel === lv
+                                        ? "bg-[#004646] text-[#27c4b5]"
+                                        : "text-[#667279]"
+                                    }`}
+                                  >
+                                    {lv} ({cnt})
+                                  </button>
+                                );
+                              })}
+                            </div>
                             <select
                               value={vMondai}
                               onChange={(e) => setVMondai(Number(e.target.value))}
                               className="px-3 py-1.5 text-xs font-semibold rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800"
                             >
-                              <option value={0}>Tất cả Mondai ({data.vocabQuiz.length} câu)</option>
-                              {[1, 2, 3, 4].map((m) => (
-                                <option key={m} value={m}>
-                                  {MONDAI_LABELS[m]}
-                                </option>
-                              ))}
+                              <option value={0}>
+                                Tất cả Mondai {vLevel} ({vOrder.length} câu)
+                              </option>
+                              {vLevel === "N1" ? (
+                                [1, 2, 3, 4].map((m) => (
+                                  <option key={m} value={m}>
+                                    {MONDAI_LABELS[m]}
+                                  </option>
+                                ))
+                              ) : (
+                                <>
+                                  <option value={4}>Mondai 4 — Tìm từ đồng nghĩa N3 (103)</option>
+                                  <option value={5}>Mondai 5 — Cách dùng từ N3 (105)</option>
+                                </>
+                              )}
                             </select>
                             <label className="flex items-center gap-1.5 text-xs font-semibold cursor-pointer">
                               <input
