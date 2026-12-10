@@ -2,61 +2,7041 @@
   {
     "id": 1,
     "part": 1,
-    "prefix": "彼女は電話を切る",
-    "suffix": "部屋を飛び出していった。",
-    "choices": ["が早いか", "も言わず", "何も", "靴も履かずに"],
-    "order": [0, 2, 1, 3],
+    "prefix": "時間の",
+    "suffix": "充実したものにできる。",
+    "choices": [
+      "とても",
+      "使いよう",
+      "一日を",
+      "によっては"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
     "star": 3,
-    "answer": 2,
-    "full_sentence": "彼女は電話を切るが早いか何もも言わず靴も履かずに部屋を飛び出していった。",
-    "meaning": "Cô ấy vừa cúp máy liền chẳng nói lời nào, không kịp xỏ giày mà lao ra khỏi phòng."
+    "answer": 3,
+    "full_sentence": "時間の使いようによっては一日をとても充実したものにできる。",
+    "meaning": "Tùy vào cách sử dụng thời gian mà có thể khiến mỗi ngày trở nên thật trọn vẹn.\nMẫu: 〜によっては（tùy vào）＋ 使いよう\nBản chất: 「使いようによっては」là cụm cố định (tùy cách dùng mà…); とても đứng sát 充実したものにで きる để bổ nghĩa cho nó.\nMẹo: thấy によっては thì ghép ngay với cụm chỉ “cách thức/điều kiện” đứng trước nó."
   },
   {
     "id": 2,
     "part": 1,
-    "prefix": "この大作は、",
-    "suffix": "完成させることができたのだ。",
-    "choices": ["はじめて", "彼にして", "天才と", "呼ばれた"],
-    "order": [2, 3, 1, 0],
+    "prefix": "今回のイベントの参加者は、",
+    "suffix": "だろう。",
+    "choices": [
+      "200人",
+      "前後",
+      "ところ",
+      "という"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
     "star": 3,
-    "answer": 2,
-    "full_sentence": "この大作は、天才と呼ばれた彼にしてはじめて完成させることができたのだ。",
-    "meaning": "Tác phẩm đồ sộ này phải là người được gọi là thiên tài như ông ấy mới có thể hoàn thành được."
+    "answer": 4,
+    "full_sentence": "今回のイベントの参加者は、200人前後というところだろう。",
+    "meaning": "Người tham gia sự kiện lần này chắc khoảng 200 người.\nMẫu: 〜というところだろう（chắc khoảng…）\nBản chất: 200人前後 tạo thành cụm số lượng ước chừng, rồi というところだろう diễn tả phán đoán “chắc khoảng”.\nMẹo: ところだろう luôn chốt ở cuối cụm phán đoán, sau という."
   },
   {
     "id": 3,
     "part": 1,
-    "prefix": "本番まであと三日だ。",
-    "suffix": "休むわけにはいかない。",
-    "choices": ["練習を", "一日", "たりとも", "おろそかにして"],
-    "order": [1, 2, 0, 3],
-    "star": 2,
-    "answer": 3,
-    "full_sentence": "本番まであと三日だ。一日たりとも練習をおろそかにして休むわけにはいかない。",
-    "meaning": "Còn 3 ngày nữa là đến buổi diễn chính thức. Dù chỉ một ngày cũng không thể lơ là việc tập luyện mà nghỉ được."
+    "prefix": "家族と過ごす",
+    "suffix": "はないから、毎週電話するようにしている。",
+    "choices": [
+      "時間",
+      "大切な",
+      "もの",
+      "ぐらい"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "家族と過ごす時間ぐらい大切なものはないから、毎週電話するようにしている。",
+    "meaning": "Vì không có gì quý giá bằng thời gian ở bên gia đình, nên tôi cố gắng gọi điện mỗi tuần.\nMẫu: 〜ぐらい…はない（không gì… bằng）\nBản chất: 時間ぐらい大切なものはない là mẫu so sánh tuyệt đối: “không có gì quý bằng thời gian bên gia đình”.\nLỗi hay mắc: đảo 大切なものぐらい — ぐらい phải đứng ngay sau danh từ được so sánh."
   },
   {
     "id": 4,
     "part": 1,
-    "prefix": "これだけの",
-    "suffix": "すまされない。",
-    "choices": ["与えたのだから", "「うっかりしていました」", "損害を", "では"],
-    "order": [2, 0, 1, 3],
+    "prefix": "急な出張が入り、コンサートの",
+    "suffix": "やむをえなかった。",
+    "choices": [
+      "チケットを",
+      "譲る",
+      "友人に",
+      "のは"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
     "star": 3,
     "answer": 2,
-    "full_sentence": "これだけの損害を与えたのだから「うっかりしていました」ではすまされない。",
-    "meaning": "Đã gây ra thiệt hại lớn thế này thì không thể cho qua chỉ bằng câu 'Tôi sơ ý quá'."
+    "full_sentence": "急な出張が入り、コンサートのチケットを友人に譲るのはやむをえなかった。",
+    "meaning": "Vì có chuyến công tác đột xuất, tôi đành phải nhường vé hòa nhạc cho bạn.\nMẫu: 〜のはやむをえない（đành phải…）\nBản chất: のは nominal hóa cả mệnh đề チケットを友人に譲る, rồi やむをえなかった diễn tả “đành chịu”.\nMẹo: のは luôn bọc trọn một mệnh đề hoàn chỉnh trước nó — tìm động từ chính trước."
   },
   {
     "id": 5,
     "part": 1,
+    "prefix": "春の訪れ",
+    "suffix": "花を咲かせ始める。",
+    "choices": [
+      "次々と",
+      "を皮切りに",
+      "山の",
+      "植物たちが"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "春の訪れを皮切りに、山の植物たちが次々と花を咲かせ始める。",
+    "meaning": "Bắt đầu từ khi xuân về, cây cỏ trên núi lần lượt nở hoa.\nMẫu: 〜を皮切りに（bắt đầu từ…）\nBản chất: を皮切りに cần một danh từ chỉ “điểm khởi đầu” (春の訪れ); chủ ngữ 山の植物たちが đi với 次々 と花を咲かせ始める.\nMẹo: を皮切りに luôn đi sau danh từ chỉ sự kiện/mốc khởi đầu, rồi đến mệnh đề chính."
+  },
+  {
+    "id": 6,
+    "part": 1,
+    "prefix": "教育の名のもとに、",
+    "suffix": "。",
+    "choices": [
+      "べきではない",
+      "子どもたちに",
+      "負担を",
+      "かける"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "教育の名のもとに、子どもたちに負担をかけるべきではない。",
+    "meaning": "Nhân danh giáo dục mà gây gánh nặng cho trẻ em là điều không nên.\nMẫu: 〜べきではない（không nên…）\nBản chất: 負担をかける là cụm động từ cố định; べきではない chốt câu đưa ra phán xét “không nên”.\nMẹo: べきではない luôn đứng cuối, sau động từ nguyên thể — xác định động từ trước."
+  },
+  {
+    "id": 7,
+    "part": 1,
+    "prefix": "大きな買い物",
+    "suffix": "ない。貯金を増やしたいからだ。",
+    "choices": [
+      "は",
+      "を",
+      "つもり",
+      "する"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "大きな買い物をするつもりはない。貯金を増やしたいからだ。",
+    "meaning": "Tôi không có ý định mua sắm lớn, vì muốn tăng tiền tiết kiệm.\nMẫu: 〜するつもりはない（không có ý định…）\nBản chất: 買い物をする tạo thành động từ, rồi つもりはない phủ định ý định; は là trợ từ chủ đề đứng cuối cụm.\nLỗi hay mắc: nhầm を với は — を luôn đi với động từ する trong cụm 買い物をする."
+  },
+  {
+    "id": 8,
+    "part": 1,
+    "prefix": "説明が簡略化されたが、",
+    "suffix": "のには変わりはない。",
+    "choices": [
+      "原理が",
+      "複雑",
+      "である",
+      "基本的な"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "説明が簡略化されたが、基本的な原理が複雑であるのには変わりはない。",
+    "meaning": "Dù cách giải thích đã được đơn giản hóa, nhưng nguyên lý cơ bản thì vẫn phức tạp như cũ.\nMẫu: 〜には変わりはない（vẫn là…）\nBản chất: 基本的な原理が複雑である là mệnh đề hoàn chỉnh được の nominal hóa; には変わりはない khẳng định “vẫn không đổi”.\nMẹo: trước には変わりはない phải là một mệnh đề trọn vẹn — tìm chủ ngữ が trước."
+  },
+  {
+    "id": 9,
+    "part": 1,
+    "prefix": "このレストランは",
+    "suffix": "ほかの店より優れている。",
+    "choices": [
+      "味が",
+      "のみか",
+      "良い",
+      "サービスも"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "このレストランは味が良いのみかサービスもほかの店より優れている。",
+    "meaning": "Nhà hàng này không chỉ món ăn ngon mà dịch vụ cũng vượt trội hơn các quán khác.\nMẫu: 〜のみか〜も（không chỉ… mà còn…; = のみならず）\nBản chất: 味が良いのみか tương đương のみならず, cặp với サービスも tạo cấu trúc “không chỉ… mà còn…”.\nのみか ở đây dùng như のみならず trang trọng; đừng nhầm với か nghi vấn."
+  },
+  {
+    "id": 10,
+    "part": 1,
+    "prefix": "年齢のいかんを問わず、意欲",
+    "suffix": "どなたでも応募可能だ。",
+    "choices": [
+      "の",
+      "方",
+      "なら",
+      "ある"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "年齢のいかんを問わず、意欲のある方ならどなたでも応募可能だ。",
+    "meaning": "Bất kể tuổi tác, chỉ cần là người có nhiệt huyết thì ai cũng có thể ứng tuyển.\nMẫu: 〜のいかんを問わず（bất kể…）＋ 〜なら\nBản chất: 意欲のある方なら tạo điều kiện “nếu là người có nhiệt huyết”; のいかんを問わず mở đầu với nghĩa “bất kể”.\nMẹo: のいかんを問わず luôn đi với danh từ trừu tượng (年齢・性別・国籍…)."
+  },
+  {
+    "id": 11,
+    "part": 1,
+    "prefix": "彼の性格はさておき、仕事",
+    "suffix": "だ。",
+    "choices": [
+      "の",
+      "は",
+      "能力",
+      "確か"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼の性格はさておき、仕事の能力は確かだ。",
+    "meaning": "Gác tính cách của anh ấy sang một bên thì năng lực làm việc là điều chắc chắn.\nMẫu: 〜はさておき（gác sang một bên…）\nBản chất: 仕事の能力は確かだ là mệnh đề chính; さておき gác “tính cách” sang bên để khẳng định năng lực.\nMẹo: さておき luôn kẹp giữa hai vế đối lập (nhược điểm đã biết — ưu điểm muốn nhấn)."
+  },
+  {
+    "id": 12,
+    "part": 1,
+    "prefix": "その事件では、",
+    "suffix": "が出た。",
+    "choices": [
+      "負傷者",
+      "百人",
+      "の",
+      "から"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "その事件では、百人からの負傷者が出た。",
+    "meaning": "Trong vụ việc đó, số người bị thương đã lên tới cả trăm người.\nMẫu: 〜からの〜（từ… mà ra, lên tới…）\nBản chất: 百人からの負傷者 = “số người bị thương lên tới hàng trăm”; から chỉ điểm xuất phát của con số.\nLỗi hay mắc: bỏ から — 百人の負傷者 chỉ là “người bị thương trong số 100 người”, khác hẳn nghĩa “lên tới 100 người”."
+  },
+  {
+    "id": 13,
+    "part": 1,
+    "prefix": "空気",
+    "suffix": "見えないが、風として感じることができる。",
+    "choices": [
+      "そのもの",
+      "目",
+      "に",
+      "は"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "空気そのものは目に見えないが、風として感じることができる。",
+    "meaning": "Bản thân không khí thì mắt thường không thấy được, nhưng có thể cảm nhận nó như làn gió.\nMẫu: 〜そのものは（bản thân… thì）＋ 目に見えない\nBản chất: そのもの nhấn mạnh “bản thân không khí”; 目に見えない là cụm cố định (không nhìn thấy bằng mắt).\nMẹo: 目に見える／見えない là cụm thành ngữ cố định — に không bao giờ đứng một mình ở đây."
+  },
+  {
+    "id": 14,
+    "part": 1,
+    "prefix": "我が国は",
+    "suffix": "平和維持活動に参加する。",
+    "choices": [
+      "国際連合",
+      "名",
+      "の",
+      "において"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "我が国は国際連合の名において平和維持活動に参加する。",
+    "meaning": "Đất nước ta tham gia hoạt động gìn giữ hòa bình nhân danh Liên Hợp Quốc.\nMẫu: 〜の名において（nhân danh…）\nBản chất: の名において là cụm trang trọng “nhân danh”; 国際連合の名 tạo thành cụm danh từ hoàn chỉnh.\nMẹo: において luôn đi sau danh từ chỉ tổ chức/lĩnh vực, tương đương で nhưng trang trọng hơn."
+  },
+  {
+    "id": 15,
+    "part": 1,
+    "prefix": "ただでさえ複雑な手続きを、",
+    "suffix": "はない。",
+    "choices": [
+      "さらに",
+      "する",
+      "必要",
+      "難しく"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "ただでさえ複雑な手続きを、さらに難しくする必要はない。",
+    "meaning": "Thủ tục vốn đã phức tạp rồi, không cần phải làm cho nó khó thêm nữa.\nMẫu: 〜する必要はない（không cần phải…）\nBản chất: さらに難しくする là cụm “làm cho khó hơn nữa”; 必要はない phủ định sự cần thiết.\nMẹo: 難しくする (làm cho khó) khác 難しくなる (trở nên khó) — ở đây chủ ngữ ngầm định “ai đó làm”, nên dùng する."
+  },
+  {
+    "id": 16,
+    "part": 1,
+    "prefix": "この問題は小学生",
+    "suffix": "はずなのに間違えた。",
+    "choices": [
+      "も",
+      "ほど",
+      "簡単な",
+      "解ける"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この問題は小学生も解けるほど簡単なはずなのに間違えた。",
+    "meaning": "Bài này đáng lẽ dễ đến mức học sinh tiểu học cũng giải được, vậy mà tôi lại làm sai.\nMẫu: 〜ほど〜（đến mức…）\nBản chất: 小学生も解けるほど簡単な: ほど nối mức độ “dễ đến mức học sinh tiểu học cũng giải được”.\nMẹo: ほど luôn kẹp giữa mệnh đề chỉ mức độ và tính từ kết luận (簡単な) — tìm な-adjective/i- adjective ở cuối."
+  },
+  {
+    "id": 17,
+    "part": 1,
+    "prefix": "来月から新しい店長が",
+    "suffix": "ので、みんなで歓迎会を計画している。",
+    "choices": [
+      "なった",
+      "来る",
+      "に",
+      "こと"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "来月から新しい店長が来ることになったので、みんなで歓迎会を計画している。",
+    "meaning": "Vì từ tháng sau sẽ có cửa hàng trưởng mới đến, nên mọi người đang lên kế hoạch tiệc chào mừng.\nMẫu: 〜ことになった（đã quyết định là…）\nBản chất: 来ることになった là mẫu “đã được quyết định”; に nối こと với なった.\nLỗi hay mắc: nhầm ことになった với ことにした — になった là quyết định từ bên ngoài/hoàn cảnh, không phải ý chí người nói."
+  },
+  {
+    "id": 18,
+    "part": 1,
+    "prefix": "新しい提案には賛成だが、実施計画",
+    "suffix": "欠いていると思う。",
+    "choices": [
+      "を",
+      "が",
+      "いまひとつ",
+      "具体性"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "新しい提案には賛成だが、実施計画がいまひとつ具体性を欠いていると思う。",
+    "meaning": "Tôi tán thành đề xuất mới, nhưng nghĩ rằng kế hoạch thực hiện còn hơi thiếu tính cụ thể.\nMẫu: いまひとつ＋V (hơi / chưa hẳn)\nBản chất: Đáp án gốc 2341 đúng: 実施計画がいまひとつ具体性を欠いている (“kế hoạch thực hiện còn hơi thiếu tính cụ thể”). いまひとつ bổ nghĩa cho cả cụm 具体性を欠いている. (Nhóm trích xuất giải 2413 cho ra をを — sai.)\nいまひとつ thường đi với biểu hiện phủ định/thiếu hụt: 欠く・足りない・〜ない."
+  },
+  {
+    "id": 19,
+    "part": 1,
+    "prefix": "説明書が英語だけでは、",
+    "suffix": "できまい。",
+    "choices": [
+      "理解",
+      "初心者",
+      "は",
+      "に"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "説明書が英語だけでは、初心者には理解できまい。",
+    "meaning": "Chỉ có hướng dẫn bằng tiếng Anh thì e rằng người mới bắt đầu không hiểu được.\nMẫu: 〜まい（e rằng không…）\nBản chất: 初心者には理解できまい: には chỉ đối tượng chịu tác động, まい diễn tả phán đoán phủ định “e là không hiểu được”.\nMẹo: まい = ないだろう trang trọng; sau には phải là động từ khả năng/phủ định."
+  },
+  {
+    "id": 20,
+    "part": 1,
+    "prefix": "あの時、あの株",
+    "suffix": "、大きく損をした。",
+    "choices": [
+      "買わなければ",
+      "よかった",
+      "のに",
+      "を"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "あの時、あの株を買わなければよかったのに、大きく損をした。",
+    "meaning": "Lẽ ra hồi đó đã không nên mua cổ phiếu ấy, vậy mà tôi đã lỗ nặng.\nMẫu: 〜ばよかったのに（lẽ ra nên…）\nBản chất: を đánh dấu tân ngữ あの株; 買わなければよかったのに diễn tả hối tiếc “lẽ ra đã không nên mua”.\nLỗi hay mắc: thiếu を — tân ngữ cụ thể (あの株) bắt buộc phải có を trước 買う."
+  },
+  {
+    "id": 21,
+    "part": 1,
+    "prefix": "専門家の予想に反し、",
+    "suffix": "。",
+    "choices": [
+      "伸びなかった",
+      "新しいゲームの",
+      "あまり",
+      "売り上げは"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "専門家の予想に反し、新しいゲームの売り上げはあまり伸びなかった。",
+    "meaning": "Trái với dự đoán của các chuyên gia, doanh số của game mới không tăng được bao nhiêu.\nMẫu: あまり〜ない（không… lắm）\nBản chất: あまり bắt buộc đi với phủ định 伸びなかった; 新しいゲームの売り上げは là chủ đề của câu.\nMẹo: thấy あまり thì động từ cuối câu 99% là phủ định — loại ngay phương án khẳng định."
+  },
+  {
+    "id": 22,
+    "part": 1,
+    "prefix": "彼の無責任な",
+    "suffix": "体が震えた。",
+    "choices": [
+      "あまりの",
+      "聞いて",
+      "怒りに",
+      "発言を"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼の無責任な発言を聞いてあまりの怒りに体が震えた。",
+    "meaning": "Nghe những phát ngôn vô trách nhiệm của anh ta, tôi run người vì giận quá.\nMẫu: あまりの〜に（vì quá…）\nBản chất: 発言を聞いて tạo mệnh đề nguyên nhân; あまりの怒りに là cụm “vì cơn giận quá lớn” dẫn đến 体が震えた.\nPhân biệt: あまりの＋danh từ＋に (nguyên nhân cảm xúc) khác あまり＋động từ phủ định."
+  },
+  {
+    "id": 23,
+    "part": 1,
+    "prefix": "彼との今後",
+    "suffix": "いかんだ。",
+    "choices": [
+      "の",
+      "彼の",
+      "付き合い方は",
+      "態度"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼との今後の付き合い方は彼の態度いかんだ。",
+    "meaning": "Việc quan hệ với anh ta sau này ra sao là tùy thuộc vào thái độ của anh ta.\nMẫu: 〜いかんだ（tùy thuộc vào…）\nBản chất: 彼の態度いかんだ = “tùy thuộc vào thái độ của anh ta”; 今後の付き合い方は là chủ đề được xét.\nMẹo: いかんだ luôn đứng cuối câu, trước nó là danh từ chỉ yếu tố quyết định (態度・結果・努力…)."
+  },
+  {
+    "id": 24,
+    "part": 1,
+    "prefix": "クラスの全員がその提案に賛成し、",
+    "suffix": "になった。",
+    "choices": [
+      "計画",
+      "進む",
+      "が",
+      "こと"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "クラスの全員がその提案に賛成し、計画が進むことになった。",
+    "meaning": "Toàn thể lớp đều tán thành đề xuất đó, nên việc triển khai kế hoạch đã được quyết định.\nMẫu: 〜ことになる (việc gì được quyết định/thành ra)\nBản chất: が đứng sau 計画, 進む đứng trước こと tạo thành mệnh đề 計画が進む bổ nghĩa cho こと; こと になる khép câu.\nĐừng nhầm ことになる (sự việc thành ra/quyết định khách quan) với ことにする (mình quyết định làm)."
+  },
+  {
+    "id": 25,
+    "part": 1,
+    "prefix": "彼は怒っているかと思ったら、",
+    "suffix": "いた。",
+    "choices": [
+      "笑って",
+      "実は",
+      "そうに",
+      "嬉し"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼は怒っているかと思ったら、実は嬉しそうに笑っていた。",
+    "meaning": "Tôi cứ tưởng anh ấy đang giận, ai ngờ anh ấy lại đang cười ra vẻ vui mừng.\nMẫu: 〜そうに (dáng vẻ, vẻ như) + động từ\nBản chất: 実は đứng đầu mệnh đề đảo ngược kỳ vọng; 嬉しそうに là tính từ đuôi い + そうに bổ nghĩa cho 笑っていた.\nPhân biệt そうに (phó từ: 嬉しそうに cười) với そうな (tính từ bổ nghĩa danh từ: 嬉しそうな顔)."
+  },
+  {
+    "id": 26,
+    "part": 1,
+    "prefix": "テスト前の",
+    "suffix": "ので、絶対にするべきじゃないよ。",
+    "choices": [
+      "夜更かし",
+      "集中力が",
+      "は",
+      "下がる"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "テスト前の夜更かしは集中力が下がるので、絶対にするべきじゃないよ。",
+    "meaning": "Thức đêm trước ngày thi làm khả năng tập trung giảm sút, nên tuyệt đối đừng làm vậy.\nMẫu: は (chủ đề) + ので (chỉ lý do)\nBản chất: は sau 夜更かし lập chủ đề; 集中力が là chủ ngữ của 下がる; ので nối nguyên nhân với lời cảnh báo ở vế sau.\nので và から đều chỉ lý do, nhưng ので mang sắc thái giải thích nhẹ nhàng, khách quan hơn."
+  },
+  {
+    "id": 27,
+    "part": 1,
+    "prefix": "この問題は基本的な計算",
+    "suffix": "、ゆっくり考えよう。",
+    "choices": [
+      "ので",
+      "さえ",
+      "解ける",
+      "できれば"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この問題は基本的な計算さえできれば解けるので、ゆっくり考えよう。",
+    "meaning": "Bài này chỉ là phép tính cơ bản, chỉ cần làm được là giải ra thôi, nên cứ bình tĩnh suy nghĩ.\nMẫu: 〜さえ〜ば (chỉ cần... là đủ)\nBản chất: さえ kẹp giữa danh từ và động từ thể điều kiện できれば; 解けるので nối lý do cho lời khuyên ゆっくり考えよう ở vế sau.\nさえ〜ば nhấn mạnh điều kiện tối thiểu: 基本的な計算さえできれば = chỉ cần làm được phép tính cơ bản là đủ."
+  },
+  {
+    "id": 28,
+    "part": 1,
+    "prefix": "その",
+    "suffix": "で、新鮮味に欠ける。",
+    "choices": [
+      "提案",
+      "あまりに",
+      "月並み",
+      "は"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "その提案はあまりに月並みで、新鮮味に欠ける。",
+    "meaning": "Đề xuất đó quá đỗi tầm thường nên thiếu hẳn tính mới mẻ.\nMẫu: あまりに〜て/で (quá... đến nỗi)\nBản chất: は sau 提案 lập chủ đề; あまりに bổ nghĩa cho tính từ 月並み(な); dạng て nối nguyên nhân với kết quả 新鮮味に欠ける.\nあまりに〜て/で là mẫu N1, mạnh hơn hẳn 非常に: あまりに月並みで = tầm thường quá đỗi."
+  },
+  {
+    "id": 29,
+    "part": 1,
+    "prefix": "彼は現在",
+    "suffix": "おり、来月の終わりまで帰国しない。",
+    "choices": [
+      "アメリカ",
+      "出張",
+      "して",
+      "に"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼は現在アメリカに出張しており、来月の終わりまで帰国しない。",
+    "meaning": "Hiện tại anh ấy đang đi công tác ở Mỹ, đến cuối tháng sau mới về nước.\nMẫu: 〜ておる (khiêm nhường ngữ của 〜ている)\nBản chất: アメリカに chỉ nơi chốn; 出張して nối với おり thành 出張しており là thể khiêm nhường của 出 張している.\nておる = ている trong văn phong trang trọng/khiêm nhường; đừng dịch nhầm thành quá khứ."
+  },
+  {
+    "id": 30,
+    "part": 1,
+    "prefix": "留学の成功は",
+    "suffix": "先生は強調していた。",
+    "choices": [
+      "次第だ",
+      "やる気",
+      "と",
+      "本人の"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "留学の成功は本人のやる気次第だと先生は強調していた。",
+    "meaning": "Thầy từng nhấn mạnh rằng việc du học thành công hay không tùy thuộc vào ý chí của chính bản thân.\nMẫu: 〜次第だ (tùy thuộc vào...)\nBản chất: 本人のやる気 là cụm danh từ; 次第だ đi với と để trích dẫn gián tiếp trong と強調していた.\n次第だ luôn đi với danh từ chỉ yếu tố quyết định: 本人のやる気次第だ = còn tùy vào ý chí của chính bản thân."
+  },
+  {
+    "id": 31,
+    "part": 1,
+    "prefix": "新製品発表会に先立って、社内での",
+    "suffix": "行った。",
+    "choices": [
+      "を",
+      "三回",
+      "も",
+      "リハーサル"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "新製品発表会に先立って、社内でのリハーサルを三回も行った。",
+    "meaning": "Trước buổi lễ ra mắt sản phẩm mới, nội bộ công ty đã tiến hành tập dượt đến tận ba lần.\nMẫu: 〜に先立って (trước khi...)\nBản chất: リハーサルを là tân ngữ của 行った; 三回も: trợ từ も nhấn mạnh số lượng lớn bất thường.\nに先立って là mẫu N1 trong văn phong trang trọng, dùng thay cho 〜の前に trong ngữ cảnh sự kiện."
+  },
+  {
+    "id": 32,
+    "part": 1,
+    "prefix": "そのゲームは",
+    "suffix": "と言われている。",
+    "choices": [
+      "難しくて",
+      "プロのプレイヤー",
+      "クリアできない",
+      "すらも"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "そのゲームは難しくてプロのプレイヤーすらもクリアできないと言われている。",
+    "meaning": "Trò chơi đó khó lắm; nghe nói ngay cả game thủ chuyên nghiệp cũng không phá đảo nổi.\nMẫu: 〜すらも (ngay cả... cũng)\nBản chất: 難しくて mở đầu nhận định của người nói (chủ ngữ là そのゲーム); すらも đứng sát sau プロの プレイヤー để nhấn mạnh cực đoan; クリアできない là nội dung được と言われている trích dẫn.\nすら(も) dùng khi ngay cả trường hợp cực đoan nhất cũng vậy: プロのプレイヤーすらもクリアでき ない."
+  },
+  {
+    "id": 33,
+    "part": 1,
+    "prefix": "彼の言葉は失礼だが、",
+    "suffix": "あたらない。",
+    "choices": [
+      "は",
+      "わざわざ",
+      "に",
+      "怒る"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼の言葉は失礼だが、わざわざ怒るにはあたらない。",
+    "meaning": "Lời lẽ của anh ta tuy bất lịch sự, nhưng chẳng đáng để phải nổi giận.\nMẫu: 〜にあたらない (không đáng để...)\nBản chất: わざわざ bổ nghĩa cho 怒る; 怒るにはあたらない là cụm cố định (biến thể nhấn mạnh của 〜に あたらない) nghĩa \"không đáng để giận\".\nにあたらない đi sau động từ nguyên thể: 怒るにあたらない = không đáng để giận; văn phong hơi trang trọng."
+  },
+  {
+    "id": 34,
+    "part": 1,
+    "prefix": "病気の回復を機に、",
+    "suffix": "にした。",
+    "choices": [
+      "こと",
+      "生活習慣",
+      "見直す",
+      "を"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "病気の回復を機に、生活習慣を見直すことにした。",
+    "meaning": "Nhân dịp hồi phục sức khỏe, tôi đã quyết định xem lại thói quen sinh hoạt của mình.\nMẫu: 〜を機に (nhân dịp...) + 〜ことにする\nBản chất: 生活習慣を là tân ngữ của 見直す; 見直すこと khép thành cụm danh từ cho にした.\nを機に là mẫu N1: lấy một sự kiện làm bước ngoặt để bắt đầu việc gì đó."
+  },
+  {
+    "id": 35,
+    "part": 1,
+    "prefix": "彼女は昼",
+    "suffix": "いた。",
+    "choices": [
+      "没頭して",
+      "といわず",
+      "夜といわず",
+      "研究に"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼女は昼といわず夜といわず研究に没頭していた。",
+    "meaning": "Cô ấy miệt mài nghiên cứu bất kể ngày hay đêm.\nMẫu: 〜といわず〜といわず (bất kể... hay...)\nBản chất: 昼 (đã cho sẵn ở prefix) + といわず + 夜といわず tạo thành cặp cố định 昼といわず夜といわず; 研 究に没頭する là cụm động từ khép câu ở thể tiếp diễn.\nといわず〜といわず dùng cặp đối lập: 昼夜といわず = không phân biệt ngày đêm."
+  },
+  {
+    "id": 36,
+    "part": 1,
+    "prefix": "社内のトラブルに巻き込まれ、",
+    "suffix": "陥った。",
+    "choices": [
+      "に",
+      "責任を",
+      "取らされる",
+      "羽目"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "社内のトラブルに巻き込まれ、責任を取らされる羽目に陥った。",
+    "meaning": "Bị cuốn vào rắc rối trong công ty, tôi rơi vào tình cảnh phải gánh trách nhiệm.\nMẫu: 〜羽目に陥る (rơi vào tình cảnh...)\nBản chất: 責任を取らされる là bị động sai khiến (bị bắt phải chịu trách nhiệm); 羽目に là danh từ cố định đi với 陥る.\n羽目に陥る/なる diễn tả kết cục tệ hại ngoài ý muốn; đừng nhầm với 目に遭う (gặp phải chuyện xui)."
+  },
+  {
+    "id": 37,
+    "part": 1,
+    "prefix": "この古いパソコン、",
+    "suffix": "みようよ。",
+    "choices": [
+      "壊れて",
+      "自分で",
+      "もともとで",
+      "直して"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この古いパソコン、壊れてもともとで自分で直してみようよ。",
+    "meaning": "Chiếc máy tính cũ này, đằng nào có hỏng cũng chẳng sao — mình tự sửa thử xem nào.\nMẫu: 「〜てもともと」で (với tâm thế “hỏng cũng chẳng sao”)\nBản chất: Đáp án gốc 1324 đúng: 「壊れてもともと」で = với tâm thế “có hỏng cũng chẳng thiệt gì, đằng nào cũng cũ rồi”; 自分で直してみよう = rủ nhau tự sửa thử xem. (Nhóm trích xuất giải 1234 đặt もとも とで bổ nghĩa cho 直す — sai.)\nダメでもともと / 壊れてもともと = “có hỏng cũng chẳng sao” — cách nói rủ rê làm liều rất Nhật."
+  },
+  {
+    "id": 38,
+    "part": 1,
+    "prefix": "海外支店は",
+    "suffix": "求められる。",
+    "choices": [
+      "準じる",
+      "管理方針に",
+      "運営を",
+      "本社の"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "海外支店は本社の管理方針に準じる運営を求められる。",
+    "meaning": "Chi nhánh ở nước ngoài được yêu cầu vận hành tuân theo đúng phương châm quản lý của trụ sở chính.\nMẫu: 〜に準じる (tuân theo/noi theo...)\nBản chất: 本社の管理方針に là bổ ngữ cho 準じる; 準じる運営 là mệnh đề quan hệ bổ nghĩa cho 運営; 運営 を là tân ngữ của 求められる.\nに準じる (N1) = làm theo đúng 〜; đừng nhầm với による (dựa theo, bởi)."
+  },
+  {
+    "id": 39,
+    "part": 1,
+    "prefix": "教室が静かなので、",
+    "suffix": "聞こえる。",
+    "choices": [
+      "先生の声",
+      "はっきり",
+      "は",
+      "と"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "教室が静かなので、先生の声ははっきりと聞こえる。",
+    "meaning": "Vì phòng học yên tĩnh nên nghe rõ cả tiếng của thầy.\nMẫu: はっきりと (một cách rõ ràng)\nBản chất: 先生の声は lập chủ đề mới; はっきりと là phó từ cố định đi với 聞こえる.\nはっきり luôn đi với と khi làm phó từ: はっきりと聞こえる; không dùng はっきり聞こえる."
+  },
+  {
+    "id": 40,
+    "part": 1,
+    "prefix": "彼の行為は",
+    "suffix": "なものだった。",
+    "choices": [
+      "と呼ぶ",
+      "にたる",
+      "立派",
+      "英雄"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼の行為は英雄と呼ぶにたる立派なものだった。",
+    "meaning": "Hành động của anh ấy là một việc làm cao đẹp, xứng đáng được gọi là anh hùng.\nMẫu: 〜にたる (xứng đáng để...)\nBản chất: 英雄と呼ぶ là mệnh đề; にたる nối với nó tạo thành 'xứng đáng được gọi là anh hùng'; 立派な bổ nghĩa cho もの.\nにたる (N1) đi sau động từ thể từ điển: 〜にたる = đáng để 〜; văn phong trang trọng."
+  },
+  {
+    "id": 41,
+    "part": 2,
+    "prefix": "彼女は優しいかと思えば、",
+    "suffix": "態度を見せる。",
+    "choices": [
+      "厳しい",
+      "仕事",
+      "と",
+      "となると"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼女は優しいかと思えば、仕事となると厳しいと態度を見せる。",
+    "meaning": "Cứ tưởng cô ấy hiền lành, ai ngờ hễ đụng đến công việc là cô ấy lại tỏ thái độ nghiêm khắc. 検品注記 Câu này có dấu hiệu đáp án gốc sai — xem phần 本質.\nMẫu: 〜となると (hễ đụng đến... là)\nBản chất: ĐÁP ÁN GỐC SAI: đáp án gốc 2431 cho ra「仕事となるとと厳しい態度を見せる」(とと — sai ngữ pháp). Thứ tự đúng 2413: 仕事となると厳しいと態度を見せる (と trích dẫn nội dung của thái độ). 仕事と なると là cụm cố định (hễ đụng đến công việc); 厳しい là mảnh ở vị trí ★, đứng trước 態度を見せる.\nとなると diễn tả sự thay đổi khi chuyển sang chủ đề khác: 仕事となると... = cứ đụng đến công việc là..."
+  },
+  {
+    "id": 42,
+    "part": 2,
+    "prefix": "パスワード",
+    "suffix": "ので、利用のしようがない。",
+    "choices": [
+      "忘れて",
+      "完全に",
+      "しまった",
+      "を"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "パスワードを完全に忘れてしまったので、利用のしようがない。",
+    "meaning": "Vì đã quên béng mất mật khẩu nên chẳng còn cách nào sử dụng được.\nMẫu: 〜てしまった + 〜しようがない (không có cách nào để...)\nBản chất: を sau パスワード đánh dấu tân ngữ; 完全に bổ nghĩa cho 忘れて; しまった khép thể hoàn thành mang sắc thái hối tiếc trước ので.\nしようがない (N1) = không có cách nào để 〜; đi sau danh động từ: 利用のしようがない."
+  },
+  {
+    "id": 43,
+    "part": 2,
+    "prefix": "電気節約の必要性",
+    "suffix": "、一年中意識すべきだ。",
+    "choices": [
+      "限らず",
+      "は",
+      "夏",
+      "に"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "電気節約の必要性は夏に限らず、一年中意識すべきだ。",
+    "meaning": "Nhu cầu tiết kiệm điện không chỉ giới hạn ở mùa hè mà cần được ý thức suốt cả năm.\nMẫu: 〜に限らず (không chỉ giới hạn ở...)\nBản chất: は sau 必要性 lập chủ đề; 夏に限らず là cụm cố định phủ định giới hạn.\nに限らず (N1) = không riêng gì 〜; thường cặp với vế sau mở rộng phạm vi: 一年中."
+  },
+  {
+    "id": 44,
+    "part": 2,
+    "prefix": "この森の中にいる",
+    "suffix": "はほとんどないだろう。",
+    "choices": [
+      "心配",
+      "限りは",
+      "危険な動物に",
+      "遭遇する"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "この森の中にいる限りは危険な動物に遭遇する心配はほとんどないだろう。",
+    "meaning": "Chừng nào còn ở trong khu rừng này thì chắc hầu như không phải lo chuyện chạm trán thú dữ.\nMẫu: 〜限りは (chừng nào còn... thì)\nBản chất: いる限りは là cụm cố định \"chừng nào còn ở trong\"; 危険な動物に遭遇する là mệnh đề quan hệ bổ nghĩa cho 心配; は khép chủ đề trước ほとんどない.\n限りは đi sau động từ thể từ điển (kể cả khẳng định): いる限りは = chừng nào còn ở đó."
+  },
+  {
+    "id": 45,
+    "part": 2,
+    "prefix": "もし明日",
+    "suffix": "、家族と最後の食事をしたい。",
+    "choices": [
+      "地球",
+      "が",
+      "としたら",
+      "終わる"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "もし明日地球が終わるとしたら、家族と最後の食事をしたい。",
+    "meaning": "Nếu ngày mai là ngày tận thế, tôi muốn được ăn bữa cuối cùng cùng gia đình.\nMẫu: もし〜としたら (giả sử... thì)\nBản chất: 地球が là chủ ngữ của 終わる; としたら khép mệnh đề giả định sau もし.\nとしたら nhấn mạnh giả định trái thực tế; 終わるとしたら = nếu như (trái đất) kết thúc."
+  },
+  {
+    "id": 46,
+    "part": 2,
+    "prefix": "親の心配はそっちのけで、",
+    "suffix": "旅に出た。",
+    "choices": [
+      "彼",
+      "は",
+      "冒険の",
+      "危険な"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "親の心配はそっちのけで、彼は危険な冒険の旅に出た。",
+    "meaning": "Mặc kệ nỗi lo của cha mẹ, anh ta lên đường trong chuyến phiêu lưu đầy hiểm nguy.\nMẫu: 〜はそっちのけで (mặc kệ..., phớt lờ...)\nBản chất: 彼は lập chủ ngữ; 危険な冒険の là chuỗi bổ nghĩa cho 旅.\nそっちのけで (N1) = để sang một bên, phớt lờ; mang sắc thái phê phán nhẹ."
+  },
+  {
+    "id": 47,
+    "part": 2,
+    "prefix": "今回のプロジェクトの",
+    "suffix": "の結果のことと思う。",
+    "choices": [
+      "チーム全員",
+      "の",
+      "努力",
+      "成功は"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "今回のプロジェクトの成功はチーム全員の努力の結果のことと思う。",
+    "meaning": "Tôi cho rằng thành công của dự án lần này là kết quả từ nỗ lực của toàn thể thành viên trong nhóm.\nMẫu: 〜の結果だ (là kết quả của...)\nBản chất: 成功は lập chủ đề; チーム全員の努力 là cụm sở hữu (mảnh の nối チーム全員 với 努力).\nChuỗi の liên tiếp: チーム全員の努力の結果 — đọc từ phải sang trái để không rối."
+  },
+  {
+    "id": 48,
+    "part": 2,
+    "prefix": "その",
+    "suffix": "なかった。",
+    "choices": [
+      "涙を",
+      "見て",
+      "禁じえ",
+      "光景を"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "その光景を見て涙を禁じえなかった。",
+    "meaning": "Chứng kiến cảnh tượng ấy, tôi đã không kìm được nước mắt.\nMẫu: 〜を禁じえない (không kìm được...)\nBản chất: 光景を見て nối nguyên nhân; 涙を là tân ngữ của 禁じえ; なかった phủ định khép câu.\n禁じえない (N1) luôn đi với tân ngữ chỉ cảm xúc: 涙を/笑いを禁じえない."
+  },
+  {
+    "id": 49,
+    "part": 2,
+    "prefix": "夏の暑い日は",
+    "suffix": "。",
+    "choices": [
+      "に限る",
+      "冷えた",
+      "食べる",
+      "スイカを"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "夏の暑い日は冷えたスイカを食べるに限る。",
+    "meaning": "Vào ngày hè oi bức thì không gì tuyệt bằng ăn dưa hấu ướp lạnh.\nMẫu: 〜に限る (không gì bằng...)\nBản chất: 冷えたスイカを là tân ngữ; 食べるに限る là cụm cố định khép câu.\nに限る (N1) = cách tốt nhất là 〜; chỉ dùng với động từ thể từ điển đứng trước."
+  },
+  {
+    "id": 50,
+    "part": 2,
+    "prefix": "知らないならまだしも、わざと",
+    "suffix": "別だ。",
+    "choices": [
+      "とすれば",
+      "話",
+      "は",
+      "やった"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "知らないならまだしも、わざとやったとすれば話は別だ。",
+    "meaning": "Không biết thì còn chấp nhận được, chứ nếu cố tình làm thì lại là chuyện khác.\nMẫu: 〜ならまだしも (nếu chỉ là... thì còn được)\nBản chất: やったとすれば khép mệnh đề giả định sau わざと; 話は là chủ đề của 別だ.\nならまだしも (N1) dùng để đối lập: vế trước còn chấp nhận được, vế sau thì không."
+  },
+  {
+    "id": 51,
+    "part": 2,
+    "prefix": "金額に多少の",
+    "suffix": "、予算を出してください。",
+    "choices": [
+      "生じても",
+      "さしつかえない",
+      "ので",
+      "誤差が"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "金額に多少の誤差が生じてもさしつかえないので、予算を出してください。",
+    "meaning": "Dù số tiền có phát sinh chút sai số cũng không sao, xin hãy lập dự toán.\nMẫu: 〜てもさしつかえない\nBản chất: 金額に多少の誤差が生じてもさしつかえないので — dù số tiền có phát sinh chút sai số cũng không sao nên xin lập dự toán.\nさしつかえない＝差し支えない (không trở ngại); mẫu N1 〜てもさしつかえない."
+  },
+  {
+    "id": 52,
+    "part": 2,
+    "prefix": "チームは",
+    "suffix": "目指した。",
+    "choices": [
+      "パフォーマンスを",
+      "練習を",
+      "最高の",
+      "重ねて"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "チームは練習を重ねて最高のパフォーマンスを目指した。",
+    "meaning": "Đội đã luyện tập rất nhiều lần, hướng tới màn trình diễn tốt nhất.\nMẫu: Nを重ねる\nBản chất: 練習を重ねて最高のパフォーマンスを目指した — luyện tập nhiều lần để hướng tới màn trình diễn tốt nhất.\nNを重ねる＝lặp đi lặp lại N; 目指す (めざす): hướng tới."
+  },
+  {
+    "id": 53,
+    "part": 2,
+    "prefix": "引っ越しは、",
+    "suffix": "だった。",
+    "choices": [
+      "やれ荷造りだ",
+      "本当に",
+      "やれ手続きだで",
+      "大変"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "引っ越しは、やれ荷造りだやれ手続きだで本当に大変だった。",
+    "meaning": "Chuyển nhà nào là đóng gói hành lý, nào là làm thủ tục, thật sự rất vất vả.\nMẫu: やれ〜だやれ〜だで\nBản chất: やれ荷造りだやれ手続きだで — nào là đóng gói hành lý, nào là làm thủ tục; kể lể nhiều việc phiền phức dồn dập.\nやれ〜やれ〜: dùng khi than phiền nhiều việc dồn dập cùng lúc."
+  },
+  {
+    "id": 54,
+    "part": 2,
+    "prefix": "特別な道具を使わずとも、",
+    "suffix": "で簡単に掃除ができる方法がある。",
+    "choices": [
+      "家庭",
+      "ある",
+      "もの",
+      "に"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "特別な道具を使わずとも、家庭にあるもので簡単に掃除ができる方法がある。",
+    "meaning": "Dù không dùng dụng cụ đặc biệt, vẫn có cách dọn dẹp đơn giản bằng những thứ có sẵn trong nhà.\nMẫu: 〜ずとも\nBản chất: 家庭にあるもので — bằng những thứ có sẵn trong nhà; 〜ずとも＝dù không.\n〜ずとも＝〜なくても (văn viết); もの (đồ vật) vs こと (sự việc)."
+  },
+  {
+    "id": 55,
+    "part": 2,
+    "prefix": "ドアをノック",
+    "suffix": "聞こえなくなった。",
+    "choices": [
+      "話し声が",
+      "した",
+      "中から",
+      "ひょうしに"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "ドアをノックしたひょうしに中から話し声が聞こえなくなった。",
+    "meaning": "Ngay lúc vừa gõ cửa thì tiếng nói chuyện từ bên trong bỗng im bặt.\nMẫu: 〜したひょうしに\nBản chất: ノックしたひょうしに — ngay lúc vừa gõ cửa; 中から話し声が聞こえなくなった.\nひょうしに＝ngay khi (nhấn mạnh sự tình cờ); so sánh とたんに・やいなや."
+  },
+  {
+    "id": 56,
+    "part": 2,
+    "prefix": "この地域は",
+    "suffix": "多い。",
+    "choices": [
+      "いて",
+      "恵まれて",
+      "川や森が",
+      "自然に"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この地域は自然に恵まれていて川や森が多い。",
+    "meaning": "Vùng này được thiên nhiên ưu đãi, có nhiều sông và rừng.\nMẫu: 〜に恵まれる\nBản chất: 自然に恵まれていて川や森が多い — được thiên nhiên ưu đãi nên có nhiều sông rừng.\n恵まれる (めぐまれる): được ban tặng; đi với に."
+  },
+  {
+    "id": 57,
+    "part": 2,
+    "prefix": "海外旅行の計画が楽しみで、",
+    "suffix": "期待している。",
+    "choices": [
+      "調べる",
+      "ネットで",
+      "ほど",
+      "毎日"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "海外旅行の計画が楽しみで、毎日ネットで調べるほど期待している。",
+    "meaning": "Háo hức với kế hoạch du lịch nước ngoài đến mức ngày nào cũng lên mạng tìm hiểu.\nMẫu: 〜ほど\nBản chất: 毎日ネットで調べるほど期待している — háo hức đến mức ngày nào cũng lên mạng tìm hiểu.\nほど diễn tả mức độ 'đến mức'; cấu trúc AほどB."
+  },
+  {
+    "id": 58,
+    "part": 2,
+    "prefix": "この理論は、実際",
+    "suffix": "は無理がある。",
+    "choices": [
+      "説明する",
+      "データを",
+      "のに",
+      "の"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この理論は、実際のデータを説明するのには無理がある。",
+    "meaning": "Lý thuyết này khó mà giải thích được dữ liệu thực tế.\nMẫu: 〜のに無理がある\nBản chất: 実際のデータを説明するのには無理がある — khó mà dùng lý thuyết này để giải thích dữ liệu thực tế.\nのに無理がある＝không thể/khó mà V được; 実際 (じっさい)."
+  },
+  {
+    "id": 59,
+    "part": 2,
+    "prefix": "展示会の最終日、",
+    "suffix": "がっかりした。",
+    "choices": [
+      "商品を",
+      "買い",
+      "そびれて",
+      "欲しかった"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "展示会の最終日、欲しかった商品を買いそびれてがっかりした。",
+    "meaning": "Vào ngày cuối của triển lãm, tôi đã lỡ mất món hàng mình muốn mua nên rất thất vọng.\nMẫu: Vます＋そびれる\nBản chất: 欲しかった商品を買いそびれて — đã lỡ mất cơ hội mua món hàng mong muốn.\nそびれる: lỡ mất cơ hội (乗りそびれる・買いそびれる); khác 忘れる."
+  },
+  {
+    "id": 60,
+    "part": 2,
+    "prefix": "この",
+    "suffix": "、十分研究にたえる。",
+    "choices": [
+      "が",
+      "歴史的価値",
+      "高く",
+      "資料は"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この資料は歴史的価値が高く、十分研究にたえる。",
+    "meaning": "Tài liệu này có giá trị lịch sử cao, hoàn toàn xứng đáng để nghiên cứu.\nMẫu: 〜にたえる\nBản chất: 歴史的価値が高く、十分研究にたえる — giá trị lịch sử cao, xứng đáng để nghiên cứu.\n〜にたえる＝chịu đựng được/xứng đáng với; 堪える (たえる)."
+  },
+  {
+    "id": 61,
+    "part": 2,
+    "prefix": "小さな親切が、どんなに",
+    "suffix": "学んだ。",
+    "choices": [
+      "あの日",
+      "人の",
+      "温めるかを",
+      "心を"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "小さな親切が、どんなに人の心を温めるかをあの日学んだ。",
+    "meaning": "Hôm đó tôi đã học được rằng một cử chỉ tử tế nhỏ bé có thể sưởi ấm lòng người đến nhường nào.\nMẫu: どんなに〜か\nBản chất: どんなに人の心を温めるか — một cử chỉ tử tế nhỏ sưởi ấm lòng người đến nhường nào.\nどんなに〜か: câu cảm thán mức độ; 温める (あたためる)."
+  },
+  {
+    "id": 62,
+    "part": 2,
+    "prefix": "国際慣例",
+    "suffix": "図る。",
+    "choices": [
+      "の",
+      "問題",
+      "解決を",
+      "にのっとり"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "国際慣例にのっとり問題の解決を図る。",
+    "meaning": "Tìm cách giải quyết vấn đề theo đúng tập quán quốc tế.\nMẫu: 〜にのっとり\nBản chất: 国際慣例にのっとり問題の解決を図る — theo tập quán quốc tế mà tìm cách giải quyết vấn đề.\nのっとる (則る): tuân theo; 解決を図る＝mưu cầu giải quyết."
+  },
+  {
+    "id": 63,
+    "part": 2,
+    "prefix": "この川",
+    "suffix": "で、美しい田園がある。",
+    "choices": [
+      "より",
+      "西側",
+      "私の故郷",
+      "が"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "この川より西側が私の故郷で、美しい田園がある。",
+    "meaning": "Phía tây con sông này là quê hương tôi, nơi có cánh đồng đẹp.\nMẫu: Nより〜が\nBản chất: この川より西側が私の故郷で — phía tây con sông này là quê hương tôi.\nより so sánh; 西側 (にしがわ): phía tây."
+  },
+  {
+    "id": 64,
+    "part": 2,
+    "prefix": "彼は自分の",
+    "suffix": "、あんなに努力できたのだ。",
+    "choices": [
+      "こそ",
+      "可能性",
+      "いれば",
+      "に期待して"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼は自分の可能性に期待していればこそ、あんなに努力できたのだ。",
+    "meaning": "Chính vì đặt kỳ vọng vào khả năng của bản thân nên anh ấy mới nỗ lực đến thế.\nMẫu: 〜ばこそ\nBản chất: 自分の可能性に期待していればこそ — chính vì đặt kỳ vọng vào khả năng của bản thân.\n〜ばこそ: chính vì... nên (nhấn mạnh nguyên nhân); khác 〜からこそ."
+  },
+  {
+    "id": 65,
+    "part": 2,
+    "prefix": "空が急に暗くなってきたから、午後は雨",
+    "suffix": "思う。",
+    "choices": [
+      "と",
+      "が",
+      "降る",
+      "のではないか"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "空が急に暗くなってきたから、午後は雨が降るのではないかと思う。",
+    "meaning": "Trời bỗng tối sầm lại nên tôi nghĩ có lẽ chiều nay sẽ mưa.\nMẫu: 〜のではないかと思う\nBản chất: 雨が降るのではないかと思う — tôi nghĩ có lẽ chiều nay sẽ mưa.\nのではないか: phỏng đoán 'có lẽ'; khác わけではない."
+  },
+  {
+    "id": 66,
+    "part": 2,
+    "prefix": "あの",
+    "suffix": "っこない。絶対に何か隠している。",
+    "choices": [
+      "優しくなり",
+      "厳しい",
+      "突然",
+      "先生が"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "あの厳しい先生が突然優しくなりっこない。絶対に何か隠している。",
+    "meaning": "Ông thầy nghiêm khắc đó không đời nào bỗng dưng trở nên dịu dàng. Chắc chắn đang giấu điều gì.\nMẫu: 〜っこない\nBản chất: 優しくなりっこない — không đời nào trở nên dịu dàng (phủ định mạnh).\n〜っこない: phủ định mạnh, văn nói; なりっこない."
+  },
+  {
+    "id": 67,
+    "part": 2,
+    "prefix": "製品の展示会は",
+    "suffix": "予定だ。",
+    "choices": [
+      "駅前中央広場",
+      "一週間",
+      "行われる",
+      "にて"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "製品の展示会は駅前中央広場にて一週間行われる予定だ。",
+    "meaning": "Triển lãm sản phẩm dự kiến sẽ được tổ chức trong một tuần tại quảng trường trung tâm trước ga.\nMẫu: 〜にて\nBản chất: 駅前中央広場にて一週間行われる予定だ — tổ chức trong một tuần tại quảng trường trước ga.\nにて＝で (trang trọng); 行われる (bị động của 行う)."
+  },
+  {
+    "id": 68,
+    "part": 2,
+    "prefix": "様々なアルバイトを経験した",
+    "suffix": "、教師を目指すことにした。",
+    "choices": [
+      "として",
+      "末",
+      "結論",
+      "の"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "様々なアルバイトを経験した末の結論として、教師を目指すことにした。",
+    "meaning": "Sau khi đã trải qua nhiều việc làm thêm, tôi đi đến kết luận là sẽ theo nghề giáo viên.\nMẫu: 〜た末の結論として\nBản chất: 経験した末の結論として — kết luận sau khi đã trải qua nhiều việc làm thêm.\n〜た末に: sau cùng/kết quả của quá trình; 末 (すえ)."
+  },
+  {
+    "id": 69,
+    "part": 2,
+    "prefix": "医者",
+    "suffix": "冷静な判断を失ってはならない。",
+    "choices": [
+      "生死",
+      "に関わる",
+      "場面でも",
+      "たる者"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "医者たる者生死に関わる場面でも冷静な判断を失ってはならない。",
+    "meaning": "Người làm bác sĩ thì dù trong tình huống liên quan đến sinh tử cũng không được mất đi sự phán đoán bình tĩnh.\nMẫu: 〜たる者\nBản chất: 医者たる者 — người làm nghề y; 生死に関わる場面でも冷静な判断を失ってはならない.\nたる者: văn viết trang trọng (＝である者); に関わる: liên quan đến."
+  },
+  {
+    "id": 70,
+    "part": 2,
+    "prefix": "レストランのドアが開くがはやいか、",
+    "suffix": "入っていった。",
+    "choices": [
+      "待っていた",
+      "席を",
+      "客が",
+      "争って"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "レストランのドアが開くがはやいか、待っていた客が席を争って入っていった。",
+    "meaning": "Ngay khi cửa nhà hàng vừa mở, những vị khách đang chờ đã tranh nhau chỗ ngồi ùa vào.\nMẫu: 〜がはやいか\nBản chất: 開くがはやいか — ngay khi cửa vừa mở; 待っていた客が席を争って入っていった.\n〜がはやいか＝〜やいなや (văn viết); 争う (あらそう)."
+  },
+  {
+    "id": 71,
+    "part": 2,
+    "prefix": "法律上、18歳",
+    "suffix": "できない。",
+    "choices": [
+      "このゲームを",
+      "購入する",
+      "ことが",
+      "未満は"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "法律上、18歳未満はこのゲームを購入することができない。",
+    "meaning": "Về mặt pháp luật, người dưới 18 tuổi không thể mua trò chơi này.\nMẫu: 〜ことはできない\nBản chất: 18歳未満はこのゲームを購入することができない — dưới 18 tuổi không được mua game.\n未満 (みまん): dưới/chưa đến; 法律上: về mặt pháp luật."
+  },
+  {
+    "id": 72,
+    "part": 2,
+    "prefix": "新人社員",
+    "suffix": "、全員がこのプロジェクトに参加した。",
+    "choices": [
+      "から",
+      "社長",
+      "まで",
+      "に至る"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "新人社員から社長に至るまで、全員がこのプロジェクトに参加した。",
+    "meaning": "Từ nhân viên mới vào đến tận giám đốc, tất cả mọi người đều tham gia dự án này.\nMẫu: 〜から〜に至るまで\nBản chất: 新人社員から社長に至るまで — từ nhân viên mới vào đến tận giám đốc.\nに至るまで: nhấn mạnh phạm vi đến tận cùng; 至る (いたる)."
+  },
+  {
+    "id": 73,
+    "part": 2,
+    "prefix": "大火事で、",
+    "suffix": "。",
+    "choices": [
+      "多くの",
+      "避難生活を",
+      "余儀なくされている",
+      "住民が"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "大火事で、多くの住民が避難生活を余儀なくされている。",
+    "meaning": "Vì vụ hỏa hoạn lớn, nhiều cư dân đang bị buộc phải sống sơ tán.\nMẫu: 〜を余儀なくされる\nBản chất: 避難生活を余儀なくされている — bị buộc phải sống sơ tán.\n余儀なくされる (よぎなくされる): bị ép buộc (thụ động); mẫu N1 quan trọng."
+  },
+  {
+    "id": 74,
+    "part": 2,
+    "prefix": "その技術は",
+    "suffix": "は、大きなビジネスチャンスになり得る。",
+    "choices": [
+      "によって",
+      "応用",
+      "しよう",
+      "の"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "その技術は応用のしようによっては、大きなビジネスチャンスになり得る。",
+    "meaning": "Tùy theo thông số ứng dụng của công nghệ này mà nó có thể trở thành cơ hội kinh doanh lớn. 検品注記 Câu này có dấu hiệu lỗi in trong đề gốc — xem phần 本質.\nMẫu: Nによっては\nBản chất: 応用のしようによっては — tùy theo cách/thông số ứng dụng (しよう có thể là 仕様・使用 viết kana).\nによっては＝tùy theo; 仕様 (しよう): thông số kỹ thuật. (Cũng có thể đọc là 使用: cách dùng.)"
+  },
+  {
+    "id": 75,
+    "part": 2,
+    "prefix": "初めての海外赴任で、さぞ",
+    "suffix": "でしょう。",
+    "choices": [
+      "ご不安",
+      "も",
+      "こと",
+      "多い"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "初めての海外赴任で、さぞご不安も多いことでしょう。",
+    "meaning": "Lần đầu đi công tác nước ngoài, chắc hẳn có nhiều điều khiến anh lo lắng.\nMẫu: さぞ〜でしょう\nBản chất: さぞご不安も多いことでしょう — chắc hẳn có nhiều điều khiến anh lo lắng.\nさぞ: chắc hẳn (phỏng đoán); ご不安も多いことでしょう."
+  },
+  {
+    "id": 76,
+    "part": 2,
+    "prefix": "電気を",
+    "suffix": "逃げ出した。",
+    "choices": [
+      "つけた",
+      "とたんに",
+      "一斉に",
+      "部屋の中にいた虫が"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "電気をつけたとたんに部屋の中にいた虫が一斉に逃げ出した。",
+    "meaning": "Ngay khi vừa bật điện, lũ côn trùng trong phòng đã đồng loạt bỏ chạy.\nMẫu: 〜とたんに\nBản chất: 電気をつけたとたんに — ngay khi vừa bật điện; 虫が一斉に逃げ出した.\nとたんに＝ngay khi; 一斉に (いっせいに): đồng loạt."
+  },
+  {
+    "id": 77,
+    "part": 2,
+    "prefix": "約束を破るつもりではなかった。急用",
+    "suffix": "んだ。",
+    "choices": [
+      "遅れた",
+      "が",
+      "どうしても",
+      "入って"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "約束を破るつもりではなかった。急用が入ってどうしても遅れたんだ。",
+    "meaning": "Tôi không định thất hứa đâu. Có việc gấp đột xuất nên đành phải đến muộn.\nMẫu: どうしても\nBản chất: 急用が入ってどうしても遅れた — có việc gấp đột xuất nên đành phải đến muộn.\nどうしても: dù thế nào cũng/không tránh được; 入る (việc phát sinh)."
+  },
+  {
+    "id": 78,
+    "part": 2,
+    "prefix": "医者",
+    "suffix": "、患者の個人情報を漏らすなんて。",
+    "choices": [
+      "とも",
+      "者",
+      "あろう",
+      "が"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "医者ともあろう者が、患者の個人情報を漏らすなんて。",
+    "meaning": "Đường đường là bác sĩ mà lại để lộ thông tin cá nhân của bệnh nhân thế này.\nMẫu: Nともあろう者が\nBản chất: 医者ともあろう者が — người đường đường là bác sĩ mà lại để lộ thông tin bệnh nhân.\n〜ともあろう: 'đường đường là... mà lại'; văn viết trang trọng."
+  },
+  {
+    "id": 79,
+    "part": 2,
+    "prefix": "彼女はピアノのみならず、",
+    "suffix": "出場した。",
+    "choices": [
+      "でも",
+      "全国大会",
+      "に",
+      "バイオリン"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼女はピアノのみならず、バイオリンでも全国大会に出場した。",
+    "meaning": "Cô ấy không chỉ chơi piano mà còn tham gia giải toàn quốc ở cả môn violin.\nMẫu: 〜のみならず\nBản chất: ピアノのみならずバイオリンでも — không chỉ piano mà cả violin cũng dự giải toàn quốc.\nのみならず＝だけでなく (trang trọng); でも: thậm chí."
+  },
+  {
+    "id": 80,
+    "part": 2,
+    "prefix": "祖父は定年退職後、60歳で陶芸教室を始め、",
+    "suffix": "上達した。",
+    "choices": [
+      "まで",
+      "開く",
+      "ほど",
+      "作品展"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "祖父は定年退職後、60歳で陶芸教室を始め、作品展まで開くほど上達した。",
+    "meaning": "Ông tôi sau khi nghỉ hưu, 60 tuổi mới bắt đầu học gốm, mà đã tiến bộ đến mức thậm chí còn mở triển lãm tác phẩm.\nMẫu: 〜まで〜ほど\nBản chất: 作品展まで開くほど上達した — tiến bộ đến mức thậm chí còn mở triển lãm tác phẩm.\nまで: thậm chí; ほど: đến mức."
+  },
+  {
+    "id": 81,
+    "part": 3,
+    "prefix": "結果が成功でも失敗でも、いずれにしろ",
+    "suffix": "だろう。",
+    "choices": [
+      "貴重な",
+      "と",
+      "経験",
+      "なる"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "結果が成功でも失敗でも、いずれにしろ貴重な経験となるだろう。",
+    "meaning": "Dù kết quả thành công hay thất bại thì chắc chắn cũng sẽ trở thành kinh nghiệm quý giá.\nMẫu: いずれにしろ\nBản chất: いずれにしろ貴重な経験となるだろう — dù sao cũng sẽ trở thành kinh nghiệm quý giá.\nいずれにしろ＝dù sao đi nữa; となる (trang trọng của になる)."
+  },
+  {
+    "id": 82,
+    "part": 3,
+    "prefix": "この絵は",
+    "suffix": "ない。",
+    "choices": [
+      "以外の",
+      "なにもの",
+      "でも",
+      "天才の業"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この絵は天才の業以外のなにものでもない。",
+    "meaning": "Bức tranh này không gì khác chính là tác phẩm của một thiên tài.\nMẫu: 〜以外のなにものでもない\nBản chất: 天才の業以外のなにものでもない — không gì khác ngoài tác phẩm của một thiên tài.\nなにものでもない: không gì khác ngoài; 以外の＋N."
+  },
+  {
+    "id": 83,
+    "part": 3,
+    "prefix": "一人で夜道を歩くのは",
+    "suffix": "ない。",
+    "choices": [
+      "寂しく",
+      "なん",
+      "とも",
+      "も"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "一人で夜道を歩くのは寂しくもなんともない。",
+    "meaning": "Đi bộ một mình trên đường đêm, tôi chẳng thấy cô đơn chút nào.\nMẫu: 〜もなんともない\nBản chất: 寂しくもなんともない — chẳng thấy cô đơn chút nào.\nなんとも〜ない: hoàn toàn không; もなんともない nhấn mạnh phủ định."
+  },
+  {
+    "id": 84,
+    "part": 3,
+    "prefix": "彼女の料理ときたら、見た目",
+    "suffix": "んだ。",
+    "choices": [
+      "本当に",
+      "味は",
+      "最高な",
+      "はともかく"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼女の料理ときたら、見た目はともかく味は本当に最高なんだ。",
+    "meaning": "Nhắc đến món ăn của cô ấy thì ngoại hình khoan bàn, chứ vị thì thật sự tuyệt vời.\nMẫu: 〜はともかく\nBản chất: 見た目はともかく味は本当に最高なんだ — ngoại hình thì khoan bàn, chứ vị thì thật sự tuyệt vời.\n〜はともかく: 'gác lại chuyện...'; ときたら (nhắc đến... thì)."
+  },
+  {
+    "id": 85,
+    "part": 3,
+    "prefix": "彼の",
+    "suffix": "、他の分野にも広がっている。",
+    "choices": [
+      "知識は",
+      "は言うに",
+      "及ばず",
+      "専門分野"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼の専門分野は言うに及ばず知識は、他の分野にも広がっている。",
+    "meaning": "Chuyên môn của anh ấy thì khỏi phải nói, kiến thức còn lan rộng sang các lĩnh vực khác. 検品注記 Câu này có dấu hiệu đáp án gốc sai — xem phần 本質.\nMẫu: Nは言うに及ばず\nBản chất: ĐÁP ÁN GỐC SAI: đáp án gốc 1423 cho ra「知識はは言うに及ばず」(はは — sai). Thứ tự đúng 4231: 専門分野は言うに及ばず知識は、他の分野にも広がっている. 専門分野は言うに及ばず — chuyên môn thì khỏi phải nói; 知識は他の分野にも広がっている.\nは言うに及ばず: khỏi phải nói, đương nhiên; 及ぶ (およぶ): lan tới."
+  },
+  {
+    "id": 86,
+    "part": 3,
+    "prefix": "祖母が作ってくれた",
+    "suffix": "言いようがない。",
+    "choices": [
+      "しか",
+      "スープの味は",
+      "味と",
+      "懐かしい故郷の"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "祖母が作ってくれたスープの味は懐かしい故郷の味としか言いようがない。",
+    "meaning": "Vị súp bà tôi nấu chỉ có thể diễn tả là vị của quê hương thân thương.\nMẫu: 〜としか言いようがない\nBản chất: 懐かしい故郷の味としか言いようがない — chỉ có thể diễn tả là vị của quê hương thân thương.\nとしか言いようがない: chỉ có thể nói là; 懐かしい (なつかしい)."
+  },
+  {
+    "id": 87,
+    "part": 3,
+    "prefix": "契約の条文",
+    "suffix": "のは、プロとしてあるまじき行為だ。",
+    "choices": [
+      "交渉する",
+      "を",
+      "ないがしろ",
+      "にして"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "契約の条文をないがしろにして交渉するのは、プロとしてあるまじき行為だ。",
+    "meaning": "Thương lượng mà xem nhẹ các điều khoản hợp đồng là hành vi không xứng đáng với tư cách chuyên nghiệp.\nMẫu: 〜をないがしろにする\nBản chất: 条文をないがしろにして交渉するのは — thương lượng mà coi thường điều khoản hợp đồng.\nないがしろにする: coi thường/xem nhẹ; あるまじき: không xứng đáng."
+  },
+  {
+    "id": 88,
+    "part": 3,
+    "prefix": "プロジェクトの",
+    "suffix": "と言っても過言ではない。",
+    "choices": [
+      "リーダーの",
+      "判断",
+      "にかかっている",
+      "成功は"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "プロジェクトの成功はリーダーの判断にかかっていると言っても過言ではない。",
+    "meaning": "Nói rằng thành công của dự án phụ thuộc vào quyết định của trưởng nhóm cũng không ngoa.\nMẫu: 〜にかかっている\nBản chất: 成功はリーダーの判断にかかっている — thành công của dự án phụ thuộc vào quyết định của trưởng nhóm.\nにかかっている: phụ thuộc vào; 過言 (かごん): nói quá."
+  },
+  {
+    "id": 89,
+    "part": 3,
+    "prefix": "この建物は",
+    "suffix": "である。",
+    "choices": [
+      "平安時代",
+      "建てられた",
+      "に",
+      "もの"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この建物は平安時代に建てられたものである。",
+    "meaning": "Tòa nhà này là công trình được xây dựng vào thời Heian.\nMẫu: Nものである\nBản chất: 平安時代に建てられたものである — là công trình được xây dựng vào thời Heian.\nものである: văn viết trang trọng (＝のだ); 建てられる (bị động)."
+  },
+  {
+    "id": 90,
+    "part": 3,
+    "prefix": "周りがうるさくて、",
+    "suffix": "集中できない。",
+    "choices": [
+      "も",
+      "集中",
+      "しよう",
+      "に"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "周りがうるさくて、集中しようにも集中できない。",
+    "meaning": "Xung quanh ồn ào quá, muốn tập trung cũng không tập trung được.\nMẫu: VようにもVない\nBản chất: 集中しようにも集中できない — dù cố tập trung cũng không tập trung được.\nようにも〜ない: dù muốn... cũng không; mẫu N1 quan trọng."
+  },
+  {
+    "id": 91,
+    "part": 3,
+    "prefix": "彼",
+    "suffix": "あげく、次の日からまったく話さなくなった。",
+    "choices": [
+      "けんかをした",
+      "と",
+      "は",
+      "一晩中"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼とは一晩中けんかをしたあげく、次の日からまったく話さなくなった。",
+    "meaning": "Sau khi cãi nhau với anh ấy suốt cả đêm, từ hôm sau chúng tôi hoàn toàn không nói chuyện nữa.\nMẫu: 〜たあげく\nBản chất: 彼とは一晩中けんかをしたあげく — sau khi cãi nhau với anh ấy suốt cả đêm.\n〜たあげく: sau khi... (kết quả tiêu cực); 一晩中 (ひとばんじゅう): suốt đêm."
+  },
+  {
+    "id": 92,
+    "part": 3,
+    "prefix": "今月の給料が",
+    "suffix": "、新しい冷蔵庫は買えない。",
+    "choices": [
+      "と",
+      "入って",
+      "でない",
+      "から"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "今月の給料が入ってからでないと、新しい冷蔵庫は買えない。",
+    "meaning": "Lương tháng này mà chưa vào thì không mua được tủ lạnh mới.\nMẫu: 〜からでないと\nBản chất: 給料が入ってからでないと — nếu lương tháng này chưa vào thì không mua được.\nからでないと＝なければ; 入る (lương 'vào')."
+  },
+  {
+    "id": 93,
+    "part": 3,
+    "prefix": "雨が",
+    "suffix": "とも、明日のイベントは決行する。",
+    "choices": [
+      "とも",
+      "風が",
+      "吹こう",
+      "降ろう"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "雨が降ろうとも風が吹こうとも、明日のイベントは決行する。",
+    "meaning": "Dù trời có mưa hay gió có thổi thì sự kiện ngày mai vẫn tiến hành.\nMẫu: VようとVようと(も)\nBản chất: 雨が降ろうとも風が吹こうとも — dù trời mưa hay gió thổi (とも ở blank 4 + とも đầu suffix).\nVようとも: dù... đi nữa; 決行 (けっこう): tiến hành theo kế hoạch."
+  },
+  {
+    "id": 94,
+    "part": 3,
+    "prefix": "けんか",
+    "suffix": "、彼はシャツが血まみれで帰ってきた。",
+    "choices": [
+      "でも",
+      "の",
+      "した",
+      "か"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "けんかでもしたのか、彼はシャツが血まみれで帰ってきた。",
+    "meaning": "Hay là đã đánh nhau gì đó mà áo sơ mi của anh ấy đầy máu me trở về.\nMẫu: 〜でもしたのか\nBản chất: けんかでもしたのか — hay là đã đánh nhau gì đó?\nでも〜のか: phỏng đoán 'hay là...'; 血まみれ (ちまみれ): đầy máu me."
+  },
+  {
+    "id": 95,
+    "part": 3,
+    "prefix": "困難に直面したときは、",
+    "suffix": "。",
+    "choices": [
+      "しくはない",
+      "まず",
+      "に",
+      "落ち着く"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "困難に直面したときは、まず落ち着くにしくはない。",
+    "meaning": "(Đề có dấu hiệu lỗi in, chưa dịch được.) 検品注記 Câu này có dấu hiệu lỗi in trong đề gốc — xem phần 本質.\nMẫu: ?\nBản chất: NGHI VẤN: しくはない không tạo thành câu đúng ngữ pháp với các mảnh còn lại — nhiều khả năng đề in sai (có thể là しかない hoặc một mẫu khác).\nKhông giải thích được do đề có dấu hiệu lỗi in."
+  },
+  {
+    "id": 96,
+    "part": 3,
+    "prefix": "江戸時代は約260年にわたって続き、",
+    "suffix": "だ。",
+    "choices": [
+      "日本の文化が",
+      "発展した",
+      "大きく",
+      "時期"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "江戸時代は約260年にわたって続き、日本の文化が大きく発展した時期だ。",
+    "meaning": "Thời Edo kéo dài khoảng 260 năm, là thời kỳ văn hóa Nhật Bản phát triển mạnh mẽ.\nMẫu: 〜にわたって\nBản chất: 約260年にわたって続き — kéo dài suốt khoảng 260 năm; 文化が大きく発展した時期だ.\nにわたって: trải suốt; 時期 (じき)."
+  },
+  {
+    "id": 97,
+    "part": 3,
+    "prefix": "朝5時に",
+    "suffix": "、難しかった試験に合格することができた。",
+    "choices": [
+      "起きて",
+      "かいが",
+      "あり",
+      "勉強した"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "朝5時に起きて勉強したかいがあり、難しかった試験に合格することができた。",
+    "meaning": "Nhờ dậy từ 5 giờ sáng học bài mà công sức được đền đáp, tôi đã đỗ kỳ thi khó.\nMẫu: 〜かいがある\nBản chất: 起きて勉強したかいがあり — công sức dậy sớm học bài đã được đền đáp.\nかいがある: đáng công/bõ công; 甲斐 (かい)."
+  },
+  {
+    "id": 98,
+    "part": 3,
+    "prefix": "図書館は",
+    "suffix": "。",
+    "choices": [
+      "午後6時",
+      "閉館",
+      "にて",
+      "いたします"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "図書館は午後6時にて閉館いたします。",
+    "meaning": "Thư viện xin đóng cửa lúc 6 giờ chiều.\nMẫu: 〜にて\nBản chất: 午後6時にて閉館いたします — thư viện xin phép đóng cửa lúc 6 giờ chiều.\nにて＝で (trang trọng); いたす (khiêm nhường của する)."
+  },
+  {
+    "id": 99,
+    "part": 3,
+    "prefix": "大切なデータを",
+    "suffix": "、バックアップを習慣化しよう。",
+    "choices": [
+      "ないよう",
+      "紛失する",
+      "こと",
+      "の"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "大切なデータを紛失することのないよう、バックアップを習慣化しよう。",
+    "meaning": "Để không làm mất dữ liệu quan trọng, hãy tạo thói quen sao lưu dữ liệu.\nMẫu: 〜ことのないよう\nBản chất: 紛失することのないよう — để không làm mất dữ liệu quan trọng.\nないよう: để không...; 紛失 (ふんしつ): làm mất."
+  },
+  {
+    "id": 100,
+    "part": 3,
+    "prefix": "天気予報を",
+    "suffix": "大雨に濡れた。",
+    "choices": [
+      "持たずに",
+      "信じた",
+      "傘を",
+      "ばかりに"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "天気予報を信じたばかりに傘を持たずに大雨に濡れた。",
+    "meaning": "Chỉ vì tin dự báo thời tiết mà không mang ô nên bị ướt sũng trong cơn mưa lớn.\nMẫu: 〜ばかりに\nBản chất: 信じたばかりに — chỉ vì tin dự báo thời tiết; 傘を持たずに大雨に濡れた.\nばかりに: chỉ vì... (mang nghĩa hối tiếc); 持たずに＝持たないで."
+  },
+  {
+    "id": 101,
+    "part": 3,
+    "prefix": "彼女の笑顔は、太陽",
+    "suffix": "いる。",
+    "choices": [
+      "の",
+      "ごとく",
+      "輝いて",
+      "明るく"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼女の笑顔は、太陽のごとく明るく輝いている。",
+    "meaning": "Nụ cười của cô ấy tỏa sáng rực rỡ như ánh mặt trời.\nMẫu: Nのごとく\nBản chất: 太陽のごとく明るく輝いている — tỏa sáng rực rỡ như ánh mặt trời.\nごとく＝ように (văn viết); 輝く (かがやく)."
+  },
+  {
+    "id": 102,
+    "part": 3,
+    "prefix": "周りが",
+    "suffix": "夢を諦めずに頑張った。",
+    "choices": [
+      "自分の",
+      "笑おうと",
+      "笑うまいと",
+      "彼は"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "周りが笑おうと笑うまいと彼は自分の夢を諦めずに頑張った。",
+    "meaning": "Dù xung quanh có cười chê hay không, anh ấy vẫn kiên trì theo đuổi ước mơ của mình.\nMẫu: VようとVまいと\nBản chất: 笑おうと笑うまいと — dù xung quanh cười chê hay không cười.\nようと〜まいと: dù... hay không; 諦める (あきらめる)."
+  },
+  {
+    "id": 103,
+    "part": 3,
+    "prefix": "ストレス解消法は",
+    "suffix": "、日記を書くなり、人それぞれだ。",
+    "choices": [
+      "運動",
+      "する",
+      "を",
+      "なり"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "ストレス解消法は運動をするなり、日記を書くなり、人それぞれだ。",
+    "meaning": "Cách giải tỏa stress thì mỗi người mỗi khác, người thì tập thể dục, người thì viết nhật ký.\nMẫu: Vるなり\nBản chất: 運動をするなり日記を書くなり — nào là tập thể dục, nào là viết nhật ký.\n〜なり〜なり: liệt kê ví dụ; それぞれ: mỗi người mỗi khác."
+  },
+  {
+    "id": 104,
+    "part": 3,
+    "prefix": "彼の早すぎる死を、私は",
+    "suffix": "。",
+    "choices": [
+      "今",
+      "でも",
+      "やまない",
+      "悔やんで"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼の早すぎる死を、私は今でも悔やんでやまない。",
+    "meaning": "Trước cái chết quá sớm của anh ấy, đến tận bây giờ tôi vẫn không ngừng day dứt.\nMẫu: 〜てやまない\nBản chất: 今でも（ngay cả bây giờ）＋ 悔やんでやまない（không ngừng day dứt）—— mẫu 〜てやまない diễn tả cảm xúc mạnh mẽ không dứt.\nやまない luôn đi sau Vて, đừng nhầm với phủ định ない thông thường."
+  },
+  {
+    "id": 105,
+    "part": 3,
+    "prefix": "健康を",
+    "suffix": "。お金も地位も意味がなくなる。",
+    "choices": [
+      "損なって",
+      "それまで",
+      "だ",
+      "しまえば"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "健康を損なってしまえばそれまでだ。お金も地位も意味がなくなる。",
+    "meaning": "Một khi đã đánh mất sức khỏe thì coi như hết — tiền bạc, địa vị đều trở nên vô nghĩa.\nMẫu: 〜てしまえば／〜はそれまでだ\nBản chất: 健康を損なってしまえば（nếu đánh mất sức khỏe）→ それまでだ（thì coi như hết）—— それ までだ mang nghĩa kết thúc, hết đường.\nしまえば là điều kiện giả định việc không mong muốn; đừng dịch それまでだ theo nghĩa đen."
+  },
+  {
+    "id": 106,
+    "part": 3,
+    "prefix": "この地域では、ここ100年間、1人",
+    "suffix": "出てはいない。",
+    "choices": [
+      "による",
+      "地震",
+      "死者は",
+      "として"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この地域では、ここ100年間、1人として地震による死者は出てはいない。",
+    "meaning": "Ở vùng này, trong suốt 100 năm qua, không hề có một người chết nào do động đất.\nMẫu: 〜として〜ない／〜による\nBản chất: 1人として〜ない（không một ai）＋ 地震による死者（người chết do động đất）—— thứ tự: と して→地震→による→死者は.\nとして sau số lượng + ない = phủ định toàn bộ ('không một… nào'); による bổ nghĩa cho danh từ chỉ nguyên nhân."
+  },
+  {
+    "id": 107,
+    "part": 3,
+    "prefix": "彼は病気療養後、",
+    "suffix": "、たくましくなった。",
+    "choices": [
+      "以前",
+      "虚弱な体質",
+      "とは打って変わって",
+      "の"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼は病気療養後、以前の虚弱な体質とは打って変わって、たくましくなった。",
+    "meaning": "Sau thời gian dưỡng bệnh, anh ấy đã trở nên rắn rỏi, hoàn toàn khác hẳn với thể chất yếu ớt trước kia.\nMẫu: 〜とは打って変わって\nBản chất: 以前の虚弱な体質（thể chất yếu ớt trước kia）＋ とは打って変わって（hoàn toàn khác hẳn） —— mẫu N1 diễn tả sự thay đổi 180 độ.\nとは打って変わって luôn đứng trước mệnh đề kết quả; đừng nhầm với とは違って."
+  },
+  {
+    "id": 108,
+    "part": 3,
+    "prefix": "地域の活性化は、若い世代の",
+    "suffix": "大きい。",
+    "choices": [
+      "積極的な",
+      "による",
+      "参画",
+      "ところが"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "地域の活性化は、若い世代の積極的な参画によるところが大きい。",
+    "meaning": "Việc vực dậy sức sống của địa phương phần lớn là nhờ vào sự tham gia tích cực của thế hệ trẻ.\nMẫu: 〜によるところが大きい\nBản chất: 若い世代の積極的な参画（sự tham gia tích cực của thế hệ trẻ）＋ によるところが大きい（phần lớn là nhờ vào）—— mẫu N1 chỉ nguyên nhân.\nによるところが大きい = 'phần lớn là do'; による nối danh từ chỉ nguyên nhân với ところ."
+  },
+  {
+    "id": 109,
+    "part": 3,
+    "prefix": "親といえども、子供の",
+    "suffix": "権利はない。",
+    "choices": [
+      "を",
+      "コントロール",
+      "する",
+      "すべて"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "親といえども、子供のすべてをコントロールする権利はない。",
+    "meaning": "Dù là cha mẹ đi nữa cũng không có quyền kiểm soát mọi thứ của con cái.\nMẫu: 〜といえども\nBản chất: 子供のすべてを（mọi thứ của con cái）＋ コントロールする権利（quyền kiểm soát）—— といえ ども = 'dù là… đi nữa'.\nといえども + phủ định: dù là cha mẹ cũng không có quyền…; コントロールする là danh động từ + する."
+  },
+  {
+    "id": 110,
+    "part": 3,
+    "prefix": "どんなに反対されようと、",
+    "suffix": "変わらない。",
+    "choices": [
+      "決心は",
+      "海外で",
+      "という",
+      "働く"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "どんなに反対されようと、海外で働くという決心は変わらない。",
+    "meaning": "Dù có bị phản đối đến đâu, quyết tâm làm việc ở nước ngoài của tôi cũng không thay đổi.\nMẫu: 〜ようと／VというN\nBản chất: どんなに〜ようと（dù có… đi nữa）＋ 海外で働くという決心（quyết tâm làm việc ở nước ngoài）—— という nối mệnh đề bổ nghĩa cho danh từ.\nという + danh từ trừu tượng (quyết tâm, tin đồn…); ようと đi sau V意向形."
+  },
+  {
+    "id": 111,
+    "part": 3,
+    "prefix": "節約",
+    "suffix": "、デパートのセールで洋服を買いすぎた。",
+    "choices": [
+      "のに",
+      "する",
+      "だった",
+      "つもり"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "節約するつもりだったのに、デパートのセールで洋服を買いすぎた。",
+    "meaning": "Đã định tiết kiệm thế mà lại mua quá nhiều quần áo ở đợt sale của trung tâm thương mại.\nMẫu: 〜つもりだったのに\nBản chất: 節約するつもりだった（đã định tiết kiệm）＋ のに（thế mà）—— mẫu diễn tả việc làm trái với dự định ban đầu.\nつもりだったのに: dự định trong quá khứ + thực tế ngược lại; rất hay gặp trong đề N1."
+  },
+  {
+    "id": 112,
+    "part": 3,
+    "prefix": "明日の",
+    "suffix": "中止にしよう。",
+    "choices": [
+      "天気が",
+      "ようだったら",
+      "雨の",
+      "ピクニックは"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "明日の天気が雨のようだったらピクニックは中止にしよう。",
+    "meaning": "Nếu thời tiết ngày mai có vẻ mưa thì mình hủy buổi picnic nhé.\nMẫu: 〜ようだったら\nBản chất: 明日の天気が雨のようだったら（nếu thời tiết ngày mai có vẻ mưa）→ ピクニックは中止にしよ う（thì hủy picnic) —— ようだったら là điều kiện từ ようだ.\nようだったら = điều kiện của 'có vẻ như'; đừng nhầm với ように (mục đích)."
+  },
+  {
+    "id": 113,
+    "part": 3,
+    "prefix": "「幸せになる方法」",
+    "suffix": "ベストセラーになっている。",
+    "choices": [
+      "とやら",
+      "本",
+      "の",
+      "が"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "「幸せになる方法」とやらの本がベストセラーになっている。",
+    "meaning": "Cuốn sách gọi là 'Phương pháp để trở nên hạnh phúc' gì đó đang trở thành sách bán chạy.\nMẫu: 〜とやら\nBản chất: とやら（cái gọi là…, mang sắc thái hơi châm biếm）＋ の ＋ 本が —— thứ tự: とやら→の→本→ が.\nとやら dùng khi nhắc đến thứ gì đó với thái độ hơi coi thường, kém trang trọng hơn という."
+  },
+  {
+    "id": 114,
+    "part": 3,
+    "prefix": "彼の",
+    "suffix": "まではきていません。",
+    "choices": [
+      "病状は",
+      "必要な",
+      "ところ",
+      "手術が"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼の病状は手術が必要なところまではきていません。",
+    "meaning": "Tình trạng bệnh của anh ấy vẫn chưa đến mức cần phải phẫu thuật.\nMẫu: 〜ところまでは〜ない\nBản chất: 手術が必要なところ（đến mức cần phẫu thuật）＋ まではきていません（vẫn chưa đến mức đó）—— mẫu N1 phủ định mức độ.\nところまで = 'đến mức'; までは〜ない: vẫn chưa tới mức đó."
+  },
+  {
+    "id": 115,
+    "part": 3,
+    "prefix": "悩み事が",
+    "suffix": "まえ、一緒に考えてやるからな。",
+    "choices": [
+      "遠慮なく",
+      "なら",
+      "話した",
+      "ある"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "悩み事があるなら遠慮なく話したまえ、一緒に考えてやるからな。",
+    "meaning": "Nếu có chuyện gì phiền lòng thì cứ nói ra đừng ngại, ta sẽ cùng suy nghĩ giúp cho.\nMẫu: 〜たまえ／遠慮なく\nBản chất: 悩み事があるなら（nếu có chuyện phiền lòng）＋ 遠慮なく話したまえ（cứ nói ra đừng ngại） —— たまえ là thể mệnh lệnh cổ, giọng bề trên.\nVたまえ = hãy V đi (giọng bề trên ra lệnh); 遠慮なく = đừng khách sáo."
+  },
+  {
+    "id": 116,
+    "part": 3,
+    "prefix": "これ以上、彼女",
+    "suffix": "、やりきれない気持ちでいっぱいだ。",
+    "choices": [
+      "悲しませる",
+      "こと",
+      "には",
+      "を"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "これ以上、彼女を悲しませることには、やりきれない気持ちでいっぱいだ。",
+    "meaning": "Lòng tôi đầy cảm giác không thể chịu nổi khi nghĩ đến việc làm cô ấy buồn thêm nữa.\nMẫu: Vことには〜／やりきれない\nBản chất: 彼女を悲しませること（việc làm cô ấy buồn）＋ にはやりきれない気持ちでいっぱいだ（lòng đầy cảm giác không chịu nổi）.\nことには…だ: nhấn mạnh đối tượng của cảm xúc; やりきれない = không thể chịu đựng nổi."
+  },
+  {
+    "id": 117,
+    "part": 3,
+    "prefix": "このスイッチを",
+    "suffix": "、システムは元に戻せなくなる。",
+    "choices": [
+      "最後",
+      "誤って",
+      "押した",
+      "が"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "このスイッチを誤って押したが最後、システムは元に戻せなくなる。",
+    "meaning": "Một khi đã lỡ ấn nhầm cái công tắc này thì hệ thống sẽ không thể khôi phục lại được nữa.\nMẫu: 〜が最後\nBản chất: 誤って押した（lỡ ấn nhầm）＋ が最後（một khi đã… thì）—— mẫu N1: một khi đã xảy ra thì hậu quả chắc chắn.\nが最後 luôn đi sau Vた形, vế sau là kết quả tiêu cực chắc chắn xảy ra."
+  },
+  {
+    "id": 118,
+    "part": 3,
+    "prefix": "この問題は難しいけど、",
+    "suffix": "。きっとわかるよ。",
+    "choices": [
+      "ゆっくり",
+      "考えて",
+      "ごらん",
+      "もう一度"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この問題は難しいけど、もう一度ゆっくり考えてごらん。きっとわかるよ。",
+    "meaning": "Bài này khó thật đấy, nhưng thử suy nghĩ lại từ từ xem nào. Chắc chắn sẽ hiểu thôi.\nMẫu: 〜てごらん\nBản chất: もう一度ゆっくり考えてごらん（thử suy nghĩ lại từ từ xem）—— てごらん là lời gợi ý nhẹ nhàng, khuyến khích.\nてごらん = 'thử… xem'; ゆっくり bổ nghĩa cho 考えて."
+  },
+  {
+    "id": 119,
+    "part": 3,
+    "prefix": "毎月",
+    "suffix": "、このぶんでは太ってしまうよ。",
+    "choices": [
+      "こんなに",
+      "食べて",
+      "いて",
+      "ばかり"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "毎月こんなに食べてばかりいて、このぶんでは太ってしまうよ。",
+    "meaning": "Cứ ăn nhiều như thế này mỗi tháng thì với đà này sẽ béo lên mất thôi.\nMẫu: 〜てばかりいる\nBản chất: こんなに食べてばかりいて（cứ ăn nhiều như thế này mãi）—— てばかりいる diễn tả hành động lặp đi lặp lại mang nghĩa tiêu cực.\nばかり sau Vて = 'chỉ toàn là…'; このぶんでは = với đà này."
+  },
+  {
+    "id": 120,
+    "part": 3,
+    "prefix": "プロジェクトは失敗に終わったが、",
+    "suffix": "だけましと考える。",
+    "choices": [
+      "が",
+      "経験",
+      "得られた",
+      "貴重な"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "プロジェクトは失敗に終わったが、貴重な経験が得られただけましと考える。",
+    "meaning": "Dự án đã thất bại, nhưng tôi nghĩ cũng còn may là đã thu được kinh nghiệm quý báu.\nMẫu: 〜だけましだ\nBản chất: 貴重な経験が得られた（đã thu được kinh nghiệm quý báu）＋ だけまし（cũng còn may）—— mẫu diễn tả 'trong cái rủi còn có cái may'.\nだけましだ = còn may là…; 得られた là thể khả năng của 得る."
+  },
+  {
+    "id": 121,
+    "part": 4,
+    "prefix": "このアパートは家具つきだから、",
+    "suffix": "を始められる。",
+    "choices": [
+      "生活",
+      "引っ越した",
+      "日に",
+      "すぐ"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "このアパートは家具つきだから、引っ越した日にすぐ生活を始められる。",
+    "meaning": "Vì căn hộ này có sẵn nội thất nên ngay ngày chuyển đến là có thể bắt đầu cuộc sống ngay được.\nMẫu: 家具つき／Vた日に\nBản chất: 引っ越した日に（ngay ngày chuyển đến）＋ すぐ生活を始められる（có thể bắt đầu sinh hoạt ngay）—— 家具つき (có sẵn nội thất) là lý do.\n日に = vào ngày; すぐ nhấn mạnh tính ngay lập tức."
+  },
+  {
+    "id": 122,
+    "part": 4,
+    "prefix": "この公園は",
+    "suffix": "なく、大人がリラックスできる場所でもある。",
+    "choices": [
+      "子供が",
+      "だけ",
+      "で",
+      "遊べる"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この公園は子供が遊べるだけでなく、大人がリラックスできる場所でもある。",
+    "meaning": "Công viên này không chỉ là nơi trẻ em có thể vui chơi mà còn là nơi người lớn có thể thư giãn.\nMẫu: 〜だけでなく\nBản chất: 子供が遊べるだけで（không chỉ là nơi trẻ con chơi được）＋ なく (mà còn…) —— mẫu だけで なく〜も.\nだけでなく〜も/でもある: không chỉ… mà còn…; で nối だけ với なく."
+  },
+  {
+    "id": 123,
+    "part": 4,
+    "prefix": "まあ、この子",
+    "suffix": "なって。",
+    "choices": [
+      "ったら",
+      "こんなに",
+      "もう",
+      "大きく"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "まあ、この子ったらもうこんなに大きくなって。",
+    "meaning": "Trời ơi, đứa bé này đã lớn đến thế này rồi cơ à.\nMẫu: 〜ったら（cảm thán）\nBản chất: この子ったら（trời ơi đứa bé này）＋ もうこんなに大きくなって（đã lớn thế này rồi）—— った ら diễn tả ngạc nhiên, cảm thán.\nN + ったら: ngạc nhiên (khen hoặc chê); もうこんなに = đã… đến thế này."
+  },
+  {
+    "id": 124,
+    "part": 4,
+    "prefix": "彼に何度注意したところで、すぐにまた",
+    "suffix": "に決まっている。",
+    "choices": [
+      "同じ",
+      "を",
+      "繰り返す",
+      "ミス"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼に何度注意したところで、すぐにまた同じミスを繰り返すに決まっている。",
+    "meaning": "Dù có nhắc nhở anh ta bao nhiêu lần đi nữa, chắc chắn ngay sau đó anh ta lại tái phạm lỗi cũ thôi.\nMẫu: 〜ところで／〜に決まっている\nBản chất: 何度注意したところで（dù có nhắc bao nhiêu lần）＋ 同じミスを繰り返すに決まっている （chắc chắn lại tái phạm lỗi cũ）—— に決まっている diễn tả sự chắc chắn.\nところで sau Vた = dù có…; に決まっている = chắc chắn là."
+  },
+  {
+    "id": 125,
+    "part": 4,
+    "prefix": "パスワード",
+    "suffix": "ログインできなくなる。",
+    "choices": [
+      "を忘れ",
+      "したら",
+      "アカウントに",
+      "でも"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "パスワードを忘れでもしたらアカウントにログインできなくなる。",
+    "meaning": "Nếu mà lỡ quên mật khẩu thì sẽ không đăng nhập được vào tài khoản nữa.\nMẫu: 〜でもしたら\nBản chất: パスワードを忘れでもしたら（nếu mà lỡ quên mật khẩu）—— でもしたら diễn tả giả định về việc không mong muốn, vế sau là hậu quả xấu.\nでもしたら = 'nếu mà lỡ…'; đây là cách xếp duy nhất cho ra câu hợp lý với 4 mảnh đã cho."
+  },
+  {
+    "id": 126,
+    "part": 4,
+    "prefix": "彼は",
+    "suffix": "に遊び続けた。",
+    "choices": [
+      "一日",
+      "勉強",
+      "にして",
+      "せず"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼は一日にして勉強せずに遊び続けた。",
+    "meaning": "Cả ngày cậu ta mải chơi mà chẳng đụng đến việc học.\nMẫu: 〜ずに (＝ないで: mà không làm gì)\nBản chất: Đáp án gốc 1324 đúng: 勉強せずに遊び続けた (“mải chơi mà chẳng đụng đến việc học”) — ずに là điểm ngữ pháp chính; 一日にして = suốt cả ngày. (Nhóm trích xuất giải 2314 cho ra 勉強にして — sai.)\nずに = ないで; 一日にして diễn tả “trong suốt một ngày”."
+  },
+  {
+    "id": 127,
+    "part": 4,
+    "prefix": "彼は大切な",
+    "suffix": "しないで提出し、大きなミスをしてしまった。",
+    "choices": [
+      "を",
+      "確認",
+      "も",
+      "書類"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼は大切な書類を確認もしないで提出し、大きなミスをしてしまった。",
+    "meaning": "Anh ta đã nộp mà không thèm kiểm tra tài liệu quan trọng, gây ra lỗi lớn.\nMẫu: 〜もしないで\nBản chất: 書類を確認もしないで（đến cả việc kiểm tra tài liệu cũng không làm mà）—— もしないで nhấn mạnh sự thiếu sót.\nNもしないで = đến cả N cũng không… mà đã…; 確認する là danh động từ."
+  },
+  {
+    "id": 128,
+    "part": 4,
+    "prefix": "大役を任され、責任の",
+    "suffix": "、喜びのいたりだ。",
+    "choices": [
+      "重さ",
+      "を",
+      "とともに",
+      "感じる"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "大役を任され、責任の重さを感じるとともに、喜びのいたりだ。",
+    "meaning": "Được giao trọng trách, vừa cảm nhận sức nặng của trách nhiệm, tôi vừa vui mừng khôn xiết.\nMẫu: 〜とともに／〜の至りだ\nBản chất: 責任の重さを感じるとともに（vừa cảm nhận sức nặng của trách nhiệm）＋ 喜びの至りだ（vừa vui mừng khôn xiết）—— とともに diễn tả hai việc song song.\nとともに = vừa… vừa…; 至りだ = đến cực điểm (vui/buồn)."
+  },
+  {
+    "id": 129,
+    "part": 4,
+    "prefix": "大事な書類",
+    "suffix": "、不注意極まりない。",
+    "choices": [
+      "てしまう",
+      "なくし",
+      "とは",
+      "を"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "大事な書類をなくしてしまうとは、不注意極まりない。",
+    "meaning": "Đánh mất tài liệu quan trọng như thế thì đúng là cẩu thả hết sức.\nMẫu: 〜とは／〜極まりない\nBản chất: 書類をなくしてしまうとは（việc đánh mất tài liệu quan trọng thì）＋ 不注意極まりない（đúng là cẩu thả hết sức）—— とは diễn tả ngạc nhiên, phê phán.\nVてしまうとは: 'vậy mà lại…'; 極まりない = cực kỳ (mang nghĩa tiêu cực)."
+  },
+  {
+    "id": 130,
+    "part": 4,
+    "prefix": "彼の努力",
+    "suffix": "が、方法が間違っていると思う。",
+    "choices": [
+      "を",
+      "つもり",
+      "ではない",
+      "否定する"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼の努力を否定するつもりではないが、方法が間違っていると思う。",
+    "meaning": "Tôi không có ý phủ nhận nỗ lực của anh ấy, nhưng tôi nghĩ phương pháp đã sai.\nMẫu: 〜つもりはない\nBản chất: 努力を否定するつもりではない（không có ý phủ nhận nỗ lực）＋ が (nhưng) —— つもりはない diễn tả không có ý định.\nつもりはないが: tuy không có ý… nhưng…; 否定する là tha động từ nên dùng を."
+  },
+  {
+    "id": 131,
+    "part": 4,
+    "prefix": "この歴史的な発見をもたらしたのは、",
+    "suffix": "。",
+    "choices": [
+      "おいて",
+      "結束力を",
+      "ほかにはない",
+      "チームの"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この歴史的な発見をもたらしたのは、チームの結束力をおいてほかにはない。",
+    "meaning": "Điều mang lại phát hiện lịch sử này không gì khác chính là tinh thần đoàn kết của cả đội.\nMẫu: 〜をおいてほかにない\nBản chất: チームの結束力をおいてほかにはない（không gì khác ngoài tinh thần đoàn kết của cả đội） —— mẫu N1 nhấn mạnh 'chỉ có…'.\nをおいてほかにない = ngoài… ra không còn gì khác; おいて là thể て của おく."
+  },
+  {
+    "id": 132,
+    "part": 4,
+    "prefix": "この制度には、",
+    "suffix": "思われる。",
+    "choices": [
+      "と",
+      "まだ",
+      "あるもの",
+      "改善の余地が"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この制度には、まだ改善の余地があるものと思われる。",
+    "meaning": "Người ta cho rằng chế độ này vẫn còn nhiều điểm cần cải thiện.\nMẫu: 〜ものと思われる\nBản chất: まだ改善の余地がある（vẫn còn chỗ cần cải thiện）＋ ものと思われる（được cho là）—— mẫu diễn đạt suy đoán khách quan.\nものと思われる = người ta cho rằng; 改善の余地がある = còn điểm cần cải thiện."
+  },
+  {
+    "id": 133,
+    "part": 4,
+    "prefix": "アンケート結果に基づいて、",
+    "suffix": "決まった。",
+    "choices": [
+      "ことに",
+      "新しい商品",
+      "の",
+      "開発を進める"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "アンケート結果に基づいて、新しい商品の開発を進めることに決まった。",
+    "meaning": "Dựa trên kết quả khảo sát, đã quyết định sẽ đẩy mạnh phát triển sản phẩm mới.\nMẫu: 〜ことに決まる／〜に基づいて\nBản chất: 新しい商品の開発を進める（đẩy mạnh phát triển sản phẩm mới）＋ ことに決まった（đã quyết định）—— Vることに決まる là mẫu quyết định.\nことに決まる: quyết định làm gì (mang tính chính thức); に基づいて = dựa trên."
+  },
+  {
+    "id": 134,
+    "part": 4,
+    "prefix": "驚いたことに、",
+    "suffix": "笑顔で話しかけてきた。",
+    "choices": [
+      "あの",
+      "先生が",
+      "突然",
+      "厳しい"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "驚いたことに、あの厳しい先生が突然笑顔で話しかけてきた。",
+    "meaning": "Điều đáng ngạc nhiên là thầy giáo nghiêm khắc ấy đột nhiên tươi cười bắt chuyện với tôi.\nMẫu: あのN／突然\nBản chất: あの厳しい先生が（thầy giáo nghiêm khắc ấy）＋ 突然笑顔で話しかけてきた（đột nhiên tươi cười bắt chuyện）—— 驚いたことに mở đầu sự ngạc nhiên.\nあの + tính từ + N: 'cái/thầy… ấy'; 笑顔で = với nụ cười."
+  },
+  {
+    "id": 135,
+    "part": 4,
+    "prefix": "この薬が効くとしたって、",
+    "suffix": "避けられない。",
+    "choices": [
+      "副作用",
+      "リスク",
+      "は",
+      "の"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この薬が効くとしたって、副作用のリスクは避けられない。",
+    "meaning": "Cho dù thuốc này có hiệu quả đi nữa thì cũng không thể tránh khỏi nguy cơ tác dụng phụ.\nMẫu: 〜としたって\nBản chất: この薬が効くとしたって（cho dù thuốc này có hiệu quả）＋ 副作用のリスクは避けられない （cũng không tránh được nguy cơ tác dụng phụ）—— としたって = giả định nhượng bộ.\nとしたって = dù cho có…; 副作用のリスク: nguy cơ tác dụng phụ."
+  },
+  {
+    "id": 136,
+    "part": 4,
+    "prefix": "母",
+    "suffix": "、内緒でプレゼントを買った。",
+    "choices": [
+      "を",
+      "ように",
+      "と思って",
+      "驚かせる"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "母を驚かせるようにと思って、内緒でプレゼントを買った。",
+    "meaning": "Với ý nghĩ muốn làm mẹ bất ngờ, tôi đã lén mua quà tặng.\nMẫu: 〜ように（mục đích）\nBản chất: 母を驚かせるように（để làm mẹ bất ngờ）＋ と思って（với suy nghĩ đó）—— diễn đạt mục đích khi lén mua quà.\nように sau Vる diễn tả mục đích 'để mà'; câu này diễn đạt hơi gượng, tự nhiên hơn là 驚かせようと 思って."
+  },
+  {
+    "id": 137,
+    "part": 4,
+    "prefix": "このスーパーには安い果物",
+    "suffix": "も売っている。",
+    "choices": [
+      "高級な",
+      "あれば",
+      "輸入フルーツ",
+      "も"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "このスーパーには安い果物もあれば高級な輸入フルーツも売っている。",
+    "meaning": "Siêu thị này vừa có trái cây rẻ, vừa bán cả trái cây nhập khẩu cao cấp.\nMẫu: 〜もあれば〜も\nBản chất: 安い果物もあれば（vừa có trái cây rẻ）＋ 高級な輸入フルーツも売っている（vừa bán cả trái cây nhập cao cấp）—— も〜ば〜も diễn tả 'vừa… vừa…'.\nもあれば〜も: liệt kê hai mặt đối lập; ば là điều kiện."
+  },
+  {
+    "id": 138,
+    "part": 4,
+    "prefix": "彼は謝るどころか、逆に",
+    "suffix": "驚いたよ。",
+    "choices": [
+      "私が",
+      "悪い",
+      "言ってきて",
+      "とか"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼は謝るどころか、逆に私が悪いとか言ってきて驚いたよ。",
+    "meaning": "Anh ta thay vì xin lỗi lại còn nói kiểu 'là tôi sai đấy' khiến tôi bất ngờ.\nMẫu: 〜どころか／〜とか言ってくる\nBản chất: 謝るどころか（thay vì xin lỗi）＋ 逆に私が悪いとか言ってきて（lại còn nói kiểu 'là tôi sai') —— とか trích dẫn lời nói với thái độ khinh thường.\nどころか: 'thay vì…'; とか sau lời trích dẫn mang sắc thái coi thường."
+  },
+  {
+    "id": 139,
+    "part": 4,
+    "prefix": "このダイヤ",
+    "suffix": "する。",
+    "choices": [
+      "から",
+      "の指輪",
+      "100万円",
+      "は"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "このダイヤの指輪は100万円からする。",
+    "meaning": "Chiếc nhẫn kim cương này có giá từ 1 triệu yên trở lên.\nMẫu: 〜からする\nBản chất: このダイヤの指輪は（chiếc nhẫn kim cương này）＋ 100万円からする（có giá từ 1 triệu yên） —— からする diễn tả mức tối thiểu.\nNからする = từ N trở lên (giá cả, số lượng); ダイヤ = kim cương."
+  },
+  {
+    "id": 140,
+    "part": 4,
+    "prefix": "この花は",
+    "suffix": "と、咲く様子がよく分かるそうだ。",
+    "choices": [
+      "1時間",
+      "写真を",
+      "ごとに",
+      "撮る"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この花は1時間ごとに写真を撮ると、咲く様子がよく分かるそうだ。",
+    "meaning": "Nghe nói nếu chụp ảnh bông hoa này mỗi giờ một lần thì sẽ thấy rõ quá trình nó nở.\nMẫu: 〜ごとに／〜と（điều kiện）\nBản chất: 1時間ごとに写真を撮ると（nếu chụp ảnh mỗi giờ một lần）＋ 咲く様子がよく分かる（sẽ thấy rõ quá trình nở hoa）—— ごとに diễn tả khoảng cách đều đặn.\nごとに sau khoảng thời gian = 'mỗi…'; Vると: điều kiện tự nhiên."
+  },
+  {
+    "id": 141,
+    "part": 4,
+    "prefix": "新たな証拠",
+    "suffix": "余儀なくさせた。",
+    "choices": [
+      "検察に",
+      "発見が",
+      "再捜査を",
+      "の"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "新たな証拠の発見が検察に再捜査を余儀なくさせた。",
+    "meaning": "Việc phát hiện chứng cứ mới đã buộc viện kiểm sát phải tiến hành điều tra lại.\nMẫu: 〜を余儀なくされる／させる\nBản chất: 新たな証拠の発見が（việc phát hiện chứng cứ mới）＋ 検察に再捜査を余儀なくさせた（đã buộc viện kiểm sát phải điều tra lại）—— 余儀なくさせる là thể sai khiến.\n〜を余儀なくされる: bị buộc phải…; 検察 = viện kiểm sát."
+  },
+  {
+    "id": 142,
+    "part": 4,
+    "prefix": "うちの課長にかかっては、",
+    "suffix": "。",
+    "choices": [
+      "も",
+      "ミス",
+      "見逃さない",
+      "些細な"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "うちの課長にかかっては、些細なミスも見逃さない。",
+    "meaning": "Cứ để trưởng phòng tôi mà xem, lỗi nhỏ nhặt cũng không bỏ qua đâu.\nMẫu: 〜にかかっては／些細なミスも〜ない\nBản chất: うちの課長にかかっては（cứ để trưởng phòng tôi mà xem）＋ 些細なミスも見逃さない（lỗi nhỏ cũng không bỏ qua）—— にかかっては diễn tả 'vào tay ai thì…'.\nNにかかっては: 'cứ giao cho/để… thì'; 些細な = nhỏ nhặt."
+  },
+  {
+    "id": 143,
+    "part": 4,
+    "prefix": "友達にアドバイスをしたところが、",
+    "suffix": "した。",
+    "choices": [
+      "聞いて",
+      "もらえず",
+      "がっかり",
+      "全く"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "友達にアドバイスをしたところが、全く聞いてもらえずがっかりした。",
+    "meaning": "Tôi đã cho bạn lời khuyên nhưng bạn ấy hoàn toàn không nghe, khiến tôi thất vọng.\nMẫu: 〜ところが／〜てもらえず\nBản chất: アドバイスをしたところが（đã cho bạn lời khuyên nhưng）＋ 全く聞いてもらえず（hoàn toàn không được lắng nghe）＋ がっかりした（thất vọng）—— ところが diễn tả kết quả trái kỳ vọng.\nところが = nhưng (kết quả ngoài dự đoán); てもらえず = không được… (phủ định của てもらう)."
+  },
+  {
+    "id": 144,
+    "part": 4,
+    "prefix": "初めて",
+    "suffix": "、どれほど不安だったことか。",
+    "choices": [
+      "道に",
+      "海外旅行で",
+      "迷った時",
+      "の"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "初めての海外旅行で道に迷った時、どれほど不安だったことか。",
+    "meaning": "Lần đầu đi du lịch nước ngoài mà bị lạc đường, lúc ấy mới thấy lo lắng biết chừng nào!\nMẫu: 初めてのN; どれほど〜ことか (cảm thán)\nBản chất: Đáp án gốc 4213 đúng: 初めての海外旅行で (“trong chuyến du lịch nước ngoài đầu tiên”), 道に 迷った時 (“lúc bị lạc đường”), どれほど不安だったことか (“lo biết chừng nào”). (Nhóm trích xuất giải 2134 thiếu の sau 初めて và thừa の cuối câu — sai.)\n初めての＋N; mẫu cảm thán どれほど〜ことか luôn cần danh từ hóa (の/こと) ở cuối mệnh đề."
+  },
+  {
+    "id": 145,
+    "part": 4,
+    "prefix": "公園の",
+    "suffix": "、現在ご使用いただけません。",
+    "choices": [
+      "故障中",
+      "は",
+      "につき",
+      "トイレ"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "公園のトイレは故障中につき、現在ご使用いただけません。",
+    "meaning": "Vì nhà vệ sinh trong công viên đang hỏng nên hiện tại quý khách không thể sử dụng.\nMẫu: 〜につき\nBản chất: 「トイレは故障中」là mệnh đề chính, 「につき」chỉ lý do đứng cuối mệnh đề, nối với câu sau.\n〜につき là cách nói lý do trang trọng (văn bản thông báo), tương đương ために/ので nhưng cứng hơn."
+  },
+  {
+    "id": 146,
+    "part": 4,
+    "prefix": "弁護士たるものは、依頼人の",
+    "suffix": "だ。",
+    "choices": [
+      "利益より",
+      "も",
+      "優先すべき",
+      "法の正義を"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "弁護士たるものは、依頼人の利益よりも法の正義を優先すべきだ。",
+    "meaning": "Đã là luật sư thì phải ưu tiên công lý của pháp luật hơn cả lợi ích của thân chủ.\nMẫu: 〜たるもの\nBản chất: Cấu trúc so sánh「AよりもBを優先する」cố định: 「利益よりも」mở đầu vế so sánh, 「法の正 義を」là tân ngữ của 「優先すべき」.\n〜たるもの (đã là X thì phải...) là mẫu N1 chỉ tư cách/nghĩa vụ nghề nghiệp; hay nhầm với たるや."
+  },
+  {
+    "id": 147,
+    "part": 4,
+    "prefix": "古いスマホは",
+    "suffix": "、バッテリーがすぐ切れて不便だ。",
+    "choices": [
+      "ものの",
+      "使え",
+      "する",
+      "は"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "古いスマホは使えはするものの、バッテリーがすぐ切れて不便だ。",
+    "meaning": "Điện thoại cũ thì dùng được đấy, nhưng pin hết nhanh nên bất tiện.\nMẫu: Vます＋は＋するものの\nBản chất: Mẫu nhượng bộ cố định「Vます＋は＋するものの」: 使え＋は＋する＋ものの, không thể tách rời.\n〜はするものの = tuy... nhưng (nhượng bộ nhẹ); phân biệt với 〜ものの đứng độc lập sau thể thường."
+  },
+  {
+    "id": 148,
+    "part": 4,
+    "prefix": "マラソンは辛かったけど、",
+    "suffix": "涙が出た。",
+    "choices": [
+      "最後",
+      "まで",
+      "とき",
+      "走り抜いた"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "マラソンは辛かったけど、最後まで走り抜いたとき涙が出た。",
+    "meaning": "Marathon thì vất vả thật, nhưng khi chạy một mạch đến cuối thì mình đã rơi nước mắt.\nMẫu: 〜まで＋V・〜とき\nBản chất: 「最後まで」là cụm cố định (đến tận cuối), 「走り抜いた」bổ nghĩa cho 「とき」tạo mệnh đề thời gian.\n最後まで luôn đi liền nhau; bẫy là tách 最後/まで ra xa nhau."
+  },
+  {
+    "id": 149,
+    "part": 4,
+    "prefix": "失敗にしてはじめて、",
+    "suffix": "わかる。",
+    "choices": [
+      "成功",
+      "の",
+      "が",
+      "大切さ"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "失敗にしてはじめて、成功の大切さがわかる。",
+    "meaning": "Phải thất bại rồi mới hiểu được sự quý giá của thành công.\nMẫu: 〜てはじめて\nBản chất: 「成功の大切さが」là chủ ngữ hoàn chỉnh của わかる; 「の」nối 成功 với 大切さ, 「が」đánh dấu chủ ngữ.\n〜てはじめて (phải... rồi mới...) — vế sau luôn là nhận thức/cảm xúc mới (わかる, 気づく...)."
+  },
+  {
+    "id": 150,
+    "part": 4,
+    "prefix": "彼が",
+    "suffix": "、まずありえないだろう。",
+    "choices": [
+      "約束を",
+      "破る",
+      "ことは",
+      "なんて"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼が約束を破るなんてことは、まずありえないだろう。",
+    "meaning": "Chuyện anh ta phá vỡ lời hứa thì hầu như không thể nào xảy ra.\nMẫu: 〜なんてことはない\nBản chất: Mẫu phủ định mạnh「Vる＋なんてことはない」: 約束を破る＋なんて＋ことは, thứ tự không đổi được.\nなんてことはない = không thể nào... (phủ định dứt khoát); đừng nhầm với なんてことだ (kinh ngạc)."
+  },
+  {
+    "id": 151,
+    "part": 4,
     "prefix": "どんなに",
-    "suffix": "諦めるわけにはいかない。",
-    "choices": ["途中で", "困難が", "あろうとも", "立ちはだかろうと"],
-    "order": [1, 2, 0, 3],
+    "suffix": "している。",
+    "choices": [
+      "朝ご飯だけは",
+      "必ず",
+      "食べるように",
+      "忙しくても"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "どんなに忙しくても朝ご飯だけは必ず食べるようにしている。",
+    "meaning": "Bận đến mấy thì bữa sáng mình cũng nhất định cố ăn.\nMẫu: どんなに〜ても・〜ようにしている\nBản chất: 「どんなに〜ても」mở đầu vế nhượng bộ, 「食べるようにしている」là mẫu thói quen cố gắng, đứng cuối câu.\nどんなに luôn đi với ても/でも; 〜ようにしている chỉ nỗ lực duy trì thói quen."
+  },
+  {
+    "id": 152,
+    "part": 4,
+    "prefix": "将来",
+    "suffix": "には、やりきれなさを感じる。",
+    "choices": [
+      "への",
+      "見えない",
+      "希望が",
+      "毎日"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "将来への希望が見えない毎日には、やりきれなさを感じる。",
+    "meaning": "Mình cảm thấy không chịu nổi những ngày tháng chẳng nhìn thấy chút hy vọng nào cho tương lai.\nMẫu: N＋には\nBản chất: 「将来への希望が」là chủ ngữ của 見えない, cả mệnh đề「〜見えない毎日」bổ nghĩa cho 毎日, rồi には chỉ đối tượng cảm xúc.\nChú ý への (hướng tới) khác với の đơn thuần: 将来への希望 = hy vọng hướng về tương lai."
+  },
+  {
+    "id": 153,
+    "part": 4,
+    "prefix": "彼は",
+    "suffix": "、音楽学校で講師を務めている。",
+    "choices": [
+      "バンドの",
+      "活動",
+      "かたわら",
+      "の"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼はバンドの活動のかたわら、音楽学校で講師を務めている。",
+    "meaning": "Bên cạnh hoạt động ban nhạc, anh ấy còn làm giảng viên ở trường nhạc.\nMẫu: 〜のかたわら\nBản chất: Mẫu「N＋のかたわら」: バンドの活動＋の＋かたわら — の nối danh từ với かたわら, thứ tự cố định.\n〜のかたわら = bên cạnh (việc chính)...; đừng nhầm với かたがた (nhân tiện)."
+  },
+  {
+    "id": 154,
+    "part": 4,
+    "prefix": "秘密を他人に",
+    "suffix": "が、うっかりどこかで話したかもしれない。",
+    "choices": [
+      "言った",
+      "つもり",
+      "ない",
+      "は"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "秘密を他人に言ったつもりはないが、うっかりどこかで話したかもしれない。",
+    "meaning": "Tôi không nghĩ là mình đã kể bí mật cho ai, nhưng có khi đã lỡ miệng ở đâu đó.\nMẫu: 〜つもりはない\nBản chất: Mẫu「Vた＋つもりはない」(không nghĩ là mình đã...): 言った＋つもり＋は＋ない — は chen giữa để nhấn mạnh phủ định.\n〜つもりはない khác 〜つもりだ (dự định); は ở đây có tác dụng nhấn mạnh, không thể bỏ."
+  },
+  {
+    "id": 155,
+    "part": 4,
+    "prefix": "故郷の写真を見るたびに、故郷",
+    "suffix": "よみがえってくる。",
+    "choices": [
+      "思い出が",
+      "子供の",
+      "楽しい",
+      "頃の"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "故郷の写真を見るたびに、故郷子供の頃の楽しい思い出がよみがえってくる。",
+    "meaning": "Mỗi lần nhìn ảnh quê hương, những kỷ niệm vui thời thơ ấu lại ùa về.\nMẫu: 〜たびに\nBản chất: Chuỗi bổ nghĩa lồng nhau: 子供の→頃の→楽しい→思い出が (chủ ngữ của よみがえってくる).\nKhi nhiều mảnh bổ nghĩa xếp chồng, hãy tìm danh từ trung tâm (思い出) rồi ráp ngược từ trong ra."
+  },
+  {
+    "id": 156,
+    "part": 4,
+    "prefix": "大切な人への感謝の気持ちは、",
+    "suffix": "深いものだ。",
+    "choices": [
+      "ほど",
+      "言葉を",
+      "伝えきれない",
+      "尽くしても"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "大切な人への感謝の気持ちは、言葉を尽くしても伝えきれないほど深いものだ。",
+    "meaning": "Lòng biết ơn với người quan trọng sâu sắc đến mức có dùng hết lời lẽ cũng không thể truyền tải hết được.\nMẫu: 〜ても〜きれないほど\nBản chất: Cấu trúc「〜ても〜きれない＋ほど」: 言葉を尽くしても (dù dùng hết lời) ＋伝えきれない (cũng không truyền hết) ＋ほど (đến mức).\n〜きれない (không thể... hết) hay đi với ても/いくら〜ても để nhấn mạnh giới hạn."
+  },
+  {
+    "id": 157,
+    "part": 4,
+    "prefix": "彼はいつも忙しそうだが、",
+    "suffix": "いないと噂だ。",
+    "choices": [
+      "して",
+      "仕事",
+      "仕事は",
+      "らしい"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼はいつも忙しそうだが、仕事らしい仕事はしていないと噂だ。",
+    "meaning": "Anh ta lúc nào trông cũng bận rộn, nhưng nghe đồn là chẳng làm được việc gì cho ra hồn.\nMẫu: NらしいN\nBản chất: Mẫu「NらしいN」(việc ra việc): 仕事らしい＋仕事は＋して＋いない — らしい không thể đứng cạnh と nên loại mọi cách ráp khác.\nNらしいN = N đúng nghĩa/đàng hoàng (仕事らしい仕事: công việc cho ra công việc); bẫy là đọc ら しい thành trợ từ nghe nói."
+  },
+  {
+    "id": 158,
+    "part": 4,
+    "prefix": "試験中にカンニングしようものなら、",
+    "suffix": "ルールだ。",
+    "choices": [
+      "すぐに",
+      "になる",
+      "不合格",
+      "という"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "試験中にカンニングしようものなら、すぐに不合格になるというルールだ。",
+    "meaning": "Nếu mà dám quay cóp trong giờ thi thì theo quy định sẽ bị đánh trượt ngay lập tức.\nMẫu: 〜ようものなら\nBản chất: Vế hệ quả: すぐに＋不合格に＋なる (ngay lập tức bị đánh trượt), rồi というルールだ danh từ hóa toàn bộ.\n〜ようものなら (nếu mà dám...) — vế sau luôn là hậu quả nặng nề, mang tính răn đe."
+  },
+  {
+    "id": 159,
+    "part": 4,
+    "prefix": "エアコンの故障",
+    "suffix": "ご報告します。",
+    "choices": [
+      "次第を",
+      "により",
+      "教室が",
+      "変更された"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "エアコンの故障により教室が変更された次第をご報告します。",
+    "meaning": "Xin báo cáo rằng do điều hòa bị hỏng nên phòng học đã được thay đổi.\nMẫu: 〜により・〜次第\nBản chất: 故障により (do sự cố) mở đầu lý do, 教室が変更された là mệnh đề bị động, 次第を danh từ hóa toàn bộ sự việc.\n〜次第です/をご報告します là mẫu văn bản hành chính N1: báo cáo sự việc đã xảy ra."
+  },
+  {
+    "id": 160,
+    "part": 4,
+    "prefix": "あの太った猫は",
+    "suffix": "を食べるので、もう10キロを超えてしまった。",
+    "choices": [
+      "毎日",
+      "も",
+      "3回",
+      "ご飯"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "あの太った猫は毎日3回もご飯を食べるので、もう10キロを超えてしまった。",
+    "meaning": "Con mèo mập kia ngày ăn tận 3 bữa cơm nên giờ đã hơn 10 ký rồi.\nMẫu: 数量＋も\nBản chất: 毎日＋3回＋も (tận 3 lần mỗi ngày) — も đứng sau số lượng để nhấn mạnh 'nhiều', rồi ご飯を食 べる.\nも sau số lượng = nhấn mạnh số nhiều (3回も: tận 3 lần); khác với も liệt kê."
+  },
+  {
+    "id": 161,
+    "part": 5,
+    "prefix": "父が休みの日にも",
+    "suffix": "困っている。",
+    "choices": [
+      "くれなくて",
+      "ゲーム",
+      "やらせて",
+      "を"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "父が休みの日にもゲームをやらせてくれなくて困っている。",
+    "meaning": "Bố chẳng cho chơi game ngay cả vào ngày nghỉ, thật khổ.\nMẫu: 〜させてくれない\nBản chất: やらせてくれない (không cho chơi) là cụm cố định: ゲームを + やらせて + くれなくて. 散々 bổ nghĩa cho cả cụm.\nMẹo: 〜させてくれない luôn đi liền nhau, đừng tách くれなくて ra xa やらせて."
+  },
+  {
+    "id": 162,
+    "part": 5,
+    "prefix": "あなた",
+    "suffix": "はない、メールの通知に気づかなかった。",
+    "choices": [
+      "つもり",
+      "を",
+      "した",
+      "無視"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "あなたを無視したつもりはない、メールの通知に気づかなかった。",
+    "meaning": "Tôi không hề có ý phớt lờ bạn đâu, chỉ là không để ý thông báo mail thôi.\nMẫu: 〜つもりはない\nBản chất: 無視したつもりはない (không có ý phớt lờ) là mẫu cố định: を + 無視 + した + つもりはない.\nMẹo: つもりはない luôn đứng cuối, trước nó phải là động từ thể た."
+  },
+  {
+    "id": 163,
+    "part": 5,
+    "prefix": "あの事故に遭って以来、自転車に",
+    "suffix": "。",
+    "choices": [
+      "怖さを感じる",
+      "たびに",
+      "ようになった",
+      "乗る"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "あの事故に遭って以来、自転車に乗るたびに怖さを感じるようになった。",
+    "meaning": "Từ sau vụ tai nạn đó, cứ mỗi lần đi xe đạp là tôi lại thấy sợ.\nMẫu: 〜たびに / 〜ようになった\nBản chất: 乗るたびに (mỗi lần đi xe) là cụm cố định; 怖さを感じるようになった (trở nên thấy sợ) khép câu.\nMẹo: たびに luôn đi ngay sau động từ thể từ điển."
+  },
+  {
+    "id": 164,
+    "part": 5,
+    "prefix": "昨日は会議",
+    "suffix": "暇もなかった。",
+    "choices": [
+      "昼食をとる",
+      "やら",
+      "で",
+      "来客対応やら"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "昨日は会議やら来客対応やらで昼食をとる暇もなかった。",
+    "meaning": "Hôm qua nào là họp hành nào là tiếp khách, đến thời gian ăn trưa cũng chẳng có.\nMẫu: 〜やら〜やらで (nào là… nào là…)\nBản chất: Đáp án gốc 2431 đúng: 会議やら来客対応やらで (“nào là họp hành, nào là tiếp khách…”); 昼食 をとる暇もなかった (“đến bữa trưa cũng không có thời gian ăn”). (Nhóm trích xuất giải 3412 đặt やら sau 昼食をとる — sai, やら chỉ đi với danh từ.)\nやら luôn đi thành cặp やら〜やら, gắn vào danh từ; やらで vừa liệt kê vừa nối nguyên nhân."
+  },
+  {
+    "id": 165,
+    "part": 5,
+    "prefix": "スマホの",
+    "suffix": "、迷わず目的地に着ける。",
+    "choices": [
+      "あれば",
+      "道を",
+      "聞かずとも",
+      "地図が"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "スマホの地図があれば道を聞かずとも、迷わず目的地に着ける。",
+    "meaning": "Có bản đồ trên điện thoại thì dù không hỏi đường cũng đến nơi không lạc.\nMẫu: 〜ずとも\nBản chất: 地図があれば (nếu có bản đồ) là điều kiện; 道を聞かずとも (dù không hỏi đường) là mẫu 〜ずと も = dù không.\nMẹo: ずとも = なくても, luôn đi với động từ phủ định thể ない bỏ ない."
+  },
+  {
+    "id": 166,
+    "part": 5,
+    "prefix": "より",
+    "suffix": "べく、私たちは努力しなければならない。",
+    "choices": [
+      "築く",
+      "よい",
+      "を",
+      "社会"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "よりよい社会を築くべく、私たちは努力しなければならない。",
+    "meaning": "Để xây dựng một xã hội tốt đẹp hơn, chúng ta phải nỗ lực.\nMẫu: 〜べく\nBản chất: よりよい社会を (một xã hội tốt đẹp hơn) là tân ngữ; 築くべく (để xây dựng) là mẫu mục đích trang trọng.\nMẹo: べく chỉ đi với động từ thể từ điển, nghĩa như ために nhưng trang trọng hơn."
+  },
+  {
+    "id": 167,
+    "part": 5,
+    "prefix": "大学院に進学するうえは、早く研究",
+    "suffix": "進める必要がある。",
+    "choices": [
+      "準備を",
+      "を",
+      "決めて",
+      "テーマ"
+    ],
+    "order": [
+      3,
+      1,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "大学院に進学するうえは、早く研究テーマを決めて準備を進める必要がある。",
+    "meaning": "Một khi đã quyết học lên cao học thì phải sớm chốt đề tài nghiên cứu và tiến hành chuẩn bị.\nMẫu: 〜うえは\nBản chất: 研究テーマを決めて (quyết định đề tài rồi) là cụm cố định; うえは (một khi đã) đòi hỏi quyết tâm ở vế sau.\nMẹo: うえは luôn đi với vế sau thể hiện quyết tâm/nghĩa vụ (必要がある, なければならない)."
+  },
+  {
+    "id": 168,
+    "part": 5,
+    "prefix": "権力を",
+    "suffix": "、彼は友をも裏切った。",
+    "choices": [
+      "手",
+      "入れ",
+      "んがため",
+      "に"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "権力を手に入れんがため、彼は友をも裏切った。",
+    "meaning": "Để giành lấy quyền lực, anh ta đã phản bội cả bạn bè.\nMẫu: 〜んがため\nBản chất: 手に入れんがため (để giành được) là mẫu mục đích cổ/trang trọng: 手 + に + 入れ + んがため.\nMẹo: んがため = がために, chỉ đi sau động từ thể từ điển, văn viết trang trọng."
+  },
+  {
+    "id": 169,
+    "part": 5,
+    "prefix": "この作品の価値を、",
+    "suffix": "すぎることはないだろう。",
+    "choices": [
+      "評価し",
+      "いくら",
+      "評価しても",
+      "高く"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この作品の価値を、いくら高く評価しても評価しすぎることはないだろう。",
+    "meaning": "Giá trị của tác phẩm này, dù đánh giá cao đến đâu cũng không thể gọi là quá lời.\nMẫu: いくら〜ても / 〜すぎることはない\nBản chất: いくら高く評価しても (dù đánh giá cao đến mấy) là mẫu nhượng bộ; 評価しすぎることはない (không thể đánh giá quá cao) khép câu.\nMẹo: いくら〜ても luôn cần ても/でも ở vế nhượng bộ."
+  },
+  {
+    "id": 170,
+    "part": 5,
+    "prefix": "彼の方法が",
+    "suffix": "一概に決められない。",
+    "choices": [
+      "は",
+      "最善",
+      "どうか",
+      "か"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼の方法が最善かどうかは一概に決められない。",
+    "meaning": "Cách làm của anh ấy có phải tốt nhất không thì không thể kết luận chung chung được.\nMẫu: 〜かどうかは\nBản chất: 最善かどうかは (liệu có phải tốt nhất không) là câu hỏi gián tiếp làm chủ ngữ; は đứng sau か.\nMẹo: かどうかは là bộ ba cố định, đừng tách か khỏi は."
+  },
+  {
+    "id": 171,
+    "part": 5,
+    "prefix": "ここは工事現場だから、",
+    "suffix": "と看板に書いてある。",
+    "choices": [
+      "関係者",
+      "入っては",
+      "以外は",
+      "ならぬ"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "ここは工事現場だから、関係者以外は入ってはならぬと看板に書いてある。",
+    "meaning": "Vì đây là công trường nên biển ghi 'ngoài người có phận sự không được vào'.\nMẫu: 〜てはならぬ\nBản chất: 関係者以外は (ngoài người có phận sự) là chủ ngữ; 入ってはならぬ (không được vào) là mẫu cấm đoán cổ.\nMẹo: てはならぬ = てはいけない, văn phong biển báo/quy định."
+  },
+  {
+    "id": 172,
+    "part": 5,
+    "prefix": "皆様からの",
+    "suffix": "、心強い限りです。",
+    "choices": [
+      "励まし",
+      "を",
+      "いただき",
+      "温かい"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "皆様からの温かい励ましをいただき、心強い限りです。",
+    "meaning": "Nhận được sự động viên ấm áp của mọi người, tôi vô cùng vững tâm.\nMẫu: 〜限りだ\nBản chất: 温かい励ましをいただき (nhận được sự động viên ấm áp) là cụm kính ngữ; 心強い限りです (vô cùng vững tâm) khép câu.\nMẹo: 限りです đi sau tính từ-na/cụm danh từ, nghĩa 'vô cùng'."
+  },
+  {
+    "id": 173,
+    "part": 5,
+    "prefix": "この状況が",
+    "suffix": "考えられないだろう。",
+    "choices": [
+      "すぐに",
+      "とは",
+      "まず",
+      "好転する"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この状況がすぐに好転するとはまず考えられないだろう。",
+    "meaning": "Khó mà nghĩ rằng tình hình này sẽ sớm cải thiện được.\nMẫu: 〜とは考えられない\nBản chất: すぐに好転する (sớm cải thiện) là mệnh đề; とはまず考えられない (khó mà nghĩ rằng) là mẫu phủ định suy đoán.\nMẹo: とは luôn đứng trước động từ suy nghĩ phủ định (思えない, 考えられない)."
+  },
+  {
+    "id": 174,
+    "part": 5,
+    "prefix": "スーパーで卵や",
+    "suffix": "帰った。",
+    "choices": [
+      "毎日必要な",
+      "といった",
+      "食材を買って",
+      "牛乳"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "スーパーで卵や牛乳といった毎日必要な食材を買って帰った。",
+    "meaning": "Tôi đã mua những thực phẩm cần hàng ngày như trứng với sữa ở siêu thị rồi về.\nMẫu: 〜や〜といった\nBản chất: 卵や牛乳といった (như trứng với sữa) liệt kê ví dụ; 毎日必要な食材を買って帰った khép câu.\nMẹo: といった đứng sau danh sách ví dụ, nghĩa 'những thứ như'."
+  },
+  {
+    "id": 175,
+    "part": 5,
+    "prefix": "毎日30分の",
+    "suffix": "、日本語の上達は難しい。",
+    "choices": [
+      "勉強",
+      "さえ",
+      "ようでは",
+      "続けられない"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "毎日30分の勉強さえ続けられないようでは、日本語の上達は難しい。",
+    "meaning": "Cứ như thế này, đến 30 phút học mỗi ngày còn không duy trì nổi thì khó mà tiến bộ tiếng Nhật.\nMẫu: 〜さえ〜ないようでは\nBản chất: 勉強さえ続けられない (đến việc học còn không duy trì nổi) là mẫu nhấn mạnh tối thiểu; ようで は đưa ra điều kiện phán xét.\nMẹo: さえ + phủ định = 'đến... còn không', ようでは = 'cứ như thế này thì'."
+  },
+  {
+    "id": 176,
+    "part": 5,
+    "prefix": "学生は学校のルールを",
+    "suffix": "厳しく言った。",
+    "choices": [
+      "と",
+      "ねばならぬ",
+      "校長が",
+      "守ら"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "学生は学校のルールを守らねばならぬと校長が厳しく言った。",
+    "meaning": "Hiệu trưởng đã nghiêm khắc nói rằng học sinh phải tuân thủ nội quy trường.\nMẫu: 〜ねばならぬ\nBản chất: 守らねばならぬ (phải tuân thủ) là mẫu nghĩa vụ cổ; と dẫn lời nói của 校長が.\nMẹo: ねばならぬ = なければならない, thể ない bỏ ない + ねばならぬ."
+  },
+  {
+    "id": 177,
+    "part": 5,
+    "prefix": "駅から",
+    "suffix": "、このアパートは人気が高い。",
+    "choices": [
+      "あって",
+      "近い",
+      "も",
+      "こと"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "駅から近いこともあって、このアパートは人気が高い。",
+    "meaning": "Một phần vì gần ga nên căn hộ này rất được ưa chuộng.\nMẫu: 〜こともあって\nBản chất: 近いこともあって (một phần vì gần) là mẫu nêu lý do phụ; 駅から近い là cụm cố định.\nMẹo: こともあって = 'một phần vì', nhẹ hơn から/ので."
+  },
+  {
+    "id": 178,
+    "part": 5,
+    "prefix": "彼はうそをつき続け、",
+    "suffix": "。",
+    "choices": [
+      "信用されなくなる",
+      "も",
+      "始末だ",
+      "誰から"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼はうそをつき続け、誰からも信用されなくなる始末だ。",
+    "meaning": "Anh ta cứ nói dối mãi, kết cục là chẳng còn ai tin nữa.\nMẫu: 〜始末だ\nBản chất: 誰からも信用されなくなる (không được ai tin nữa) là kết quả; 始末だ (kết cục là) khép câu với nghĩa tiêu cực.\nMẹo: 始末だ luôn mang nghĩa tiêu cực 'rốt cuộc thành ra'."
+  },
+  {
+    "id": 179,
+    "part": 5,
+    "prefix": "空が",
+    "suffix": "予測するにかたくない。",
+    "choices": [
+      "見れば",
+      "様子を",
+      "雨が降ることは",
+      "暗くなってきた"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "空が暗くなってきた様子を見れば雨が降ることは予測するにかたくない。",
+    "meaning": "Nhìn vẻ trời đang tối dần thì không khó để đoán trời sẽ mưa.\nMẫu: 〜にかたくない\nBản chất: 暗くなってきた様子を見れば (nhìn vẻ trời tối dần) là điều kiện; 雨が降ることは予測するにかたく ない (không khó để dự đoán) là mẫu đánh giá.\nMẹo: にかたくない = 'không khó để', đi sau động từ thể từ điển."
+  },
+  {
+    "id": 180,
+    "part": 5,
+    "prefix": "この薬の",
+    "suffix": "、治療方針を変更する。",
+    "choices": [
+      "効果",
+      "いかん",
+      "は",
+      "によって"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "この薬の効果いかんによっては、治療方針を変更する。",
+    "meaning": "Tùy vào hiệu quả của thuốc này ra sao mà sẽ thay đổi phương hướng điều trị.\nMẫu: 〜いかんによって(は)\nBản chất: 効果いかんによっては (tùy vào hiệu quả thế nào) là mẫu điều kiện trang trọng; によっては cần は.\nMẹo: いかん = 如何 (thế nào), chỉ dùng trong văn viết trang trọng."
+  },
+  {
+    "id": 181,
+    "part": 5,
+    "prefix": "この小説は、",
+    "suffix": "描き出している。",
+    "choices": [
+      "現代社会",
+      "ものの",
+      "なる",
+      "歪みを"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この小説は、現代社会なるものの歪みを描き出している。",
+    "meaning": "(Câu gượng do lỗi đề) Tiểu thuyết này khắc họa những méo mó của cái gọi là xã hội hiện đại. 検品注記 Câu này có dấu hiệu lỗi in trong đề gốc — xem phần 本質.\nMẫu: NGHI VẤN ĐỀ GỐC — Nなるもの (văn chương)\nBản chất: NGHI VẤN ĐỀ GỐC: đáp án gốc 1324 cho ra「現代社会なるものの歪みを」— Nなるもの (“những gì thuộc về N”) là cách nói văn chương cổ, cả câu rất gượng. Gần chắc đề gốc thiếu trợ từ の: câu tự nhiên phải là「現代社会の歪みを描き出している」. Không nên học thuộc câu này.\nNなるもの là văn chương (vd 自然なるもの); văn nói/viết thường dùng NのN."
+  },
+  {
+    "id": 182,
+    "part": 5,
+    "prefix": "この本が人生で最も",
+    "suffix": "といっても過言ではない。",
+    "choices": [
+      "影響",
+      "受けた",
+      "一冊だ",
+      "を"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この本が人生で最も影響を受けた一冊だといっても過言ではない。",
+    "meaning": "Nói cuốn sách này là cuốn ảnh hưởng đến đời tôi nhất cũng không ngoa.\nMẫu: 〜といっても過言ではない\nBản chất: 影響を受けた一冊だ (cuốn sách chịu ảnh hưởng nhiều nhất) là cụm cố định: 影響 + を + 受けた + 一冊だ.\nMẹo: といっても過言ではない = 'nói... cũng không ngoa', mẫu khen ngợi trang trọng."
+  },
+  {
+    "id": 183,
+    "part": 5,
+    "prefix": "このマンションの住人は、",
+    "suffix": "だそうだ。",
+    "choices": [
+      "の",
+      "社長",
+      "ぞろい",
+      "有名企業"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "このマンションの住人は、有名企業の社長ぞろいだそうだ。",
+    "meaning": "Nghe nói cư dân chung cư này toàn là giám đốc các công ty nổi tiếng.\nMẫu: 〜ぞろい\nBản chất: 有名企業の社長ぞろい (toàn là giám đốc công ty nổi tiếng) là mẫu liệt kê đồng loại: NのNぞろい.\nMẹo: ぞろい = 'toàn là', mang sắc thái hơi mỉa mai hoặc ngưỡng mộ."
+  },
+  {
+    "id": 184,
+    "part": 5,
+    "prefix": "大好きな",
+    "suffix": "当たり、嬉しくてたまらない。",
+    "choices": [
+      "が",
+      "アイドル",
+      "コンサートチケット",
+      "の"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "大好きなアイドルのコンサートチケットが当たり、嬉しくてたまらない。",
+    "meaning": "Trúng được vé concert của idol mình yêu thích, vui không chịu nổi.\nMẫu: 〜てたまらない\nBản chất: アイドルのコンサートチケットが当たり (trúng vé concert của idol) là cụm cố định; てたまらな い diễn tả cảm xúc không chịu nổi.\nMẹo: てたまらない đi sau động từ thể て, nghĩa '... không chịu được'."
+  },
+  {
+    "id": 185,
+    "part": 5,
+    "prefix": "その話はここで終わり",
+    "suffix": "続きがあった。",
+    "choices": [
+      "かと思いきや",
+      "実は",
+      "驚くべき",
+      "さらに"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "その話はここで終わりかと思いきや実はさらに驚くべき続きがあった。",
+    "meaning": "Tưởng câu chuyện đã kết thúc ở đây, ai ngờ thực ra còn có đoạn tiếp theo đáng kinh ngạc hơn.\nMẫu: 〜かと思いきや\nBản chất: 終わりかと思いきや (tưởng đã hết nhưng) là mẫu đảo ngược dự đoán; 実はさらに驚くべき続き があった khép câu.\nMẹo: かと思いきや luôn có vế sau trái với dự đoán ở vế trước."
+  },
+  {
+    "id": 186,
+    "part": 5,
+    "prefix": "子育ての悩みは、あなた",
+    "suffix": "よ。みんな通る道だ。",
+    "choices": [
+      "ではない",
+      "に",
+      "こと",
+      "限った"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "子育ての悩みは、あなたに限ったことではないよ。みんな通る道だ。",
+    "meaning": "Nỗi lo nuôi con không chỉ riêng mình bạn đâu. Ai cũng phải trải qua thôi.\nMẫu: 〜に限ったことではない\nBản chất: あなたに限ったことではない (không chỉ riêng bạn) là mẫu cố định: に + 限った + こと + ではな い.\nMẹo: に限ったことではない = 'không chỉ...', dùng để an ủi."
+  },
+  {
+    "id": 187,
+    "part": 5,
+    "prefix": "チームワークの",
+    "suffix": "成功させた。",
+    "choices": [
+      "力",
+      "を",
+      "困難なプロジェクトを",
+      "もって"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "チームワークの力をもって困難なプロジェクトを成功させた。",
+    "meaning": "Bằng sức mạnh đoàn kết, chúng tôi đã làm cho dự án khó khăn thành công.\nMẫu: 〜をもって\nBản chất: 力をもって (bằng sức mạnh) là mẫu chỉ phương tiện trang trọng; 困難なプロジェクトを成功さ せた khép câu.\nMẹo: をもって = 'bằng/với', văn viết trang trọng (thay cho で)."
+  },
+  {
+    "id": 188,
+    "part": 5,
+    "prefix": "先輩の経験談を頼りに、",
+    "suffix": "をした。",
+    "choices": [
+      "大学受験",
+      "面接の",
+      "の",
+      "対策練習"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "先輩の経験談を頼りに、大学受験の面接の対策練習をした。",
+    "meaning": "Dựa vào kinh nghiệm của các anh chị khóa trên, tôi đã luyện対策 cho vòng phỏng vấn thi đại học.\nMẫu: 〜を頼りに\nBản chất: 大学受験の面接の対策練習 (luyện対策 phỏng vấn thi đại học) xếp theo trật tự bổ nghĩa từ lớn đến nhỏ.\nMẹo: を頼りに = 'dựa vào', vế sau là hành động."
+  },
+  {
+    "id": 189,
+    "part": 5,
+    "prefix": "基礎が",
+    "suffix": "、応用を論ずるべくもない。",
+    "choices": [
+      "者に",
+      "しっかり",
+      "いない",
+      "して"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "基礎がしっかりしていない者に、応用を論ずるべくもない。",
+    "meaning": "Kẻ mà nền tảng còn chưa vững thì không thể nào bàn đến ứng dụng.\nMẫu: 〜べくもない\nBản chất: しっかりしていない者に (kẻ mà nền tảng không vững) là cụm cố định; べくもない (không thể nào) khép câu.\nMẹo: べくもない = 'không thể nào', mang nghĩa phủ định mạnh."
+  },
+  {
+    "id": 190,
+    "part": 5,
+    "prefix": "雨が",
+    "suffix": "、明日のイベントは予定通り行う。",
+    "choices": [
+      "降る",
+      "別",
+      "だが",
+      "なら"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "雨が降るなら別だが、明日のイベントは予定通り行う。",
+    "meaning": "Nếu mưa thì là chuyện khác, chứ sự kiện ngày mai vẫn tiến hành như dự định.\nMẫu: 〜なら別だが\nBản chất: 雨が降るなら別だが (nếu mưa thì là chuyện khác) là mẫu nhượng bộ cố định; vế sau khẳng định kế hoạch.\nMẹo: なら別だが = 'nếu... thì đành chịu, nhưng...', dùng khi vẫn làm theo kế hoạch."
+  },
+  {
+    "id": 191,
+    "part": 5,
+    "prefix": "彼女は",
+    "suffix": "だけど、本当かな。",
+    "choices": [
+      "忙しくて",
+      "もない",
+      "食事する暇",
+      "とやら"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼女は忙しくて食事する暇もないとやらだけど、本当かな。",
+    "meaning": "Nghe nói cô ấy bận đến mức không có cả thời gian ăn, không biết có thật không.\nMẫu: 〜とやら\nBản chất: 食事する暇もない (đến thời gian ăn còn không có) là cụm cố định; とやら (nghe nói) dẫn lời đồn.\nMẹo: とやら = 'nghe nói là', mang sắc thái hoài nghi."
+  },
+  {
+    "id": 192,
+    "part": 5,
+    "prefix": "こんなに褒められて、",
+    "suffix": "なんてありえない。",
+    "choices": [
+      "ない",
+      "照れくさく",
+      "も",
+      "何とも"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "こんなに褒められて、照れくさくも何ともないなんてありえない。",
+    "meaning": "Được khen nhiều thế này mà bảo chẳng ngượng chút nào thì không thể tin được.\nMẫu: 〜も何ともない\nBản chất: 照れくさくも何ともない (chẳng ngượng ngùng gì cả) là mẫu phủ định nhấn mạnh: adj + も + 何 ともない.\nMẹo: 〜も何ともない = 'chẳng... chút nào', phủ định toàn diện."
+  },
+  {
+    "id": 193,
+    "part": 5,
+    "prefix": "細部",
+    "suffix": "だ。",
+    "choices": [
+      "に至るまで",
+      "仕上げられた",
+      "完璧に",
+      "作品"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "細部に至るまで完璧に仕上げられた作品だ。",
+    "meaning": "Đó là tác phẩm được hoàn thiện một cách hoàn hảo cho đến từng chi tiết nhỏ.\nMẫu: 〜に至るまで\nBản chất: 細部に至るまで (cho đến từng chi tiết nhỏ) là mẫu nhấn mạnh phạm vi; 完璧に仕上げられた作 品だ khép câu.\nMẹo: に至るまで = 'cho đến cả', nhấn mạnh mức độ triệt để."
+  },
+  {
+    "id": 194,
+    "part": 5,
+    "prefix": "海外旅行",
+    "suffix": "にしたことはない。",
+    "choices": [
+      "には",
+      "に",
+      "保険",
+      "入る"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "海外旅行には保険に入るにしたことはない。",
+    "meaning": "(Câu lỗi in) Về du lịch nước ngoài, tôi chưa bao giờ quyết định mua bảo hiểm. 検品注記 Câu này có dấu hiệu lỗi in trong đề gốc — xem phần 本質.\nMẫu: NGHI VẤN ĐỀ GỐC — Vるにした (thiếu こと/の)\nBản chất: NGHI VẤN ĐỀ GỐC: đáp án gốc 1324 cho ra「保険に入るにしたことはない」— Vるにした thiếu こと/の để danh từ hóa (đúng phải là「入ることにしたことはない」hoặc「入ったことはない」). Gần chắc lỗi in. Không nên học thuộc câu này.\nVることにする = quyết định làm V; đừng nhầm với Vたことがある."
+  },
+  {
+    "id": 195,
+    "part": 5,
+    "prefix": "彼女が風邪を",
+    "suffix": "した。",
+    "choices": [
+      "引いたとかで",
+      "約束していた",
+      "急にキャンセル",
+      "食事会を"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼女が風邪を引いたとかで約束していた食事会を急にキャンセルした。",
+    "meaning": "Cô ấy bảo là bị cảm nên đã đột ngột hủy buổi tiệc đã hẹn trước.\nMẫu: 〜とかで\nBản chất: 引いたとかで (bảo là bị cảm) nêu lý do nghe được; 約束していた食事会を急にキャンセルした khép câu.\nMẹo: とかで = 'bảo là... nên', lý do không chắc chắn."
+  },
+  {
+    "id": 196,
+    "part": 5,
+    "prefix": "電車に乗った瞬間、",
+    "suffix": "に気づいて焦り出した。",
+    "choices": [
+      "を",
+      "忘れた",
+      "こと",
+      "宿題"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "電車に乗った瞬間、宿題を忘れたことに気づいて焦り出した。",
+    "meaning": "Vừa lên tàu, tôi nhận ra mình đã quên bài tập ở nhà và cuống cuồng lên.\nMẫu: 〜ことに気づく\nBản chất: 宿題を忘れたこと (việc quên bài tập) danh từ hóa bằng こと; に気づいて焦り出した khép câu.\nMẹo: Vたことに気づく = 'nhận ra rằng đã...', mẫu N1 quen thuộc."
+  },
+  {
+    "id": 197,
+    "part": 5,
+    "prefix": "このコンサートは",
+    "suffix": "ことができる。",
+    "choices": [
+      "無料で参加する",
+      "年齢",
+      "にかかわらず",
+      "誰でも"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "このコンサートは年齢にかかわらず誰でも無料で参加することができる。",
+    "meaning": "Buổi concert này, bất kể tuổi tác ai cũng có thể tham gia miễn phí.\nMẫu: 〜にかかわらず (bất kể)\nBản chất: Đáp án gốc 2341 đúng và là thứ tự chuẩn: 年齢にかかわらず誰でも (“bất kể tuổi tác, ai cũng…”) — にかかわらず thường đứng trước cụm nó bổ nghĩa.\nにかかわらず = “bất kể”, luôn đi sau danh từ; thứ tự chuẩn là Nにかかわらず＋誰でも."
+  },
+  {
+    "id": 198,
+    "part": 5,
+    "prefix": "彼は日本語が",
+    "suffix": "、日本人の格好をしている。",
+    "choices": [
+      "話せ",
+      "ない",
+      "くせに",
+      "ほとんど"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼は日本語がほとんど話せないくせに、日本人の格好をしている。",
+    "meaning": "Tiếng Nhật thì hầu như chẳng nói được, vậy mà ăn mặc cứ như người Nhật.\nMẫu: 〜くせに\nBản chất: ほとんど話せないくせに (dù hầu như không nói được) là mẫu chỉ trích nhẹ; くせに đòi hỏi vế trước là sự thật đáng chê.\nMẹo: くせに mang sắc thái trách móc, khác với のに trung tính."
+  },
+  {
+    "id": 199,
+    "part": 5,
+    "prefix": "過去の失敗を",
+    "suffix": "で大きな効果を発揮した。",
+    "choices": [
+      "踏まえた",
+      "対策",
+      "今回の災害",
+      "が"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "過去の失敗を踏まえた対策が今回の災害で大きな効果を発揮した。",
+    "meaning": "Các biện pháp rút ra từ thất bại quá khứ đã phát huy hiệu quả lớn trong thảm họa lần này.\nMẫu: 〜を踏まえた\nBản chất: 過去の失敗を踏まえた対策 (biện pháp dựa trên thất bại quá khứ) là cụm cố định; が今回の災害 で大きな効果を発揮した khép câu.\nMẹo: を踏まえた = 'dựa trên', văn viết trang trọng."
+  },
+  {
+    "id": 200,
+    "part": 5,
+    "prefix": "環境保護を",
+    "suffix": "が進められた。",
+    "choices": [
+      "前提",
+      "として",
+      "新しい",
+      "工場の建設計画"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "star": 2,
+    "answer": 2,
+    "full_sentence": "環境保護を前提として新しい工場の建設計画が進められた。",
+    "meaning": "Kế hoạch xây dựng nhà máy mới đã được tiến hành với tiền đề là bảo vệ môi trường.\nMẫu: 〜を前提として\nBản chất: 環境保護を前提として (lấy bảo vệ môi trường làm tiền đề) là mẫu cố định; 新しい工場の建設計 画が進められた khép câu.\nMẹo: を前提として = 'với tiền đề là', văn bản hành chính hay dùng."
+  },
+  {
+    "id": 201,
+    "part": 6,
+    "prefix": "彼女は勉強にかこつけて、",
+    "suffix": "。",
+    "choices": [
+      "実家から",
+      "仕送りを",
+      "もらっている",
+      "増やして"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼女は勉強にかこつけて、実家から仕送りを増やしてもらっている。",
+    "meaning": "Cô ấy lấy cớ học hành để được gia đình tăng tiền chu cấp.\nMẫu: 〜にかこつけて / 〜てもらう\nBản chất: 勉強にかこつけて (lấy cớ học hành) là mẫu cố định; 実家から仕送りを増やしてもらっている (được tăng tiền chu cấp) khép câu.\nMẹo: にかこつけて = 'lấy cớ', luôn mang nghĩa tiêu cực (ngụy biện)."
+  },
+  {
+    "id": 202,
+    "part": 6,
+    "prefix": "ほかに方法もあろうに、",
+    "suffix": "選んだ？",
+    "choices": [
+      "なぜ",
+      "危険な",
+      "道を",
+      "一番"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "ほかに方法もあろうに、なぜ一番危険な道を選んだ？",
+    "meaning": "Còn bao cách khác, sao lại chọn con đường nguy hiểm nhất?\nMẫu: 〜もあろうに\nBản chất: ほかに方法もあろうに (dù còn cách khác) là mẫu trách móc; なぜ一番危険な道を選んだ khép câu hỏi.\nMẹo: もあろうに = 'thế mà lại', vế sau luôn là hành động đáng trách."
+  },
+  {
+    "id": 203,
+    "part": 6,
+    "prefix": "このスマホは画面が",
+    "suffix": "メガネをかけないと無理だ。",
+    "choices": [
+      "小さ",
+      "すぎて",
+      "見づらいから",
+      "字が"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "このスマホは画面が小さすぎて字が見づらいからメガネをかけないと無理だ。",
+    "meaning": "Điện thoại này màn hình nhỏ quá nên chữ khó nhìn, không đeo kính thì không xong.\nMẫu: 〜すぎて / 見づらい\nBản chất: 小さすぎて (nhỏ quá nên) nối nguyên nhân; 字が見づらいから (chữ khó nhìn nên) nối tiếp; かけ ないと無理だ khép câu.\nMẹo: すぎて nối 2 mệnh đề nguyên nhân-kết quả rất hay gặp ở N1."
+  },
+  {
+    "id": 204,
+    "part": 6,
+    "prefix": "どうせお金を使うなら、",
+    "suffix": "が一番いい。",
+    "choices": [
+      "家族と",
+      "行く",
+      "の",
+      "旅行に"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "どうせお金を使うなら、家族と旅行に行くのが一番いい。",
+    "meaning": "Đằng nào cũng tiêu tiền thì đi du lịch cùng gia đình là tốt nhất.\nMẫu: 〜のが一番いい\nBản chất: 家族と旅行に行くの (việc đi du lịch cùng gia đình) danh từ hóa bằng の; が一番いい khép câu so sánh.\nMẹo: どうせ〜なら = 'đằng nào cũng... thì', mẫu gợi ý N1."
+  },
+  {
+    "id": 205,
+    "part": 6,
+    "prefix": "小さなミスが、",
+    "suffix": "同然の結果を招いた。",
+    "choices": [
+      "も",
+      "このプロジェクト",
+      "失敗",
+      "に"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "小さなミスが、このプロジェクトに失敗も同然の結果を招いた。",
+    "meaning": "Một sai sót nhỏ đã mang đến cho dự án này một kết quả chẳng khác gì thất bại.\nMẫu: 〜も同然\nBản chất: このプロジェクトに (cho dự án này) chỉ đối tượng; 失敗も同然の結果 (kết quả chẳng khác gì thất bại) là mẫu so sánh: Nも同然.\nMẹo: も同然 = 'chẳng khác gì', đứng sau danh từ."
+  },
+  {
+    "id": 206,
+    "part": 6,
+    "prefix": "この新技術の登場は、",
+    "suffix": "おかない。",
+    "choices": [
+      "には",
+      "業界の",
+      "変えず",
+      "構造を"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この新技術の登場は、業界の構造を変えずにはおかない。",
+    "meaning": "Sự xuất hiện của công nghệ mới này chắc chắn sẽ làm thay đổi cơ cấu ngành.\nMẫu: 〜ずにはおかない\nBản chất: 業界の構造を変えずには (không thay đổi cơ cấu ngành thì không) là mẫu phủ định kép: ずには おかない = 'chắc chắn sẽ'.\nMẹo: ずにはおかない = ざるを得ない, diễn tả kết quả tất yếu."
+  },
+  {
+    "id": 207,
+    "part": 6,
+    "prefix": "こんな近い",
+    "suffix": "までもない。自転車で5分もかからないだろう。",
+    "choices": [
+      "距離",
+      "車で",
+      "行く",
+      "なら"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "こんな近い距離なら車で行くまでもない。自転車で5分もかからないだろう。",
+    "meaning": "Gần thế này thì cần gì đi ô tô. Đi xe đạp 5 phút còn chưa tới.\nMẫu: 〜までもない\nBản chất: こんな近い距離なら (khoảng cách gần thế này thì) là điều kiện; 車で行くまでもない (chẳng cần đi ô tô) khép câu.\nMẹo: までもない = 'không cần đến mức', đi sau động từ thể từ điển."
+  },
+  {
+    "id": 208,
+    "part": 6,
+    "prefix": "部屋が",
+    "suffix": "聞こえてきた。",
+    "choices": [
+      "大きな音楽が",
+      "静か",
+      "かと思えば",
+      "隣から"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "部屋が静かかと思えば隣から大きな音楽が聞こえてきた。",
+    "meaning": "Vừa tưởng căn phòng đã yên tĩnh thì nhạc lớn từ phòng bên đã vang lên.\nMẫu: 〜かと思えば\nBản chất: 静かかと思えば (vừa tưởng đã yên tĩnh) là mẫu đảo ngược; 隣から大きな音楽が聞こえてきた khép câu. (Tự nhiên hơn: 静かになったかと思えば.)\nMẹo: かと思えば = 'vừa tưởng... thì', vế sau luôn trái dự đoán."
+  },
+  {
+    "id": 209,
+    "part": 6,
+    "prefix": "電車では",
+    "suffix": "教わったことを覚えている。",
+    "choices": [
+      "小学校で",
+      "お年寄りに",
+      "譲るものだと",
+      "席を"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "電車ではお年寄りに席を譲るものだと小学校で教わったことを覚えている。",
+    "meaning": "Tôi vẫn nhớ hồi tiểu học được dạy rằng trên tàu điện nên nhường ghế cho người lớn tuổi.\nMẫu: 〜ものだ\nBản chất: お年寄りに席を譲るものだと (rằng nên nhường ghế cho người già) là lời dạy; 小学校で教わった こと khép câu.\nMẹo: ものだ = 'nên', dùng khi nói đạo lý/lẽ thường."
+  },
+  {
+    "id": 210,
+    "part": 6,
+    "prefix": "彼はお金のこととなると、",
+    "suffix": "になる。",
+    "choices": [
+      "人が",
+      "ような",
+      "変わった",
+      "性格"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼はお金のこととなると、人が変わったような性格になる。",
+    "meaning": "Hễ đụng đến chuyện tiền nong là anh ta trở nên như một con người khác.\nMẫu: 〜こととなると / 〜ような\nBản chất: お金のこととなると (hễ đụng đến chuyện tiền) là mẫu điều kiện; 人が変わったような性格になる khép câu.\nMẹo: こととなると = 'cứ đụng đến chuyện... là', nhấn mạnh sự thay đổi thái độ."
+  },
+  {
+    "id": 211,
+    "part": 6,
+    "prefix": "店員にすすめられる",
+    "suffix": "、財布が空になった。",
+    "choices": [
+      "まま",
+      "高級レストランに",
+      "に",
+      "入ったら"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "店員にすすめられるままに高級レストランに入ったら、財布が空になった。",
+    "meaning": "Cứ như lời nhân viên gợi ý, vừa bước vào nhà hàng cao cấp thì ví đã rỗng tuếch. 検品注記 Câu này có dấu hiệu lỗi in trong đề gốc — xem phần 本質.\nMẫu: 〜ままに\nBản chất: ままに (cứ y như được gợi ý) nối với Nに＋Vたら: すすめられるままに高級レストランに入ったら — \"cứ như nhân viên gợi ý, vừa vào nhà hàng cao cấp thì ví rỗng\".\nままに diễn tả \"giữ nguyên trạng thái mà...\"; đừng nhầm với まま đứng cuối câu."
+  },
+  {
+    "id": 212,
+    "part": 6,
+    "prefix": "たとえ",
+    "suffix": "、私はこの道を進む。",
+    "choices": [
+      "が",
+      "周りが",
+      "思おう",
+      "どう"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "たとえ周りがどう思おうが、私はこの道を進む。",
+    "meaning": "Dù những người xung quanh có nghĩ thế nào đi nữa, tôi vẫn sẽ đi con đường này.\nMẫu: たとえ〜（よ）うが／とも\nBản chất: たとえ luôn đi với dạng ý chí ＋ が/とも/まいが để diễn đạt nhượng bộ 'dù... đi nữa'; 周りがどう 思おうが = 'dù những người xung quanh nghĩ thế nào'.\nĐừng nhầm たとえ〜ば (giả định thường) với たとえ〜ようが (nhượng bộ mạnh)."
+  },
+  {
+    "id": 213,
+    "part": 6,
+    "prefix": "このアパートは駅から遠い上に、",
+    "suffix": "向かない。",
+    "choices": [
+      "に",
+      "家賃が",
+      "住むの",
+      "高すぎて"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "このアパートは駅から遠い上に、家賃が高すぎて住むのに向かない。",
+    "meaning": "Căn hộ này đã xa ga, tiền thuê lại quá cao nên không hợp để ở.\nMẫu: 〜のに向かない／〜に向いている；〜上に\nBản chất: 高すぎて nối nguyên nhân → kết quả; 住むのに向かない là cụm cố định 'không hợp để ở'.\nNhớ cặp 〜のに向かない (không hợp) vs 〜に向いている (hợp) — hay bị đảo nghĩa."
+  },
+  {
+    "id": 214,
+    "part": 6,
+    "prefix": "経験不足ゆえのミスなので、",
+    "suffix": "優しく教えてくれた。",
+    "choices": [
+      "次は",
+      "と",
+      "注意しよう",
+      "先輩が"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "経験不足ゆえのミスなので、先輩が次は注意しようと優しく教えてくれた。",
+    "meaning": "Vì là lỗi do thiếu kinh nghiệm nên tiền bối đã nhẹ nhàng dặn rằng 'lần sau hãy chú ý nhé'. 検品注記 Câu này có dấu hiệu đáp án gốc sai — xem phần 本質.\nMẫu: V意向形＋と（trích dẫn）；〜ゆえの\nBản chất: ĐÁP ÁN GỐC SAI: đáp án gốc 1324 cho ra「次はと注意しよう先輩が」(sai trật tự hoàn toàn). Thứ tự đúng 4132: 先輩が次は注意しようと優しく教えてくれた (注意しようと = trích dẫn nguyên văn lời dặn). 注意しようと = trích dẫn nguyên văn lời dặn 'lần sau hãy chú ý'; ゆえの = 'vì' (văn viết).\nVよう＋と là trích dẫn quyết tâm/lời rủ — khác với Vように (mục đích)."
+  },
+  {
+    "id": 215,
+    "part": 6,
+    "prefix": "地方への転勤が決まったので、家族",
+    "suffix": "した。",
+    "choices": [
+      "とともに",
+      "こと",
+      "引っ越す",
+      "に"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "地方への転勤が決まったので、家族とともに引っ越すことにした。",
+    "meaning": "Vì đã có quyết định chuyển công tác về địa phương nên tôi đã quyết định chuyển nhà cùng cả gia đình.\nMẫu: Nとともに；〜ことにした\nBản chất: 家族とともに = 'cùng với gia đình'; 引っ越すことにした là cụm cố định 'quyết định chuyển nhà'. (Đã phóng to xác nhận phương án 2 là こと, không phải ごと.)\nとともに vs と一緒に：とともに trang trọng hơn, hay dùng trong văn viết."
+  },
+  {
+    "id": 216,
+    "part": 6,
+    "prefix": "彼が優勝したのは、実力が",
+    "suffix": "勝ったのだ。",
+    "choices": [
+      "べくして",
+      "伴っていた",
+      "勝つ",
+      "からこそで"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼が優勝したのは、実力が伴っていたからこそで勝つべくして勝ったのだ。",
+    "meaning": "Anh ấy vô địch chính vì thực lực tương xứng — một chiến thắng hoàn toàn xứng đáng.\nMẫu: 〜べくして；〜からこそ\nBản chất: 勝つべくして勝った là cụm cố định 'thắng một cách xứng đáng (như lẽ đương nhiên)'; からこそ nhấn mạnh lý do.\nべくして vs べく：べくして diễn đạt kết quả tất yếu đã xảy ra."
+  },
+  {
+    "id": 217,
+    "part": 6,
+    "prefix": "もっと早く病院に行っていれば、",
+    "suffix": "。",
+    "choices": [
+      "こんなに",
+      "悪く",
+      "ものを",
+      "ならなかった"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "もっと早く病院に行っていれば、こんなに悪くならなかったものを。",
+    "meaning": "Giá mà đi bệnh viện sớm hơn thì đã không trở nặng đến mức này.\nMẫu: 〜ば〜ものを（hối tiếc）\nBản chất: ものを cuối câu diễn đạt hối tiếc 'giá mà'; こんなに悪くならなかった = 'đã không tệ đến mức này'.\n〜ば〜ものを vs 〜ばよかった：cả hai đều diễn đạt hối tiếc, hay ra thi."
+  },
+  {
+    "id": 218,
+    "part": 6,
+    "prefix": "小さな工房が、世界的な",
+    "suffix": "成長した。",
+    "choices": [
+      "になる",
+      "ところ",
+      "まで",
+      "ブランド"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "小さな工房が、世界的なブランドになるところまで成長した。",
+    "meaning": "Một xưởng nhỏ đã phát triển đến mức trở thành thương hiệu mang tầm thế giới.\nMẫu: 〜ところまで（mức độ cực đoan）\nBản chất: ブランドになるところまで = 'đến mức trở thành thương hiệu'; ところまで diễn đạt mức độ cực đoan — đây là cách ráp duy nhất dùng hết 4 mảnh mà hợp ngữ pháp.\nところまで vs まで：ところまで nhấn mạnh 'đến tận mức...'."
+  },
+  {
+    "id": 219,
+    "part": 6,
+    "prefix": "無理なスケジュールで働き続けると、",
+    "suffix": "問題がある。",
+    "choices": [
+      "崩し",
+      "体調を",
+      "かねない",
+      "従業員は"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "無理なスケジュールで働き続けると、従業員は体調を崩しかねない問題がある。",
+    "meaning": "Nếu cứ làm việc với lịch trình quá sức, sẽ phát sinh vấn đề là nhân viên có thể bị ảnh hưởng sức khỏe.\nMẫu: 〜かねない；体調を崩す\nBản chất: 崩しかねない = 'có thể làm hại (sức khỏe)' — かねない diễn đạt khả năng xảy ra điều xấu.\nかねない ≠ ない：diễn đạt nguy cơ; đừng nhầm với かねる ('khó làm')."
+  },
+  {
+    "id": 220,
+    "part": 6,
+    "prefix": "若い",
+    "suffix": "だろうに。",
+    "choices": [
+      "勉強しておけばよかった",
+      "ころ",
+      "もっと",
+      "に"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "若いころにもっと勉強しておけばよかっただろうに。",
+    "meaning": "Hồi còn trẻ giá mà mình chịu khó học hành hơn nữa.\nMẫu: 〜ばよかった＋だろうに；若いころ\nBản chất: 若いころにもっと勉強しておけばよかっただろうに = 'hồi còn trẻ giá mà đã chịu khó học hơn (tiếc nuối)'; だろうに cuối câu tăng sắc thái hối tiếc.\n〜ばよかったのに vs 〜ばよかっただろうに：vế sau tiếc nuối mạnh hơn."
+  },
+  {
+    "id": 221,
+    "part": 6,
+    "prefix": "この作品はキャラクターのデザインから物語、",
+    "suffix": "。",
+    "choices": [
+      "素晴らしい",
+      "その音楽",
+      "まで",
+      "に至る"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この作品はキャラクターのデザインから物語、その音楽に至るまで素晴らしい。",
+    "meaning": "Tác phẩm này tuyệt vời từ khâu thiết kế nhân vật, cốt truyện cho đến phần âm nhạc.\nMẫu: 〜から〜に至るまで\nBản chất: に至るまで là cụm cố định 'cho đến'; 〜から〜に至るまで liệt kê toàn diện từ đầu đến cuối.\nに至るまで không tách rời được — bẫy hay gặp của đề thi."
+  },
+  {
+    "id": 222,
+    "part": 6,
+    "prefix": "故郷の母が",
+    "suffix": "と言える。",
+    "choices": [
+      "作ってくれた",
+      "カレーの味",
+      "世界で一番おいしい",
+      "といったら"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "故郷の母が作ってくれたカレーの味といったら世界で一番おいしいと言える。",
+    "meaning": "Nhắc đến món cà ri mẹ ở quê nấu cho thì phải nói là ngon nhất thế giới.\nMẫu: Nといったら\nBản chất: 〜といったら = 'nhắc đến... thì' — đưa chủ đề ra để nhấn mạnh, phía sau là đánh giá.\nといったら vs というと：cùng nghĩa nhấn mạnh chủ đề, ったら thân mật hơn."
+  },
+  {
+    "id": 223,
+    "part": 6,
+    "prefix": "私は賛成しないが、彼の意見",
+    "suffix": "ということではない。",
+    "choices": [
+      "全く",
+      "間違い",
+      "だ",
+      "が"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "私は賛成しないが、彼の意見が全く間違いだということではない。",
+    "meaning": "Tôi không tán thành, nhưng không có nghĩa là ý kiến của anh ấy hoàn toàn sai.\nMẫu: 〜ということではない；全く＋肯定\nBản chất: 彼の意見が全く間違いだということではない = 'không có nghĩa là ý kiến anh ấy hoàn toàn sai'; 全く＋khẳng định = 'hoàn toàn'.\n全く〜ない ('hoàn toàn không') vs 全く＋肯定 ('hoàn toàn là') — ngược nhau, bẫy kinh điển."
+  },
+  {
+    "id": 224,
+    "part": 6,
+    "prefix": "彼女が",
+    "suffix": "。",
+    "choices": [
+      "くれた",
+      "ただの",
+      "常識でしかない",
+      "アドバイスは"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼女がくれたアドバイスはただの常識でしかない。",
+    "meaning": "Lời khuyên cô ấy cho tôi chẳng qua chỉ là kiến thức phổ thông ai cũng biết.\nMẫu: ただのN＋でしかない\nBản chất: ただの常識でしかない = 'chỉ là điều ai cũng biết mà thôi'; でしかない nhấn mạnh giới hạn 'chỉ là'.\nただの luôn đi với danh từ; でしかない = にすぎない nhưng nhấn mạnh hơn."
+  },
+  {
+    "id": 225,
+    "part": 6,
+    "prefix": "電気代が高かろう",
+    "suffix": "夏を過ごせない。",
+    "choices": [
+      "と",
+      "エアコン",
+      "なしでは",
+      "安かろうと"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "電気代が高かろうと安かろうとエアコンなしでは夏を過ごせない。",
+    "meaning": "Dù tiền điện đắt hay rẻ thì không có điều hòa cũng không sống nổi qua mùa hè.\nMẫu: 〜かろうと〜かろうと；〜なしでは〜ない\nBản chất: 高かろうと安かろうと = 'dù đắt hay rẻ' — cặp đối lập cố định; エアコンなしでは〜ない.\nかろう là dạng suy đoán của tính từ-i; cặp AかろうとBかろうと luôn đối lập nhau."
+  },
+  {
+    "id": 226,
+    "part": 6,
+    "prefix": "文化祭の",
+    "suffix": "。",
+    "choices": [
+      "毎日忙しい",
+      "準備は",
+      "看板作成やらで",
+      "飾り作りやら"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "文化祭の準備は飾り作りやら看板作成やらで毎日忙しい。",
+    "meaning": "Việc chuẩn bị lễ hội văn hóa nào là làm đồ trang trí, nào là làm bảng hiệu khiến lúc nào cũng bận rộn.\nMẫu: 〜やら〜やらで\nBản chất: Đáp án gốc 2431 đúng: NやらNやらで phải đi liền thành khối (飾り作りやら看板作成やらで). (Nhóm trích xuất giải 2341 đặt で chen giữa hai やら — sai.)\nやら〜やらで là khối cố định, đừng tách で ra giữa."
+  },
+  {
+    "id": 227,
+    "part": 6,
+    "prefix": "この成功は",
+    "suffix": "。",
+    "choices": [
+      "にほかならない",
+      "チーム全員の",
+      "努力の",
+      "結果"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "この成功はチーム全員の努力の結果にほかならない。",
+    "meaning": "Thành công này chính là kết quả nỗ lực của toàn đội, không gì khác. 検品注記 Câu này có dấu hiệu đáp án gốc sai — xem phần 本質.\nMẫu: 〜にほかならない\nBản chất: ĐÁP ÁN GỐC SAI: đáp án gốc 2431 cho ra「結果にほかならない努力の」(努力の treo lơ lửng cuối câu — sai). Thứ tự đúng 2341: チーム全員の努力の結果にほかならない. 努力の結果にほかならない = 'chính là kết quả nỗ lực, không gì khác' — khẳng định mạnh.\nにほかならない = にすぎない nhưng trang trọng và khẳng định hơn."
+  },
+  {
+    "id": 228,
+    "part": 6,
+    "prefix": "運動",
+    "suffix": "せず、健康診断で高い数値が出て驚いた。",
+    "choices": [
+      "食事",
+      "の",
+      "制限も",
+      "せず"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "運動せず食事の制限もせず、健康診断で高い数値が出て驚いた。",
+    "meaning": "Đã không vận động lại còn không hạn chế ăn uống nên tôi đã giật mình khi thấy chỉ số cao trong kết quả khám sức khỏe.\nMẫu: 〜も〜もせず（Vず）\nBản chất: 運動せず、食事の制限もせず = 'không vận động, cũng không hạn chế ăn uống' — ず = ないで.\nVず = Vないで；〜も〜もせず liệt kê phủ định song song."
+  },
+  {
+    "id": 229,
+    "part": 6,
+    "prefix": "この",
+    "suffix": "例外ではない。",
+    "choices": [
+      "規則",
+      "社長",
+      "は",
+      "とて"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この規則は社長とて例外ではない。",
+    "meaning": "Đối với quy định này thì ngay cả giám đốc cũng không phải ngoại lệ.\nMẫu: Nとて\nBản chất: 社長とて = 'ngay cả giám đốc cũng' — とて là văn viết của ても/でも, hay đi với phủ định.\nとて luôn mang nghĩa 'ngay cả', phía sau thường là phủ định."
+  },
+  {
+    "id": 230,
+    "part": 6,
+    "prefix": "安全ルールを",
+    "suffix": "ことだから、厳しく実行しよう。",
+    "choices": [
+      "は",
+      "作業員の命",
+      "にかかわる",
+      "守るの"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "安全ルールを守るのは作業員の命にかかわることだから、厳しく実行しよう。",
+    "meaning": "Vì việc tuân thủ quy tắc an toàn liên quan đến tính mạng của công nhân nên hãy thực hiện thật nghiêm.\nMẫu: 〜にかかわる；Vるのは〜ことだ\nBản chất: 作業員の命にかかわる = 'liên quan đến tính mạng công nhân'; 守るのは〜ことだから nêu lý do.\nにかかわる vs に関する：cùng nghĩa 'liên quan', 関わる trang trọng hơn."
+  },
+  {
+    "id": 231,
+    "part": 6,
+    "prefix": "長い間",
+    "suffix": "上手に弾けたのだ。",
+    "choices": [
+      "発表会で",
+      "練習した",
+      "ピアノの",
+      "からこそ"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "長い間練習したからこそピアノの発表会で上手に弾けたのだ。",
+    "meaning": "Chính vì đã luyện tập suốt thời gian dài mà tôi đã chơi rất hay trong buổi biểu diễn piano.\nMẫu: 〜からこそ (chính vì… mà)\nBản chất: Đáp án gốc 2431 đúng: 練習したからこそ (“chính vì đã luyện tập mà…”); ピアノの発表会で上手 に弾けた (“đã chơi hay tại buổi biểu diễn”). (Nhóm trích xuất giải 3124 cho ra 発表会で練習した — “luyện tập tại buổi biểu diễn”, vô lý.)\nからこそ vs から：からこそ mang sắc thái “chính vì… mới…”."
+  },
+  {
+    "id": 232,
+    "part": 6,
+    "prefix": "大雨が",
+    "suffix": "外出してしまった。",
+    "choices": [
+      "にもかかわらず",
+      "彼は傘も",
+      "持たずに",
+      "降っている"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "大雨が降っているにもかかわらず彼は傘も持たずに外出してしまった。",
+    "meaning": "Mặc dù trời đang mưa to mà anh ấy vẫn ra ngoài, ngay cả chiếc ô cũng không mang theo.\nMẫu: 〜にもかかわらず；〜も〜ずに\nBản chất: 降っているにもかかわらず = 'mặc dù đang mưa'; 傘も持たずに = 'ngay cả ô cũng không mang'.\nにもかかわらず trang trọng hơn のに；〜も〜ずに nhấn mạnh 'ngay cả... cũng không'."
+  },
+  {
+    "id": 233,
+    "part": 6,
+    "prefix": "経済が",
+    "suffix": "は、思い切った対策が必要だ。",
+    "choices": [
+      "とあって",
+      "これほど",
+      "悪化",
+      "した"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "経済がこれほど悪化したとあっては、思い切った対策が必要だ。",
+    "meaning": "Một khi kinh tế đã suy thoái đến mức này thì cần phải có biện pháp thật quyết liệt.\nMẫu: 〜とあっては；これほど\nBản chất: 悪化したとあっては = 'một khi đã xấu đi thì' — とあっては diễn đạt tình huống đương nhiên dẫn đến kết luận.\nとあっては vs とあって：vế sau có は thì phía sau là phán đoán/quyết tâm."
+  },
+  {
+    "id": 234,
+    "part": 6,
+    "prefix": "世間の評判が良いからといって、",
+    "suffix": "。",
+    "choices": [
+      "合う",
+      "自分に",
+      "とは限らない",
+      "あながち"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "世間の評判が良いからといって、あながち自分に合うとは限らない。",
+    "meaning": "Dù được dư luận đánh giá tốt thì cũng chưa hẳn đã hợp với bản thân mình.\nMẫu: あながち〜とは限らない\nBản chất: あながち〜ない là cặp cố định 'không hẳn là'; あながち自分に合うとは限らない = 'chưa hẳn đã hợp với mình'. (Đã phóng to xác nhận phương án 4 là あながち.)\nあながち luôn đi với phủ định — bẫy kinh điển của N1."
+  },
+  {
+    "id": 235,
+    "part": 6,
+    "prefix": "子供たちは",
+    "suffix": "ボールを見つめていた。",
+    "choices": [
+      "理科の実験で",
+      "表情で",
+      "大きくなる",
+      "不思議げな"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "子供たちは理科の実験で不思議げな表情で大きくなるボールを見つめていた。",
+    "meaning": "Bọn trẻ chăm chú nhìn quả bóng đang to dần trong thí nghiệm khoa học với vẻ mặt đầy tò mò. 検品注記 Câu này có dấu hiệu đáp án gốc sai — xem phần 本質.\nMẫu: 〜げな；大きくなる\nBản chất: ĐÁP ÁN GỐC SAI: đáp án gốc 4213 (不思議げな表情で理科の実験で…) đúng ngữ pháp nhưng đảo trật tự trạng ngữ — cách thức đứng trước nơi chốn, gượng. Thứ tự tự nhiên 1423: nơi chốn (理科の 実験で) trước cách thức (不思議げな表情で). 不思議げな表情で = 'với vẻ mặt tò mò' — げな diễn đạt vẻ bề ngoài theo suy đoán; 大きくなるボール = 'quả bóng đang to dần'.\nげな/げに＋danh từ/tính từ — đừng nhầm với そうだ."
+  },
+  {
+    "id": 236,
+    "part": 6,
+    "prefix": "彼の生い立ちが、",
+    "suffix": "言える。",
+    "choices": [
+      "形成に",
+      "性格の",
+      "相まっていると",
+      "複雑な"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼の生い立ちが、複雑な性格の形成に相まっていると言える。",
+    "meaning": "Có thể nói xuất thân của anh ấy đã góp phần hình thành nên tính cách phức tạp.\nMẫu: 〜に相まって\nBản chất: 形成に相まっている = 'góp phần vào sự hình thành' — 相まって nghĩa 'kết hợp, hòa quyện'.\n相まって là văn viết trang trọng, nghĩa 'cùng nhau, cộng hưởng'."
+  },
+  {
+    "id": 237,
+    "part": 6,
+    "prefix": "贅沢は",
+    "suffix": "は送らせてあげたい。",
+    "choices": [
+      "生活",
+      "できない",
+      "までも",
+      "普通の"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "贅沢はできないまでも普通の生活は送らせてあげたい。",
+    "meaning": "Dù không thể cho sống xa hoa thì tôi cũng muốn cho con được sống một cuộc sống bình thường.\nMẫu: 〜はできないまでも\nBản chất: 贅沢はできないまでも = 'dù không thể sống xa hoa thì...' — までも sau phủ định diễn đạt nhượng bộ.\n〜はできないまでも vs 〜はともかく：vế trước là nhượng bộ ở mức tối thiểu."
+  },
+  {
+    "id": 238,
+    "part": 6,
+    "prefix": "契約書",
+    "suffix": "がある。",
+    "choices": [
+      "違反金を",
+      "支払う",
+      "義務",
+      "に即して"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "契約書に即して違反金を支払う義務がある。",
+    "meaning": "Căn cứ theo hợp đồng thì có nghĩa vụ phải nộp tiền phạt vi phạm.\nMẫu: 〜に即して；義務がある\nBản chất: 契約書に即して = 'căn cứ theo hợp đồng'; 違反金を支払う義務がある — cụm 義務がある cố định.\nに即して vs に基づいて：gần nghĩa, đều là văn viết trang trọng."
+  },
+  {
+    "id": 239,
+    "part": 6,
+    "prefix": "オンラインショッピングは",
+    "suffix": "時間がかかる。",
+    "choices": [
+      "便利な",
+      "一方で",
+      "配達",
+      "まで"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "オンラインショッピングは便利な一方で配達まで時間がかかる。",
+    "meaning": "Mua sắm online thì tiện lợi nhưng mặt khác lại mất thời gian chờ giao hàng. 検品注記 Câu này có dấu hiệu đáp án gốc sai — xem phần 本質.\nMẫu: 〜一方で；〜まで〜かかる\nBản chất: ĐÁP ÁN GỐC SAI: đáp án gốc 2341 cho ra「配達まで便利な時間がかかる」(sai). Thứ tự đúng 1234: 便利な一方で配達まで時間がかかる. 便利な一方で = 'mặt khác (tiện nhưng...)' — 一方で nối hai mặt đối lập; 配達まで時間がかかる.\n一方で vs 一方だ：一方で = 'mặt khác', 一方だ = 'toàn là'."
+  },
+  {
+    "id": 240,
+    "part": 6,
+    "prefix": "この一枚の写真が、",
+    "suffix": "秘めていることか。",
+    "choices": [
+      "思い出",
+      "多くの",
+      "を",
+      "いかに"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この一枚の写真が、いかに多くの思い出を秘めていることか。",
+    "meaning": "Tấm ảnh duy nhất này chứa đựng biết bao nhiêu kỷ niệm!\nMẫu: いかに〜ことか（câu cảm thán）\nBản chất: いかに多くの思い出を秘めていることか = 'chứa đựng biết bao kỷ niệm!' — いかに＋ことか là câu cảm thán N1.\nいかに trong câu cảm thán ≠ いかに trong câu hỏi ('bằng cách nào')."
+  },
+  {
+    "id": 241,
+    "part": 7,
+    "prefix": "どこ",
+    "suffix": "、ただ歩き続けた。",
+    "choices": [
+      "行く",
+      "とも",
+      "なく",
+      "へ"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "どこへ行くともなく、ただ歩き続けた。",
+    "meaning": "Chẳng rõ đi về đâu, tôi cứ thế bước đi mãi.\nMẫu: Vる＋ともなく\nBản chất: どこへ行くともなく = 'chẳng biết đi đâu' — ともなく diễn đạt hành động không có ý định rõ ràng.\nともなく vs となく：ともなく nhấn mạnh sự vô định, không chủ ý."
+  },
+  {
+    "id": 242,
+    "part": 7,
+    "prefix": "失敗を恐れない",
+    "suffix": "、革新は生まれない。",
+    "choices": [
+      "なくして",
+      "挑戦",
+      "精神",
+      "の"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "失敗を恐れない挑戦の精神なくして、革新は生まれない。",
+    "meaning": "Nếu không có tinh thần dám thử thách mà không sợ thất bại thì đổi mới sẽ không bao giờ ra đời.\nMẫu: 〜なくして\nBản chất: 挑戦の精神なくして = 'nếu không có tinh thần thử thách' — なくして là văn viết của なしに/なけ れば.\nなくして vs なしに：cùng nghĩa, なくして trang trọng hơn."
+  },
+  {
+    "id": 243,
+    "part": 7,
+    "prefix": "このカメラは形が小さいわりに、",
+    "suffix": "だ。",
+    "choices": [
+      "高性能",
+      "プロも使う",
+      "で",
+      "ほど"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "このカメラは形が小さいわりに、高性能でプロも使うほどだ。",
+    "meaning": "Chiếc máy ảnh này dù nhỏ gọn nhưng về hiệu năng thì đến mức dân chuyên nghiệp cũng dùng.\nMẫu: N＋ほどだ；Nで（phạm vi）\nBản chất: 高性能でプロも使うほどだ = 'về mặt hiệu năng thì đến mức cả dân chuyên cũng dùng' — で chỉ phạm vi, ほどだ diễn đạt mức độ cao. Đây là cách ráp duy nhất dùng hết 4 mảnh mà hợp ngữ pháp.\nほどだ vs ほど〜ない：ほどだ khẳng định mức độ cao."
+  },
+  {
+    "id": 244,
+    "part": 7,
+    "prefix": "単語を",
+    "suffix": "。実際に話す練習が必要だ。",
+    "choices": [
+      "ならない",
+      "暗記するだけでは",
+      "上手に",
+      "会話が"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "単語を暗記するだけでは会話が上手にならない。実際に話す練習が必要だ。",
+    "meaning": "Chỉ học thuộc từ vựng thôi thì không thể giỏi giao tiếp được — cần phải luyện nói thực tế.\nMẫu: 〜だけでは〜ない\nBản chất: 暗記するだけでは = 'chỉ học thuộc thì...' — だけでは nhấn mạnh điều kiện không đủ; 会話が上手 にならない.\nだけでは vs だけで：だけでは＋phủ định = 'chỉ... thì không...'."
+  },
+  {
+    "id": 245,
+    "part": 7,
+    "prefix": "プレゼントは",
+    "suffix": "よ。",
+    "choices": [
+      "花なりなんなり",
+      "伝わるもの",
+      "気持ちが",
+      "ならなんでもいい"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "プレゼントは花なりなんなり気持ちが伝わるものならなんでもいいよ。",
+    "meaning": "Quà thì hoa hay gì cũng được, miễn là tấm lòng được truyền tải.\nMẫu: 〜なり〜なり；〜ならなんでもいい\nBản chất: 花なりなんなり = 'hoa hay gì cũng được' — なり liệt kê ví dụ; 気持ちが伝わるものならなんでもい い.\nなり liệt kê không hết, mang nghĩa 'nào là... nào là...'."
+  },
+  {
+    "id": 246,
+    "part": 7,
+    "prefix": "風邪を引いた時は、",
+    "suffix": "早く治らないよ。",
+    "choices": [
+      "飲まないと",
+      "せめて",
+      "温かいスープ",
+      "ぐらい"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "風邪を引いた時は、せめて温かいスープぐらい飲まないと早く治らないよ。",
+    "meaning": "Bị cảm thì ít nhất cũng phải uống chút súp nóng chứ không thì lâu khỏi lắm.\nMẫu: せめて〜ぐらい；〜ないと〜ない\nBản chất: せめて温かいスープぐらい飲まないと = 'ít nhất cũng phải uống chút súp nóng chứ' — せめて＋ ぐらい diễn đạt mức tối thiểu.\nせめて hay đi với ぐらい/だけでも/くらい."
+  },
+  {
+    "id": 247,
+    "part": 7,
+    "prefix": "時間を戻せるものなら、あの日",
+    "suffix": "言わなかったのに。",
+    "choices": [
+      "を",
+      "に",
+      "あんな",
+      "ひどいこと"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "時間を戻せるものなら、あの日にあんなひどいことを言わなかったのに。",
+    "meaning": "Giá như có thể quay ngược thời gian thì hôm ấy tôi đã không nói những lời cay nghiệt đến thế.\nMẫu: 〜ものなら；〜たのに（hối tiếc）\nBản chất: 時間を戻せるものなら = 'giá mà quay được thời gian' — ものなら diễn đạt ước muốn phi thực tế; 言わなかったのに hối tiếc.\nものなら＋điều kiện＋のに：công thức hối tiếc kinh điển."
+  },
+  {
+    "id": 248,
+    "part": 7,
+    "prefix": "経済は",
+    "suffix": "ものの、庶民の生活はまだ楽にならない。",
+    "choices": [
+      "回復する",
+      "とは",
+      "傾向がある",
+      "いう"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "経済は回復する傾向があるとはいうものの、庶民の生活はまだ楽にならない。",
+    "meaning": "Tuy nói là kinh tế có xu hướng phục hồi nhưng đời sống người dân vẫn chưa dễ thở hơn.\nMẫu: 〜とはいうものの；傾向がある\nBản chất: 回復する傾向があるとはいうものの = 'tuy nói là có xu hướng phục hồi nhưng...' — とはいうもの の là nhượng bộ văn viết.\nとはいうものの = とは言っても；phía sau luôn là nội dung trái ngược."
+  },
+  {
+    "id": 249,
+    "part": 7,
+    "prefix": "チームリーダーは、",
+    "suffix": "。",
+    "choices": [
+      "メンバーを",
+      "厳しく",
+      "てはばからなかった",
+      "批判し"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "チームリーダーは、メンバーを厳しく批判してはばからなかった。",
+    "meaning": "Trưởng nhóm đã không ngần ngại phê bình các thành viên một cách nghiêm khắc.\nMẫu: 〜てはばからない\nBản chất: 批判してはばからなかった = 'đã không ngần ngại phê bình' — はばかる = 'ngần ngại', てはばか らない là mẫu N1.\nはばかる là động từ N1 nghĩa 'e ngại, ngần ngại'."
+  },
+  {
+    "id": 250,
+    "part": 7,
+    "prefix": "彼は冷静な",
+    "suffix": "ではすごく慌てていたらしい。",
+    "choices": [
+      "実は",
+      "いて",
+      "内心",
+      "ようで"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼は冷静なようでいて実は内心ではすごく慌てていたらしい。",
+    "meaning": "Anh ta vẻ ngoài trông bình tĩnh, nhưng thực ra trong lòng đang vô cùng hoảng loạn.\nMẫu: 〜ようでいて・実は〜\nBản chất: Cặp đối lập N1: ようでいて (vẻ ngoài có vẻ...) >< 実は内心では (nhưng thực ra trong lòng...) — い て nối tiếp, では nhấn mạnh phạm vi.\nThấy ようでいて thì tìm ngay vế đối lập với 実は／内心 ở sau."
+  },
+  {
+    "id": 251,
+    "part": 7,
+    "prefix": "電車が遅れたのは",
+    "suffix": "、信号機の故障が原因らしい。",
+    "choices": [
+      "ではなくて",
+      "事故が",
+      "の",
+      "あった"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "電車が遅れたのは事故があったのではなくて、信号機の故障が原因らしい。",
+    "meaning": "Việc tàu đến trễ không phải do tai nạn, mà hình như nguyên nhân là sự cố tín hiệu.\nMẫu: 〜のではなくて\nBản chất: ではなくて nối hai mệnh đề đối lập “không phải A mà là B”；A = 事故があった được danh từ hoá bằng の, B = 信号機の故障が原因らしい.\n〜のではなくて hay bị nhầm với 〜わけではなくて；nhớ の đứng sau động từ thể quá khứ để danh từ hoá cả mệnh đề."
+  },
+  {
+    "id": 252,
+    "part": 7,
+    "prefix": "大地震が発生するに至っても、その地域",
+    "suffix": "なかった。",
+    "choices": [
+      "に",
+      "効果的な",
+      "は",
+      "防災対策が"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "大地震が発生するに至っても、その地域には効果的な防災対策がなかった。",
+    "meaning": "Dù đã xảy ra động đất lớn, khu vực đó vẫn không có biện pháp phòng chống thiên tai nào hiệu quả.\nMẫu: 〜に至っても\nBản chất: には ghép từ は (chủ đề) + に (nơi chốn)；効果的な bổ nghĩa cho 防災対策が；なかった phủ định sự tồn tại.\nBẫy tách は・に thành hai mảnh riêng — khi thấy cả は và に trong 4 phương án, nghĩ ngay đến に は."
+  },
+  {
+    "id": 253,
+    "part": 7,
+    "prefix": "雨",
+    "suffix": "。家で映画を見よう。",
+    "choices": [
+      "なら",
+      "なっても",
+      "ピクニックが中止に",
+      "しかたがない"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "雨ならピクニックが中止になってもしかたがない。家で映画を見よう。",
+    "meaning": "Nếu trời mưa thì đành chịu dù buổi picnic có bị hủy. Mình xem phim ở nhà đi.\nMẫu: Nなら／〜ても\nBản chất: なら giả định “nếu mưa”；なっても nhượng bộ “dù bị hủy cũng”；しかたがない kết luận “đành chịu”.\n〜ても luôn đi sau て形 (中止になって)；đừng nhầm なっても với なら."
+  },
+  {
+    "id": 254,
+    "part": 7,
+    "prefix": "甘いものが好きだからといって、毎日",
+    "suffix": "になるよ。",
+    "choices": [
+      "虫歯",
+      "ケーキ",
+      "食べていたら",
+      "ばかり"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "甘いものが好きだからといって、毎日ケーキばかり食べていたら虫歯になるよ。",
+    "meaning": "Dù thích đồ ngọt cũng đừng ăn toàn bánh ngọt mỗi ngày, sâu răng đấy.\nMẫu: Nばかり／〜ていたら\nBản chất: ばかり đứng sau danh từ ケーキ (“chỉ toàn bánh”)；食べていたら giả định；虫歯になる là kết quả.\nNばかり＋V = “chỉ toàn N mà V”；からといって = “dù nói là… nhưng”."
+  },
+  {
+    "id": 255,
+    "part": 7,
+    "prefix": "何度",
+    "suffix": "たしがない。",
+    "choices": [
+      "注意",
+      "反省",
+      "しても",
+      "した"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "何度注意しても反省したたしがない。",
+    "meaning": "Dù nhắc bao nhiêu lần cũng chưa từng thấy hối lỗi.\nMẫu: 〜しても／〜したためしがない\nBản chất: しても nhượng bộ “dù nhắc bao lần”；反省した＋ためしがない = “chưa từng hối lỗi”.\nMẫu chuẩn là 〜したためしがない (“chưa từng…”)；bản in たしがない có lẽ thiếu め — đã giữ nguyên chữ in."
+  },
+  {
+    "id": 256,
+    "part": 7,
+    "prefix": "晴天であろう",
+    "suffix": "開催する。",
+    "choices": [
+      "が",
+      "スポーツ大会は",
+      "雨天であろうが",
+      "予定通り"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "晴天であろうが雨天であろうがスポーツ大会は予定通り開催する。",
+    "meaning": "Dù trời nắng hay mưa, đại hội thể thao vẫn tổ chức đúng kế hoạch.\nMẫu: 〜であろうが〜であろうが\nBản chất: Mẫu song hành 〜であろうが〜であろうが nghĩa “dù A hay B”；が đầu nối với 晴天であろう.\n〜であろうが là văn viết của 〜であろうと；cặp song song luôn đối xứng hai vế."
+  },
+  {
+    "id": 257,
+    "part": 7,
+    "prefix": "家族の愛というものは、お金",
+    "suffix": "最近感じている。",
+    "choices": [
+      "買えない",
+      "大切なものだ",
+      "と",
+      "では"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "家族の愛というものは、お金では買えない大切なものだと最近感じている。",
+    "meaning": "Gần đây tôi cảm nhận rằng tình cảm gia đình là thứ quý giá mà tiền bạc không mua được.\nMẫu: 〜では〜ない／〜というものは\nBản chất: では phủ định phương tiện “tiền thì không mua được”；大切なものだ là vị ngữ；と nối với 感じ る.\nお金では買えない là cụm cố định “tiền không mua được”；と感じる trích dẫn suy nghĩ/cảm nhận."
+  },
+  {
+    "id": 258,
+    "part": 7,
+    "prefix": "この新しい企画は、",
+    "suffix": "。",
+    "choices": [
+      "取り組まなければならない",
+      "会社",
+      "で",
+      "ぐるみ"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この新しい企画は、会社ぐるみで取り組まなければならない。",
+    "meaning": "Dự án mới này cần cả công ty cùng chung tay thực hiện.\nMẫu: Nぐるみで／〜なければならない\nBản chất: ぐるみ gắn sau danh từ tổ chức “cả công ty”；で chỉ phương thức；なければならない diễn tả nghĩa vụ.\nNぐるみ = “toàn bộ N cùng vào cuộc” (会社ぐるみ, 家族ぐるみ)."
+  },
+  {
+    "id": 259,
+    "part": 7,
+    "prefix": "地方の小さな",
+    "suffix": "企業を築き上げた。",
+    "choices": [
+      "彼は",
+      "振り出しに",
+      "世界的な",
+      "工場を"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "地方の小さな工場を振り出しに彼は世界的な企業を築き上げた。",
+    "meaning": "Xuất phát từ một nhà máy nhỏ ở địa phương, ông đã xây dựng nên một doanh nghiệp tầm cỡ thế giới.\nMẫu: Nを振り出しに\nBản chất: を振り出しに = “lấy N làm điểm xuất phát”；工場を là tân ngữ của 振り出しに；彼は là chủ ngữ vế sau.\n振り出し = điểm xuất phát (như trong cờ vây/cờ shogi)；mẫu Nを振り出しに hay gặp trong tiểu sử doanh nhân."
+  },
+  {
+    "id": 260,
+    "part": 7,
+    "prefix": "値段はともかく、まず",
+    "suffix": "を確かめたい。",
+    "choices": [
+      "質",
+      "は",
+      "商品",
+      "の"
+    ],
+    "order": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "値段はともかく、まず商品の質を確かめたい。",
+    "meaning": "Giá cả thì khoan nói, trước hết tôi muốn kiểm tra chất lượng sản phẩm. 検品注記 Câu này có dấu hiệu lỗi in trong đề gốc — xem phần 本質.\nMẫu: NGHI VẤN ĐỀ GỐC — NのN (は thừa)\nBản chất: NGHI VẤN ĐỀ GỐC: với 4 mảnh 質・は・商品・の không có cách xếp nào đúng ngữ pháp nếu giữ cả は và を (まず商品の質はを確かめたい — sai). Câu đúng phải là「まず商品の質を確かめたい」(bỏ は — gần chắc は là mảnh in thừa). Đáp án gốc 2341 (質は商品のを…) cũng sai.\nKhi 4 mảnh đều là danh từ/trợ từ rời, hãy thử ráp cụm NのN trước rồi mới đặt は — đây là bẫy tách cụm danh từ quen thuộc của đề thi."
+  },
+  {
+    "id": 261,
+    "part": 7,
+    "prefix": "もっと大事なことが山積みだ。",
+    "suffix": "じゃない。",
+    "choices": [
+      "で",
+      "立ち止まっている",
+      "場合",
+      "ここ"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "もっと大事なことが山積みだ。ここで立ち止まっている場合じゃない。",
+    "meaning": "Còn cả núi việc quan trọng hơn. Đây không phải lúc đứng chôn chân ở đây.\nMẫu: 〜場合じゃない\nBản chất: ここで chỉ nơi chốn；立ち止まっている場合じゃない = “không phải lúc đứng ì ra”.\nVている＋場合じゃない = “không phải lúc để…”；hay gặp trong văn nói khi thúc giục."
+  },
+  {
+    "id": 262,
+    "part": 7,
+    "prefix": "母親に言わせれば、",
+    "suffix": "。",
+    "choices": [
+      "子供は",
+      "何歳に",
+      "子供なのだ",
+      "なっても"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "母親に言わせれば、子供は何歳になっても子供なのだ。",
+    "meaning": "Theo mẹ tôi thì con cái dù bao nhiêu tuổi vẫn mãi là con nít.\nMẫu: 〜に言わせれば／何〜ても\nBản chất: に言わせれば trích dẫn quan điểm “theo… thì”；何歳になっても nhượng bộ “dù bao nhiêu tuổi”；子供なのだ khẳng định.\n何〜ても là pattern nhượng bộ “dù… bao nhiêu cũng”；なのだ kết luận nhấn mạnh."
+  },
+  {
+    "id": 263,
+    "part": 7,
+    "prefix": "秘密をバラして",
+    "suffix": "からね。",
+    "choices": [
+      "信用",
+      "失っても",
+      "知らない",
+      "を"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "秘密をバラして信用を失っても知らないからね。",
+    "meaning": "Mà tiết lộ bí mật rồi mất lòng tin thì đừng có trách tôi đấy nhé.\nMẫu: 〜ても／〜ても知らない\nBản chất: 信用を失う là cụm cố định “mất lòng tin”；ても giả định “dù…”；知らないからね = “tôi không chịu trách nhiệm đâu đấy”.\n〜ても知らない là mẫu cảnh báo quen thuộc: “có… thì đừng trách tôi”."
+  },
+  {
+    "id": 264,
+    "part": 7,
+    "prefix": "この計画を始めた",
+    "suffix": "、地域の問題を解決したかったからだ。",
+    "choices": [
+      "というと",
+      "理由は",
+      "か",
+      "何"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この計画を始めた理由は何かというと、地域の問題を解決したかったからだ。",
+    "meaning": "Lý do tôi bắt đầu kế hoạch này, nói ra thì là vì muốn giải quyết các vấn đề của địa phương.\nMẫu: 理由は何かというと\nBản chất: 理由は何かというと là cụm mở đầu giải thích lý do；か nối 何 với というと.\n〜かというと sau từ nghi vấn (何・なぜ・どうして) dùng để dẫn ra lời giải thích."
+  },
+  {
+    "id": 265,
+    "part": 7,
+    "prefix": "アルバイトを",
+    "suffix": "パソコンを買うつもりだ。",
+    "choices": [
+      "増やして",
+      "どうしても",
+      "でも",
+      "欲しい"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "アルバイトを増やしてでもどうしても欲しいパソコンを買うつもりだ。",
+    "meaning": "Dù phải tăng ca làm thêm, tôi cũng quyết mua chiếc máy tính mình thích.\nMẫu: Vてでも／どうしても\nBản chất: てでも nhượng bộ mạnh “dù phải tăng ca làm thêm”；どうしても欲しい nhấn mạnh mong muốn.\nVてでも = “dù phải V cũng…”；hay đi với どうしても để nhấn mạnh quyết tâm."
+  },
+  {
+    "id": 266,
+    "part": 7,
+    "prefix": "彼の話は、やれ",
+    "suffix": "というものばかりで、聞くに堪えない。",
+    "choices": [
+      "自慢話",
+      "やれ",
+      "だ",
+      "愚痴だ"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼の話は、やれ自慢話だやれ愚痴だというものばかりで、聞くに堪えない。",
+    "meaning": "Chuyện của anh ta toàn lúc thì khoe khoang lúc thì than vãn, nghe không chịu nổi.\nMẫu: やれ〜だやれ〜だ\nBản chất: やれ〜だやれ〜だ liệt kê xen kẽ “lúc thì khoe, lúc thì than”；というものばかりで = “toàn là…”.\nやれやれ (than thở) khác やれ〜やれ〜 (liệt kê)；mẫu này diễn tả sự ngán ngẩm trước sự thay đổi liên tục."
+  },
+  {
+    "id": 267,
+    "part": 7,
+    "prefix": "この問題",
+    "suffix": "で、結論が出ない。",
+    "choices": [
+      "については",
+      "反対されつの",
+      "意見",
+      "賛成されつ"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この問題については賛成されつ反対されつの意見で、結論が出ない。",
+    "meaning": "Về vấn đề này, ý kiến vừa tán thành vừa phản đối nên không đi đến kết luận được.\nMẫu: 〜つ〜つの\nBản chất: 賛成されつ反対されつの = “vừa tán thành vừa phản đối” (mẫu 〜つ〜つ)；意見 là danh từ được bổ nghĩa.\nVつVつの = hai hành động song song/trái chiều；の nối cụm với danh từ sau."
+  },
+  {
+    "id": 268,
+    "part": 7,
+    "prefix": "手といわず足といわず、",
+    "suffix": "遊んだ。",
+    "choices": [
+      "泥",
+      "に",
+      "だらけ",
+      "なって"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "手といわず足といわず、泥だらけになって遊んだ。",
+    "meaning": "Chẳng kể tay chân, chúng tôi chơi đùa đến lấm lem bùn đất.\nMẫu: 〜といわず〜といわず／Nだらけになる\nBản chất: だらけ là tiếp vĩ ngữ “đầy/đẫm”；だらけになって là て形 của だらけになる (chia như tính từ な nên có に)；手といわず足といわず = “cả tay lẫn chân”.\nNだらけになる chia như tính từ な (だらけで・だらけに・だらけの)；đừng bỏ sót に khi chuyển sang て形."
+  },
+  {
+    "id": 269,
+    "part": 7,
+    "prefix": "この不良品に関しては、",
+    "suffix": "受け付けない。",
+    "choices": [
+      "今月",
+      "限り",
+      "を",
+      "に"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この不良品に関しては、今月を限りに受け付けない。",
+    "meaning": "Về hàng lỗi này, chúng tôi sẽ ngừng tiếp nhận kể từ hết tháng này.\nMẫu: Nを限りに\nBản chất: を限りに = “lấy N làm giới hạn cuối”；今月を限りに受け付けない = “từ hết tháng này sẽ không nhận nữa”.\n〜を限りに (“chấm dứt tại…”) khác 〜に限り (“chỉ trong phạm vi…”)；nhầm hai mẫu này là bẫy kinh điển."
+  },
+  {
+    "id": 270,
+    "part": 7,
+    "prefix": "新商品の発売は",
+    "suffix": "、つまり3週間後になるみこみだ。",
+    "choices": [
+      "市場調査",
+      "終わり",
+      "が",
+      "次第"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "新商品の発売は市場調査が終わり次第、つまり3週間後になるみこみだ。",
+    "meaning": "Việc ra mắt sản phẩm mới, ngay khi khảo sát thị trường xong — tức là dự kiến sau 3 tuần nữa.\nMẫu: Vます＋次第\nBản chất: 終わり次第 = “ngay khi kết thúc”；市場調査が là chủ ngữ；つまり giải thích thêm.\nVます形＋次第 = “ngay sau khi V”；次第だ/次第で cũng hay gặp trong thông báo."
+  },
+  {
+    "id": 271,
+    "part": 7,
+    "prefix": "彼はどんな批判",
+    "suffix": "男だ。",
+    "choices": [
+      "しない",
+      "にも",
+      "だに",
+      "微動"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼はどんな批判にも微動だにしない男だ。",
+    "meaning": "Anh ấy là người không hề nao núng trước bất kỳ lời chỉ trích nào.\nMẫu: 〜だに〜ない\nBản chất: 微動だにしない = “không hề lay động chút nào”；どんな〜にも mở rộng phạm vi “bất kỳ”.\nNだにVない = “đến cả N cũng không V”；だに luôn đi với phủ định."
+  },
+  {
+    "id": 272,
+    "part": 7,
+    "prefix": "最近は",
+    "suffix": "休めない。",
+    "choices": [
+      "まったく",
+      "残業",
+      "ずくめ",
+      "で"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "最近は残業ずくめでまったく休めない。",
+    "meaning": "Dạo này toàn tăng ca, chẳng được nghỉ ngơi chút nào.\nMẫu: Nずくめで\nBản chất: ずくめ gắn sau danh từ “toàn là N”；で nối trạng thái；まったく休めない phủ định hoàn toàn.\nNずくめ = “toàn N” (残業ずくめ, いいことずくめ)；khác Nだらけ (tiêu cực, lộn xộn)."
+  },
+  {
+    "id": 273,
+    "part": 7,
+    "prefix": "スポーツをする",
+    "suffix": "楽しくない。",
+    "choices": [
+      "にしろ",
+      "ルールを",
+      "見るにしろ",
+      "理解しないと"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "スポーツをするにしろ見るにしろルールを理解しないと楽しくない。",
+    "meaning": "Dù là chơi hay xem thể thao, không hiểu luật thì chẳng vui gì.\nMẫu: 〜にしろ〜にしろ\nBản chất: にしろ〜にしろ liệt kê hai lựa chọn “dù chơi hay xem”；ルールを理解しないと là điều kiện.\nVる＋にしろ = “dù có V”；cặp song song đối xứng như 〜であろうが."
+  },
+  {
+    "id": 274,
+    "part": 7,
+    "prefix": "夜空に広がる星の数、",
+    "suffix": "。数え切れないほど輝いている。",
+    "choices": [
+      "だろうか",
+      "なんと",
+      "こと",
+      "多い"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "夜空に広がる星の数、なんと多いことだろうか。数え切れないほど輝いている。",
+    "meaning": "Số sao giăng đầy bầu trời đêm — nhiều biết bao! Chúng lấp lánh đến không đếm xuể.\nMẫu: なんと〜ことだろうか\nBản chất: なんと〜ことだろう là mẫu cảm thán “biết bao”；多いこと danh từ hoá tính từ.\nなんと＋Aい＋ことだろうか là mẫu cảm thán văn viết；だろうか ở đây không phải nghi vấn."
+  },
+  {
+    "id": 275,
+    "part": 7,
+    "prefix": "周り",
+    "suffix": "自分のスタイルを貫き通した。",
+    "choices": [
+      "の",
+      "余所に",
+      "批判を",
+      "彼は"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "周りの批判を余所に彼は自分のスタイルを貫き通した。",
+    "meaning": "Bỏ ngoài tai những lời chỉ trích xung quanh, anh ấy kiên định với phong cách của mình.\nMẫu: Nを余所に\nBản chất: を余所に = “bỏ ngoài tai N”；周りの批判 là tân ngữ；貫き通した “kiên trì đến cùng”.\nNを余所に = “mặc kệ N”；hay đi với 批判・反対・忠告."
+  },
+  {
+    "id": 276,
+    "part": 7,
+    "prefix": "彼の消息を、",
+    "suffix": "いないか。",
+    "choices": [
+      "わずか",
+      "知っている",
+      "人は",
+      "なりとも"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼の消息を、わずかなりとも知っている人はいないか。",
+    "meaning": "Có ai biết dù chỉ chút ít tin tức về anh ấy không?\nMẫu: 〜なりとも\nBản chất: なりとも sau lượng từ nhỏ “dù chỉ một chút”；知っている人は là cụm danh từ；いないか là nghi vấn phủ định.\nNなりとも = “dù chỉ N”；〜はいないか = “chẳng có ai… sao?” (nghi vấn phủ định mong đợi đáp án khẳng định)."
+  },
+  {
+    "id": 277,
+    "part": 7,
+    "prefix": "この料理の味、",
+    "suffix": "味だ。",
+    "choices": [
+      "ほっとする",
+      "懐かしい",
+      "どこか",
+      "というか"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "この料理の味、どこか懐かしいというかほっとする味だ。",
+    "meaning": "Món này có vị gì đó hoài niệm, hay đúng hơn là vị khiến người ta thấy ấm lòng. 検品注記 Câu này có dấu hiệu đáp án gốc sai — xem phần 本質.\nMẫu: どこか〜／〜というか\nBản chất: ĐÁP ÁN GỐC SAI: đáp án gốc 2431 (懐かしいというかどこかほっとする味だ) đúng ngữ pháp nhưng tách cặp どこか〜というか. Thứ tự chuẩn 3241: どこか懐かしいというかほっとする味だ. どこか làm mềm nhận định “có gì đó”；というか đính chính “hay đúng hơn là”；ほっとする味だ kết luận.\nというか dùng để sửa lại cách diễn đạt cho chính xác hơn；どこか＋Aい hay gặp khi diễn tả cảm nhận."
+  },
+  {
+    "id": 278,
+    "part": 7,
+    "prefix": "このダイヤモンドの輝きは",
+    "suffix": "美しい。",
+    "choices": [
+      "の",
+      "そのもの",
+      "ように",
+      "星空"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "このダイヤモンドの輝きは星空そのもののように美しい。",
+    "meaning": "Ánh sáng của viên kim cương này đẹp như chính bầu trời đầy sao vậy.\nMẫu: Nそのもののように (đẹp như chính N)\nBản chất: Đáp án gốc 4213 đúng: 星空そのもののように (“đẹp như chính bầu trời đầy sao”). (Nhóm trích xuất giải 4123 cho ra 星空のそのものように — gượng, そのもの không cần の.)\nNそのもの = “bản thân N”; mẫu so sánh Nそのもののように rất hay gặp ở N1."
+  },
+  {
+    "id": 279,
+    "part": 7,
+    "prefix": "この部屋には、",
+    "suffix": "置かれていない。",
+    "choices": [
+      "なにひとつ",
+      "らしい",
+      "家具",
+      "家具が"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この部屋には、なにひとつ家具らしい家具が置かれていない。",
+    "meaning": "Trong căn phòng này, chẳng có lấy một món đồ nội thất nào ra hồn. 検品注記 Câu này có dấu hiệu đáp án gốc sai — xem phần 本質.\nMẫu: なにひとつ〜ない／NらしいN\nBản chất: ĐÁP ÁN GỐC SAI: đáp án gốc 2431 cho ra「らしい家具が家具なにひとつ」(sai hoàn toàn). Thứ tự đúng 1324: なにひとつ家具らしい家具が置かれていない (NらしいN = “N ra hồn”; (Nhóm trích xuất ghi nhầm solved_order 1243 nhưng câu full đã đúng 1324.)) なにひとつ〜ない phủ định toàn bộ “không một…”；家具らしい家具 = “đồ nội thất ra hồn”；が là chủ ngữ câu bị động.\nNらしいN = “N đúng nghĩa/ ra hồn”；なにひとつ luôn đi với phủ định."
+  },
+  {
+    "id": 280,
+    "part": 7,
+    "prefix": "彼の失敗の話を聞く",
+    "suffix": "、お腹が痛くなるほどだ。",
+    "choices": [
+      "なくて",
+      "と",
+      "にはいられ",
+      "笑わず"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼の失敗の話を聞くと笑わずにはいられなくて、お腹が痛くなるほどだ。",
+    "meaning": "Cứ nghe chuyện thất bại của anh ta là tôi không nhịn được cười, đến mức đau cả bụng.\nMẫu: 〜と／Vずにはいられない\nBản chất: と chỉ điều kiện “mỗi khi nghe”；笑わずにはいられなくて = “không thể không cười”；ほどだ nhấn mạnh mức độ.\nVずにはいられない = “không nhịn được V”；て形 nối tiếp với ほどだ nhấn mạnh mức độ."
+  },
+  {
+    "id": 281,
+    "part": 8,
+    "prefix": "今日は",
+    "suffix": "、私が片付けを担当することになった。",
+    "choices": [
+      "母が",
+      "してくれた",
+      "料理を",
+      "代わりに"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "今日は母が料理をしてくれた代わりに、私が片付けを担当することになった。",
+    "meaning": "Hôm nay mẹ đã nấu ăn nên đổi lại tôi phụ trách dọn dẹp.\nMẫu: Vてくれた代わりに\nBản chất: てくれた chỉ hành động có lợi cho người nói；代わりに = “đổi lại”；ことになった diễn tả quyết định/sự đã rồi.\nAた代わりにB = “đổi lại việc A, thì B”；てくれる thể hiện lòng biết ơn với hành động có lợi cho mình."
+  },
+  {
+    "id": 282,
+    "part": 8,
+    "prefix": "この歌を聞くにつけ、子ども",
+    "suffix": "懐かしく思い出す。",
+    "choices": [
+      "の頃",
+      "夏祭り",
+      "の",
+      "を"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "この歌を聞くにつけ、子どもの頃の夏祭りを懐かしく思い出す。",
+    "meaning": "Cứ nghe bài hát này là tôi lại bồi hồi nhớ về những lễ hội mùa hè thời thơ ấu.\nMẫu: Vる＋につけ\nBản chất: につけ = “mỗi khi”；子どもの頃の夏祭り là cụm danh từ；を思い出す lấy tân ngữ.\nVる＋につけ = “cứ mỗi khi V lại…”；hay đi với 思い出す・感じる."
+  },
+  {
+    "id": 283,
+    "part": 8,
+    "prefix": "エレベーターをご利用の際に、",
+    "suffix": "ようにしてください。",
+    "choices": [
+      "ように",
+      "大きな荷物は",
+      "床に",
+      "置く"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
     "star": 2,
     "answer": 3,
-    "full_sentence": "どんなに困難があろうとも途中で立ちはだかろうと諦めるわけにはいかない。",
-    "meaning": "Dù có khó khăn thế nào cản đường đi nữa cũng không thể bỏ cuộc giữa chừng."
+    "full_sentence": "エレベーターをご利用の際に、大きな荷物は床に置くようにしてください。",
+    "meaning": "Khi sử dụng thang máy, xin quý khách đặt hành lý cồng kềnh xuống sàn.\nMẫu: Vるようにしてください\nBản chất: 大きな荷物は là chủ đề；床に chỉ nơi chốn；置くようにしてください là lời yêu cầu lịch sự.\nVるようにしてください là mẫu yêu cầu trong thông báo；ご利用の際に = “khi sử dụng” (kính ngữ)."
+  },
+  {
+    "id": 284,
+    "part": 8,
+    "prefix": "締切まであと1日、",
+    "suffix": "状況だ。",
+    "choices": [
+      "無駄に",
+      "たりとも",
+      "できない",
+      "一秒"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "締切まであと1日、一秒たりとも無駄にできない状況だ。",
+    "meaning": "Chỉ còn 1 ngày đến hạn, tình hình là không được lãng phí dù chỉ một giây.\nMẫu: 〜たりとも〜ない\nBản chất: たりとも sau lượng từ nhỏ “đến cả… cũng không”；無駄にできない = “không thể lãng phí”.\nNたりともVない nhấn mạnh phủ định tuyệt đối；hay gặp với 一秒・一円・一人."
+  },
+  {
+    "id": 285,
+    "part": 8,
+    "prefix": "大切なプレゼンだけに、",
+    "suffix": "三回も繰り返した。",
+    "choices": [
+      "の",
+      "チェック",
+      "を",
+      "スライド"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "大切なプレゼンだけに、スライドのチェックを三回も繰り返した。",
+    "meaning": "Vì là bài thuyết trình quan trọng nên tôi đã kiểm tra slide đi kiểm tra lại tận ba lần.\nMẫu: Nだけに\nBản chất: だけに chỉ lý do nhấn mạnh “vì là… nên càng”；スライドのチェックを là cụm tân ngữ；三回も = “tận ba lần”.\nNだけに = “đúng vì là N nên…”；も sau số lượng nhấn mạnh “nhiều đến mức…”."
+  },
+  {
+    "id": 286,
+    "part": 8,
+    "prefix": "記念",
+    "suffix": "、観客の熱気は最高潮に達した。",
+    "choices": [
+      "最終公演",
+      "と",
+      "あって",
+      "すべき"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "記念すべき最終公演とあって、観客の熱気は最高潮に達した。",
+    "meaning": "Vì là buổi công diễn cuối cùng đáng ghi nhớ, sự cuồng nhiệt của khán giả đã lên đến đỉnh điểm.\nMẫu: Nとあって／すべき\nBản chất: すべき bổ nghĩa “đáng ghi nhớ”；とあって = “vì là N nên đương nhiên”；最高潮に達した là kết quả.\nNとあって = “vì là N (đặc biệt) nên…”；すべき＋N mang sắc thái trang trọng."
+  },
+  {
+    "id": 287,
+    "part": 8,
+    "prefix": "彼",
+    "suffix": "、憤りのきわみを感じる。",
+    "choices": [
+      "発言",
+      "無責任な",
+      "には",
+      "の"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼の無責任な発言には、憤りのきわみを感じる。",
+    "meaning": "Trước những phát ngôn vô trách nhiệm của anh ta, tôi cảm thấy phẫn nộ tột cùng.\nMẫu: Nには〜を感じる／きわみ\nBản chất: 彼の〜には là đối tượng của cảm xúc；無責任な発言 là cụm danh từ；きわみ = “cực điểm”.\nNには＋động từ cảm xúc (驚く・感動する・憤る)；きわみ đi với 憤り・感激・失望."
+  },
+  {
+    "id": 288,
+    "part": 8,
+    "prefix": "滑った",
+    "suffix": "しまった。",
+    "choices": [
+      "捻挫して",
+      "はずみに",
+      "足首",
+      "を"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "滑ったはずみに足首を捻挫してしまった。",
+    "meaning": "Trượt chân một cái, tôi bị trật mắt cá chân.\nMẫu: Vたはずみに／〜てしまう\nBản chất: はずみに = “nhân đà/nhân lúc”；足首を捻挫する là cụm cố định “trật mắt cá”；てしまった diễn tả tiếc nuối.\nVたはずみに = “nhân đà V…”；捻挫する đi với 足首・手首."
+  },
+  {
+    "id": 289,
+    "part": 8,
+    "prefix": "試験中にお腹が鳴って、",
+    "suffix": "なった。",
+    "choices": [
+      "気持ちに",
+      "恥ずかしくて",
+      "泣けない",
+      "泣くに"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "試験中にお腹が鳴って、恥ずかしくて泣くに泣けない気持ちになった。",
+    "meaning": "Đang trong giờ thi thì bụng kêu ục ục, tôi xấu hổ đến mức muốn khóc mà khóc không được.\nMẫu: VるにVない（泣くに泣けない）\nBản chất: 泣くに泣けない là mẫu cố định VるにVない (muốn V mà không V được); 恥ずかしくて bổ nghĩa cho cả cụm, 気持ちに đi với なった.\nGặp VるにVない thì hai mảnh Vる・Vない luôn đứng cạnh nhau — đó là 'dấu hiệu khóa'."
+  },
+  {
+    "id": 290,
+    "part": 8,
+    "prefix": "大皿の料理を一人で",
+    "suffix": "ほしい。",
+    "choices": [
+      "誰か手伝って",
+      "食べ切るのは",
+      "無理",
+      "だから"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "大皿の料理を一人で食べ切るのは無理だから誰か手伝ってほしい。",
+    "meaning": "Đĩa thức ăn lớn một mình ăn không hết nên tôi muốn nhờ ai đó giúp.\nMẫu: Vてほしい（nhờ vả）\nBản chất: 食べ切るのは無理だから nêu lý do, 誰か手伝ってほしい là lời nhờ vả — だから nối nguyên nhân với mong muốn.\n〜てほしい luôn cần đối tượng được nhờ (誰か) đứng trước động từ."
+  },
+  {
+    "id": 291,
+    "part": 8,
+    "prefix": "練習を",
+    "suffix": "はずがない。",
+    "choices": [
+      "サボる",
+      "試合に",
+      "ようでは",
+      "勝てる"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "練習をサボるようでは試合に勝てるはずがない。",
+    "meaning": "Luyện tập mà lười nhác thế này thì không thể nào thắng trận được.\nMẫu: 〜ようでは〜はずがない\nBản chất: サボるようでは (lười biếng như thế thì) là cụm điều kiện cố định, 試合に đi với 勝てる.\n〜ようでは luôn đứng sau động từ thể hiện thái độ, hành vi đáng chê trách."
+  },
+  {
+    "id": 292,
+    "part": 8,
+    "prefix": "冬の寒さに備え、",
+    "suffix": "買っておいた。",
+    "choices": [
+      "マフラー",
+      "など",
+      "を",
+      "厚い服や"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "冬の寒さに備え、厚い服やマフラーなどを買っておいた。",
+    "meaning": "Để chuẩn bị cho cái lạnh mùa đông, tôi đã mua sẵn nào quần áo dày, khăn quàng các thứ.\nMẫu: 〜や〜など\nBản chất: 厚い服やマフラーなど liệt kê ví dụ, を là trợ từ của 買っておいた.\nや〜など là cặp liệt kê không đầy đủ — など luôn đứng cuối chuỗi liệt kê."
+  },
+  {
+    "id": 293,
+    "part": 8,
+    "prefix": "情報を偽造するとは、",
+    "suffix": "だ。",
+    "choices": [
+      "として",
+      "あるまじき",
+      "こと",
+      "研究者"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "情報を偽造するとは、研究者としてあるまじきことだ。",
+    "meaning": "Làm giả thông tin là điều không thể chấp nhận được đối với một nhà nghiên cứu.\nMẫu: Nとしてあるまじきことだ\nBản chất: 研究者として (với tư cách nhà nghiên cứu) + あるまじきことだ (việc không được phép) là mẫu N1 cố định.\nあるまじき luôn đi với こと/行為 và chủ thể có tư cách, địa vị nhất định."
+  },
+  {
+    "id": 294,
+    "part": 8,
+    "prefix": "空が",
+    "suffix": "、夕方までに雨が降るに違いない。",
+    "choices": [
+      "真っ暗で",
+      "雷が",
+      "から",
+      "鳴っている"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 2,
+    "answer": 2,
+    "full_sentence": "空が真っ暗で雷が鳴っているから、夕方までに雨が降るに違いない。",
+    "meaning": "Trời tối đen như mực lại đang có sấm rền, chắc chắn đến chiều tối sẽ mưa.\nMẫu: 〜に違いない\nBản chất: 真っ暗で雷が鳴っている là hai hiện tượng song song (〜て nối), から nêu lý do cho に違いない.\nに違いない diễn tả suy đoán chắc chắn dựa trên căn cứ quan sát được."
+  },
+  {
+    "id": 295,
+    "part": 8,
+    "prefix": "彼の連絡先は、聞こう",
+    "suffix": "のに、なぜ聞かないのか。",
+    "choices": [
+      "すぐに",
+      "思えば",
+      "聞ける",
+      "と"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "彼の連絡先は、聞こうと思えばすぐに聞けるのに、なぜ聞かないのか。",
+    "meaning": "Thông tin liên lạc của anh ấy, nếu muốn hỏi thì hỏi ngay được, vậy mà sao không hỏi.\nMẫu: Vようと思えば\nBản chất: 聞こうと (ý định hỏi) + 思えば tạo thành 聞こうと思えば (nếu định hỏi); すぐに聞ける là kết quả có thể xảy ra.\nVようと思えば: と思えば luôn đi ngay sau thể ý chí Vよう — đừng để と lạc sang chỗ khác."
+  },
+  {
+    "id": 296,
+    "part": 8,
+    "prefix": "留学したことで、",
+    "suffix": "一度考えるようになった。",
+    "choices": [
+      "もう",
+      "自分の",
+      "について",
+      "国の文化"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "留学したことで、自分の国の文化についてもう一度考えるようになった。",
+    "meaning": "Nhờ đi du học, tôi lại một lần nữa suy ngẫm về văn hóa đất nước mình.\nMẫu: もう一度; Nについて考える\nBản chất: Đáp án gốc 2431 đúng: もう一度 phải đi liền nhau (“một lần nữa”); 自分の国の文化について考え る (“suy ngẫm về văn hóa nước mình”). (Nhóm trích xuất giải 1243 tách もう…一度 ra xa — gượng.)\nもう一度 là cặp cố định, đừng tách もう và 一度 ra."
+  },
+  {
+    "id": 297,
+    "part": 8,
+    "prefix": "彼の",
+    "suffix": "ばかりか、重要なポイントさえ抜けていた。",
+    "choices": [
+      "説明",
+      "は",
+      "にくい",
+      "わかり"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼の説明はわかりにくいばかりか、重要なポイントさえ抜けていた。",
+    "meaning": "Lời giải thích của anh ta không những khó hiểu mà còn thiếu cả những điểm quan trọng.\nMẫu: 〜ばかりか〜さえ\nBản chất: 説明はわかりにくい (giải thích khó hiểu) + ばかりか〜さえ (không những... mà còn) là cặp N1 cố định.\nばかりか luôn đi với さえ/までも ở vế sau để nhấn mạnh mức độ tăng dần."
+  },
+  {
+    "id": 298,
+    "part": 8,
+    "prefix": "わからないことがあったら、まず",
+    "suffix": "にする。",
+    "choices": [
+      "自分で",
+      "みる",
+      "調べて",
+      "こと"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "わからないことがあったら、まず自分で調べてみることにする。",
+    "meaning": "Nếu có điều gì không hiểu, trước hết tôi sẽ quyết định tự mình tìm hiểu thử.\nMẫu: Vてみることにする\nBản chất: 自分で調べてみる (tự tìm hiểu thử) + ことにする (quyết định làm) tạo thành lời quyết tâm.\nVてみることにする = quyết định sẽ thử làm V — ことにする luôn đứng cuối cùng."
+  },
+  {
+    "id": 299,
+    "part": 8,
+    "prefix": "たとえ",
+    "suffix": "たい。",
+    "choices": [
+      "貧しく",
+      "とも",
+      "暮らし",
+      "心豊かに"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "たとえ貧しくとも心豊かに暮らしたい。",
+    "meaning": "Dù có nghèo khó, tôi vẫn muốn sống một cuộc đời giàu có về mặt tâm hồn.\nMẫu: たとえ〜とも\nBản chất: たとえ貧しくとも (dù nghèo đến đâu) là cặp nhượng bộ cố định, 心豊かに暮らしたい là mong muốn.\nたとえ〜とも: とも luôn đứng ngay sau tính từ/phó từ chỉ mức độ nhượng bộ."
+  },
+  {
+    "id": 300,
+    "part": 8,
+    "prefix": "出張中だから、",
+    "suffix": "もらえないか。",
+    "choices": [
+      "やって",
+      "犬の",
+      "散歩を",
+      "して"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "出張中だから、犬の散歩をしてやってもらえないか。",
+    "meaning": "Vì đang đi công tác, không biết có thể nhờ dắt chó đi dạo giúp được không.\nMẫu: Vてやってもらえないか（nhờ vả）\nBản chất: 犬の散歩をして (việc dắt chó đi dạo) + やってもらえないか (nhờ ai làm giúp được không).\n〜てやってもらえないか: やってもらう diễn tả 'được ai đó làm giúp mình' — cách nhờ vả lịch sự."
+  },
+  {
+    "id": 301,
+    "part": 8,
+    "prefix": "今日のテストは",
+    "suffix": "、時間も短くて大変だった。",
+    "choices": [
+      "こと",
+      "難しい",
+      "に加えて",
+      "問題が"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "今日のテストは問題が難しいことに加えて、時間も短くて大変だった。",
+    "meaning": "Bài kiểm tra hôm nay, ngoài chuyện đề khó ra thì thời gian cũng ngắn nên thật vất vả.\nMẫu: Nことに加えて\nBản chất: 問題が難しいこと (việc đề khó) + に加えて (ngoài ra còn) là mẫu bổ sung N1.\nことに加えて: こと danh từ hóa cả mệnh đề trước, に加えて luôn đứng sau こと."
+  },
+  {
+    "id": 302,
+    "part": 8,
+    "prefix": "どう",
+    "suffix": "、最初からやり直すまでのことだ。",
+    "choices": [
+      "しても",
+      "解決",
+      "なら",
+      "できない"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "どうしても解決できないなら、最初からやり直すまでのことだ。",
+    "meaning": "Nếu cố thế nào cũng không giải quyết được thì cùng lắm làm lại từ đầu là xong.\nMẫu: どうしても〜ない／〜までのことだ\nBản chất: どうしても解決できない (dù cố thế nào cũng không giải quyết được) + なら + までのことだ (cùng lắm thì...) là cách kết luận.\nまでのことだ dùng khi chấp nhận phương án cuối cùng, thường đi sau なら/たら."
+  },
+  {
+    "id": 303,
+    "part": 8,
+    "prefix": "テスト範囲は最終章",
+    "suffix": "ので、自信がある。",
+    "choices": [
+      "を",
+      "のぞいて",
+      "復習した",
+      "全て"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "テスト範囲は最終章をのぞいて全て復習したので、自信がある。",
+    "meaning": "Phạm vi kiểm tra trừ chương cuối ra tôi đã ôn hết nên rất tự tin.\nMẫu: Nをのぞいて\nBản chất: 最終章をのぞいて (trừ chương cuối ra) + 全て復習した (đã ôn hết) + ので (vì).\nをのぞいて = ngoại trừ — luôn đi với danh từ chỉ phạm vi, đối tượng bị loại ra."
+  },
+  {
+    "id": 304,
+    "part": 8,
+    "prefix": "参加費は",
+    "suffix": "、全5回のコースだ。",
+    "choices": [
+      "3000円",
+      "につき",
+      "で",
+      "1回"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "参加費は1回につき3000円で、全5回のコースだ。",
+    "meaning": "Phí tham gia là 3.000 yên mỗi buổi, khóa học gồm tất cả 5 buổi.\nMẫu: Nにつき\nBản chất: 1回につき3000円 (mỗi buổi 3000 yên) là cách diễn đạt đơn giá, で nối với mệnh đề sau.\nにつき = mỗi/đối với — dùng cho đơn giá, sự phân bổ theo đơn vị."
+  },
+  {
+    "id": 305,
+    "part": 8,
+    "prefix": "このジェラートは",
+    "suffix": "、夏にぴったりのデザートだ。",
+    "choices": [
+      "みたい",
+      "に",
+      "冷たくて",
+      "雪"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "このジェラートは雪みたいに冷たくて、夏にぴったりのデザートだ。",
+    "meaning": "Món gelato này lạnh như tuyết, là món tráng miệng hợp nhất với mùa hè.\nMẫu: Nみたいに\nBản chất: 雪みたいに (như tuyết) + 冷たくて (lạnh và...) nối hai tính chất song song.\nみたいに so sánh trực tiếp — sau みたい luôn là に khi bổ nghĩa cho tính từ/động từ."
+  },
+  {
+    "id": 306,
+    "part": 8,
+    "prefix": "患者は",
+    "suffix": "しなかった。",
+    "choices": [
+      "すら",
+      "医者の",
+      "従おうと",
+      "指示に"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "患者は医者の指示に従おうとすらしなかった。",
+    "meaning": "Bệnh nhân thậm chí còn chẳng thèm tuân theo chỉ dẫn của bác sĩ.\nMẫu: Vようとすらしない\nBản chất: 医者の指示に (chỉ dẫn của bác sĩ) + 従おうとすらしなかった (thậm chí không thèm tuân theo) — すら nhấn mạnh phủ định.\nVようとすらしない: すら đứng sau Vようと để nhấn mạnh 'đến cả ý định cũng không có'."
+  },
+  {
+    "id": 307,
+    "part": 8,
+    "prefix": "彼女は",
+    "suffix": "。昨日話したのだ。",
+    "choices": [
+      "を",
+      "知っている",
+      "はずだ",
+      "そのこと"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼女はそのことを知っているはずだ。昨日話したのだ。",
+    "meaning": "Chắc hẳn cô ấy biết chuyện đó. Vì hôm qua đã nói rồi mà.\nMẫu: 〜はずだ\nBản chất: そのことを知っている (biết chuyện đó) + はずだ (chắc hẳn) diễn tả suy đoán có căn cứ (昨日話 した).\nはずだ luôn đứng cuối mệnh đề, diễn tả suy đoán dựa trên căn cứ đã biết."
+  },
+  {
+    "id": 308,
+    "part": 8,
+    "prefix": "この商品は、",
+    "suffix": "ものがあるわけではない。",
+    "choices": [
+      "新機能",
+      "といって",
+      "だ",
+      "画期的な"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "この商品は、画期的な新機能だといってものがあるわけではない。",
+    "meaning": "Không phải cứ nói sản phẩm này có tính năng mới mang tính đột phá là đúng đâu. 検品注記 Câu này có dấu hiệu đáp án gốc sai — xem phần 本質.\nMẫu: といって〜わけではない\nBản chất: ĐÁP ÁN GỐC SAI: đáp án gốc 1324 cho ra「画期的なだもの」(な-tính từ＋だ trực tiếp — sai). Thứ tự đúng 4132: 画期的な新機能だといってものがあるわけではない. 画期的な新機能だ (là tính năng mới đột phá) + といって (dù có nói là) + ものがあるわけではない — phủ định cách đánh giá quá lời.\nといって〜わけではない: phủ định việc gắn mác, dán nhãn một cách dễ dãi."
+  },
+  {
+    "id": 309,
+    "part": 8,
+    "prefix": "彼が急に",
+    "suffix": "、何か悩みがあるのか直接聞いてみた。",
+    "choices": [
+      "態度を",
+      "不自然に",
+      "思い",
+      "変えたのを"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼が急に態度を変えたのを不自然に思い、何か悩みがあるのか直接聞いてみた。",
+    "meaning": "Thấy anh ấy đột nhiên thay đổi thái độ một cách bất thường, tôi đã hỏi thẳng xem có điều gì phiền muộn không.\nMẫu: NをVに思う\nBản chất: 態度を変えたのを (việc thay đổi thái độ) + 不自然に思い (cảm thấy bất thường) — の danh từ hóa mệnh đề làm tân ngữ của 思う.\nVに思う: phó từ (不自然に) luôn đứng ngay trước 思う."
+  },
+  {
+    "id": 310,
+    "part": 8,
+    "prefix": "このような",
+    "suffix": "、光栄にたえません。",
+    "choices": [
+      "名誉",
+      "賞を",
+      "ある",
+      "いただき"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "このような名誉ある賞をいただき、光栄にたえません。",
+    "meaning": "Được nhận giải thưởng danh giá như thế này, tôi cảm thấy vô cùng vinh hạnh.\nMẫu: 光栄にたえません（kính ngữ）\nBản chất: 名誉ある (đầy danh dự) bổ nghĩa cho 賞, 賞をいただき (được nhận giải) + 光栄にたえません (vô cùng vinh hạnh) là kính ngữ cố định.\n〜にたえません là cách nói khiêm nhường trang trọng, chỉ dùng trong văn phong lịch sự."
+  },
+  {
+    "id": 311,
+    "part": 8,
+    "prefix": "このカフェは",
+    "suffix": "、「にゃんこカフェ」と呼ばれて親しまれている。",
+    "choices": [
+      "猫が",
+      "自由に",
+      "ことから",
+      "歩き回っている"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "このカフェは猫が自由に歩き回っていることから、「にゃんこカフェ」と呼ばれて親しまれている。",
+    "meaning": "Quán cà phê này vì có mèo đi lại tự do nên được mọi người yêu mến gọi là 'quán cà phê mèo'.\nMẫu: Nことから\nBản chất: 猫が自由に歩き回っている (mèo đi lại tự do) + ことから (vì lý do đó) nêu nguyên nhân của việc được gọi tên.\nことから nêu lý do, nguồn gốc — trang trọng, văn viết hơn から thông thường."
+  },
+  {
+    "id": 312,
+    "part": 8,
+    "prefix": "彼女は",
+    "suffix": "決断を下した。",
+    "choices": [
+      "ためらう",
+      "なしに",
+      "難しい",
+      "こと"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼女はためらうことなしに難しい決断を下した。",
+    "meaning": "Cô ấy đã đưa ra quyết định khó khăn mà không hề do dự.\nMẫu: Vることなしに\nBản chất: ためらうことなしに (mà không do dự) + 難しい決断を下した (đưa ra quyết định khó khăn).\nVることなしに = Vずに — nhưng văn phong trang trọng, cứng hơn."
+  },
+  {
+    "id": 313,
+    "part": 8,
+    "prefix": "彼の",
+    "suffix": "に至った。",
+    "choices": [
+      "評価される",
+      "研究は",
+      "高く",
+      "学会で"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "彼の研究は学会で高く評価されるに至った。",
+    "meaning": "Nghiên cứu của anh ấy cuối cùng đã được đánh giá cao tại hội thảo khoa học.\nMẫu: 〜に至る\nBản chất: 研究は学会で (nghiên cứu tại hội thảo) + 高く評価される (được đánh giá cao) + に至った (đã đi đến).\nに至る diễn tả quá trình đi đến kết quả — sau に至った là kết quả cuối cùng."
+  },
+  {
+    "id": 314,
+    "part": 8,
+    "prefix": "彼の",
+    "suffix": "いかないが、要点はしっかり押さえている。",
+    "choices": [
+      "説明は",
+      "まで",
+      "完璧と",
+      "は"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼の説明は完璧とまではいかないが、要点はしっかり押さえている。",
+    "meaning": "Lời giải thích của anh ấy chưa thể gọi là hoàn hảo, nhưng đã nắm chắc các điểm cốt lõi.\nMẫu: Nとまではいかない\nBản chất: 説明は完璧とまではいかない (chưa đến mức hoàn hảo) + が (nhưng) + 要点は押さえている — cấu trúc nhượng bộ.\nとまではいかない: phủ định mức độ tối đa, vế sau thường có が/けれど để chuyển ý."
+  },
+  {
+    "id": 315,
+    "part": 8,
+    "prefix": "彼女は、",
+    "suffix": "、仕事を続ける意志を変えなかった。",
+    "choices": [
+      "生まれる",
+      "に",
+      "至っても",
+      "子供が"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "彼女は、子供が生まれるに至っても、仕事を続ける意志を変えなかった。",
+    "meaning": "Dù đã đến giai đoạn sinh con, cô ấy vẫn không thay đổi ý định tiếp tục công việc.\nMẫu: 〜に至っても\nBản chất: 子供が生まれるに至っても (dù đã đến lúc sinh con) + 意志を変えなかった — に至っても diễn tả nhượng bộ ở mức cực đoan.\nに至っても = 'dù đã đến mức...' — mức độ nhượng bộ mạnh hơn ても thông thường."
+  },
+  {
+    "id": 316,
+    "part": 8,
+    "prefix": "彼が悩んでいるところに、先生",
+    "suffix": "声をかけてくれた。",
+    "choices": [
+      "が",
+      "一緒に",
+      "と",
+      "考えよう"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼が悩んでいるところに、先生が一緒に考えようと声をかけてくれた。",
+    "meaning": "Đúng lúc anh ấy đang trăn trở, thầy đã cất lời rủ cùng nhau suy nghĩ.\nMẫu: Vようと声をかける\nBản chất: 先生が (thầy) + 一緒に考えようと (rủ cùng suy nghĩ) + 声をかけてくれた (đã lên tiếng).\nVようと + động từ giao tiếp (言う・声をかける) diễn tả lời rủ rê, đề nghị."
+  },
+  {
+    "id": 317,
+    "part": 8,
+    "prefix": "健康のために",
+    "suffix": "するまいと決めたが、つい食べてしまう。",
+    "choices": [
+      "夜遅く",
+      "食事",
+      "の",
+      "は"
+    ],
+    "order": [
+      0,
+      2,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "健康のために夜遅くの食事はするまいと決めたが、つい食べてしまう。",
+    "meaning": "Vì sức khỏe, tôi đã quyết tâm không ăn khuya nữa, vậy mà vẫn cứ ăn mất.\nMẫu: Vまいと決める\nBản chất: 夜遅くの食事は (bữa ăn khuya) + するまいと決めた (đã quyết là không làm) — まい diễn tả ý chí phủ định.\nVまい = quyết không V — văn phong cứng, thường đi với と決める/と思う."
+  },
+  {
+    "id": 318,
+    "part": 8,
+    "prefix": "彼女の声は",
+    "suffix": "温かくなる。",
+    "choices": [
+      "天使のようで",
+      "聞いている",
+      "心が",
+      "と"
+    ],
+    "order": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "彼女の声は天使のようで聞いていると心が温かくなる。",
+    "meaning": "Giọng của cô ấy như thiên thần, cứ nghe là lòng lại thấy ấm áp.\nMẫu: Vていると〜なる\nBản chất: 天使のようで (như thiên thần) + 聞いていると (cứ nghe là) + 心が温かくなる — と diễn tả phát hiện tự nhiên.\nVていると〜なる: と chỉ kết quả tất yếu xuất hiện khi duy trì hành động."
+  },
+  {
+    "id": 319,
+    "part": 8,
+    "prefix": "A社の業績は好調だが、",
+    "suffix": "は、赤字が続いている。",
+    "choices": [
+      "に至って",
+      "競合",
+      "する",
+      "B社"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "A社の業績は好調だが、競合するB社に至っては、赤字が続いている。",
+    "meaning": "Kết quả kinh doanh của công ty A đang tốt, nhưng riêng công ty B là đối thủ thì vẫn tiếp tục thua lỗ.\nMẫu: Nに至っては\nBản chất: 競合するB社 (công ty B là đối thủ) + に至っては (riêng về) nhấn mạnh đối tượng được lấy ra bàn riêng.\nに至っては dùng khi muốn tách riêng một đối tượng để nhận xét khác biệt với phần còn lại."
+  },
+  {
+    "id": 320,
+    "part": 8,
+    "prefix": "この治療法が彼に",
+    "suffix": "しかない。",
+    "choices": [
+      "今後の経過を",
+      "かいなかは",
+      "見守る",
+      "有効である"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "この治療法が彼に有効であるかいなかは今後の経過を見守るしかない。",
+    "meaning": "Liệu phương pháp điều trị này có hiệu quả với anh ấy hay không, giờ chỉ còn cách theo dõi diễn biến về sau.\nMẫu: Vかいなかは〜しかない\nBản chất: 有効であるかいなかは (liệu có hiệu quả hay không) + 今後の経過を見守るしかない (chỉ còn cách theo dõi).\nかいなか = かどうか (văn cổ) — しかない diễn tả không còn lựa chọn nào khác."
   }
 ]
