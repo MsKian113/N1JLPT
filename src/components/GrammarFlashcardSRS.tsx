@@ -3,19 +3,22 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { BookOpen, Lightbulb, RotateCcw, Shuffle } from "lucide-react";
 import type { GrammarPoint } from "@/lib/types";
+import {
+  formatDurationVi,
+  getSrsBadge,
+  previewNextSrs,
+  type SrsCardState,
+  type SrsRating,
+} from "@/lib/srs";
 import RubyText from "./RubyText";
 
-export interface SrsCardState {
-  box: number; // 0..5
-  dueAt: number; // epoch ms
-  reps: number;
-}
+export type { SrsCardState };
 
 interface Props {
   grammarPoints: GrammarPoint[];
   grammarGroups: [number, string][];
   srsMap: Record<number, SrsCardState>;
-  onRateSrs: (grammarId: number, rating: "again" | "hard" | "good" | "easy") => void;
+  onRateSrs: (grammarId: number, rating: SrsRating) => void;
   onOpenDetail: (grammarId: number) => void;
 }
 
@@ -27,7 +30,8 @@ export default function GrammarFlashcardSRS({
   onOpenDetail,
 }: Props) {
   const [groupFilter, setGroupFilter] = useState<number>(0);
-  const [dueOnly, setDueOnly] = useState<boolean>(false);
+  // Chuẩn Anki: mặc định bật "Đến hạn" để ưu tiên thẻ tới lịch ôn + thẻ mới
+  const [dueOnly, setDueOnly] = useState<boolean>(true);
   const [queue, setQueue] = useState<number[]>([]);
   const [revealed, setRevealed] = useState(false);
   const [showHint, setShowHint] = useState(false);
@@ -37,18 +41,41 @@ export default function GrammarFlashcardSRS({
 
   const buildQueue = (shuffle = false) => {
     const now = Date.now();
-    let pool = grammarPoints.filter((g) => {
+    const filtered = grammarPoints.filter((g) => {
       if (groupFilter !== 0 && g.group_id !== groupFilter) return false;
       if (dueOnly) {
         const st = srsMap[g.id];
-        if (st && st.dueAt > now) return false;
+        // Giữ thẻ mới (!st || reps === 0) hoặc thẻ đã đến hạn (dueAt <= now)
+        if (st && st.reps > 0 && st.dueAt > now) return false;
       }
       return true;
     });
+
+    let ordered: GrammarPoint[];
     if (shuffle) {
-      pool = [...pool].sort(() => Math.random() - 0.5);
+      ordered = [...filtered].sort(() => Math.random() - 0.5);
+    } else {
+      // Thứ tự chuẩn Anki:
+      // 1) Thẻ đến hạn ôn (dueAt cũ nhất trước) -> 2) Thẻ mới -> 3) Thẻ chưa đến hạn (nếu tắt dueOnly)
+      ordered = [...filtered].sort((a, b) => {
+        const sa = srsMap[a.id];
+        const sb = srsMap[b.id];
+        const rank = (st: SrsCardState | undefined) => {
+          if (st && st.reps > 0 && st.dueAt <= now) return 0; // Đến hạn ôn
+          if (!st || st.reps === 0) return 1; // Thẻ mới
+          return 2; // Chưa đến hạn
+        };
+        const ra = rank(sa);
+        const rb = rank(sb);
+        if (ra !== rb) return ra - rb;
+        if (ra === 0 || ra === 2) {
+          return (sa?.dueAt ?? 0) - (sb?.dueAt ?? 0);
+        }
+        return a.id - b.id;
+      });
     }
-    setQueue(pool.map((g) => g.id));
+
+    setQueue(ordered.map((g) => g.id));
     setRevealed(false);
     setShowHint(false);
   };
@@ -64,35 +91,69 @@ export default function GrammarFlashcardSRS({
   }, [queue, grammarPoints]);
 
   const stats = useMemo(() => {
+    const now = Date.now();
+    let dueCnt = 0;
     let newCnt = 0;
     let learningCnt = 0;
     let masteredCnt = 0;
+    let nearestFutureDue: number | null = null;
+
     for (const g of grammarPoints) {
       if (groupFilter !== 0 && g.group_id !== groupFilter) continue;
       const st = srsMap[g.id];
       if (!st || st.reps === 0) {
         newCnt++;
-      } else if (st.box >= 3) {
-        masteredCnt++;
       } else {
-        learningCnt++;
+        if (st.dueAt <= now) {
+          dueCnt++;
+        } else if (nearestFutureDue === null || st.dueAt < nearestFutureDue) {
+          nearestFutureDue = st.dueAt;
+        }
+        if (st.box >= 3) {
+          masteredCnt++;
+        } else {
+          learningCnt++;
+        }
       }
     }
-    return { newCnt, learningCnt: learningCnt + sessionLearning.size, masteredCnt };
+    return {
+      dueCnt,
+      newCnt,
+      learningCnt: Math.max(learningCnt, sessionLearning.size),
+      masteredCnt,
+      nearestFutureDue,
+    };
   }, [grammarPoints, groupFilter, srsMap, sessionLearning]);
 
-  const handleRate = (rating: "again" | "hard" | "good" | "easy") => {
+  const currentSrsState = currentCard ? srsMap[currentCard.id] : undefined;
+  const currentBadge = useMemo(
+    () => getSrsBadge(currentSrsState),
+    [currentSrsState]
+  );
+
+  const nextIntervals = useMemo(
+    () => ({
+      again: previewNextSrs(currentSrsState, "again").label,
+      hard: previewNextSrs(currentSrsState, "hard").label,
+      good: previewNextSrs(currentSrsState, "good").label,
+      easy: previewNextSrs(currentSrsState, "easy").label,
+    }),
+    [currentSrsState]
+  );
+
+  const handleRate = (rating: SrsRating) => {
     if (!currentCard || !revealed) return;
+    const preview = previewNextSrs(srsMap[currentCard.id], rating);
     onRateSrs(currentCard.id, rating);
 
-    const labels: Record<typeof rating, string> = {
-      again: "Lại · Sẽ gặp lại ngay trong phiên này",
-      hard: "Khó · Ôn lại sau 10 phút",
-      good: "Tốt · Hẹn ôn lại sau 1 ngày",
-      easy: "Dễ · Đã thuộc — hẹn ôn sau 4–30 ngày",
+    const labels: Record<SrsRating, string> = {
+      again: `Lại · Gặp lại sau 2 thẻ (${preview.label})`,
+      hard: `Khó · Hẹn ôn lại sau ${preview.label}`,
+      good: `Tốt · Lên hộp ${preview.nextBox}/5 — hẹn sau ${preview.label}`,
+      easy: `Dễ · Lên hộp ${preview.nextBox}/5 — hẹn sau ${preview.label}`,
     };
     setToastMsg(labels[rating]);
-    setTimeout(() => setToastMsg(""), 2000);
+    setTimeout(() => setToastMsg(""), 2200);
 
     setQueue((prev) => {
       const rest = prev.slice(1);
@@ -102,7 +163,7 @@ export default function GrammarFlashcardSRS({
         next.splice(insertAt, 0, currentCard.id);
         return next;
       }
-      if (rating === "hard") {
+      if (rating === "hard" && preview.delayMs < 3_600_000) {
         const insertAt = Math.min(5, rest.length);
         const next = [...rest];
         next.splice(insertAt, 0, currentCard.id);
@@ -111,7 +172,7 @@ export default function GrammarFlashcardSRS({
       return rest;
     });
 
-    if (rating === "again" || rating === "hard") {
+    if (rating === "again" || (rating === "hard" && preview.delayMs < 3_600_000)) {
       setSessionLearning((prev) => new Set(prev).add(currentCard.id));
     } else {
       setSessionLearning((prev) => {
@@ -126,7 +187,7 @@ export default function GrammarFlashcardSRS({
     setShowHint(false);
   };
 
-  // Keyboard shortcuts: Space / Enter -> Reveal, 1-4 -> Rate SRS
+  // Keyboard shortcuts (ngầm): Space/Enter lật thẻ, 1-4 chấm điểm
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (
@@ -137,10 +198,8 @@ export default function GrammarFlashcardSRS({
         return;
       }
       if (e.code === "Space" || e.key === "Enter") {
-        if (!revealed) {
-          e.preventDefault();
-          setRevealed(true);
-        }
+        e.preventDefault();
+        setRevealed((r) => !r);
       } else if (revealed) {
         if (e.key === "1") handleRate("again");
         if (e.key === "2") handleRate("hard");
@@ -161,9 +220,9 @@ export default function GrammarFlashcardSRS({
 
   return (
     <div className="max-w-[820px] mx-auto space-y-4">
-      {/* Compact 1-row Control Bar matching Mockup */}
+      {/* Control Bar */}
       <div className="flex flex-wrap items-center justify-between gap-2.5 bg-white dark:bg-[#1e293b] px-3.5 py-2.5 rounded-xl border border-[#e2e8f0] dark:border-slate-700">
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2 flex-1 min-w-[240px]">
           <select
             value={groupFilter}
             onChange={(e) => setGroupFilter(Number(e.target.value))}
@@ -188,8 +247,13 @@ export default function GrammarFlashcardSRS({
           </label>
         </div>
 
-        {/* Status Pills: Mới / Đang học / Đã thuộc */}
+        {/* Status Pills chuẩn Anki: Đến hạn / Mới / Đang học / Đã thuộc */}
         <div className="flex flex-wrap items-center gap-1.5 text-xs font-bold">
+          {stats.dueCnt > 0 && (
+            <span className="px-2.5 py-1 rounded-full bg-[#fef2f2] dark:bg-rose-500/15 text-[#dc2626] dark:text-rose-300 border border-[#fecaca] dark:border-rose-500/30">
+              Đến hạn {stats.dueCnt}
+            </span>
+          )}
           <span className="px-2.5 py-1 rounded-full bg-[#eff6ff] dark:bg-blue-500/15 text-[#1d4ed8] dark:text-blue-300 border border-[#dbeafe] dark:border-blue-500/30">
             Mới {stats.newCnt}
           </span>
@@ -214,10 +278,14 @@ export default function GrammarFlashcardSRS({
         <div className="rounded-[20px] bg-white dark:bg-[#1e293b] border border-[#e2e8f0] dark:border-slate-700 p-10 text-center space-y-4 shadow-sm">
           <div className="text-3xl">🎉</div>
           <h3 className="text-lg font-extrabold text-[#0d5c56] dark:text-teal-300">
-            Hoàn thành phiên ôn Flashcard SRS!
+            Hoàn thành lịch ôn SRS hôm nay!
           </h3>
           <p className="text-sm text-[#64748b] dark:text-slate-400">
-            Bạn đã ôn hết tất cả thẻ đến hạn trong bộ lọc hiện tại.
+            {stats.nearestFutureDue
+              ? `Thẻ tiếp theo sẽ đến hạn ôn lại sau ${formatDurationVi(
+                  Math.max(60_000, stats.nearestFutureDue - Date.now())
+                )}.`
+              : "Bạn đã ôn hết tất cả thẻ đến hạn trong bộ lọc hiện tại."}
           </p>
           <div className="flex justify-center gap-2.5 pt-1">
             <button
@@ -227,7 +295,7 @@ export default function GrammarFlashcardSRS({
               }}
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-[#0f766e] hover:bg-[#0d5c56] text-white cursor-pointer transition"
             >
-              <RotateCcw className="w-3.5 h-3.5" /> Ôn lại tất cả
+              <RotateCcw className="w-3.5 h-3.5" /> Ôn trước hạn (tất cả)
             </button>
           </div>
         </div>
@@ -255,9 +323,22 @@ export default function GrammarFlashcardSRS({
 
               {/* Card Top Header */}
               <div className="px-5 sm:px-6 pt-4 flex flex-wrap items-center justify-between gap-2">
-                <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center gap-2">
                   <span className="px-3 py-1 rounded-full text-xs font-bold bg-[#0d5c56] text-white">
                     {currentCard.level || "N1"} · #{String(currentCard.id % 1000 || currentCard.id).padStart(3, "0")} · Nhóm {currentCard.group_id}
+                  </span>
+                  <span
+                    className={`px-2.5 py-0.5 rounded-full text-[11px] font-bold border ${
+                      currentBadge.kind === "due"
+                        ? "bg-[#fef2f2] dark:bg-rose-500/15 text-[#dc2626] dark:text-rose-300 border-[#fecaca] dark:border-rose-500/30"
+                        : currentBadge.kind === "new"
+                        ? "bg-[#eff6ff] dark:bg-blue-500/15 text-[#1d4ed8] dark:text-blue-300 border-[#dbeafe] dark:border-blue-500/30"
+                        : currentBadge.kind === "learning"
+                        ? "bg-[#fff7ed] dark:bg-orange-500/15 text-[#c2410c] dark:text-orange-300 border-[#ffedd5] dark:border-orange-500/30"
+                        : "bg-[#f0fdf4] dark:bg-emerald-500/15 text-[#15803d] dark:text-emerald-300 border-[#dcfce7] dark:border-emerald-500/30"
+                    }`}
+                  >
+                    {currentBadge.label}
                   </span>
                   <span className="text-xs font-semibold text-[#64748b] dark:text-slate-400">
                     {sessionDone + 1} / {totalInSession}
@@ -360,7 +441,7 @@ export default function GrammarFlashcardSRS({
             </section>
           </div>
 
-          {/* 4 SRS Rating Buttons (shown after flipping the card) */}
+          {/* 4 Dynamic Anki SRS Rating Buttons (shown after flipping the card) */}
           {revealed && (
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
               <button
@@ -369,7 +450,7 @@ export default function GrammarFlashcardSRS({
               >
                 <div className="text-[15px] font-extrabold text-[#e11d48]">Lại</div>
                 <div className="text-[11px] font-semibold text-[#64748b] dark:text-slate-400">
-                  &lt; 1 phút
+                  {nextIntervals.again}
                 </div>
               </button>
               <button
@@ -378,7 +459,7 @@ export default function GrammarFlashcardSRS({
               >
                 <div className="text-[15px] font-extrabold text-[#ea580c]">Khó</div>
                 <div className="text-[11px] font-semibold text-[#64748b] dark:text-slate-400">
-                  10 phút
+                  {nextIntervals.hard}
                 </div>
               </button>
               <button
@@ -389,7 +470,7 @@ export default function GrammarFlashcardSRS({
                   Tốt
                 </div>
                 <div className="text-[11px] font-semibold text-[#64748b] dark:text-slate-400">
-                  1 ngày
+                  {nextIntervals.good}
                 </div>
               </button>
               <button
@@ -400,7 +481,7 @@ export default function GrammarFlashcardSRS({
                   Dễ
                 </div>
                 <div className="text-[11px] font-semibold text-[#64748b] dark:text-slate-400">
-                  4–30 ngày
+                  {nextIntervals.easy}
                 </div>
               </button>
             </div>

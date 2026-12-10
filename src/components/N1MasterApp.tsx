@@ -32,6 +32,7 @@ import type {
 } from "@/lib/types";
 import GrammarDetailView from "./GrammarDetailView";
 import GrammarFlashcardSRS, { type SrsCardState } from "./GrammarFlashcardSRS";
+import { computeNextSrsState, getSrsBadge, type SrsRating } from "@/lib/srs";
 import TapReadingView from "./TapReadingView";
 import DokkaiPracticeView from "./DokkaiPracticeView";
 import AiTranslateButton from "./AiTranslateButton";
@@ -289,37 +290,16 @@ export default function N1MasterApp() {
     });
   };
 
-  const handleRateSrs = (grammarId: number, rating: "again" | "hard" | "good" | "easy") => {
-    const now = Date.now();
-    const DAY = 86_400_000;
-    const prev = srsMap[grammarId] || { box: 0, dueAt: now, reps: 0 };
-
-    let nextBox = prev.box;
-    let delayMs = 60_000;
-    if (rating === "again") {
-      nextBox = 0;
-      delayMs = 60_000;
-    } else if (rating === "hard") {
-      nextBox = Math.max(1, prev.box);
-      delayMs = 10 * 60_000;
-    } else if (rating === "good") {
-      nextBox = Math.min(5, prev.box + 1);
-      const days = [1, 1, 3, 7, 14, 30][nextBox] || 1;
-      delayMs = days * DAY;
-    } else {
-      nextBox = Math.min(5, prev.box + 2);
-      const days = [4, 4, 10, 21, 35, 45][nextBox] || 4;
-      delayMs = days * DAY;
-    }
-
+  const handleRateSrs = (grammarId: number, rating: SrsRating) => {
+    const nextState = computeNextSrsState(srsMap[grammarId], rating);
     const updated: Record<number, SrsCardState> = {
       ...srsMap,
-      [grammarId]: { box: nextBox, dueAt: now + delayMs, reps: prev.reps + 1 },
+      [grammarId]: nextState,
     };
     setSrsMap(updated);
     localStorage.setItem("n1_srs_cards", JSON.stringify(updated));
 
-    const shouldMaster = nextBox >= 2;
+    const shouldMaster = nextState.box >= 3;
     if (shouldMaster !== masteredGrammar.has(grammarId)) {
       toggleMastered(grammarId);
     }
@@ -762,7 +742,7 @@ export default function N1MasterApp() {
                       <select
                         value={gGroup}
                         onChange={(e) => setGGroup(Number(e.target.value))}
-                        className="px-3 py-2 text-sm rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800 max-w-xs"
+                        className="w-full sm:w-auto sm:max-w-md px-3 py-2 text-sm rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800"
                       >
                         <option value={0}>
                           Tất cả {grammarGroups.length} chủ đề {gLevel} ({levelGrammarPoints.length})
@@ -787,6 +767,7 @@ export default function N1MasterApp() {
                       {filteredGrammar.map((g: GrammarPoint) => {
                         const isMastered = masteredGrammar.has(g.id);
                         const displayNum = g.id % 1000 || g.id;
+                        const srsBadge = getSrsBadge(srsMap[g.id]);
                         return (
                           <div
                             key={g.id}
@@ -796,10 +777,25 @@ export default function N1MasterApp() {
                             className="group rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-4 flex flex-col justify-between gap-3 cursor-pointer transition shadow-xs hover:shadow-md"
                           >
                             <div className="space-y-1.5">
-                              <div className="flex items-center justify-between gap-2">
-                                <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#e6f0f2] dark:bg-[#133133] text-[#004646] dark:text-[#27c4b5]">
-                                  {g.level || "N1"} · #{String(displayNum).padStart(3, "0")} · Nhóm {g.group_id}
-                                </span>
+                              <div className="flex flex-wrap items-center justify-between gap-2">
+                                <div className="flex flex-wrap items-center gap-1.5">
+                                  <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#e6f0f2] dark:bg-[#133133] text-[#004646] dark:text-[#27c4b5]">
+                                    {g.level || "N1"} · #{String(displayNum).padStart(3, "0")} · Nhóm {g.group_id}
+                                  </span>
+                                  {srsBadge.kind !== "new" && (
+                                    <span
+                                      className={`text-[10.5px] font-bold px-2 py-0.5 rounded-full border ${
+                                        srsBadge.kind === "due"
+                                          ? "bg-[#fef2f2] dark:bg-rose-500/15 text-[#dc2626] dark:text-rose-300 border-[#fecaca] dark:border-rose-500/30"
+                                          : srsBadge.kind === "learning"
+                                          ? "bg-[#fff7ed] dark:bg-orange-500/15 text-[#c2410c] dark:text-orange-300 border-[#ffedd5] dark:border-orange-500/30"
+                                          : "bg-[#f0fdf4] dark:bg-emerald-500/15 text-[#15803d] dark:text-emerald-300 border-[#dcfce7] dark:border-emerald-500/30"
+                                      }`}
+                                    >
+                                      {srsBadge.label}
+                                    </span>
+                                  )}
+                                </div>
                                 <button
                                   onClick={(e) => {
                                     e.stopPropagation();
