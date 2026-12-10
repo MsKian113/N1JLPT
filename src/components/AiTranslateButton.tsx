@@ -94,8 +94,9 @@ export default function AiTranslateButton({
   };
 
   if (result) {
-    const badge =
-      result.provider?.startsWith("gemini")
+    const badge = result.provider?.startsWith("openai:")
+      ? "ChatGPT"
+      : result.provider?.startsWith("gemini")
         ? "Gemini AI"
         : result.provider === "vercel-ai-gateway"
           ? "AI Gateway"

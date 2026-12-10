@@ -134,6 +134,44 @@ async function translateWithGemini(
   return null;
 }
 
+async function translateWithOpenAI(
+  text: string,
+  context?: string
+): Promise<{ translation: string; note: string; model: string } | null> {
+  const apiKey = process.env.OPENAI_API_KEY?.trim();
+  if (!apiKey) return null;
+
+  const model = process.env.OPENAI_MODEL?.trim() || "gpt-4o-mini";
+  const res = await fetch("https://api.openai.com/v1/chat/completions", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      Authorization: `Bearer ${apiKey}`,
+    },
+    body: JSON.stringify({
+      model,
+      temperature: 0.2,
+      response_format: { type: "json_object" },
+      messages: [
+        {
+          role: "system",
+          content:
+            "Bạn là giảng viên tiếng Nhật JLPT N1–N3 người Việt Nam. Luôn trả về đúng 1 JSON hợp lệ dạng {\"translation\": \"...\", \"note\": \"...\"}.",
+        },
+        { role: "user", content: buildJlptPrompt(text, context) },
+      ],
+    }),
+    signal: AbortSignal.timeout(20000),
+  });
+  if (!res.ok) return null;
+  const data = (await res.json()) as {
+    choices?: Array<{ message?: { content?: string } }>;
+  };
+  const out = data.choices?.[0]?.message?.content;
+  if (!out) return null;
+  return { ...parseJsonResult(out), model: `openai:${model}` };
+}
+
 async function translateWithAiGateway(
   text: string,
   context?: string
@@ -209,7 +247,9 @@ export async function POST(req: NextRequest) {
     const context = (body.context || "").trim();
     const forceRefresh = Boolean(body.forceRefresh);
     const hasAiKey = Boolean(
-      process.env.GEMINI_API_KEY?.trim() || process.env.AI_GATEWAY_API_KEY?.trim()
+      process.env.OPENAI_API_KEY?.trim() ||
+        process.env.GEMINI_API_KEY?.trim() ||
+        process.env.AI_GATEWAY_API_KEY?.trim()
     );
 
     if (!text) {
@@ -248,18 +288,30 @@ export async function POST(req: NextRequest) {
       }
     }
 
-    // 2. Try providers in priority order: Gemini -> Vercel AI Gateway -> Free GTX fallback
+    // 2. Try providers in priority order: OpenAI ChatGPT -> Gemini -> Vercel AI Gateway -> Free GTX fallback
     let result: { translation: string; note: string } | null = null;
     let provider = "free";
 
     try {
-      const gem = await translateWithGemini(text, context);
-      if (gem) {
-        result = { translation: gem.translation, note: gem.note };
-        provider = gem.model;
+      const oai = await translateWithOpenAI(text, context);
+      if (oai) {
+        result = { translation: oai.translation, note: oai.note };
+        provider = oai.model;
       }
     } catch (e) {
-      console.warn("Gemini translate failed, falling back:", e);
+      console.warn("OpenAI translate failed, falling back:", e);
+    }
+
+    if (!result) {
+      try {
+        const gem = await translateWithGemini(text, context);
+        if (gem) {
+          result = { translation: gem.translation, note: gem.note };
+          provider = gem.model;
+        }
+      } catch (e) {
+        console.warn("Gemini translate failed, falling back:", e);
+      }
     }
 
     if (!result) {
