@@ -1,8 +1,9 @@
 "use client";
 
 import React, { useEffect, useMemo, useState } from "react";
-import { BookOpen, Lightbulb, RotateCcw, Shuffle, Volume2 } from "lucide-react";
+import { BookOpen, Lightbulb, RotateCcw, Shuffle } from "lucide-react";
 import type { GrammarPoint } from "@/lib/types";
+import RubyText from "./RubyText";
 
 export interface SrsCardState {
   box: number; // 0..5
@@ -16,14 +17,6 @@ interface Props {
   srsMap: Record<number, SrsCardState>;
   onRateSrs: (grammarId: number, rating: "again" | "hard" | "good" | "easy") => void;
   onOpenDetail: (grammarId: number) => void;
-}
-
-import { speakJapaneseTTS } from "@/lib/tts";
-import RubyText from "./RubyText";
-
-function speakJapanese(text: string) {
-  const cleaned = text.replace(/^[①②③④⑤⑥⑦⑧⑨⑩\d.\s～〜]+/, "").trim();
-  speakJapaneseTTS(cleaned, `fc-${cleaned.slice(0, 20)}`, 0.95);
 }
 
 export default function GrammarFlashcardSRS({
@@ -258,16 +251,6 @@ export default function GrammarFlashcardSRS({
                     >
                       <Lightbulb className="w-3.5 h-3.5 text-amber-500" /> Gợi ý
                     </button>
-                    <button
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        speakJapanese(currentCard.pattern);
-                      }}
-                      className="w-7 h-7 rounded-full border border-[#d9e3e4] dark:border-slate-700 flex items-center justify-center text-[#004646] dark:text-[#27c4b5] hover:bg-[#e6f0f2] dark:hover:bg-slate-800 cursor-pointer"
-                      title="Nghe phát âm mẫu"
-                    >
-                      <Volume2 className="w-3.5 h-3.5" />
-                    </button>
                   </div>
                 </div>
 
@@ -294,17 +277,6 @@ export default function GrammarFlashcardSRS({
                     {currentCard.pattern}
                   </span>
                   <div className="flex items-center gap-1.5 shrink-0">
-                    {firstExample && (
-                      <button
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          speakJapanese(firstExample.jp);
-                        }}
-                        className="inline-flex items-center gap-1 px-2 py-1 rounded-full text-[11px] font-semibold border border-[#d9e3e4] dark:border-slate-700 hover:bg-[#e6f0f2] dark:hover:bg-slate-800 cursor-pointer"
-                      >
-                        <Volume2 className="w-3.5 h-3.5" /> Nghe
-                      </button>
-                    )}
                     <button
                       onClick={(e) => {
                         e.stopPropagation();

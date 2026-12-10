@@ -1,16 +1,14 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import { Eye, EyeOff, Square, Volume2, X } from "lucide-react";
+import { Eye, EyeOff, X } from "lucide-react";
 import type { TapReadingPassage, TapReadingSegment } from "@/lib/types";
-import { useJapaneseTTS } from "@/lib/tts";
 
 interface Props {
   passages: TapReadingPassage[];
 }
 
 export default function TapReadingView({ passages }: Props) {
-  const { speakingKey, speakOrStop, stop } = useJapaneseTTS();
   const [levelFilter, setLevelFilter] = useState<string>("ALL");
   const [selectedId, setSelectedId] = useState<number>(passages[0]?.id ?? 0);
   const [activeSegKey, setActiveSegKey] = useState<string | null>(null);
@@ -39,10 +37,6 @@ export default function TapReadingView({ passages }: Props) {
     );
   }
 
-  const fullJpText = current.paragraphs
-    .map((para) => para.map((seg) => seg.text).join(""))
-    .join("。");
-
   return (
     <div className="space-y-4 pb-28">
       {/* Level & Article Selector */}
@@ -55,7 +49,6 @@ export default function TapReadingView({ passages }: Props) {
               <button
                 key={lv}
                 onClick={() => {
-                  stop();
                   setLevelFilter(lv);
                   const nextList =
                     lv === "ALL" ? passages : passages.filter((p) => p.level === lv);
@@ -79,7 +72,6 @@ export default function TapReadingView({ passages }: Props) {
         <select
           value={current.id}
           onChange={(e) => {
-            stop();
             setSelectedId(Number(e.target.value));
             setActiveSeg(null);
             setActiveSegKey(null);
@@ -108,24 +100,6 @@ export default function TapReadingView({ passages }: Props) {
           </div>
 
           <div className="flex items-center gap-2">
-            <button
-              onClick={() => speakOrStop(fullJpText, `tap-full-${current.id}`, 0.92)}
-              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer transition ${
-                speakingKey === `tap-full-${current.id}`
-                  ? "bg-[#ed3838] text-white border-[#ed3838]"
-                  : "border-[#d9e3e4] dark:border-slate-700 hover:bg-[#e6f0f2] dark:hover:bg-slate-800"
-              }`}
-            >
-              {speakingKey === `tap-full-${current.id}` ? (
-                <>
-                  <Square className="w-3 h-3 fill-current" /> Dừng
-                </>
-              ) : (
-                <>
-                  <Volume2 className="w-3.5 h-3.5 text-[#004646] dark:text-[#27c4b5]" /> Nghe cả bài
-                </>
-              )}
-            </button>
             <button
               onClick={() => setShowFullTranslation((s) => !s)}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-[#004646] text-white hover:bg-[#003838] cursor-pointer"
@@ -235,17 +209,6 @@ export default function TapReadingView({ passages }: Props) {
                 )}
               </div>
               <div className="flex items-center gap-1.5 shrink-0">
-                <button
-                  onClick={() => speakOrStop(activeSeg.text, "tap-seg", 0.92)}
-                  className="p-1.5 rounded-full bg-[#003838] hover:bg-white/15 transition cursor-pointer"
-                  title={speakingKey === "tap-seg" ? "Dừng" : "Nghe cụm này"}
-                >
-                  {speakingKey === "tap-seg" ? (
-                    <Square className="w-3.5 h-3.5 text-[#ff8585] fill-current" />
-                  ) : (
-                    <Volume2 className="w-4 h-4 text-[#27c4b5]" />
-                  )}
-                </button>
                 <button
                   onClick={() => {
                     setActiveSeg(null);

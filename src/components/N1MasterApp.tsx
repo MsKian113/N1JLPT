@@ -96,6 +96,36 @@ export default function N1MasterApp() {
   const [gOnlyUnmastered, setGOnlyUnmastered] = useState(false);
   const [activeGrammarId, setActiveGrammarId] = useState<number | null>(null);
 
+  const openGrammarDetail = (id: number) => {
+    setActiveGrammarId(id);
+    if (typeof window !== "undefined") {
+      window.history.pushState({ grammarId: id }, "", `#grammar-${id}`);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  };
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const onPopState = (ev: PopStateEvent) => {
+      const state = ev.state as { grammarId?: number | null } | null;
+      if (state && typeof state.grammarId === "number") {
+        setPillar("learn");
+        setActiveGrammarId(state.grammarId);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } else {
+        const m = window.location.hash.match(/^#grammar-(\d+)$/);
+        if (m) {
+          setPillar("learn");
+          setActiveGrammarId(Number(m[1]));
+        } else {
+          setActiveGrammarId(null);
+        }
+      }
+    };
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
+  }, []);
+
   // Star order (Điền sao N1: 320, N2: 240, N3: 260) state
   const [starLevel, setStarLevel] = useState<"N1" | "N2" | "N3">("N1");
   const [starPart, setStarPart] = useState<number>(0);
@@ -672,15 +702,24 @@ export default function N1MasterApp() {
 
                     return (
                       <GrammarDetailView
+                        key={activeGrammar.id}
                         grammar={activeGrammar}
                         prevGrammar={prevGrammar}
                         nextGrammar={nextGrammar}
                         isMastered={masteredGrammar.has(activeGrammar.id)}
                         relatedQuiz={relatedQuiz}
-                        onBack={() => setActiveGrammarId(null)}
+                        onBack={() => {
+                          setActiveGrammarId(null);
+                          if (typeof window !== "undefined") {
+                            window.history.replaceState(null, "", window.location.pathname);
+                          }
+                        }}
                         onSelectGrammar={(id) => {
                           setActiveGrammarId(id);
-                          window.scrollTo({ top: 0, behavior: "smooth" });
+                          if (typeof window !== "undefined") {
+                            window.history.pushState({ grammarId: id }, "", `#grammar-${id}`);
+                            window.scrollTo({ top: 0, behavior: "smooth" });
+                          }
                         }}
                         onToggleMastered={toggleMastered}
                         onPracticeGroup={(groupId) => {
@@ -704,8 +743,7 @@ export default function N1MasterApp() {
                     srsMap={srsMap}
                     onRateSrs={handleRateSrs}
                     onOpenDetail={(id) => {
-                      setActiveGrammarId(id);
-                      window.scrollTo({ top: 0, behavior: "smooth" });
+                      openGrammarDetail(id);
                     }}
                   />
                 ) : (
@@ -752,8 +790,7 @@ export default function N1MasterApp() {
                           <div
                             key={g.id}
                             onClick={() => {
-                              setActiveGrammarId(g.id);
-                              window.scrollTo({ top: 0, behavior: "smooth" });
+                              openGrammarDetail(g.id);
                             }}
                             className="group rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-4 flex flex-col justify-between gap-3 cursor-pointer transition shadow-xs hover:shadow-md"
                           >

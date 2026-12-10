@@ -1,9 +1,8 @@
 "use client";
 
 import React, { useState } from "react";
-import { Volume2, X } from "lucide-react";
+import { X } from "lucide-react";
 import type { RubyToken } from "@/lib/types";
-import { speakJapaneseTTS } from "@/lib/tts";
 
 interface RubyTextProps {
   text: string;
@@ -13,9 +12,8 @@ interface RubyTextProps {
 
 /**
  * Clean tap-to-reveal Kanji helper:
- * - No clutter or extra toggle buttons.
  * - Kanji words have a subtle dotted underline.
- * - Tapping any Kanji word reveals its Furigana reading, Hán Việt, and audio button.
+ * - Tapping any Kanji word reveals its Furigana reading and Hán Việt.
  */
 export default function RubyText({ text, ruby, className = "" }: RubyTextProps) {
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
@@ -80,15 +78,6 @@ export default function RubyText({ text, ruby, className = "" }: RubyTextProps) 
               {activeTok.hv}
             </span>
           )}
-          <button
-            onClick={() =>
-              speakJapaneseTTS(activeTok.t, `ruby-tok-${activeTok.t}`, 0.9)
-            }
-            className="p-1 rounded-full bg-[#003838] hover:bg-white/15 cursor-pointer"
-            title="Nghe phát âm từ này"
-          >
-            <Volume2 className="w-3.5 h-3.5 text-[#27c4b5]" />
-          </button>
           <button
             onClick={() => setSelectedIdx(null)}
             className="p-0.5 rounded-full hover:bg-white/15 cursor-pointer"

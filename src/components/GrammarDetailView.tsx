@@ -7,10 +7,10 @@ import {
   CheckCircle2,
   Copy,
   GraduationCap,
-  Volume2,
   XCircle,
 } from "lucide-react";
 import type { GrammarPoint, GrammarQuizItem } from "@/lib/types";
+import RubyText from "./RubyText";
 
 interface Props {
   grammar: GrammarPoint;
@@ -23,14 +23,6 @@ interface Props {
   onToggleMastered: (id: number) => void;
   onPracticeGroup: (groupId: number) => void;
   onRecordQuizAnswer?: (quizId: number, isCorrect: boolean) => void;
-}
-
-import { speakJapaneseTTS } from "@/lib/tts";
-import RubyText from "./RubyText";
-
-function speakJapanese(text: string) {
-  const cleaned = text.replace(/^[①②③④⑤⑥⑦⑧⑨⑩\d.\s]+/, "").trim();
-  speakJapaneseTTS(cleaned, `gd-${cleaned.slice(0, 20)}`, 0.95);
 }
 
 export default function GrammarDetailView({
@@ -62,18 +54,6 @@ export default function GrammarDetailView({
     } catch {
       // ignore clipboard errors
     }
-  };
-
-  const handlePlayAll = () => {
-    if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-    window.speechSynthesis.cancel();
-    (grammar.examples || []).forEach((ex) => {
-      const cleaned = ex.jp.replace(/^[①②③④⑤⑥⑦⑧⑨⑩\d.\s]+/, "").trim();
-      const utter = new SpeechSynthesisUtterance(cleaned);
-      utter.lang = "ja-JP";
-      utter.rate = 0.95;
-      window.speechSynthesis.speak(utter);
-    });
   };
 
   return (
@@ -179,7 +159,7 @@ export default function GrammarDetailView({
             </section>
           )}
 
-          {/* Ví dụ (Numbered 3-col rows with dashed hairlines + tap-to-reveal Kanji + Audio) */}
+          {/* Ví dụ (Numbered 2-col rows with dashed hairlines + tap-to-reveal Kanji) */}
           {grammar.examples && grammar.examples.length > 0 && (
             <section className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 p-5 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2">
@@ -194,7 +174,7 @@ export default function GrammarDetailView({
                 {grammar.examples.map((ex, idx) => (
                   <div
                     key={idx}
-                    className="py-3.5 first:pt-1 last:pb-1 grid grid-cols-[24px_1fr_38px] gap-3 items-start"
+                    className="py-3.5 first:pt-1 last:pb-1 grid grid-cols-[24px_1fr] gap-3 items-start"
                   >
                     <span className="text-xs font-bold text-[#667279] pt-1.5">{idx + 1}</span>
                     <div className="space-y-1 min-w-0">
@@ -207,13 +187,6 @@ export default function GrammarDetailView({
                         {ex.vi}
                       </p>
                     </div>
-                    <button
-                      onClick={() => speakJapanese(ex.jp)}
-                      title="Nghe / Dừng câu ví dụ"
-                      className="w-9 h-9 rounded-full border border-[#d9e3e4] dark:border-slate-700 flex items-center justify-center text-[#004646] dark:text-[#27c4b5] hover:bg-[#e6f0f2] dark:hover:bg-[#163133] transition cursor-pointer shrink-0"
-                    >
-                      <Volume2 className="w-4 h-4" />
-                    </button>
                   </div>
                 ))}
               </div>
@@ -328,17 +301,22 @@ export default function GrammarDetailView({
           )}
 
           {/* Sequential Footer Navigation */}
-          <div className="flex items-center justify-between pt-2 border-t border-[#d9e3e4] dark:border-slate-800 gap-3">
+          <div className="flex flex-wrap items-center justify-between pt-3 border-t border-[#d9e3e4] dark:border-slate-800 gap-3">
             {prevGrammar ? (
               <button
                 onClick={() => {
                   setMicroPicked(null);
                   onSelectGrammar(prevGrammar.id);
+                  if (typeof window !== "undefined") {
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                  }
                 }}
-                className="flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#004646] dark:text-[#27c4b5] hover:underline cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-[#d9e3e4] dark:border-slate-700 bg-white dark:bg-[#111c20] hover:border-[#27c4b5] text-xs sm:text-sm font-bold text-[#004646] dark:text-[#27c4b5] cursor-pointer transition"
               >
-                <ArrowLeft className="w-4 h-4" />
-                <span className="font-jp">{prevGrammar.pattern}</span>
+                <ArrowLeft className="w-4 h-4 shrink-0" />
+                <span className="font-jp truncate max-w-[160px] sm:max-w-[240px]">
+                  {prevGrammar.pattern}
+                </span>
               </button>
             ) : (
               <div />
@@ -349,11 +327,16 @@ export default function GrammarDetailView({
                 onClick={() => {
                   setMicroPicked(null);
                   onSelectGrammar(nextGrammar.id);
+                  if (typeof window !== "undefined") {
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                  }
                 }}
-                className="flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#004646] dark:text-[#27c4b5] hover:underline cursor-pointer text-right"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#004646] hover:bg-[#003838] text-white text-xs sm:text-sm font-bold cursor-pointer transition text-right"
               >
-                <span className="font-jp">{nextGrammar.pattern}</span>
-                <ArrowRight className="w-4 h-4" />
+                <span className="font-jp truncate max-w-[160px] sm:max-w-[240px]">
+                  {nextGrammar.pattern}
+                </span>
+                <ArrowRight className="w-4 h-4 shrink-0" />
               </button>
             )}
           </div>
@@ -379,14 +362,6 @@ export default function GrammarDetailView({
           >
             <GraduationCap className="w-4 h-4" />
             Luyện cả nhóm {grammar.group_id}
-          </button>
-
-          <button
-            onClick={handlePlayAll}
-            className="w-full px-4 py-2.5 rounded-xl text-xs font-semibold flex items-center justify-center gap-2 bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:bg-[#e6f0f2] dark:hover:bg-slate-800 transition cursor-pointer"
-          >
-            <Volume2 className="w-4 h-4 text-[#004646] dark:text-[#27c4b5]" />
-            Nghe tất cả ví dụ
           </button>
 
           <button

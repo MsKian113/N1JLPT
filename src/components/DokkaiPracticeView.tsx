@@ -11,13 +11,10 @@ import {
   Lightbulb,
   RotateCcw,
   Shuffle,
-  Square,
-  Volume2,
   X,
   XCircle,
 } from "lucide-react";
 import type { DokkaiHighlight, DokkaiPassage } from "@/lib/types";
-import { useJapaneseTTS } from "@/lib/tts";
 import AiTranslateButton from "./AiTranslateButton";
 
 const CATEGORY_LABELS: Record<DokkaiPassage["category"], string> = {
@@ -58,7 +55,6 @@ function buildHighlightedSegments(
 }
 
 export default function DokkaiPracticeView() {
-  const { speakingKey, speakOrStop, stop } = useJapaneseTTS();
   const [passages, setPassages] = useState<DokkaiPassage[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -117,7 +113,6 @@ export default function DokkaiPracticeView() {
   }, [levelPassages, category, sourceFilter]);
 
   useEffect(() => {
-    stop();
     setOrder(filteredPassages.map((p) => p.id));
     setIdx(0);
     setAnswers({});
@@ -125,7 +120,7 @@ export default function DokkaiPracticeView() {
     setShowTranslation(false);
     setShowGuide(false);
     setActiveHighlight(null);
-  }, [filteredPassages, stop]);
+  }, [filteredPassages]);
 
   const currentPassage = useMemo(() => {
     if (order.length === 0) return undefined;
@@ -142,7 +137,6 @@ export default function DokkaiPracticeView() {
   }, [currentPassage]);
 
   const goTo = (nextIdx: number) => {
-    stop();
     setIdx(nextIdx);
     setAnswers({});
     setChecked(false);
@@ -274,31 +268,6 @@ export default function DokkaiPracticeView() {
                 </span>
               </div>
               <div className="flex flex-wrap items-center gap-2">
-                <button
-                  onClick={() =>
-                    speakOrStop(currentPassage.passage, `dokkai-${currentPassage.id}`)
-                  }
-                  className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-bold border cursor-pointer transition ${
-                    speakingKey === `dokkai-${currentPassage.id}`
-                      ? "bg-[#ed3838] text-white border-[#ed3838]"
-                      : "bg-[#f8fbfa] dark:bg-[#0b1215] border-[#d9e3e4] dark:border-slate-700 hover:border-[#27c4b5]"
-                  }`}
-                  title={
-                    speakingKey === `dokkai-${currentPassage.id}`
-                      ? "Dừng đọc"
-                      : "Nghe đọc đoạn văn"
-                  }
-                >
-                  {speakingKey === `dokkai-${currentPassage.id}` ? (
-                    <>
-                      <Square className="w-3 h-3 fill-current" /> Dừng
-                    </>
-                  ) : (
-                    <>
-                      <Volume2 className="w-3.5 h-3.5 text-[#004646] dark:text-[#27c4b5]" /> Nghe
-                    </>
-                  )}
-                </button>
                 {currentPassage.translation && (
                   <button
                     onClick={() => setShowTranslation((v) => !v)}
@@ -609,19 +578,6 @@ export default function DokkaiPracticeView() {
                 )}
               </div>
               <div className="flex items-center gap-1.5 shrink-0">
-                <button
-                  onClick={() =>
-                    speakOrStop(activeHighlight.term, "dokkai-hl", 0.92)
-                  }
-                  className="p-1.5 rounded-full bg-[#003838] hover:bg-white/15 transition cursor-pointer"
-                  title={speakingKey === "dokkai-hl" ? "Dừng" : "Nghe cụm này"}
-                >
-                  {speakingKey === "dokkai-hl" ? (
-                    <Square className="w-3.5 h-3.5 text-[#ff8585] fill-current" />
-                  ) : (
-                    <Volume2 className="w-4 h-4 text-[#27c4b5]" />
-                  )}
-                </button>
                 <button
                   onClick={() => setActiveHighlight(null)}
                   className="p-1.5 rounded-full bg-[#003838] hover:bg-white/15 transition cursor-pointer"
