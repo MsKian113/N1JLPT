@@ -1,6 +1,13 @@
+export interface RubyToken {
+  t: string;
+  r?: string;
+  hv?: string;
+}
+
 export interface GrammarExample {
   jp: string;
   vi: string;
+  ruby?: RubyToken[];
 }
 
 export interface GrammarPoint {
