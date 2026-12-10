@@ -2,6 +2,7 @@
 
 import React, { useEffect, useMemo, useState } from "react";
 import {
+  ArrowLeft,
   BookOpen,
   CheckCircle2,
   Database,
@@ -9,15 +10,16 @@ import {
   GraduationCap,
   Layers,
   Moon,
+  PlusCircle,
   RefreshCw,
   RotateCcw,
   Search,
   Shuffle,
   Star,
   Sun,
+  Target,
   XCircle,
-  AlertTriangle,
-  PlusCircle,
+  Repeat,
 } from "lucide-react";
 import type {
   AppDataPayload,
@@ -29,14 +31,17 @@ import type {
   VocabQuizItem,
 } from "@/lib/types";
 import GrammarDetailView from "./GrammarDetailView";
+import GrammarFlashcardSRS, { type SrsCardState } from "./GrammarFlashcardSRS";
 
-type TabKey = "star" | "grammar" | "quiz" | "reading" | "vocab" | "review" | "admin";
+type PillarKey = "learn" | "practice" | "review";
+type LearnSubKey = "flashcard" | "browse";
+type PracticeMode = "hub" | "star" | "vocab" | "reading" | "quiz";
 
 const MONDAI_LABELS: Record<number, string> = {
-  1: "Mondai 1 — Cách đọc Kanji",
-  2: "Mondai 2 — Điền từ theo ngữ cảnh",
-  3: "Mondai 3 — Từ đồng nghĩa",
-  4: "Mondai 4 — Cách dùng từ",
+  1: "Mondai 1 — Cách đọc Kanji (138)",
+  2: "Mondai 2 — Điền từ theo ngữ cảnh (165)",
+  3: "Mondai 3 — Từ đồng nghĩa (144)",
+  4: "Mondai 4 — Cách dùng từ (143)",
 };
 
 function shuffleArray<T>(arr: T[]): T[] {
@@ -49,52 +54,60 @@ function shuffleArray<T>(arr: T[]): T[] {
 }
 
 export default function N1MasterApp() {
-  const [tab, setTab] = useState<TabKey>("grammar");
+  // 3-Pillar Navigation matching approved mockup
+  const [pillar, setPillar] = useState<PillarKey>("learn");
+  const [learnSub, setLearnSub] = useState<LearnSubKey>("flashcard");
+  const [practiceMode, setPracticeMode] = useState<PracticeMode>("hub");
+
   const [dark, setDark] = useState(false);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [data, setData] = useState<AppDataPayload | null>(null);
 
-  // Sync profile key (used with Neon Postgres; defaults to "default")
   const [userKey, setUserKey] = useState("default");
 
-  // Progress state
+  // Progress & SRS state
   const [masteredGrammar, setMasteredGrammar] = useState<Set<number>>(new Set());
+  const [srsMap, setSrsMap] = useState<Record<number, SrsCardState>>({});
   const [wrongGrammar, setWrongGrammar] = useState<Set<number>>(new Set());
   const [wrongVocab, setWrongVocab] = useState<Set<number>>(new Set());
+  const [wrongStar, setWrongStar] = useState<Set<number>>(new Set());
   const [stats, setStats] = useState({ answered: 0, correct: 0 });
 
-  // Grammar study filters
+  // Grammar browse filters
   const [gGroup, setGGroup] = useState<number>(0);
   const [gSearch, setGSearch] = useState("");
   const [gOnlyUnmastered, setGOnlyUnmastered] = useState(false);
-  const [expandedGrammarId, setExpandedGrammarId] = useState<number | null>(null);
+  const [activeGrammarId, setActiveGrammarId] = useState<number | null>(null);
 
-  // Grammar quiz state
+  // Star order (Điền sao 320) state
+  const [starPart, setStarPart] = useState<number>(0);
+  const [starOnlyWrong, setStarOnlyWrong] = useState(false);
+  const [starOrder, setStarOrder] = useState<number[]>([]);
+  const [starIndex, setStarIndex] = useState(0);
+  const [starSlots, setStarSlots] = useState<(number | null)[]>([null, null, null, null]);
+  const [starChecked, setStarChecked] = useState(false);
+
+  // Grammar quiz (130) state
   const [qGroup, setQGroup] = useState<number>(0);
   const [qOnlyWrong, setQOnlyWrong] = useState(false);
   const [qOrder, setQOrder] = useState<number[]>([]);
   const [qIndex, setQIndex] = useState(0);
   const [qSelected, setQSelected] = useState<number | null>(null);
 
-  // Reading state
+  // Reading (5) state
   const [rIndex, setRIndex] = useState(0);
   const [rAnswers, setRAnswers] = useState<Record<number, number>>({});
   const [rChecked, setRChecked] = useState(false);
 
-  // Vocab quiz state
+  // Vocab quiz (590) state
   const [vMondai, setVMondai] = useState<number>(0);
   const [vOnlyWrong, setVOnlyWrong] = useState(false);
   const [vOrder, setVOrder] = useState<number[]>([]);
   const [vIndex, setVIndex] = useState(0);
   const [vSelected, setVSelected] = useState<number | null>(null);
 
-  // Star order (Điền sao) state
-  const [starIndex, setStarIndex] = useState(0);
-  const [starSlots, setStarSlots] = useState<(number | null)[]>([null, null, null, null]);
-  const [starChecked, setStarChecked] = useState(false);
-
-  // Admin quick add state
+  // Admin quick add question state
   const [adminMsg, setAdminMsg] = useState<string | null>(null);
   const [newQ, setNewQ] = useState({
     topic_id: 1,
@@ -109,22 +122,20 @@ export default function N1MasterApp() {
     source_url: "",
   });
 
-  // Load theme & local progress on mount
+  // Load local settings & progress on mount
   useEffect(() => {
-    const savedTheme = localStorage.getItem("n1_theme");
-    if (savedTheme === "dark") {
+    if (localStorage.getItem("n1_theme") === "dark") {
       setDark(true);
       document.documentElement.classList.add("dark");
     }
-    const savedUserKey = localStorage.getItem("n1_user_key") || "default";
-    setUserKey(savedUserKey);
-
+    setUserKey(localStorage.getItem("n1_user_key") || "default");
     try {
       setMasteredGrammar(new Set(JSON.parse(localStorage.getItem("n1_g_mastered") || "[]")));
+      setSrsMap(JSON.parse(localStorage.getItem("n1_srs_cards") || "{}"));
       setWrongGrammar(new Set(JSON.parse(localStorage.getItem("n1_g_wrong") || "[]")));
       setWrongVocab(new Set(JSON.parse(localStorage.getItem("n1_v_wrong") || "[]")));
-      const savedStats = JSON.parse(localStorage.getItem("n1_stats") || '{"answered":0,"correct":0}');
-      setStats(savedStats);
+      setWrongStar(new Set(JSON.parse(localStorage.getItem("n1_s_wrong") || "[]")));
+      setStats(JSON.parse(localStorage.getItem("n1_stats") || '{"answered":0,"correct":0}'));
     } catch {
       // ignore malformed localStorage
     }
@@ -153,6 +164,7 @@ export default function N1MasterApp() {
         const mg = new Set<number>();
         const wg = new Set<number>();
         const wv = new Set<number>();
+        const ws = new Set<number>();
         let answered = 0;
         let correct = 0;
         for (const row of progJson.progress as ProgressRecord[]) {
@@ -160,16 +172,18 @@ export default function N1MasterApp() {
           if (row.item_type === "grammar_point" && row.is_mastered) mg.add(numId);
           if (row.item_type === "grammar_mcq" && row.is_wrong) wg.add(numId);
           if (row.item_type === "vocab_mcq" && row.is_wrong) wv.add(numId);
+          if (row.item_type === "star_order" && row.is_wrong) ws.add(numId);
           answered += Number(row.attempts || 0);
           correct += Number(row.correct_count || 0);
         }
         setMasteredGrammar(mg);
         setWrongGrammar(wg);
         setWrongVocab(wv);
+        setWrongStar(ws);
         setStats({ answered, correct });
       }
     } catch {
-      // Bỏ qua nếu Neon đang sleep hoặc mạng chậm — app vẫn chạy mượt bằng localStorage
+      // keep localStorage smoothly
     } finally {
       clearTimeout(timer);
     }
@@ -184,7 +198,6 @@ export default function N1MasterApp() {
       const payload: AppDataPayload = await dataRes.json();
       setData(payload);
       setLoading(false);
-      // Đồng bộ tiến độ từ Neon DB chạy ngầm, không bao giờ chặn giao diện
       void syncProgressBackground(activeUserKey);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Lỗi tải dữ liệu");
@@ -198,7 +211,7 @@ export default function N1MasterApp() {
   }, []);
 
   const persistProgress = async (payload: {
-    item_type: "grammar_point" | "grammar_mcq" | "vocab_mcq";
+    item_type: "grammar_point" | "grammar_mcq" | "vocab_mcq" | "star_order";
     item_id: number;
     is_correct?: boolean;
     is_mastered?: boolean;
@@ -210,7 +223,7 @@ export default function N1MasterApp() {
         body: JSON.stringify({ userKey, ...payload }),
       });
     } catch {
-      // keep localStorage state even if offline
+      // ignore offline
     }
   };
 
@@ -221,12 +234,52 @@ export default function N1MasterApp() {
       if (willMaster) next.add(id);
       else next.delete(id);
       localStorage.setItem("n1_g_mastered", JSON.stringify([...next]));
-      persistProgress({ item_type: "grammar_point", item_id: id, is_mastered: willMaster });
+      void persistProgress({ item_type: "grammar_point", item_id: id, is_mastered: willMaster });
       return next;
     });
   };
 
-  const recordAnswer = (type: "grammar_mcq" | "vocab_mcq", id: number, isCorrect: boolean) => {
+  const handleRateSrs = (grammarId: number, rating: "again" | "hard" | "good" | "easy") => {
+    const now = Date.now();
+    const DAY = 86_400_000;
+    const prev = srsMap[grammarId] || { box: 0, dueAt: now, reps: 0 };
+
+    let nextBox = prev.box;
+    let delayMs = 60_000;
+    if (rating === "again") {
+      nextBox = 0;
+      delayMs = 60_000;
+    } else if (rating === "hard") {
+      nextBox = Math.max(1, prev.box);
+      delayMs = 10 * 60_000;
+    } else if (rating === "good") {
+      nextBox = Math.min(5, prev.box + 1);
+      const days = [1, 1, 3, 7, 14, 30][nextBox] || 1;
+      delayMs = days * DAY;
+    } else {
+      nextBox = Math.min(5, prev.box + 2);
+      const days = [4, 4, 10, 21, 35, 45][nextBox] || 4;
+      delayMs = days * DAY;
+    }
+
+    const updated: Record<number, SrsCardState> = {
+      ...srsMap,
+      [grammarId]: { box: nextBox, dueAt: now + delayMs, reps: prev.reps + 1 },
+    };
+    setSrsMap(updated);
+    localStorage.setItem("n1_srs_cards", JSON.stringify(updated));
+
+    const shouldMaster = nextBox >= 2;
+    if (shouldMaster !== masteredGrammar.has(grammarId)) {
+      toggleMastered(grammarId);
+    }
+  };
+
+  const recordAnswer = (
+    type: "grammar_mcq" | "vocab_mcq" | "star_order",
+    id: number,
+    isCorrect: boolean
+  ) => {
     setStats((prev) => {
       const next = { answered: prev.answered + 1, correct: prev.correct + (isCorrect ? 1 : 0) };
       localStorage.setItem("n1_stats", JSON.stringify(next));
@@ -241,7 +294,7 @@ export default function N1MasterApp() {
         localStorage.setItem("n1_g_wrong", JSON.stringify([...next]));
         return next;
       });
-    } else {
+    } else if (type === "vocab_mcq") {
       setWrongVocab((prev) => {
         const next = new Set(prev);
         if (isCorrect) next.delete(id);
@@ -249,12 +302,20 @@ export default function N1MasterApp() {
         localStorage.setItem("n1_v_wrong", JSON.stringify([...next]));
         return next;
       });
+    } else {
+      setWrongStar((prev) => {
+        const next = new Set(prev);
+        if (isCorrect) next.delete(id);
+        else next.add(id);
+        localStorage.setItem("n1_s_wrong", JSON.stringify([...next]));
+        return next;
+      });
     }
 
-    persistProgress({ item_type: type, item_id: id, is_correct: isCorrect });
+    void persistProgress({ item_type: type, item_id: id, is_correct: isCorrect });
   };
 
-  // Distinct grammar topic groups
+  // Distinct grammar groups
   const grammarGroups = useMemo(() => {
     if (!data) return [];
     const map = new Map<number, string>();
@@ -264,7 +325,6 @@ export default function N1MasterApp() {
     return Array.from(map.entries()).sort((a, b) => a[0] - b[0]);
   }, [data]);
 
-  // Filtered grammar points
   const filteredGrammar = useMemo(() => {
     if (!data) return [];
     const q = gSearch.trim().toLowerCase();
@@ -280,7 +340,31 @@ export default function N1MasterApp() {
     });
   }, [data, gGroup, gSearch, gOnlyUnmastered, masteredGrammar]);
 
-  // Rebuild grammar quiz pool only when dataset or filter controls change
+  // Star order pool (rebuild only when data/filter changes)
+  useEffect(() => {
+    if (!data) {
+      setStarOrder([]);
+      return;
+    }
+    const pool = data.starQuestions.filter((item) => {
+      if (starPart !== 0 && item.part !== starPart) return false;
+      if (starOnlyWrong && !wrongStar.has(item.id)) return false;
+      return true;
+    });
+    setStarOrder(pool.map((x) => x.id));
+    setStarIndex(0);
+    setStarSlots([null, null, null, null]);
+    setStarChecked(false);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [data, starPart, starOnlyWrong]);
+
+  const currentStar: StarQuestionItem | undefined = useMemo(() => {
+    if (!data || starOrder.length === 0) return undefined;
+    const id = starOrder[starIndex];
+    return data.starQuestions.find((x) => x.id === id);
+  }, [data, starOrder, starIndex]);
+
+  // Grammar quiz pool
   useEffect(() => {
     if (!data) {
       setQOrder([]);
@@ -303,7 +387,7 @@ export default function N1MasterApp() {
     return data.grammarQuiz.find((x) => x.id === id);
   }, [data, qOrder, qIndex]);
 
-  // Rebuild vocab quiz pool only when dataset or filter controls change
+  // Vocab quiz pool
   useEffect(() => {
     if (!data) {
       setVOrder([]);
@@ -327,7 +411,18 @@ export default function N1MasterApp() {
   }, [data, vOrder, vIndex]);
 
   const currentReading: ReadingPassage | undefined = data?.readingPassages[rIndex];
-  const currentStar: StarQuestionItem | undefined = data?.starQuestions?.[starIndex];
+
+  const dueSrsCount = useMemo(() => {
+    if (!data) return 0;
+    const now = Date.now();
+    return data.grammarPoints.filter((g) => {
+      const st = srsMap[g.id];
+      return !st || st.dueAt <= now;
+    }).length;
+  }, [data, srsMap]);
+
+  const totalWrong = wrongStar.size + wrongGrammar.size + wrongVocab.size;
+  const accuracy = stats.answered > 0 ? Math.round((stats.correct / stats.answered) * 100) : 0;
 
   const handleCreateQuestion = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -353,7 +448,7 @@ export default function N1MasterApp() {
         setAdminMsg(`Lỗi: ${json.error || "Không thể lưu câu hỏi"}`);
         return;
       }
-      setAdminMsg(`Đã thêm câu hỏi thành công (ID: ${json.id}). Đang nạp lại dữ liệu...`);
+      setAdminMsg(`Đã thêm câu hỏi thành công (ID: ${json.id}).`);
       setNewQ({
         topic_id: 1,
         question: "",
@@ -366,22 +461,17 @@ export default function N1MasterApp() {
         why_correct_vi: "",
         source_url: "",
       });
-      await loadData();
     } catch (err) {
       setAdminMsg(err instanceof Error ? err.message : "Lỗi mạng");
     }
   };
 
-  const accuracy =
-    stats.answered > 0 ? Math.round((stats.correct / stats.answered) * 100) : 0;
-
   return (
     <div className="min-h-screen pb-16">
-      {/* Two-Tier Editorial Header (Superhonki-inspired) */}
+      {/* Clean 3-Pillar Editorial Header */}
       <header className="sticky top-0 z-40 shadow-xs">
-        {/* Tier 1: Deep Forest-Teal Brand Band */}
         <div className="bg-[#004646] text-white">
-          <div className="max-w-[1140px] mx-auto px-4 py-2.5 flex items-center justify-between gap-3">
+          <div className="max-w-[1140px] mx-auto px-4 py-2.5 flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-2.5">
               <div className="w-8 h-8 rounded-lg bg-[#003838] border border-[#27c4b5]/40 text-[#27c4b5] flex items-center justify-center font-extrabold text-sm">
                 N1
@@ -391,22 +481,50 @@ export default function N1MasterApp() {
                   N1 JLPT Master
                 </h1>
                 <p className="text-[11px] text-white/70 hidden sm:block">
-                  Điền Sao · Ngữ Pháp · Đọc Hiểu · Từ Vựng
+                  Học Ngữ Pháp (SRS) · Luyện Tập Toàn Diện
                 </p>
               </div>
             </div>
 
+            {/* 3 Main Pillars */}
+            <nav className="flex items-center gap-1 p-1 rounded-xl bg-[#003838] border border-white/10">
+              {(
+                [
+                  { key: "learn", label: "Học Ngữ Pháp", icon: BookOpen },
+                  { key: "practice", label: "Luyện Tập", icon: Target },
+                  { key: "review", label: "Ôn Tập", icon: Repeat },
+                ] as const
+              ).map((item) => {
+                const Icon = item.icon;
+                const active = pillar === item.key;
+                return (
+                  <button
+                    key={item.key}
+                    onClick={() => {
+                      setPillar(item.key);
+                      if (item.key === "practice") setPracticeMode("hub");
+                    }}
+                    className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                      active
+                        ? "bg-[#27c4b5] text-[#003838] shadow-xs"
+                        : "text-white/80 hover:text-white hover:bg-white/10"
+                    }`}
+                  >
+                    <Icon className="w-3.5 h-3.5" />
+                    <span>{item.label}</span>
+                  </button>
+                );
+              })}
+            </nav>
+
             <div className="flex items-center gap-2">
-              <div className="hidden sm:flex items-center gap-3 text-xs font-semibold px-3 py-1.5 rounded-full bg-[#003838] border border-white/10">
+              <div className="hidden md:flex items-center gap-3 text-xs font-semibold px-3 py-1.5 rounded-full bg-[#003838] border border-white/10">
                 <span className="text-[#27c4b5]">
                   Thuộc: {masteredGrammar.size}/{data?.grammarPoints.length ?? 0}
                 </span>
-                <span className="text-[#ff8585]">
-                  Sai: {wrongGrammar.size + wrongVocab.size}
-                </span>
+                <span className="text-[#ff8585]">Sai: {totalWrong}</span>
                 <span className="text-white/90">Đúng: {accuracy}%</span>
               </div>
-
               <button
                 onClick={toggleTheme}
                 className="p-2 rounded-full bg-[#003838] border border-white/15 hover:bg-white/10 transition cursor-pointer"
@@ -417,62 +535,11 @@ export default function N1MasterApp() {
             </div>
           </div>
         </div>
-
-        {/* Tier 2: Crisp Sub-Navigation with Coral Active Underline */}
-        <div className="bg-white/95 dark:bg-[#0f171a]/95 backdrop-blur-md border-b border-[#d9e3e4] dark:border-slate-800">
-          <div className="max-w-[1140px] mx-auto px-4 flex gap-1 overflow-x-auto">
-            {(
-              [
-                { key: "star", label: "Điền Sao ★", icon: Star, count: data?.starQuestions?.length },
-                { key: "grammar", label: "Ngữ pháp", icon: BookOpen, count: data?.grammarPoints.length },
-                { key: "quiz", label: "Luyện Ngữ pháp", icon: GraduationCap, count: data?.grammarQuiz.length },
-                { key: "reading", label: "Đọc hiểu", icon: FileText, count: data?.readingPassages.length },
-                { key: "vocab", label: "Từ vựng", icon: Layers, count: data?.vocabQuiz.length },
-                {
-                  key: "review",
-                  label: "Câu sai",
-                  icon: AlertTriangle,
-                  count: wrongGrammar.size + wrongVocab.size,
-                },
-                { key: "admin", label: "Quản lý DB", icon: Database, count: undefined },
-              ] as const
-            ).map((item) => {
-              const Icon = item.icon;
-              const active = tab === item.key;
-              return (
-                <button
-                  key={item.key}
-                  onClick={() => setTab(item.key)}
-                  className={`flex items-center gap-1.5 px-3 py-2.5 text-xs font-bold whitespace-nowrap transition cursor-pointer border-b-[3px] ${
-                    active
-                      ? "border-[#ed3838] text-[#004646] dark:text-[#27c4b5]"
-                      : "border-transparent text-[#667279] dark:text-slate-400 hover:text-[#004646] dark:hover:text-white"
-                  }`}
-                >
-                  <Icon className="w-3.5 h-3.5" />
-                  <span>{item.label}</span>
-                  {typeof item.count === "number" && (
-                    <span
-                      className={`px-1.5 py-0.5 rounded-full text-[10px] font-bold ${
-                        active
-                          ? "bg-[#e6f0f2] dark:bg-[#133133] text-[#004646] dark:text-[#27c4b5]"
-                          : "bg-slate-100 dark:bg-slate-800 text-slate-500"
-                      }`}
-                    >
-                      {item.count}
-                    </span>
-                  )}
-                </button>
-              );
-            })}
-          </div>
-        </div>
       </header>
 
-      {/* Main Content */}
       <main className="max-w-[1140px] mx-auto px-4 pt-6">
         {loading && (
-          <div className="p-10 text-center text-slate-500">Đang tải dữ liệu N1...</div>
+          <div className="p-10 text-center text-[#667279]">Đang tải dữ liệu N1...</div>
         )}
 
         {error && (
@@ -483,873 +550,1163 @@ export default function N1MasterApp() {
 
         {!loading && data && (
           <>
-            {/* TAB 0: ĐIỀN SAO (★) */}
-            {tab === "star" && (
-              <div className="space-y-4">
-                {!currentStar ? (
-                  <div className="p-8 text-center rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-500">
-                    Chưa có dữ liệu câu hỏi Điền sao.
-                  </div>
-                ) : (
-                  <div className="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-5">
-                    <div className="flex items-center justify-between text-xs text-slate-500">
-                      <span>
-                        Câu Điền Sao {starIndex + 1} / {data.starQuestions.length}
-                      </span>
-                      <span className="px-2 py-0.5 rounded bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-300 font-semibold">
-                        Chọn từ đặt vào vị trí ★
-                      </span>
-                    </div>
-
-                    {/* Sentence with 4 slots */}
-                    <div className="font-jp text-lg leading-loose flex flex-wrap items-center gap-2">
-                      <span>{currentStar.prefix}</span>
-                      {[0, 1, 2, 3].map((slotIdx) => {
-                        const isStarSlot = slotIdx === currentStar.star - 1;
-                        const choiceIdx = starSlots[slotIdx];
-                        return (
-                          <button
-                            key={slotIdx}
-                            disabled={starChecked}
-                            onClick={() => {
-                              if (choiceIdx === null) return;
-                              setStarSlots((prev) => {
-                                const next = [...prev];
-                                next[slotIdx] = null;
-                                return next;
-                              });
-                            }}
-                            className={`min-w-[84px] px-3 py-1.5 rounded-lg border-2 text-sm font-bold transition cursor-pointer ${
-                              isStarSlot
-                                ? "border-amber-500 bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200"
-                                : "border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-950"
-                            }`}
-                          >
-                            {choiceIdx !== null
-                              ? currentStar.choices[choiceIdx]
-                              : isStarSlot
-                                ? "★"
-                                : `___`}
-                          </button>
-                        );
-                      })}
-                      <span>{currentStar.suffix}</span>
-                    </div>
-
-                    {/* 4 Choices */}
-                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-                      {currentStar.choices.map((ch, idx) => {
-                        const used = starSlots.includes(idx);
-                        return (
-                          <button
-                            key={idx}
-                            disabled={used || starChecked}
-                            onClick={() => {
-                              const emptyIdx = starSlots.findIndex((x) => x === null);
-                              if (emptyIdx === -1) return;
-                              setStarSlots((prev) => {
-                                const next = [...prev];
-                                next[emptyIdx] = idx;
-                                return next;
-                              });
-                            }}
-                            className={`p-3 rounded-xl border font-jp text-sm font-semibold transition cursor-pointer ${
-                              used
-                                ? "opacity-35 border-slate-200 dark:border-slate-800"
-                                : "border-slate-200 dark:border-slate-800 hover:border-blue-500 bg-slate-50 dark:bg-slate-950"
-                            }`}
-                          >
-                            {idx + 1}. {ch}
-                          </button>
-                        );
-                      })}
-                    </div>
-
-                    <div className="flex flex-wrap gap-2">
-                      <button
-                        disabled={starChecked || starSlots[currentStar.star - 1] === null}
-                        onClick={() => setStarChecked(true)}
-                        className="px-4 py-2 rounded-lg text-xs font-semibold bg-blue-600 text-white hover:bg-blue-700 disabled:opacity-40 cursor-pointer"
-                      >
-                        Kiểm tra đáp án ★
-                      </button>
-                      <button
-                        onClick={() => {
-                          setStarSlots([null, null, null, null]);
-                          setStarChecked(false);
-                        }}
-                        className="px-4 py-2 rounded-lg text-xs font-semibold border border-slate-200 dark:border-slate-800 cursor-pointer flex items-center gap-1"
-                      >
-                        <RotateCcw className="w-3.5 h-3.5" /> Xếp lại
-                      </button>
-                    </div>
-
-                    {starChecked && (
-                      <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-2 text-sm">
-                        {starSlots[currentStar.star - 1] === currentStar.answer - 1 ? (
-                          <div className="text-emerald-600 dark:text-emerald-400 font-bold flex items-center gap-1.5">
-                            <CheckCircle2 className="w-4 h-4" /> Chính xác! Vị trí ★ là:{" "}
-                            {currentStar.answer}. {currentStar.choices[currentStar.answer - 1]}
-                          </div>
-                        ) : (
-                          <div className="text-rose-600 dark:text-rose-400 font-bold flex items-center gap-1.5">
-                            <XCircle className="w-4 h-4" /> Chưa đúng! Vị trí ★ phải là:{" "}
-                            {currentStar.answer}. {currentStar.choices[currentStar.answer - 1]}
-                          </div>
-                        )}
-                        <div className="font-jp">
-                          <strong>Thứ tự đúng:</strong>{" "}
-                          {currentStar.order.map((c) => currentStar.choices[c]).join(" → ")}
-                        </div>
-                        {currentStar.full_sentence && (
-                          <div className="font-jp text-slate-700 dark:text-slate-300">
-                            <strong>Câu hoàn chỉnh:</strong> {currentStar.full_sentence}
-                          </div>
-                        )}
-                        {currentStar.meaning && (
-                          <div>
-                            <strong>Nghĩa:</strong> {currentStar.meaning}
-                          </div>
-                        )}
-                      </div>
-                    )}
-
-                    <div className="flex items-center justify-between pt-2">
-                      <button
-                        disabled={starIndex === 0}
-                        onClick={() => {
-                          setStarIndex((i) => Math.max(0, i - 1));
-                          setStarSlots([null, null, null, null]);
-                          setStarChecked(false);
-                        }}
-                        className="px-4 py-2 rounded-lg text-xs font-semibold border border-slate-200 dark:border-slate-800 disabled:opacity-40 cursor-pointer"
-                      >
-                        ← Câu trước
-                      </button>
-                      <button
-                        disabled={starIndex >= data.starQuestions.length - 1}
-                        onClick={() => {
-                          setStarIndex((i) => Math.min(data.starQuestions.length - 1, i + 1));
-                          setStarSlots([null, null, null, null]);
-                          setStarChecked(false);
-                        }}
-                        className="px-4 py-2 rounded-lg text-xs font-semibold bg-blue-600 text-white hover:bg-blue-700 disabled:opacity-40 cursor-pointer"
-                      >
-                        Câu tiếp theo →
-                      </button>
-                    </div>
-                  </div>
-                )}
-              </div>
-            )}
-            {/* TAB 1: GRAMMAR STUDY (Superhonki Editorial Style) */}
-            {tab === "grammar" && (() => {
-              const activeGrammar = expandedGrammarId
-                ? data.grammarPoints.find((g) => g.id === expandedGrammarId)
-                : undefined;
-
-              if (activeGrammar) {
-                const idxInAll = data.grammarPoints.findIndex((g) => g.id === activeGrammar.id);
-                const prevGrammar = idxInAll > 0 ? data.grammarPoints[idxInAll - 1] : undefined;
-                const nextGrammar =
-                  idxInAll >= 0 && idxInAll < data.grammarPoints.length - 1
-                    ? data.grammarPoints[idxInAll + 1]
-                    : undefined;
-                const groupQuizzes = data.grammarQuiz.filter(
-                  (q) => q.group_id === activeGrammar.group_id
-                );
-                const relatedQuiz =
-                  groupQuizzes[(activeGrammar.id - 1) % Math.max(1, groupQuizzes.length)];
-
-                return (
-                  <GrammarDetailView
-                    grammar={activeGrammar}
-                    prevGrammar={prevGrammar}
-                    nextGrammar={nextGrammar}
-                    isMastered={masteredGrammar.has(activeGrammar.id)}
-                    relatedQuiz={relatedQuiz}
-                    onBack={() => setExpandedGrammarId(null)}
-                    onSelectGrammar={(id) => {
-                      setExpandedGrammarId(id);
-                      window.scrollTo({ top: 0, behavior: "smooth" });
-                    }}
-                    onToggleMastered={toggleMastered}
-                    onPracticeGroup={(groupId) => {
-                      setQGroup(groupId);
-                      setQOnlyWrong(false);
-                      setTab("quiz");
-                    }}
-                    onRecordQuizAnswer={(quizId, isCorrect) =>
-                      recordAnswer("grammar_mcq", quizId, isCorrect)
-                    }
-                  />
-                );
-              }
-
-              return (
-                <div className="space-y-4">
-                  <div className="flex flex-wrap gap-2.5 items-center bg-white dark:bg-[#111c20] p-3.5 rounded-2xl border border-[#d9e3e4] dark:border-slate-800 shadow-xs">
-                    <div className="relative flex-1 min-w-[200px]">
-                      <Search className="w-4 h-4 absolute left-3 top-2.5 text-[#667279]" />
-                      <input
-                        value={gSearch}
-                        onChange={(e) => setGSearch(e.target.value)}
-                        placeholder="Tìm mẫu ngữ pháp hoặc nghĩa tiếng Việt..."
-                        className="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800 focus:outline-none focus:ring-2 focus:ring-[#27c4b5]"
-                      />
-                    </div>
-                    <select
-                      value={gGroup}
-                      onChange={(e) => setGGroup(Number(e.target.value))}
-                      className="px-3 py-2 text-sm rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800 max-w-xs"
-                    >
-                      <option value={0}>Tất cả 13 chủ đề ({data.grammarPoints.length})</option>
-                      {grammarGroups.map(([id, name]) => (
-                        <option key={id} value={id}>
-                          Nhóm {id}: {name}
-                        </option>
-                      ))}
-                    </select>
-                    <label className="flex items-center gap-1.5 text-xs font-semibold cursor-pointer select-none px-2 text-[#004646] dark:text-[#27c4b5]">
-                      <input
-                        type="checkbox"
-                        checked={gOnlyUnmastered}
-                        onChange={(e) => setGOnlyUnmastered(e.target.checked)}
-                      />
-                      Chưa thuộc
-                    </label>
-                  </div>
-
-                  <div className="text-xs text-[#667279] dark:text-slate-400">
-                    Hiển thị {filteredGrammar.length} / {data.grammarPoints.length} mẫu ngữ pháp N1 — bấm vào mẫu bất kỳ để mở trang chi tiết
-                  </div>
-
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
-                    {filteredGrammar.map((g: GrammarPoint) => {
-                      const isMastered = masteredGrammar.has(g.id);
-                      return (
-                        <div
-                          key={g.id}
-                          onClick={() => {
-                            setExpandedGrammarId(g.id);
-                            window.scrollTo({ top: 0, behavior: "smooth" });
-                          }}
-                          className="group rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-4 flex flex-col justify-between gap-3 cursor-pointer transition shadow-xs hover:shadow-md"
-                        >
-                          <div className="space-y-1.5">
-                            <div className="flex items-center justify-between gap-2">
-                              <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#e6f0f2] dark:bg-[#133133] text-[#004646] dark:text-[#27c4b5]">
-                                N1 · #{String(g.id).padStart(3, "0")} · Nhóm {g.group_id}
-                              </span>
-                              <button
-                                onClick={(e) => {
-                                  e.stopPropagation();
-                                  toggleMastered(g.id);
-                                }}
-                                className={`px-2.5 py-1 rounded-full text-[11px] font-bold transition cursor-pointer ${
-                                  isMastered
-                                    ? "bg-[#004646] text-white"
-                                    : "bg-[#f7f4ed] dark:bg-slate-800 text-[#667279] dark:text-slate-300 hover:bg-[#e6f0f2]"
-                                }`}
-                              >
-                                {isMastered ? "✓ Đã thuộc" : "Đánh dấu"}
-                              </button>
-                            </div>
-                            <div className="font-jp text-xl font-bold text-[#004646] dark:text-white group-hover:text-[#003838] dark:group-hover:text-[#27c4b5] transition">
-                              {g.pattern}
-                            </div>
-                            <div className="text-sm text-slate-700 dark:text-slate-300 line-clamp-2">
-                              {g.meaning}
-                            </div>
-                          </div>
-
-                          <div className="flex items-center justify-between pt-2 border-t border-dashed border-[#d9e3e4] dark:border-slate-800 text-[11px] text-[#667279] dark:text-slate-400">
-                            <span className="truncate">{g.group_name}</span>
-                            <span className="font-bold text-[#004646] dark:text-[#27c4b5] shrink-0">
-                              Xem chi tiết →
-                            </span>
-                          </div>
-                        </div>
-                      );
-                    })}
-                  </div>
-                </div>
-              );
-            })()}
-
-            {/* TAB 2: GRAMMAR QUIZ */}
-            {tab === "quiz" && (
-              <div className="space-y-4">
-                <div className="flex flex-wrap gap-2 items-center justify-between bg-white dark:bg-slate-900 p-3 rounded-xl border border-slate-200 dark:border-slate-800">
-                  <div className="flex flex-wrap gap-2 items-center">
-                    <select
-                      value={qGroup}
-                      onChange={(e) => setQGroup(Number(e.target.value))}
-                      className="px-3 py-1.5 text-xs rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800"
-                    >
-                      <option value={0}>Tất cả chủ đề ({data.grammarQuiz.length} câu)</option>
-                      {grammarGroups.map(([id, name]) => (
-                        <option key={id} value={id}>
-                          Nhóm {id}: {name}
-                        </option>
-                      ))}
-                    </select>
-                    <label className="flex items-center gap-1.5 text-xs font-medium cursor-pointer">
-                      <input
-                        type="checkbox"
-                        checked={qOnlyWrong}
-                        onChange={(e) => setQOnlyWrong(e.target.checked)}
-                      />
-                      Chỉ câu sai ({wrongGrammar.size})
-                    </label>
-                  </div>
-                  <button
-                    onClick={() => {
-                      setQOrder((prev) => shuffleArray(prev));
-                      setQIndex(0);
-                      setQSelected(null);
-                    }}
-                    className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 cursor-pointer"
-                  >
-                    <Shuffle className="w-3.5 h-3.5" /> Xáo trộn
-                  </button>
-                </div>
-
-                {!currentGrammarQuiz ? (
-                  <div className="p-8 text-center rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-500">
-                    Không có câu hỏi nào khớp bộ lọc hiện tại.
-                  </div>
-                ) : (
-                  <div className="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs space-y-4">
-                    <div className="flex items-center justify-between text-xs text-slate-500">
-                      <span>
-                        Câu {qIndex + 1} / {qOrder.length} (Nhóm {currentGrammarQuiz.group_id})
-                      </span>
-                      {wrongGrammar.has(currentGrammarQuiz.id) && (
-                        <span className="px-2 py-0.5 rounded bg-rose-100 dark:bg-rose-950 text-rose-700 dark:text-rose-300 font-semibold">
-                          Đang trong sổ câu sai
-                        </span>
-                      )}
-                    </div>
-
-                    <div className="font-jp text-lg sm:text-xl font-bold leading-relaxed">
-                      {currentGrammarQuiz.question}
-                    </div>
-
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                      {currentGrammarQuiz.options.map((opt, idx) => {
-                        const optNum = idx + 1;
-                        const isPicked = qSelected === optNum;
-                        const isCorrectOpt = currentGrammarQuiz.correct_option === optNum;
-                        let style =
-                          "border-slate-200 dark:border-slate-800 hover:border-blue-500 bg-slate-50 dark:bg-slate-950";
-                        if (qSelected !== null) {
-                          if (isCorrectOpt) {
-                            style =
-                              "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-900 dark:text-emerald-200";
-                          } else if (isPicked) {
-                            style =
-                              "border-rose-500 bg-rose-50 dark:bg-rose-950/50 text-rose-900 dark:text-rose-200";
-                          }
-                        }
-                        return (
-                          <button
-                            key={idx}
-                            disabled={qSelected !== null}
-                            onClick={() => {
-                              setQSelected(optNum);
-                              recordAnswer("grammar_mcq", currentGrammarQuiz.id, isCorrectOpt);
-                            }}
-                            className={`p-3.5 rounded-xl border text-left font-jp text-base font-medium transition flex items-center gap-2.5 cursor-pointer disabled:cursor-default ${style}`}
-                          >
-                            <span className="w-6 h-6 rounded-full bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 flex items-center justify-center text-xs font-bold shrink-0">
-                              {optNum}
-                            </span>
-                            <span>{opt}</span>
-                          </button>
-                        );
-                      })}
-                    </div>
-
-                    {qSelected !== null && (
-                      <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-2.5 text-sm">
-                        <div className="flex items-center gap-2 font-bold">
-                          {qSelected === currentGrammarQuiz.correct_option ? (
-                            <span className="text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5">
-                              <CheckCircle2 className="w-4 h-4" /> Chính xác!
-                            </span>
-                          ) : (
-                            <span className="text-rose-600 dark:text-rose-400 flex items-center gap-1.5">
-                              <XCircle className="w-4 h-4" /> Chưa đúng — Đáp án đúng là số{" "}
-                              {currentGrammarQuiz.correct_option}
-                            </span>
-                          )}
-                        </div>
-
-                        {currentGrammarQuiz.completed_sentence && (
-                          <div className="font-jp text-slate-800 dark:text-slate-200">
-                            <strong>Câu hoàn chỉnh:</strong> {currentGrammarQuiz.completed_sentence}
-                          </div>
-                        )}
-                        {currentGrammarQuiz.translation && (
-                          <div>
-                            <strong>Dịch tiếng Việt:</strong> {currentGrammarQuiz.translation}
-                          </div>
-                        )}
-                        {currentGrammarQuiz.explanation && (
-                          <div className="whitespace-pre-line text-slate-700 dark:text-slate-300">
-                            <strong>Giải thích:</strong> {currentGrammarQuiz.explanation}
-                          </div>
-                        )}
-                        {currentGrammarQuiz.detailed_explanation?.why_others_wrong &&
-                          Object.keys(currentGrammarQuiz.detailed_explanation.why_others_wrong)
-                            .length > 0 && (
-                            <div className="pt-2 border-t border-slate-200 dark:border-slate-800 space-y-1">
-                              <div className="text-xs font-bold uppercase text-slate-500">
-                                Phân tích các đáp án sai
-                              </div>
-                              {Object.entries(
-                                currentGrammarQuiz.detailed_explanation.why_others_wrong
-                              ).map(([k, v]) => (
-                                <div key={k} className="text-xs text-slate-600 dark:text-slate-400">
-                                  <strong>Đáp án {k}:</strong> {v}
-                                </div>
-                              ))}
-                            </div>
-                          )}
-                      </div>
-                    )}
-
-                    <div className="flex items-center justify-between pt-2">
-                      <button
-                        disabled={qIndex === 0}
-                        onClick={() => {
-                          setQIndex((i) => Math.max(0, i - 1));
-                          setQSelected(null);
-                        }}
-                        className="px-4 py-2 rounded-lg text-xs font-semibold border border-slate-200 dark:border-slate-800 disabled:opacity-40 cursor-pointer"
-                      >
-                        ← Câu trước
-                      </button>
-                      <button
-                        disabled={qIndex >= qOrder.length - 1}
-                        onClick={() => {
-                          setQIndex((i) => Math.min(qOrder.length - 1, i + 1));
-                          setQSelected(null);
-                        }}
-                        className="px-4 py-2 rounded-lg text-xs font-semibold bg-blue-600 text-white hover:bg-blue-700 disabled:opacity-40 cursor-pointer"
-                      >
-                        Câu tiếp theo →
-                      </button>
-                    </div>
-                  </div>
-                )}
-              </div>
-            )}
-
-            {/* TAB 3: READING */}
-            {tab === "reading" && currentReading && (
-              <div className="space-y-4">
-                <div className="flex flex-wrap gap-2">
-                  {data.readingPassages.map((p, idx) => (
-                    <button
-                      key={p.id}
-                      onClick={() => {
-                        setRIndex(idx);
-                        setRAnswers({});
-                        setRChecked(false);
-                      }}
-                      className={`px-3 py-1.5 rounded-lg text-xs font-semibold cursor-pointer ${
-                        rIndex === idx
-                          ? "bg-blue-600 text-white"
-                          : "bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800"
-                      }`}
-                    >
-                      Bài {idx + 1}
-                    </button>
-                  ))}
-                </div>
-
-                <div className="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
-                  <h2 className="font-bold text-lg">{currentReading.title}</h2>
-                  <div className="font-jp whitespace-pre-line leading-8 text-base p-4 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
-                    {currentReading.passage}
-                  </div>
-
-                  <div className="space-y-4">
-                    {currentReading.questions.map((rq) => {
-                      const picked = rAnswers[rq.slot];
-                      return (
-                        <div
-                          key={rq.slot}
-                          className="p-4 rounded-xl border border-slate-200 dark:border-slate-800 space-y-2.5"
-                        >
-                          <div className="font-bold text-sm">Chỗ trống ({rq.slot})</div>
-                          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                            {rq.options.map((opt, idx) => {
-                              const optNum = idx + 1;
-                              const isPicked = picked === optNum;
-                              const isRight = rq.correct_option === optNum;
-                              let cls =
-                                "border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950";
-                              if (rChecked) {
-                                if (isRight) cls = "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50";
-                                else if (isPicked) cls = "border-rose-500 bg-rose-50 dark:bg-rose-950/50";
-                              } else if (isPicked) {
-                                cls = "border-blue-600 bg-blue-50 dark:bg-blue-950/50";
-                              }
-                              return (
-                                <button
-                                  key={idx}
-                                  disabled={rChecked}
-                                  onClick={() =>
-                                    setRAnswers((prev) => ({ ...prev, [rq.slot]: optNum }))
-                                  }
-                                  className={`p-2.5 rounded-lg border text-left font-jp text-sm cursor-pointer ${cls}`}
-                                >
-                                  {optNum}. {opt}
-                                </button>
-                              );
-                            })}
-                          </div>
-                          {rChecked && rq.explanation && (
-                            <div className="text-xs text-slate-600 dark:text-slate-300 bg-slate-50 dark:bg-slate-950 p-3 rounded-lg whitespace-pre-line">
-                              <strong>Giải thích:</strong> {rq.explanation}
-                            </div>
-                          )}
-                        </div>
-                      );
-                    })}
-                  </div>
-
-                  <div className="flex gap-2">
-                    <button
-                      onClick={() => setRChecked(true)}
-                      className="px-4 py-2 rounded-lg text-xs font-semibold bg-blue-600 text-white hover:bg-blue-700 cursor-pointer"
-                    >
-                      Chấm điểm bài đọc
-                    </button>
-                    <button
-                      onClick={() => {
-                        setRAnswers({});
-                        setRChecked(false);
-                      }}
-                      className="px-4 py-2 rounded-lg text-xs font-semibold border border-slate-200 dark:border-slate-800 cursor-pointer flex items-center gap-1"
-                    >
-                      <RotateCcw className="w-3.5 h-3.5" /> Làm lại
-                    </button>
-                  </div>
-                </div>
-              </div>
-            )}
-
-            {/* TAB 4: VOCAB QUIZ */}
-            {tab === "vocab" && (
-              <div className="space-y-4">
-                <div className="flex flex-wrap gap-2 items-center justify-between bg-white dark:bg-slate-900 p-3 rounded-xl border border-slate-200 dark:border-slate-800">
-                  <div className="flex flex-wrap gap-2 items-center">
-                    <select
-                      value={vMondai}
-                      onChange={(e) => setVMondai(Number(e.target.value))}
-                      className="px-3 py-1.5 text-xs rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800"
-                    >
-                      <option value={0}>Tất cả Mondai ({data.vocabQuiz.length} câu)</option>
-                      {[1, 2, 3, 4].map((m) => (
-                        <option key={m} value={m}>
-                          {MONDAI_LABELS[m]}
-                        </option>
-                      ))}
-                    </select>
-                    <label className="flex items-center gap-1.5 text-xs font-medium cursor-pointer">
-                      <input
-                        type="checkbox"
-                        checked={vOnlyWrong}
-                        onChange={(e) => setVOnlyWrong(e.target.checked)}
-                      />
-                      Chỉ câu sai ({wrongVocab.size})
-                    </label>
-                  </div>
-                  <button
-                    onClick={() => {
-                      setVOrder((prev) => shuffleArray(prev));
-                      setVIndex(0);
-                      setVSelected(null);
-                    }}
-                    className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 cursor-pointer"
-                  >
-                    <Shuffle className="w-3.5 h-3.5" /> Xáo trộn
-                  </button>
-                </div>
-
-                {!currentVocabQuiz ? (
-                  <div className="p-8 text-center rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-500">
-                    Không có câu từ vựng nào khớp bộ lọc.
-                  </div>
-                ) : (
-                  <div className="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
-                    <div className="flex items-center justify-between text-xs text-slate-500">
-                      <span>
-                        Câu {vIndex + 1} / {vOrder.length} · Mondai {currentVocabQuiz.mondai}{" "}
-                        {currentVocabQuiz.exam_period ? `(${currentVocabQuiz.exam_period})` : ""}
-                      </span>
-                      {currentVocabQuiz.target_word && (
-                        <span className="font-jp font-bold text-blue-600 dark:text-blue-400">
-                          Từ khóa: {currentVocabQuiz.target_word}
-                        </span>
-                      )}
-                    </div>
-
-                    <div className="font-jp text-lg sm:text-xl font-bold leading-relaxed">
-                      {currentVocabQuiz.question}
-                    </div>
-
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                      {currentVocabQuiz.options.map((opt, idx) => {
-                        const optNum = idx + 1;
-                        const isPicked = vSelected === optNum;
-                        const isCorrectOpt = currentVocabQuiz.correct_option === optNum;
-                        let style =
-                          "border-slate-200 dark:border-slate-800 hover:border-blue-500 bg-slate-50 dark:bg-slate-950";
-                        if (vSelected !== null) {
-                          if (isCorrectOpt) {
-                            style =
-                              "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-900 dark:text-emerald-200";
-                          } else if (isPicked) {
-                            style =
-                              "border-rose-500 bg-rose-50 dark:bg-rose-950/50 text-rose-900 dark:text-rose-200";
-                          }
-                        }
-                        return (
-                          <button
-                            key={idx}
-                            disabled={vSelected !== null}
-                            onClick={() => {
-                              setVSelected(optNum);
-                              recordAnswer("vocab_mcq", currentVocabQuiz.id, isCorrectOpt);
-                            }}
-                            className={`p-3.5 rounded-xl border text-left font-jp text-base font-medium transition flex items-center gap-2.5 cursor-pointer disabled:cursor-default ${style}`}
-                          >
-                            <span className="w-6 h-6 rounded-full bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 flex items-center justify-center text-xs font-bold shrink-0">
-                              {optNum}
-                            </span>
-                            <span>{opt}</span>
-                          </button>
-                        );
-                      })}
-                    </div>
-
-                    {vSelected !== null && (
-                      <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 space-y-2 text-sm">
-                        <div className="flex items-center gap-2 font-bold">
-                          {vSelected === currentVocabQuiz.correct_option ? (
-                            <span className="text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5">
-                              <CheckCircle2 className="w-4 h-4" /> Chính xác!
-                            </span>
-                          ) : (
-                            <span className="text-rose-600 dark:text-rose-400 flex items-center gap-1.5">
-                              <XCircle className="w-4 h-4" /> Chưa đúng — Đáp án đúng là số{" "}
-                              {currentVocabQuiz.correct_option}
-                            </span>
-                          )}
-                        </div>
-                        {currentVocabQuiz.translation && (
-                          <div>
-                            <strong>Nghĩa:</strong> {currentVocabQuiz.translation}
-                          </div>
-                        )}
-                        {currentVocabQuiz.explanation && (
-                          <div className="whitespace-pre-line text-slate-700 dark:text-slate-300">
-                            <strong>Giải thích:</strong> {currentVocabQuiz.explanation}
-                          </div>
-                        )}
-                        {currentVocabQuiz.grammar_analysis && (
-                          <div className="text-xs text-slate-600 dark:text-slate-400 whitespace-pre-line">
-                            <strong>Phân tích thêm:</strong> {currentVocabQuiz.grammar_analysis}
-                          </div>
-                        )}
-                        {currentVocabQuiz.note && (
-                          <div className="text-xs text-amber-700 dark:text-amber-300">
-                            <strong>Lưu ý:</strong> {currentVocabQuiz.note}
-                          </div>
-                        )}
-                      </div>
-                    )}
-
-                    <div className="flex items-center justify-between pt-2">
-                      <button
-                        disabled={vIndex === 0}
-                        onClick={() => {
-                          setVIndex((i) => Math.max(0, i - 1));
-                          setVSelected(null);
-                        }}
-                        className="px-4 py-2 rounded-lg text-xs font-semibold border border-slate-200 dark:border-slate-800 disabled:opacity-40 cursor-pointer"
-                      >
-                        ← Câu trước
-                      </button>
-                      <button
-                        disabled={vIndex >= vOrder.length - 1}
-                        onClick={() => {
-                          setVIndex((i) => Math.min(vOrder.length - 1, i + 1));
-                          setVSelected(null);
-                        }}
-                        className="px-4 py-2 rounded-lg text-xs font-semibold bg-blue-600 text-white hover:bg-blue-700 disabled:opacity-40 cursor-pointer"
-                      >
-                        Câu tiếp theo →
-                      </button>
-                    </div>
-                  </div>
-                )}
-              </div>
-            )}
-
-            {/* TAB 5: WRONG ANSWERS REVIEW */}
-            {tab === "review" && (
-              <div className="space-y-4">
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                  <div className="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-                    <div className="text-xs text-slate-500">Câu Ngữ pháp đang sai</div>
-                    <div className="text-2xl font-bold text-rose-600 mt-1">{wrongGrammar.size}</div>
-                    <button
-                      disabled={wrongGrammar.size === 0}
-                      onClick={() => {
-                        setQGroup(0);
-                        setQOnlyWrong(true);
-                        setTab("quiz");
-                      }}
-                      className="mt-3 px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white disabled:opacity-40 cursor-pointer"
-                    >
-                      Ôn lại câu sai Ngữ pháp
-                    </button>
-                  </div>
-                  <div className="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-                    <div className="text-xs text-slate-500">Câu Từ vựng đang sai</div>
-                    <div className="text-2xl font-bold text-amber-600 mt-1">{wrongVocab.size}</div>
-                    <button
-                      disabled={wrongVocab.size === 0}
-                      onClick={() => {
-                        setVMondai(0);
-                        setVOnlyWrong(true);
-                        setTab("vocab");
-                      }}
-                      className="mt-3 px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white disabled:opacity-40 cursor-pointer"
-                    >
-                      Ôn lại câu sai Từ vựng
-                    </button>
-                  </div>
-                  <div className="p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-                    <div className="text-xs text-slate-500">Tổng lượt làm & Độ chính xác</div>
-                    <div className="text-2xl font-bold text-emerald-600 mt-1">
-                      {stats.answered} lượt ({accuracy}%)
-                    </div>
-                    <div className="text-xs text-slate-500 mt-3">
-                      Ngữ pháp đã thuộc: {masteredGrammar.size}/{data.grammarPoints.length}
-                    </div>
-                  </div>
-                </div>
-              </div>
-            )}
-
-            {/* TAB 6: ADMIN & DATABASE STATUS */}
-            {tab === "admin" && (
-              <div className="space-y-4">
-                <div className="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3">
-                  <div className="flex items-center justify-between flex-wrap gap-2">
+            {/* ==================== PILLAR 1: HỌC NGỮ PHÁP (130 MẪU) ==================== */}
+            {pillar === "learn" && (
+              <section className="space-y-5">
+                {!activeGrammarId && (
+                  <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-[#d9e3e4] dark:border-slate-800">
                     <div>
-                      <h2 className="font-bold text-base">Trạng thái Database & Đồng bộ</h2>
-                      <p className="text-xs text-slate-500">
-                        Chế độ hiện tại:{" "}
-                        <strong className="text-blue-600 dark:text-blue-400">
-                          {data.storageMode === "neon"
-                            ? "Neon PostgreSQL (trên Vercel)"
-                            : "JSON Fallback (chưa gắn DATABASE_URL)"}
-                        </strong>
+                      <h2 className="text-lg font-extrabold text-[#004646] dark:text-white">
+                        Kho 130 Mẫu Ngữ Pháp N1
+                      </h2>
+                      <p className="text-xs text-[#667279] dark:text-slate-400">
+                        Học bằng Flashcard SRS lặp lại ngắt quãng kiểu Quizlet hoặc tra cứu chi tiết từng mẫu.
                       </p>
                     </div>
-                    <div className="flex flex-wrap gap-2">
-                      <span className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-900">
-                        ✓ Tự đồng bộ từ GitHub (không cần bấm nạp)
-                      </span>
+                    <div className="inline-flex rounded-xl p-1 bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800">
                       <button
-                        onClick={() => loadData(userKey)}
-                        className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 cursor-pointer"
+                        onClick={() => setLearnSub("flashcard")}
+                        className={`px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                          learnSub === "flashcard"
+                            ? "bg-[#004646] text-white"
+                            : "text-[#667279] dark:text-slate-400 hover:text-[#004646]"
+                        }`}
                       >
-                        <RefreshCw className="w-3.5 h-3.5" /> Tải lại
+                        🗂️ Flashcard SRS
+                      </button>
+                      <button
+                        onClick={() => setLearnSub("browse")}
+                        className={`px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                          learnSub === "browse"
+                            ? "bg-[#004646] text-white"
+                            : "text-[#667279] dark:text-slate-400 hover:text-[#004646]"
+                        }`}
+                      >
+                        📖 Tra cứu 130 mẫu
                       </button>
                     </div>
                   </div>
+                )}
 
-                  <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-100 dark:border-slate-800">
-                    <label className="text-xs font-semibold">Mã hồ sơ đồng bộ (User Key):</label>
-                    <input
-                      value={userKey}
-                      onChange={(e) => setUserKey(e.target.value)}
-                      className="px-3 py-1.5 text-xs rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800"
-                      placeholder="vd: kian-n1"
-                    />
-                    <button
-                      onClick={() => {
-                        localStorage.setItem("n1_user_key", userKey);
-                        loadData(userKey);
-                      }}
-                      className="px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-600 text-white cursor-pointer"
-                    >
-                      Lưu & Đồng bộ
-                    </button>
-                  </div>
-                </div>
+                {activeGrammarId ? (
+                  (() => {
+                    const activeGrammar = data.grammarPoints.find((g) => g.id === activeGrammarId);
+                    if (!activeGrammar) return null;
+                    const idxInAll = data.grammarPoints.findIndex((g) => g.id === activeGrammar.id);
+                    const prevGrammar = idxInAll > 0 ? data.grammarPoints[idxInAll - 1] : undefined;
+                    const nextGrammar =
+                      idxInAll >= 0 && idxInAll < data.grammarPoints.length - 1
+                        ? data.grammarPoints[idxInAll + 1]
+                        : undefined;
+                    const groupQuizzes = data.grammarQuiz.filter(
+                      (q) => q.group_id === activeGrammar.group_id
+                    );
+                    const relatedQuiz =
+                      groupQuizzes[(activeGrammar.id - 1) % Math.max(1, groupQuizzes.length)];
 
-                {/* Quick Add Grammar Question to Neon DB */}
-                <form
-                  onSubmit={handleCreateQuestion}
-                  className="p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-3"
-                >
-                  <div className="flex items-center gap-2 font-bold text-base">
-                    <PlusCircle className="w-4 h-4 text-blue-600" />
-                    Thêm câu hỏi Ngữ pháp N1 mới (tự kiểm tra trùng lặp SHA-256)
-                  </div>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
-                    <div>
-                      <label className="block font-semibold mb-1">Chủ đề (1–13)</label>
+                    return (
+                      <GrammarDetailView
+                        grammar={activeGrammar}
+                        prevGrammar={prevGrammar}
+                        nextGrammar={nextGrammar}
+                        isMastered={masteredGrammar.has(activeGrammar.id)}
+                        relatedQuiz={relatedQuiz}
+                        onBack={() => setActiveGrammarId(null)}
+                        onSelectGrammar={(id) => {
+                          setActiveGrammarId(id);
+                          window.scrollTo({ top: 0, behavior: "smooth" });
+                        }}
+                        onToggleMastered={toggleMastered}
+                        onPracticeGroup={(groupId) => {
+                          setActiveGrammarId(null);
+                          setQGroup(groupId);
+                          setQOnlyWrong(false);
+                          setPillar("practice");
+                          setPracticeMode("quiz");
+                        }}
+                        onRecordQuizAnswer={(quizId, isCorrect) =>
+                          recordAnswer("grammar_mcq", quizId, isCorrect)
+                        }
+                      />
+                    );
+                  })()
+                ) : learnSub === "flashcard" ? (
+                  <GrammarFlashcardSRS
+                    grammarPoints={data.grammarPoints}
+                    grammarGroups={grammarGroups}
+                    srsMap={srsMap}
+                    onRateSrs={handleRateSrs}
+                    onOpenDetail={(id) => {
+                      setActiveGrammarId(id);
+                      window.scrollTo({ top: 0, behavior: "smooth" });
+                    }}
+                  />
+                ) : (
+                  <div className="space-y-4">
+                    <div className="flex flex-wrap gap-2.5 items-center bg-white dark:bg-[#111c20] p-3.5 rounded-2xl border border-[#d9e3e4] dark:border-slate-800 shadow-xs">
+                      <div className="relative flex-1 min-w-[200px]">
+                        <Search className="w-4 h-4 absolute left-3 top-2.5 text-[#667279]" />
+                        <input
+                          value={gSearch}
+                          onChange={(e) => setGSearch(e.target.value)}
+                          placeholder="Tìm mẫu ngữ pháp hoặc nghĩa tiếng Việt..."
+                          className="w-full pl-9 pr-3 py-2 text-sm rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800 focus:outline-none focus:ring-2 focus:ring-[#27c4b5]"
+                        />
+                      </div>
                       <select
-                        value={newQ.topic_id}
-                        onChange={(e) => setNewQ({ ...newQ, topic_id: Number(e.target.value) })}
-                        className="w-full px-3 py-2 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800"
+                        value={gGroup}
+                        onChange={(e) => setGGroup(Number(e.target.value))}
+                        className="px-3 py-2 text-sm rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800 max-w-xs"
                       >
+                        <option value={0}>Tất cả 13 chủ đề ({data.grammarPoints.length})</option>
                         {grammarGroups.map(([id, name]) => (
                           <option key={id} value={id}>
                             Nhóm {id}: {name}
                           </option>
                         ))}
                       </select>
+                      <label className="flex items-center gap-1.5 text-xs font-semibold cursor-pointer select-none px-2 text-[#004646] dark:text-[#27c4b5]">
+                        <input
+                          type="checkbox"
+                          checked={gOnlyUnmastered}
+                          onChange={(e) => setGOnlyUnmastered(e.target.checked)}
+                        />
+                        Chưa thuộc
+                      </label>
                     </div>
-                    <div>
-                      <label className="block font-semibold mb-1">Đáp án đúng (1–4)</label>
-                      <select
-                        value={newQ.correct_option}
-                        onChange={(e) =>
-                          setNewQ({ ...newQ, correct_option: Number(e.target.value) })
-                        }
-                        className="w-full px-3 py-2 rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800"
-                      >
-                        {[1, 2, 3, 4].map((n) => (
-                          <option key={n} value={n}>
-                            Đáp án {n}
-                          </option>
-                        ))}
-                      </select>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                      {filteredGrammar.map((g: GrammarPoint) => {
+                        const isMastered = masteredGrammar.has(g.id);
+                        return (
+                          <div
+                            key={g.id}
+                            onClick={() => {
+                              setActiveGrammarId(g.id);
+                              window.scrollTo({ top: 0, behavior: "smooth" });
+                            }}
+                            className="group rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-4 flex flex-col justify-between gap-3 cursor-pointer transition shadow-xs hover:shadow-md"
+                          >
+                            <div className="space-y-1.5">
+                              <div className="flex items-center justify-between gap-2">
+                                <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#e6f0f2] dark:bg-[#133133] text-[#004646] dark:text-[#27c4b5]">
+                                  N1 · #{String(g.id).padStart(3, "0")} · Nhóm {g.group_id}
+                                </span>
+                                <button
+                                  onClick={(e) => {
+                                    e.stopPropagation();
+                                    toggleMastered(g.id);
+                                  }}
+                                  className={`px-2.5 py-1 rounded-full text-[11px] font-bold transition cursor-pointer ${
+                                    isMastered
+                                      ? "bg-[#004646] text-white"
+                                      : "bg-[#f7f4ed] dark:bg-slate-800 text-[#667279] dark:text-slate-300 hover:bg-[#e6f0f2]"
+                                  }`}
+                                >
+                                  {isMastered ? "✓ Đã thuộc" : "Đánh dấu"}
+                                </button>
+                              </div>
+                              <div className="font-jp text-xl font-bold text-[#004646] dark:text-white group-hover:text-[#003838] dark:group-hover:text-[#27c4b5] transition">
+                                {g.pattern}
+                              </div>
+                              <div className="text-sm text-slate-700 dark:text-slate-300 line-clamp-2">
+                                {g.meaning}
+                              </div>
+                            </div>
+                            <div className="flex items-center justify-between pt-2 border-t border-dashed border-[#d9e3e4] dark:border-slate-800 text-[11px] text-[#667279] dark:text-slate-400">
+                              <span className="truncate">{g.group_name}</span>
+                              <span className="font-bold text-[#004646] dark:text-[#27c4b5] shrink-0">
+                                Xem chi tiết →
+                              </span>
+                            </div>
+                          </div>
+                        );
+                      })}
                     </div>
                   </div>
+                )}
+              </section>
+            )}
 
+            {/* ==================== PILLAR 2: TRUNG TÂM LUYỆN TẬP ==================== */}
+            {pillar === "practice" && (
+              <section className="space-y-5">
+                {practiceMode === "hub" ? (
+                  <>
+                    <div className="pb-3 border-b border-[#d9e3e4] dark:border-slate-800">
+                      <h2 className="text-lg font-extrabold text-[#004646] dark:text-white">
+                        Trung Tâm Luyện Tập JLPT N1
+                      </h2>
+                      <p className="text-xs text-[#667279] dark:text-slate-400">
+                        Chọn 1 trong 4 kỹ năng luyện tập bên dưới — tách biệt rõ ràng, dễ theo dõi tiến độ và câu sai.
+                      </p>
+                    </div>
+
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      {/* Card 1: Điền Sao ★ (320) */}
+                      <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-5 flex flex-col justify-between gap-4 transition shadow-xs">
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-[#004646] text-[#27c4b5] inline-flex items-center gap-1">
+                              <Star className="w-3.5 h-3.5" /> Mondai Sắp Xếp
+                            </span>
+                            <span className="text-xs font-bold text-[#667279]">
+                              {data.starQuestions.length} câu · 8 phần
+                            </span>
+                          </div>
+                          <h3 className="text-base font-extrabold">Điền Sao N1 (Hái Sao ★)</h3>
+                          <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
+                            Sắp xếp 4 mảnh ghép tìm vị trí ★. Chia theo Phần 1–8 (40 câu/phần), kèm giải thích Bản chất & Mẹo làm bài.
+                          </p>
+                        </div>
+                        <div className="space-y-2.5">
+                          <div className="flex items-center justify-between text-xs">
+                            <span className="text-[#667279]">Tổng: {data.starQuestions.length} câu</span>
+                            <span className="font-bold text-[#ed3838]">{wrongStar.size} câu sai</span>
+                          </div>
+                          <div className="flex gap-2">
+                            <button
+                              onClick={() => {
+                                setStarOnlyWrong(false);
+                                setPracticeMode("star");
+                              }}
+                              className="flex-1 py-2.5 rounded-xl text-xs font-bold bg-[#004646] hover:bg-[#003838] text-white cursor-pointer transition"
+                            >
+                              Luyện Điền Sao →
+                            </button>
+                            {wrongStar.size > 0 && (
+                              <button
+                                onClick={() => {
+                                  setStarPart(0);
+                                  setStarOnlyWrong(true);
+                                  setPracticeMode("star");
+                                }}
+                                className="px-3 py-2.5 rounded-xl text-xs font-bold border border-[#ed3838] text-[#ed3838] cursor-pointer"
+                              >
+                                Ôn sai ({wrongStar.size})
+                              </button>
+                            )}
+                          </div>
+                        </div>
+                      </div>
+
+                      {/* Card 2: Từ Vựng (590) */}
+                      <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-5 flex flex-col justify-between gap-4 transition shadow-xs">
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-[#004646] text-[#27c4b5] inline-flex items-center gap-1">
+                              <Layers className="w-3.5 h-3.5" /> 文字・語彙
+                            </span>
+                            <span className="text-xs font-bold text-[#667279]">
+                              {data.vocabQuiz.length} câu · Mondai 1–4
+                            </span>
+                          </div>
+                          <h3 className="text-base font-extrabold">Từ Vựng Đề Thi Thật N1</h3>
+                          <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
+                            24 kỳ thi JLPT N1 (2010–2022): Cách đọc Kanji (138), Điền từ (165), Đồng nghĩa (144), Cách dùng từ (143).
+                          </p>
+                        </div>
+                        <div className="space-y-2.5">
+                          <div className="flex items-center justify-between text-xs">
+                            <span className="text-[#667279]">Tổng: {data.vocabQuiz.length} câu</span>
+                            <span className="font-bold text-[#ed3838]">{wrongVocab.size} câu sai</span>
+                          </div>
+                          <div className="flex gap-2">
+                            <button
+                              onClick={() => {
+                                setVOnlyWrong(false);
+                                setPracticeMode("vocab");
+                              }}
+                              className="flex-1 py-2.5 rounded-xl text-xs font-bold bg-[#004646] hover:bg-[#003838] text-white cursor-pointer transition"
+                            >
+                              Chọn Mondai 1–4 →
+                            </button>
+                            {wrongVocab.size > 0 && (
+                              <button
+                                onClick={() => {
+                                  setVMondai(0);
+                                  setVOnlyWrong(true);
+                                  setPracticeMode("vocab");
+                                }}
+                                className="px-3 py-2.5 rounded-xl text-xs font-bold border border-[#ed3838] text-[#ed3838] cursor-pointer"
+                              >
+                                Ôn sai ({wrongVocab.size})
+                              </button>
+                            )}
+                          </div>
+                        </div>
+                      </div>
+
+                      {/* Card 3: Bài Đọc Ngữ Pháp (5) */}
+                      <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-5 flex flex-col justify-between gap-4 transition shadow-xs">
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-[#004646] text-[#27c4b5] inline-flex items-center gap-1">
+                              <FileText className="w-3.5 h-3.5" /> 文章の文法
+                            </span>
+                            <span className="text-xs font-bold text-[#667279]">
+                              {data.readingPassages.length} bài đọc
+                            </span>
+                          </div>
+                          <h3 className="text-base font-extrabold">Bài Đọc Ngữ Pháp (Đục Lỗ)</h3>
+                          <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
+                            Luyện đọc đoạn văn hoàn chỉnh, chọn ngữ pháp phù hợp mạch văn và xem giải thích chi tiết từng ô trống.
+                          </p>
+                        </div>
+                        <button
+                          onClick={() => setPracticeMode("reading")}
+                          className="w-full py-2.5 rounded-xl text-xs font-bold bg-[#004646] hover:bg-[#003838] text-white cursor-pointer transition"
+                        >
+                          Làm bài đọc →
+                        </button>
+                      </div>
+
+                      {/* Card 4: Trắc Nghiệm Ngữ Pháp (130) */}
+                      <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-5 flex flex-col justify-between gap-4 transition shadow-xs">
+                        <div className="space-y-2">
+                          <div className="flex items-center justify-between">
+                            <span className="px-2.5 py-1 rounded-full text-xs font-bold bg-[#004646] text-[#27c4b5] inline-flex items-center gap-1">
+                              <GraduationCap className="w-3.5 h-3.5" /> 文の文法
+                            </span>
+                            <span className="text-xs font-bold text-[#667279]">
+                              {data.grammarQuiz.length} câu · 13 chủ đề
+                            </span>
+                          </div>
+                          <h3 className="text-base font-extrabold">Trắc Nghiệm Ngữ Pháp Theo Chủ Đề</h3>
+                          <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
+                            13 bài kiểm tra bám sát 13 nhóm ngữ pháp N1, chấm điểm tức thì, dịch câu và giải thích tại sao 3 đáp án còn lại sai.
+                          </p>
+                        </div>
+                        <div className="space-y-2.5">
+                          <div className="flex items-center justify-between text-xs">
+                            <span className="text-[#667279]">Tổng: {data.grammarQuiz.length} câu</span>
+                            <span className="font-bold text-[#ed3838]">{wrongGrammar.size} câu sai</span>
+                          </div>
+                          <div className="flex gap-2">
+                            <button
+                              onClick={() => {
+                                setQOnlyWrong(false);
+                                setPracticeMode("quiz");
+                              }}
+                              className="flex-1 py-2.5 rounded-xl text-xs font-bold bg-[#004646] hover:bg-[#003838] text-white cursor-pointer transition"
+                            >
+                              Luyện theo nhóm →
+                            </button>
+                            {wrongGrammar.size > 0 && (
+                              <button
+                                onClick={() => {
+                                  setQGroup(0);
+                                  setQOnlyWrong(true);
+                                  setPracticeMode("quiz");
+                                }}
+                                className="px-3 py-2.5 rounded-xl text-xs font-bold border border-[#ed3838] text-[#ed3838] cursor-pointer"
+                              >
+                                Ôn sai ({wrongGrammar.size})
+                              </button>
+                            )}
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    {/* Future Dictation Teaser */}
+                    <div className="p-4 rounded-2xl border border-dashed border-[#d9e3e4] dark:border-slate-700 bg-white/70 dark:bg-[#111c20]/60 flex flex-wrap items-center justify-between gap-3">
+                      <div className="text-xs">
+                        <strong>🎬 Sắp mở rộng: Chép chính tả Video (YouTube Dictation)</strong>
+                        <p className="text-[#667279] dark:text-slate-400 mt-0.5">
+                          Dán link YouTube → gõ chính tả từng câu → chấm đúng/sai ngay trên trình duyệt.
+                        </p>
+                      </div>
+                      <span className="px-2.5 py-1 rounded-full text-xs font-bold border border-[#d9e3e4] dark:border-slate-700 text-[#667279]">
+                        Giai đoạn tiếp theo
+                      </span>
+                    </div>
+                  </>
+                ) : (
+                  <div className="space-y-4">
+                    {/* Back to Practice Hub Bar */}
+                    <button
+                      onClick={() => setPracticeMode("hub")}
+                      className="inline-flex items-center gap-1.5 text-xs font-bold text-[#004646] dark:text-[#27c4b5] hover:underline cursor-pointer"
+                    >
+                      <ArrowLeft className="w-4 h-4" /> Quay lại Trung Tâm Luyện Tập
+                    </button>
+
+                    {/* PRACTICE MODE A: ĐIỀN SAO (320) */}
+                    {practiceMode === "star" && (
+                      <div className="space-y-4">
+                        <div className="flex flex-wrap gap-2 items-center justify-between bg-white dark:bg-[#111c20] p-3 rounded-2xl border border-[#d9e3e4] dark:border-slate-800">
+                          <div className="flex flex-wrap gap-2 items-center">
+                            <select
+                              value={starPart}
+                              onChange={(e) => setStarPart(Number(e.target.value))}
+                              className="px-3 py-1.5 text-xs font-semibold rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800"
+                            >
+                              <option value={0}>Tất cả 8 phần ({data.starQuestions.length} câu)</option>
+                              {[1, 2, 3, 4, 5, 6, 7, 8].map((p) => (
+                                <option key={p} value={p}>
+                                  Phần {p} (Câu {(p - 1) * 40 + 1} – {p * 40})
+                                </option>
+                              ))}
+                            </select>
+                            <label className="flex items-center gap-1.5 text-xs font-semibold cursor-pointer">
+                              <input
+                                type="checkbox"
+                                checked={starOnlyWrong}
+                                onChange={(e) => setStarOnlyWrong(e.target.checked)}
+                              />
+                              Chỉ câu sai ({wrongStar.size})
+                            </label>
+                          </div>
+                          <button
+                            onClick={() => {
+                              setStarOrder((prev) => shuffleArray(prev));
+                              setStarIndex(0);
+                              setStarSlots([null, null, null, null]);
+                              setStarChecked(false);
+                            }}
+                            className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#f7f4ed] dark:bg-slate-800 cursor-pointer"
+                          >
+                            <Shuffle className="w-3.5 h-3.5" /> Xáo trộn
+                          </button>
+                        </div>
+
+                        {!currentStar ? (
+                          <div className="p-8 text-center rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 text-[#667279]">
+                            Không có câu Điền Sao nào khớp bộ lọc.
+                          </div>
+                        ) : (
+                          <div className="p-5 sm:p-6 rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 space-y-5">
+                            <div className="flex items-center justify-between text-xs text-[#667279]">
+                              <span>
+                                Câu {starIndex + 1} / {starOrder.length} · Mã #{currentStar.id} (Phần {currentStar.part})
+                              </span>
+                              <span className="px-2.5 py-0.5 rounded-full bg-[#ffebeb] dark:bg-[#3a1618] text-[#ed3838] font-bold">
+                                Tìm mảnh ở vị trí ★
+                              </span>
+                            </div>
+
+                            <div className="font-jp text-lg sm:text-xl leading-loose flex flex-wrap items-center gap-2">
+                              <span>{currentStar.prefix}</span>
+                              {[0, 1, 2, 3].map((slotIdx) => {
+                                const isStarSlot = slotIdx === currentStar.star - 1;
+                                const choiceIdx = starSlots[slotIdx];
+                                return (
+                                  <button
+                                    key={slotIdx}
+                                    disabled={starChecked}
+                                    onClick={() => {
+                                      if (choiceIdx === null) return;
+                                      setStarSlots((prev) => {
+                                        const next = [...prev];
+                                        next[slotIdx] = null;
+                                        return next;
+                                      });
+                                    }}
+                                    className={`min-w-[84px] px-3 py-1.5 rounded-xl border-2 text-sm font-bold transition cursor-pointer ${
+                                      isStarSlot
+                                        ? "border-[#ed3838] bg-[#ffebeb] dark:bg-[#3a1618] text-[#ed3838] dark:text-[#ff8585]"
+                                        : "border-[#d9e3e4] dark:border-slate-700 bg-[#f7f4ed] dark:bg-slate-900"
+                                    }`}
+                                  >
+                                    {choiceIdx !== null
+                                      ? currentStar.choices[choiceIdx]
+                                      : isStarSlot
+                                        ? "★"
+                                        : "___"}
+                                  </button>
+                                );
+                              })}
+                              <span>{currentStar.suffix}</span>
+                            </div>
+
+                            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                              {currentStar.choices.map((ch, idx) => {
+                                const used = starSlots.includes(idx);
+                                return (
+                                  <button
+                                    key={idx}
+                                    disabled={used || starChecked}
+                                    onClick={() => {
+                                      const emptyIdx = starSlots.findIndex((x) => x === null);
+                                      if (emptyIdx === -1) return;
+                                      setStarSlots((prev) => {
+                                        const next = [...prev];
+                                        next[emptyIdx] = idx;
+                                        return next;
+                                      });
+                                    }}
+                                    className={`p-3 rounded-xl border font-jp-sans text-sm font-semibold transition cursor-pointer ${
+                                      used
+                                        ? "opacity-35 border-[#d9e3e4] dark:border-slate-800"
+                                        : "border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] bg-[#f8fbfa] dark:bg-[#0b1215]"
+                                    }`}
+                                  >
+                                    {idx + 1}. {ch}
+                                  </button>
+                                );
+                              })}
+                            </div>
+
+                            <div className="flex flex-wrap gap-2">
+                              <button
+                                disabled={starChecked || starSlots[currentStar.star - 1] === null}
+                                onClick={() => {
+                                  setStarChecked(true);
+                                  const ok = starSlots[currentStar.star - 1] === currentStar.answer - 1;
+                                  recordAnswer("star_order", currentStar.id, ok);
+                                }}
+                                className="px-4 py-2 rounded-xl text-xs font-bold bg-[#004646] text-white hover:bg-[#003838] disabled:opacity-40 cursor-pointer"
+                              >
+                                Kiểm tra đáp án ★
+                              </button>
+                              <button
+                                onClick={() => {
+                                  setStarSlots([null, null, null, null]);
+                                  setStarChecked(false);
+                                }}
+                                className="px-4 py-2 rounded-xl text-xs font-semibold border border-[#d9e3e4] dark:border-slate-700 cursor-pointer flex items-center gap-1"
+                              >
+                                <RotateCcw className="w-3.5 h-3.5" /> Xếp lại
+                              </button>
+                            </div>
+
+                            {starChecked && (
+                              <div className="p-4 rounded-xl bg-[#f7f4ed] dark:bg-[#162024] border border-[#e3dec9] dark:border-slate-800 space-y-2 text-sm">
+                                {starSlots[currentStar.star - 1] === currentStar.answer - 1 ? (
+                                  <div className="text-[#004646] dark:text-[#27c4b5] font-bold flex items-center gap-1.5">
+                                    <CheckCircle2 className="w-4 h-4" /> Chính xác! Vị trí ★ là:{" "}
+                                    {currentStar.answer}. {currentStar.choices[currentStar.answer - 1]}
+                                  </div>
+                                ) : (
+                                  <div className="text-[#ed3838] font-bold flex items-center gap-1.5">
+                                    <XCircle className="w-4 h-4" /> Chưa đúng! Vị trí ★ phải là:{" "}
+                                    {currentStar.answer}. {currentStar.choices[currentStar.answer - 1]}
+                                  </div>
+                                )}
+                                <div className="font-jp">
+                                  <strong>Thứ tự đúng:</strong>{" "}
+                                  {currentStar.order.map((c) => currentStar.choices[c]).join(" → ")}
+                                </div>
+                                {currentStar.full_sentence && (
+                                  <div className="font-jp text-slate-800 dark:text-slate-200">
+                                    <strong>Câu hoàn chỉnh:</strong> {currentStar.full_sentence}
+                                  </div>
+                                )}
+                                {currentStar.meaning && (
+                                  <div className="whitespace-pre-line text-xs text-slate-700 dark:text-slate-300 leading-relaxed pt-1">
+                                    {currentStar.meaning}
+                                  </div>
+                                )}
+                              </div>
+                            )}
+
+                            <div className="flex items-center justify-between pt-2">
+                              <button
+                                disabled={starIndex === 0}
+                                onClick={() => {
+                                  setStarIndex((i) => Math.max(0, i - 1));
+                                  setStarSlots([null, null, null, null]);
+                                  setStarChecked(false);
+                                }}
+                                className="px-4 py-2 rounded-xl text-xs font-semibold border border-[#d9e3e4] dark:border-slate-800 disabled:opacity-40 cursor-pointer"
+                              >
+                                ← Câu trước
+                              </button>
+                              <button
+                                disabled={starIndex >= starOrder.length - 1}
+                                onClick={() => {
+                                  setStarIndex((i) => Math.min(starOrder.length - 1, i + 1));
+                                  setStarSlots([null, null, null, null]);
+                                  setStarChecked(false);
+                                }}
+                                className="px-4 py-2 rounded-xl text-xs font-bold bg-[#004646] text-white hover:bg-[#003838] disabled:opacity-40 cursor-pointer"
+                              >
+                                Câu tiếp theo →
+                              </button>
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                    )}
+
+                    {/* PRACTICE MODE B: TRẮC NGHIỆM NGỮ PHÁP (130) */}
+                    {practiceMode === "quiz" && (
+                      <div className="space-y-4">
+                        <div className="flex flex-wrap gap-2 items-center justify-between bg-white dark:bg-[#111c20] p-3 rounded-2xl border border-[#d9e3e4] dark:border-slate-800">
+                          <div className="flex flex-wrap gap-2 items-center">
+                            <select
+                              value={qGroup}
+                              onChange={(e) => setQGroup(Number(e.target.value))}
+                              className="px-3 py-1.5 text-xs font-semibold rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800"
+                            >
+                              <option value={0}>Tất cả chủ đề ({data.grammarQuiz.length} câu)</option>
+                              {grammarGroups.map(([id, name]) => (
+                                <option key={id} value={id}>
+                                  Nhóm {id}: {name}
+                                </option>
+                              ))}
+                            </select>
+                            <label className="flex items-center gap-1.5 text-xs font-semibold cursor-pointer">
+                              <input
+                                type="checkbox"
+                                checked={qOnlyWrong}
+                                onChange={(e) => setQOnlyWrong(e.target.checked)}
+                              />
+                              Chỉ câu sai ({wrongGrammar.size})
+                            </label>
+                          </div>
+                          <button
+                            onClick={() => {
+                              setQOrder((prev) => shuffleArray(prev));
+                              setQIndex(0);
+                              setQSelected(null);
+                            }}
+                            className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#f7f4ed] dark:bg-slate-800 cursor-pointer"
+                          >
+                            <Shuffle className="w-3.5 h-3.5" /> Xáo trộn
+                          </button>
+                        </div>
+
+                        {!currentGrammarQuiz ? (
+                          <div className="p-8 text-center rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 text-[#667279]">
+                            Không có câu hỏi nào khớp bộ lọc.
+                          </div>
+                        ) : (
+                          <div className="p-5 sm:p-6 rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 space-y-4">
+                            <div className="flex items-center justify-between text-xs text-[#667279]">
+                              <span>
+                                Câu {qIndex + 1} / {qOrder.length} (Nhóm {currentGrammarQuiz.group_id})
+                              </span>
+                              {wrongGrammar.has(currentGrammarQuiz.id) && (
+                                <span className="px-2 py-0.5 rounded-full bg-[#ffebeb] text-[#ed3838] font-bold">
+                                  Sổ câu sai
+                                </span>
+                              )}
+                            </div>
+
+                            <div className="font-jp text-lg sm:text-xl font-bold leading-relaxed">
+                              {currentGrammarQuiz.question}
+                            </div>
+
+                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                              {currentGrammarQuiz.options.map((opt, idx) => {
+                                const optNum = idx + 1;
+                                const isPicked = qSelected === optNum;
+                                const isCorrectOpt = currentGrammarQuiz.correct_option === optNum;
+                                let style =
+                                  "border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] bg-[#f8fbfa] dark:bg-[#0b1215]";
+                                if (qSelected !== null) {
+                                  if (isCorrectOpt) {
+                                    style =
+                                      "border-[#27c4b5] bg-[#e6f7f5] dark:bg-[#0d3b37] text-[#004646] dark:text-[#7ee2d7]";
+                                  } else if (isPicked) {
+                                    style =
+                                      "border-[#ed3838] bg-[#ffebeb] dark:bg-[#3a1618] text-[#9b1c1c] dark:text-[#ff9c9c]";
+                                  }
+                                }
+                                return (
+                                  <button
+                                    key={idx}
+                                    disabled={qSelected !== null}
+                                    onClick={() => {
+                                      setQSelected(optNum);
+                                      recordAnswer("grammar_mcq", currentGrammarQuiz.id, isCorrectOpt);
+                                    }}
+                                    className={`p-3.5 rounded-xl border text-left font-jp-sans text-base font-medium transition flex items-center gap-2.5 cursor-pointer disabled:cursor-default ${style}`}
+                                  >
+                                    <span className="w-6 h-6 rounded-full bg-white dark:bg-slate-900 border border-[#d9e3e4] dark:border-slate-700 flex items-center justify-center text-xs font-bold shrink-0">
+                                      {optNum}
+                                    </span>
+                                    <span>{opt}</span>
+                                  </button>
+                                );
+                              })}
+                            </div>
+
+                            {qSelected !== null && (
+                              <div className="p-4 rounded-xl bg-[#f7f4ed] dark:bg-[#162024] border border-[#e3dec9] dark:border-slate-800 space-y-2 text-sm">
+                                <div className="font-bold">
+                                  {qSelected === currentGrammarQuiz.correct_option ? (
+                                    <span className="text-[#004646] dark:text-[#27c4b5] flex items-center gap-1.5">
+                                      <CheckCircle2 className="w-4 h-4" /> Chính xác!
+                                    </span>
+                                  ) : (
+                                    <span className="text-[#ed3838] flex items-center gap-1.5">
+                                      <XCircle className="w-4 h-4" /> Chưa đúng — Đáp án đúng là số{" "}
+                                      {currentGrammarQuiz.correct_option}
+                                    </span>
+                                  )}
+                                </div>
+                                {currentGrammarQuiz.completed_sentence && (
+                                  <div className="font-jp">
+                                    <strong>Câu hoàn chỉnh:</strong> {currentGrammarQuiz.completed_sentence}
+                                  </div>
+                                )}
+                                {currentGrammarQuiz.translation && (
+                                  <div>
+                                    <strong>Dịch:</strong> {currentGrammarQuiz.translation}
+                                  </div>
+                                )}
+                                {currentGrammarQuiz.explanation && (
+                                  <div className="whitespace-pre-line text-slate-700 dark:text-slate-300">
+                                    <strong>Giải thích:</strong> {currentGrammarQuiz.explanation}
+                                  </div>
+                                )}
+                              </div>
+                            )}
+
+                            <div className="flex items-center justify-between pt-2">
+                              <button
+                                disabled={qIndex === 0}
+                                onClick={() => {
+                                  setQIndex((i) => Math.max(0, i - 1));
+                                  setQSelected(null);
+                                }}
+                                className="px-4 py-2 rounded-xl text-xs font-semibold border border-[#d9e3e4] dark:border-slate-800 disabled:opacity-40 cursor-pointer"
+                              >
+                                ← Câu trước
+                              </button>
+                              <button
+                                disabled={qIndex >= qOrder.length - 1}
+                                onClick={() => {
+                                  setQIndex((i) => Math.min(qOrder.length - 1, i + 1));
+                                  setQSelected(null);
+                                }}
+                                className="px-4 py-2 rounded-xl text-xs font-bold bg-[#004646] text-white hover:bg-[#003838] disabled:opacity-40 cursor-pointer"
+                              >
+                                Câu tiếp theo →
+                              </button>
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                    )}
+
+                    {/* PRACTICE MODE C: ĐỌC HIỂU (5) */}
+                    {practiceMode === "reading" && currentReading && (
+                      <div className="space-y-4">
+                        <div className="flex flex-wrap gap-2">
+                          {data.readingPassages.map((p, idx) => (
+                            <button
+                              key={p.id}
+                              onClick={() => {
+                                setRIndex(idx);
+                                setRAnswers({});
+                                setRChecked(false);
+                              }}
+                              className={`px-3.5 py-1.5 rounded-xl text-xs font-bold cursor-pointer ${
+                                rIndex === idx
+                                  ? "bg-[#004646] text-white"
+                                  : "bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800"
+                              }`}
+                            >
+                              Bài {idx + 1}
+                            </button>
+                          ))}
+                        </div>
+
+                        <div className="p-5 sm:p-6 rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 space-y-4">
+                          <h3 className="font-bold text-lg text-[#004646] dark:text-[#27c4b5]">
+                            {currentReading.title}
+                          </h3>
+                          <div className="font-jp whitespace-pre-line leading-8 text-base p-4 rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800">
+                            {currentReading.passage}
+                          </div>
+
+                          <div className="space-y-4">
+                            {currentReading.questions.map((rq) => {
+                              const picked = rAnswers[rq.slot];
+                              return (
+                                <div
+                                  key={rq.slot}
+                                  className="p-4 rounded-xl border border-[#d9e3e4] dark:border-slate-800 space-y-2.5"
+                                >
+                                  <div className="font-bold text-sm">Chỗ trống ({rq.slot})</div>
+                                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                    {rq.options.map((opt, idx) => {
+                                      const optNum = idx + 1;
+                                      const isPicked = picked === optNum;
+                                      const isRight = rq.correct_option === optNum;
+                                      let cls =
+                                        "border-[#d9e3e4] dark:border-slate-800 bg-[#f8fbfa] dark:bg-[#0b1215]";
+                                      if (rChecked) {
+                                        if (isRight) cls = "border-[#27c4b5] bg-[#e6f7f5] dark:bg-[#0d3b37]";
+                                        else if (isPicked) cls = "border-[#ed3838] bg-[#ffebeb] dark:bg-[#3a1618]";
+                                      } else if (isPicked) {
+                                        cls = "border-[#004646] bg-[#e6f0f2] dark:bg-[#133133]";
+                                      }
+                                      return (
+                                        <button
+                                          key={idx}
+                                          disabled={rChecked}
+                                          onClick={() =>
+                                            setRAnswers((prev) => ({ ...prev, [rq.slot]: optNum }))
+                                          }
+                                          className={`p-2.5 rounded-xl border text-left font-jp-sans text-sm cursor-pointer ${cls}`}
+                                        >
+                                          {optNum}. {opt}
+                                        </button>
+                                      );
+                                    })}
+                                  </div>
+                                  {rChecked && rq.explanation && (
+                                    <div className="text-xs text-slate-700 dark:text-slate-300 bg-[#f7f4ed] dark:bg-[#162024] p-3 rounded-xl whitespace-pre-line">
+                                      <strong>Giải thích:</strong> {rq.explanation}
+                                    </div>
+                                  )}
+                                </div>
+                              );
+                            })}
+                          </div>
+
+                          <div className="flex gap-2">
+                            <button
+                              onClick={() => setRChecked(true)}
+                              className="px-4 py-2 rounded-xl text-xs font-bold bg-[#004646] text-white hover:bg-[#003838] cursor-pointer"
+                            >
+                              Chấm điểm bài đọc
+                            </button>
+                            <button
+                              onClick={() => {
+                                setRAnswers({});
+                                setRChecked(false);
+                              }}
+                              className="px-4 py-2 rounded-xl text-xs font-semibold border border-[#d9e3e4] dark:border-slate-800 cursor-pointer flex items-center gap-1"
+                            >
+                              <RotateCcw className="w-3.5 h-3.5" /> Làm lại
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    )}
+
+                    {/* PRACTICE MODE D: TỪ VỰNG (590) */}
+                    {practiceMode === "vocab" && (
+                      <div className="space-y-4">
+                        <div className="flex flex-wrap gap-2 items-center justify-between bg-white dark:bg-[#111c20] p-3 rounded-2xl border border-[#d9e3e4] dark:border-slate-800">
+                          <div className="flex flex-wrap gap-2 items-center">
+                            <select
+                              value={vMondai}
+                              onChange={(e) => setVMondai(Number(e.target.value))}
+                              className="px-3 py-1.5 text-xs font-semibold rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800"
+                            >
+                              <option value={0}>Tất cả Mondai ({data.vocabQuiz.length} câu)</option>
+                              {[1, 2, 3, 4].map((m) => (
+                                <option key={m} value={m}>
+                                  {MONDAI_LABELS[m]}
+                                </option>
+                              ))}
+                            </select>
+                            <label className="flex items-center gap-1.5 text-xs font-semibold cursor-pointer">
+                              <input
+                                type="checkbox"
+                                checked={vOnlyWrong}
+                                onChange={(e) => setVOnlyWrong(e.target.checked)}
+                              />
+                              Chỉ câu sai ({wrongVocab.size})
+                            </label>
+                          </div>
+                          <button
+                            onClick={() => {
+                              setVOrder((prev) => shuffleArray(prev));
+                              setVIndex(0);
+                              setVSelected(null);
+                            }}
+                            className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#f7f4ed] dark:bg-slate-800 cursor-pointer"
+                          >
+                            <Shuffle className="w-3.5 h-3.5" /> Xáo trộn
+                          </button>
+                        </div>
+
+                        {!currentVocabQuiz ? (
+                          <div className="p-8 text-center rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 text-[#667279]">
+                            Không có câu từ vựng nào khớp bộ lọc.
+                          </div>
+                        ) : (
+                          <div className="p-5 sm:p-6 rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 space-y-4">
+                            <div className="flex items-center justify-between text-xs text-[#667279]">
+                              <span>
+                                Câu {vIndex + 1} / {vOrder.length} · Mondai {currentVocabQuiz.mondai}{" "}
+                                {currentVocabQuiz.exam_period ? `(${currentVocabQuiz.exam_period})` : ""}
+                              </span>
+                              {currentVocabQuiz.target_word && (
+                                <span className="font-jp font-bold text-[#004646] dark:text-[#27c4b5]">
+                                  Từ khóa: {currentVocabQuiz.target_word}
+                                </span>
+                              )}
+                            </div>
+
+                            <div className="font-jp text-lg sm:text-xl font-bold leading-relaxed">
+                              {currentVocabQuiz.question}
+                            </div>
+
+                            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                              {currentVocabQuiz.options.map((opt, idx) => {
+                                const optNum = idx + 1;
+                                const isPicked = vSelected === optNum;
+                                const isCorrectOpt = currentVocabQuiz.correct_option === optNum;
+                                let style =
+                                  "border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] bg-[#f8fbfa] dark:bg-[#0b1215]";
+                                if (vSelected !== null) {
+                                  if (isCorrectOpt) {
+                                    style =
+                                      "border-[#27c4b5] bg-[#e6f7f5] dark:bg-[#0d3b37] text-[#004646] dark:text-[#7ee2d7]";
+                                  } else if (isPicked) {
+                                    style =
+                                      "border-[#ed3838] bg-[#ffebeb] dark:bg-[#3a1618] text-[#9b1c1c] dark:text-[#ff9c9c]";
+                                  }
+                                }
+                                return (
+                                  <button
+                                    key={idx}
+                                    disabled={vSelected !== null}
+                                    onClick={() => {
+                                      setVSelected(optNum);
+                                      recordAnswer("vocab_mcq", currentVocabQuiz.id, isCorrectOpt);
+                                    }}
+                                    className={`p-3.5 rounded-xl border text-left font-jp-sans text-base font-medium transition flex items-center gap-2.5 cursor-pointer disabled:cursor-default ${style}`}
+                                  >
+                                    <span className="w-6 h-6 rounded-full bg-white dark:bg-slate-900 border border-[#d9e3e4] dark:border-slate-700 flex items-center justify-center text-xs font-bold shrink-0">
+                                      {optNum}
+                                    </span>
+                                    <span>{opt}</span>
+                                  </button>
+                                );
+                              })}
+                            </div>
+
+                            {vSelected !== null && (
+                              <div className="p-4 rounded-xl bg-[#f7f4ed] dark:bg-[#162024] border border-[#e3dec9] dark:border-slate-800 space-y-2 text-sm">
+                                <div className="font-bold">
+                                  {vSelected === currentVocabQuiz.correct_option ? (
+                                    <span className="text-[#004646] dark:text-[#27c4b5] flex items-center gap-1.5">
+                                      <CheckCircle2 className="w-4 h-4" /> Chính xác!
+                                    </span>
+                                  ) : (
+                                    <span className="text-[#ed3838] flex items-center gap-1.5">
+                                      <XCircle className="w-4 h-4" /> Chưa đúng — Đáp án đúng là số{" "}
+                                      {currentVocabQuiz.correct_option}
+                                    </span>
+                                  )}
+                                </div>
+                                {currentVocabQuiz.translation && (
+                                  <div>
+                                    <strong>Nghĩa:</strong> {currentVocabQuiz.translation}
+                                  </div>
+                                )}
+                                {currentVocabQuiz.explanation && (
+                                  <div className="whitespace-pre-line text-slate-700 dark:text-slate-300">
+                                    <strong>Giải thích:</strong> {currentVocabQuiz.explanation}
+                                  </div>
+                                )}
+                                {currentVocabQuiz.grammar_analysis && (
+                                  <div className="text-xs text-slate-600 dark:text-slate-400 whitespace-pre-line">
+                                    <strong>Phân tích thêm:</strong> {currentVocabQuiz.grammar_analysis}
+                                  </div>
+                                )}
+                                {currentVocabQuiz.note && (
+                                  <div className="text-xs text-amber-700 dark:text-amber-300">
+                                    <strong>Lưu ý:</strong> {currentVocabQuiz.note}
+                                  </div>
+                                )}
+                              </div>
+                            )}
+
+                            <div className="flex items-center justify-between pt-2">
+                              <button
+                                disabled={vIndex === 0}
+                                onClick={() => {
+                                  setVIndex((i) => Math.max(0, i - 1));
+                                  setVSelected(null);
+                                }}
+                                className="px-4 py-2 rounded-xl text-xs font-semibold border border-[#d9e3e4] dark:border-slate-800 disabled:opacity-40 cursor-pointer"
+                              >
+                                ← Câu trước
+                              </button>
+                              <button
+                                disabled={vIndex >= vOrder.length - 1}
+                                onClick={() => {
+                                  setVIndex((i) => Math.min(vOrder.length - 1, i + 1));
+                                  setVSelected(null);
+                                }}
+                                className="px-4 py-2 rounded-xl text-xs font-bold bg-[#004646] text-white hover:bg-[#003838] disabled:opacity-40 cursor-pointer"
+                              >
+                                Câu tiếp theo →
+                              </button>
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                )}
+              </section>
+            )}
+
+            {/* ==================== PILLAR 3: ÔN TẬP HÔM NAY & ĐỒNG BỘ ==================== */}
+            {pillar === "review" && (
+              <section className="space-y-5">
+                <div className="pb-3 border-b border-[#d9e3e4] dark:border-slate-800">
+                  <h2 className="text-lg font-extrabold text-[#004646] dark:text-white">
+                    Ôn Tập Hôm Nay & Đồng Bộ Dữ Liệu
+                  </h2>
+                  <p className="text-xs text-[#667279] dark:text-slate-400">
+                    Theo dõi thẻ Flashcard SRS đến hạn, sổ câu làm sai và đồng bộ tiến độ qua Neon PostgreSQL.
+                  </p>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                  <div className="p-4 rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 space-y-2">
+                    <div className="text-xs text-[#667279]">Flashcard Ngữ pháp đến hạn</div>
+                    <div className="text-2xl font-extrabold text-[#004646] dark:text-[#27c4b5]">
+                      {dueSrsCount} thẻ
+                    </div>
+                    <button
+                      onClick={() => {
+                        setPillar("learn");
+                        setLearnSub("flashcard");
+                        setActiveGrammarId(null);
+                      }}
+                      className="w-full py-2 rounded-xl text-xs font-bold bg-[#004646] text-white cursor-pointer"
+                    >
+                      Ôn Flashcard ngay
+                    </button>
+                  </div>
+
+                  <div className="p-4 rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 space-y-2">
+                    <div className="text-xs text-[#667279]">Câu Điền Sao làm sai</div>
+                    <div className="text-2xl font-extrabold text-[#ed3838]">{wrongStar.size}</div>
+                    <button
+                      disabled={wrongStar.size === 0}
+                      onClick={() => {
+                        setStarPart(0);
+                        setStarOnlyWrong(true);
+                        setPillar("practice");
+                        setPracticeMode("star");
+                      }}
+                      className="w-full py-2 rounded-xl text-xs font-bold border border-[#d9e3e4] dark:border-slate-700 disabled:opacity-40 cursor-pointer"
+                    >
+                      Ôn lại Điền Sao
+                    </button>
+                  </div>
+
+                  <div className="p-4 rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 space-y-2">
+                    <div className="text-xs text-[#667279]">Câu Ngữ pháp làm sai</div>
+                    <div className="text-2xl font-extrabold text-[#ed3838]">{wrongGrammar.size}</div>
+                    <button
+                      disabled={wrongGrammar.size === 0}
+                      onClick={() => {
+                        setQGroup(0);
+                        setQOnlyWrong(true);
+                        setPillar("practice");
+                        setPracticeMode("quiz");
+                      }}
+                      className="w-full py-2 rounded-xl text-xs font-bold border border-[#d9e3e4] dark:border-slate-700 disabled:opacity-40 cursor-pointer"
+                    >
+                      Ôn lại Ngữ pháp
+                    </button>
+                  </div>
+
+                  <div className="p-4 rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 space-y-2">
+                    <div className="text-xs text-[#667279]">Câu Từ vựng làm sai</div>
+                    <div className="text-2xl font-extrabold text-amber-600">{wrongVocab.size}</div>
+                    <button
+                      disabled={wrongVocab.size === 0}
+                      onClick={() => {
+                        setVMondai(0);
+                        setVOnlyWrong(true);
+                        setPillar("practice");
+                        setPracticeMode("vocab");
+                      }}
+                      className="w-full py-2 rounded-xl text-xs font-bold border border-[#d9e3e4] dark:border-slate-700 disabled:opacity-40 cursor-pointer"
+                    >
+                      Ôn lại Từ vựng
+                    </button>
+                  </div>
+                </div>
+
+                {/* Sync Profile Card */}
+                <div className="p-5 rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 space-y-3">
+                  <div className="flex items-center justify-between flex-wrap gap-2">
+                    <div className="flex items-center gap-2">
+                      <Database className="w-4 h-4 text-[#004646] dark:text-[#27c4b5]" />
+                      <div>
+                        <h3 className="font-bold text-sm">Đồng bộ tiến độ (Neon PostgreSQL)</h3>
+                        <p className="text-xs text-[#667279]">
+                          Nhập chung 1 mã hồ sơ (vd: <code>kian</code> hoặc <code>chigai</code>) để tách riêng tiến độ giữa 2 người.
+                        </p>
+                      </div>
+                    </div>
+                    <button
+                      onClick={() => syncProgressBackground(userKey)}
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#f7f4ed] dark:bg-slate-800 cursor-pointer"
+                    >
+                      <RefreshCw className="w-3.5 h-3.5" /> Đồng bộ ngay
+                    </button>
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-[#d9e3e4] dark:border-slate-800">
+                    <label className="text-xs font-bold">Mã hồ sơ (User Key):</label>
+                    <input
+                      value={userKey}
+                      onChange={(e) => setUserKey(e.target.value)}
+                      className="px-3 py-1.5 text-xs rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800"
+                      placeholder="vd: kian"
+                    />
+                    <button
+                      onClick={() => {
+                        localStorage.setItem("n1_user_key", userKey);
+                        void syncProgressBackground(userKey);
+                      }}
+                      className="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-[#004646] text-white cursor-pointer"
+                    >
+                      Lưu hồ sơ
+                    </button>
+                  </div>
+                </div>
+
+                {/* Quick Add Grammar Question */}
+                <form
+                  onSubmit={handleCreateQuestion}
+                  className="p-5 rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 space-y-3"
+                >
+                  <div className="flex items-center gap-2 font-bold text-sm text-[#004646] dark:text-[#27c4b5]">
+                    <PlusCircle className="w-4 h-4" />
+                    Thêm nhanh câu hỏi Ngữ pháp N1 mới (lưu Neon DB, tự lọc trùng SHA-256)
+                  </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                    <select
+                      value={newQ.topic_id}
+                      onChange={(e) => setNewQ({ ...newQ, topic_id: Number(e.target.value) })}
+                      className="px-3 py-2 rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800"
+                    >
+                      {grammarGroups.map(([id, name]) => (
+                        <option key={id} value={id}>
+                          Nhóm {id}: {name}
+                        </option>
+                      ))}
+                    </select>
+                    <select
+                      value={newQ.correct_option}
+                      onChange={(e) => setNewQ({ ...newQ, correct_option: Number(e.target.value) })}
+                      className="px-3 py-2 rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800"
+                    >
+                      {[1, 2, 3, 4].map((n) => (
+                        <option key={n} value={n}>
+                          Đáp án đúng: {n}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
                   <textarea
                     required
                     rows={2}
                     value={newQ.question}
                     onChange={(e) => setNewQ({ ...newQ, question: e.target.value })}
-                    placeholder="Câu hỏi tiếng Nhật (vd: 彼女は電話を切る（　）、部屋を飛び出した。)"
-                    className="w-full p-2.5 text-sm font-jp rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800"
+                    placeholder="Câu hỏi tiếng Nhật..."
+                    className="w-full p-2.5 text-sm font-jp rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800"
                   />
-
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                     {(["opt1", "opt2", "opt3", "opt4"] as const).map((field, idx) => (
                       <input
@@ -1358,45 +1715,32 @@ export default function N1MasterApp() {
                         value={newQ[field]}
                         onChange={(e) => setNewQ({ ...newQ, [field]: e.target.value })}
                         placeholder={`Lựa chọn ${idx + 1}`}
-                        className="px-3 py-2 text-sm font-jp rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800"
+                        className="px-3 py-2 text-sm font-jp-sans rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800"
                       />
                     ))}
                   </div>
-
                   <input
                     value={newQ.translation_vi}
                     onChange={(e) => setNewQ({ ...newQ, translation_vi: e.target.value })}
                     placeholder="Dịch tiếng Việt"
-                    className="w-full px-3 py-2 text-sm rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800"
+                    className="w-full px-3 py-2 text-sm rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800"
                   />
-
                   <textarea
                     rows={2}
                     value={newQ.why_correct_vi}
                     onChange={(e) => setNewQ({ ...newQ, why_correct_vi: e.target.value })}
                     placeholder="Giải thích tại sao đáp án đúng và các đáp án khác sai..."
-                    className="w-full p-2.5 text-sm rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800"
+                    className="w-full p-2.5 text-sm rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800"
                   />
-
-                  <input
-                    value={newQ.source_url}
-                    onChange={(e) => setNewQ({ ...newQ, source_url: e.target.value })}
-                    placeholder="URL nguồn (để theo dõi bản quyền, tùy chọn)"
-                    className="w-full px-3 py-2 text-xs rounded-lg bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800"
-                  />
-
                   <button
                     type="submit"
-                    className="px-4 py-2 rounded-lg text-xs font-semibold bg-blue-600 text-white hover:bg-blue-700 cursor-pointer"
+                    className="px-4 py-2 rounded-xl text-xs font-bold bg-[#004646] text-white hover:bg-[#003838] cursor-pointer"
                   >
-                    Lưu câu hỏi vào PostgreSQL
+                    Lưu câu hỏi
                   </button>
-
-                  {adminMsg && (
-                    <div className="text-xs text-slate-600 dark:text-slate-300 pt-1">{adminMsg}</div>
-                  )}
+                  {adminMsg && <div className="text-xs text-[#667279]">{adminMsg}</div>}
                 </form>
-              </div>
+              </section>
             )}
           </>
         )}
