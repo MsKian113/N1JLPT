@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import type { DokkaiHighlight, DokkaiPassage } from "@/lib/types";
 import { useJapaneseTTS } from "@/lib/tts";
+import AiTranslateButton from "./AiTranslateButton";
 
 const CATEGORY_LABELS: Record<DokkaiPassage["category"], string> = {
   short: "Đoản văn (短文)",
@@ -380,15 +381,25 @@ export default function DokkaiPracticeView() {
               })}
             </div>
 
-            {/* Optional Translation */}
-            {showTranslation && currentPassage.translation && (
-              <div className="p-4 rounded-xl bg-[#eefaf8] dark:bg-[#0d2424] border border-[#b9ebe4] dark:border-[#184848] space-y-1.5">
-                <div className="text-xs font-extrabold text-[#004646] dark:text-[#27c4b5] uppercase tracking-wider">
-                  Dịch bài đọc
+            {/* Optional Translation or AI Translate button for passages without static translation */}
+            {currentPassage.translation ? (
+              showTranslation && (
+                <div className="p-4 rounded-xl bg-[#eefaf8] dark:bg-[#0d2424] border border-[#b9ebe4] dark:border-[#184848] space-y-1.5">
+                  <div className="text-xs font-extrabold text-[#004646] dark:text-[#27c4b5] uppercase tracking-wider">
+                    Dịch bài đọc
+                  </div>
+                  <div className="text-xs sm:text-sm leading-relaxed whitespace-pre-line text-slate-800 dark:text-slate-200">
+                    {currentPassage.translation}
+                  </div>
                 </div>
-                <div className="text-xs sm:text-sm leading-relaxed whitespace-pre-line text-slate-800 dark:text-slate-200">
-                  {currentPassage.translation}
-                </div>
+              )
+            ) : (
+              <div>
+                <AiTranslateButton
+                  text={currentPassage.passage}
+                  context={`Bài đọc hiểu JLPT ${currentPassage.level} (${currentPassage.title})`}
+                  label="AI Dịch bài đọc này"
+                />
               </div>
             )}
 

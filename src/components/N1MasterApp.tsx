@@ -34,6 +34,7 @@ import GrammarDetailView from "./GrammarDetailView";
 import GrammarFlashcardSRS, { type SrsCardState } from "./GrammarFlashcardSRS";
 import TapReadingView from "./TapReadingView";
 import DokkaiPracticeView from "./DokkaiPracticeView";
+import AiTranslateButton from "./AiTranslateButton";
 
 type PillarKey = "learn" | "practice" | "review";
 type LearnSubKey = "flashcard" | "browse";
@@ -1311,9 +1312,21 @@ export default function N1MasterApp() {
                                     <strong>Câu hoàn chỉnh:</strong> {currentStar.full_sentence}
                                   </div>
                                 )}
-                                {currentStar.meaning && (
+                                {currentStar.meaning ? (
                                   <div className="whitespace-pre-line text-xs text-slate-700 dark:text-slate-300 leading-relaxed pt-1">
                                     <strong>Dịch:</strong> {currentStar.meaning}
+                                  </div>
+                                ) : (
+                                  <div className="pt-1">
+                                    <AiTranslateButton
+                                      text={
+                                        currentStar.full_sentence ||
+                                        `${currentStar.prefix}${currentStar.order.map((c) => currentStar.choices[c]).join("")}${currentStar.suffix}`
+                                      }
+                                      context={`Câu Điền Sao JLPT ${currentStar.level || "N1"}`}
+                                      label="AI Dịch câu này"
+                                      compact
+                                    />
                                   </div>
                                 )}
                                 {currentStar.explanation && (
@@ -1501,9 +1514,21 @@ export default function N1MasterApp() {
                                     <strong>Câu hoàn chỉnh:</strong> {currentGrammarQuiz.completed_sentence}
                                   </div>
                                 )}
-                                {currentGrammarQuiz.translation && (
+                                {currentGrammarQuiz.translation ? (
                                   <div>
                                     <strong>Dịch:</strong> {currentGrammarQuiz.translation}
+                                  </div>
+                                ) : (
+                                  <div className="pt-1">
+                                    <AiTranslateButton
+                                      text={
+                                        currentGrammarQuiz.completed_sentence ||
+                                        currentGrammarQuiz.question
+                                      }
+                                      context={`Câu trắc nghiệm ngữ pháp JLPT ${currentGrammarQuiz.level || "N1"}`}
+                                      label="AI Dịch câu này"
+                                      compact
+                                    />
                                   </div>
                                 )}
                                 {currentGrammarQuiz.explanation && (
@@ -1805,9 +1830,18 @@ export default function N1MasterApp() {
                                     </span>
                                   )}
                                 </div>
-                                {currentVocabQuiz.translation && (
+                                {currentVocabQuiz.translation ? (
                                   <div>
                                     <strong>Nghĩa:</strong> {currentVocabQuiz.translation}
+                                  </div>
+                                ) : (
+                                  <div className="pt-1">
+                                    <AiTranslateButton
+                                      text={currentVocabQuiz.question.replace(/[【】]/g, "")}
+                                      context={`Câu Từ vựng / Kanji JLPT ${currentVocabQuiz.level || "N1"} · Từ hỏi: ${currentVocabQuiz.target_word || ""}`}
+                                      label="AI Dịch câu này"
+                                      compact
+                                    />
                                   </div>
                                 )}
                                 {currentVocabQuiz.explanation && (
