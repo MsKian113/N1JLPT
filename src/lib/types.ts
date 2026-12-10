@@ -140,6 +140,13 @@ export interface DokkaiQuestion {
   explanation?: string;
 }
 
+export interface DokkaiHighlight {
+  term: string;
+  reading?: string;
+  meaning: string;
+  kind: "vocab" | "grammar" | "note";
+}
+
 export interface DokkaiPassage {
   id: number;
   level: "N1" | "N2" | "N3";
@@ -148,7 +155,9 @@ export interface DokkaiPassage {
   title: string;
   passage: string;
   translation?: string;
+  analysis?: string;
   tip?: string;
+  highlights?: DokkaiHighlight[];
   questions: DokkaiQuestion[];
 }
 

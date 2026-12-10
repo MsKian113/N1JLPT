@@ -6,7 +6,21 @@
     "source": "Tettei Training N1 読解",
     "title": "練習問題1 Văn ngang — hỏi nghĩa cụm từ",
     "passage": "英語で「I love you」と言う。これを日本語に直訳すると、「私はあなたを愛しています」あるい\nは、もっと単純に「私はあなたが好きです」となるのだが、こんなまだるっこしい日本語を話す日\n本人はいないだろう。日本人ならずばり「好きです」とだけ言えばいい。二人きりになっているの\nに、主語をはっきりさせることはない。「私」も「あなた」も区別する必要はない。英語のように\n主語がなければ文が成立しない言語とちがって、日本語は述語主体だからである。",
-    "translation": "Tiếng Anh nói “I love you”. Dịch thẳng sang tiếng Nhật thành “Tôi yêu em”, hay đơn giản hơn là “Tôi thích em”,\nnhưng chẳng người Nhật nào nói thứ tiếng Nhật vòng vo như thế. Người Nhật chỉ cần nói thẳng “Thích đấy (好きで\nす)” là đủ. Dù chỉ có hai người, cũng không cần làm rõ chủ ngữ; không cần phân biệt “tôi” hay “em”. Khác với ngôn\nngữ như tiếng Anh — thiếu chủ ngữ thì câu không thành lập — tiếng Nhật lấy vị ngữ làm trung tâm.",
+    "translation": "Tiếng Anh nói “I love you”. Dịch thẳng sang tiếng Nhật thành “Tôi yêu em”, hay đơn giản hơn là “Tôi thích em”, nhưng chẳng người Nhật nào nói thứ tiếng Nhật vòng vo như thế. Người Nhật chỉ cần nói thẳng “Thích đấy (好きです)” là đủ. Dù chỉ có hai người, cũng không cần làm rõ chủ ngữ; không cần phân biệt “tôi” hay “em”. Khác với ngôn ngữ như tiếng Anh — thiếu chủ ngữ thì câu không thành lập — tiếng Nhật lấy vị ngữ làm trung tâm.",
+    "highlights": [
+      {
+        "term": "だが",
+        "reading": "",
+        "meaning": "nhưng / tuy vậy · Mốc bẻ hướng sang phe đối lập / ý chính",
+        "kind": "grammar"
+      },
+      {
+        "term": "好きです",
+        "reading": "",
+        "meaning": "Cụm từ khóa / căn cứ thầy cô chú ý trong hướng dẫn giải",
+        "kind": "note"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -29,7 +43,15 @@
     "source": "Tettei Training N1 読解",
     "title": "練習問題2 Văn ngang — hỏi ý kiến tác giả",
     "passage": "新聞やテレビのように、一定の時間にならないと情報が得られないメディアと異なり、インターネ\nットの情報は、一般人が現場からリアルタイムで発信できるため、無編集のまま視聴者に届けられ\nる場合も多い。そのため情報の質という点では玉石混交であることも事実だが、逆に視聴者のリテ\nラシーが試されてもいるわけだ。情報操作されないように注意して取捨選択すれば、歩きながらで\nも、世界の生の情報が正確に得られるのである。新聞やテレビの衰退は、やむを得ないことなのだ\nろう。",
-    "translation": "Khác với báo hay tivi — phải đến giờ nhất định mới có thông tin — thông tin trên internet do người thường\nphát trực tiếp tại hiện trường nên nhiều khi đến với người xem ở dạng chưa biên tập. Vì thế, về chất lượng thì đúng\nlà vàng thau lẫn lộn, nhưng ngược lại, năng lực chọn lọc của người xem cũng bị thử thách. Nếu biết cẩn thận chọn\nlọc để không bị thao túng, thì ngay cả khi đang đi bộ ta vẫn có được thông tin sống động, chính xác về thế giới. Sự\nsuy tàn của báo và tivi, có lẽ là điều không tránh khỏi.",
+    "translation": "Khác với báo hay tivi — phải đến giờ nhất định mới có thông tin — thông tin trên internet do người thường phát trực tiếp tại hiện trường nên nhiều khi đến với người xem ở dạng chưa biên tập. Vì thế, về chất lượng thì đúng là vàng thau lẫn lộn, nhưng ngược lại, năng lực chọn lọc của người xem cũng bị thử thách. Nếu biết cẩn thận chọn lọc để không bị thao túng, thì ngay cả khi đang đi bộ ta vẫn có được thông tin sống động, chính xác về thế giới. Sự suy tàn của báo và tivi, có lẽ là điều không tránh khỏi.",
+    "highlights": [
+      {
+        "term": "だが",
+        "reading": "",
+        "meaning": "nhưng / tuy vậy · Mốc bẻ hướng sang phe đối lập / ý chính",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -52,7 +74,21 @@
     "source": "Tettei Training N1 読解",
     "title": "練習問題3 Văn ngang — hỏi ý kiến tác giả",
     "passage": "楽器を演奏することと、それを教えることとは別の次元のことだ。むしろ演奏が上手な人ほど、教\nえるのを苦手とするものだ。口でいくら言っても、微妙な音の違いは表せない。また、技術の勝る\n生徒が師にいろいろ細かく注意されるのを嫌い、有名な演奏家のCDを聴いて、自分も同じように弾\nけると勘違いするのもよくある例だ。音楽を聴く耳がなければ何にもならない。本来、教える側の\n力量はそれを育てられるかどうかにかかっている。",
-    "translation": "Chơi nhạc cụ và dạy chơi nhạc cụ là hai chuyện ở hai tầng khác nhau. Thậm chí người chơi càng giỏi lại càng dở\ndạy. Nói bằng miệng bao nhiêu cũng không tả được sự khác biệt tinh tế của âm thanh. Chuyện học trò giỏi kỹ thuật\nghét bị thầy nhắc tỉ mỉ, rồi nghe CD nghệ sĩ nổi tiếng mà ngộ nhận mình chơi được như thế, cũng thường thấy. Không\ncó đôi tai biết nghe nhạc thì mọi thứ vô nghĩa. Vốn dĩ, năng lực người dạy nằm ở chỗ có nuôi được đôi tai ấy hay\nkhông.",
+    "translation": "Chơi nhạc cụ và dạy chơi nhạc cụ là hai chuyện ở hai tầng khác nhau. Thậm chí người chơi càng giỏi lại càng dở dạy. Nói bằng miệng bao nhiêu cũng không tả được sự khác biệt tinh tế của âm thanh. Chuyện học trò giỏi kỹ thuật ghét bị thầy nhắc tỉ mỉ, rồi nghe CD nghệ sĩ nổi tiếng mà ngộ nhận mình chơi được như thế, cũng thường thấy. Không có đôi tai biết nghe nhạc thì mọi thứ vô nghĩa. Vốn dĩ, năng lực người dạy nằm ở chỗ có nuôi được đôi tai ấy hay không.",
+    "highlights": [
+      {
+        "term": "むしろ",
+        "reading": "",
+        "meaning": "đúng hơn là / thà ~ còn hơn · Thể hiện sự lựa chọn/đánh giá nghiêng về vế sau",
+        "kind": "grammar"
+      },
+      {
+        "term": "音楽を聴く耳",
+        "reading": "",
+        "meaning": "đôi tai nghe nhạc",
+        "kind": "note"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -75,7 +111,8 @@
     "source": "Tettei Training N1 読解",
     "title": "練習問題4 Văn ngang — hỏi nội dung toàn bài",
     "passage": "経済の現場では、いよいよ人間が物として扱われるようになってきた。生産から消費まで、そこで\nは商品が中心に据えられていて、人間は脇へ追いやられてしまっている。そこを貫くのは効率最優\n先の思想である。第3次産業の発達した社会では、人間の感情や頭脳でさえ商品として扱われ、人間\nは商品が利益を産むための、使い捨ての装置に過ぎない。そこでは人間の活動はすべて統制されて\nいて、規制から外れた者は粗悪品として社会の外へ排除されるのである。",
-    "translation": "Tại hiện trường kinh tế, con người rốt cuộc ngày càng bị đối xử như đồ vật. Từ sản xuất tới tiêu dùng, hàng hóa\nđược đặt ở trung tâm, con người bị đẩy ra bên lề. Xuyên suốt là tư tưởng đặt hiệu suất lên trên hết. Trong xã hội có\nngành dịch vụ phát triển, ngay cả cảm xúc và trí óc con người cũng bị coi là hàng hóa; con người chỉ là thiết bị dùng\nmột lần để hàng hóa sinh lợi. Ở đó mọi hoạt động con người đều bị kiểm soát, kẻ lệch khỏi khuôn khổ bị loại khỏi xã\nhội như hàng kém phẩm chất.",
+    "translation": "Tại hiện trường kinh tế, con người rốt cuộc ngày càng bị đối xử như đồ vật. Từ sản xuất tới tiêu dùng, hàng hóa được đặt ở trung tâm, con người bị đẩy ra bên lề. Xuyên suốt là tư tưởng đặt hiệu suất lên trên hết. Trong xã hội có ngành dịch vụ phát triển, ngay cả cảm xúc và trí óc con người cũng bị coi là hàng hóa; con người chỉ là thiết bị dùng một lần để hàng hóa sinh lợi. Ở đó mọi hoạt động con người đều bị kiểm soát, kẻ lệch khỏi khuôn khổ bị loại khỏi xã hội như hàng kém phẩm chất.",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -98,7 +135,8 @@
     "source": "Tettei Training N1 読解",
     "title": "練習問題6 Công văn — nắm việc chính",
     "passage": "謹啓 時下益々ご清祥のこととお慶び申し上げます。さて、ご承知のように最近の原油の値上げに\n起因する諸物価の高騰は各方面に多大の影響を与えており、弊社におきましても原材料価格の値上\nげや輸送コスト等に大きな影響を受け、経営環境は益々厳しくなっております。つきましては、誠\nに心苦しいところではありますが、この度、下記のとおり、商品の価格改定をお願いしたいと存じ\nますので、何とぞ諸事情をご賢察のうえご理解とご協力を賜りますようお願い申し上げます。謹白\n記 1. 価格改定時期 東日本地区：11月21日出荷分から／西日本地区：12月21日出荷分から 2. 対\n象商品 全商品",
-    "translation": "Kính thư. Kính chúc quý vị ngày càng an khang. Vậy [xin vào việc], như quý vị đã biết, việc giá cả leo thang do\ngiá dầu thô tăng gần đây đang ảnh hưởng lớn đến mọi mặt; công ty chúng tôi cũng chịu ảnh hưởng lớn từ việc tăng\ngiá nguyên vật liệu và chi phí vận chuyển, môi trường kinh doanh ngày càng khắc nghiệt. Do đó, tuy vô cùng áy náy,\nlần này chúng tôi kính mong được điều chỉnh giá sản phẩm như dưới đây, rất mong quý vị thấu hiểu và hợp tác. Kính\nbút. — Ghi: 1. Thời điểm đổi giá: Đông Nhật Bản từ lô xuất 21/11; Tây Nhật Bản từ lô xuất 21/12. 2. Mặt hàng: toàn\nbộ.",
+    "translation": "Kính thư. Kính chúc quý vị ngày càng an khang. Vậy [xin vào việc], như quý vị đã biết, việc giá cả leo thang do giá dầu thô tăng gần đây đang ảnh hưởng lớn đến mọi mặt; công ty chúng tôi cũng chịu ảnh hưởng lớn từ việc tăng giá nguyên vật liệu và chi phí vận chuyển, môi trường kinh doanh ngày càng khắc nghiệt. Do đó, tuy vô cùng áy náy, lần này chúng tôi kính mong được điều chỉnh giá sản phẩm như dưới đây, rất mong quý vị thấu hiểu và hợp tác. Kính bút. — Ghi: 1. Thời điểm đổi giá: Đông Nhật Bản từ lô xuất 21/11; Tây Nhật Bản từ lô xuất 21/12. 2. Mặt hàng: toàn bộ.",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -121,7 +159,8 @@
     "source": "Tettei Training N1 読解",
     "title": "練習問題7 Thông báo (website) — người nhận phải làm gì",
     "passage": "お客様各位 このたび、弊社が販売しております『フレッシュリップス』の本年製造商品の一部に\nおきまして、欠陥があることがわかりました。つきましては、商品を自主回収することにいたしま\nした。もし、お手元に対象商品がございましたら、ご使用を中止していただき、以下にご案内しま\nす「ネット交換受付」にてお手続きをお取り下さい。受付完了後、10日間前後で交換商品をお送り\nさせていただきます。お手元の商品は、交換商品の箱の中の「返送方法のご案内」をご確認いただ\nき、「着払い伝票」にてご返送をお願いします。",
-    "translation": "Kính gửi quý khách. Lần này, một phần sản phẩm “Fresh Lips” do công ty chúng tôi bán ra (sản xuất năm nay)\nbị phát hiện có lỗi. Do đó, chúng tôi quyết định tự thu hồi. Nếu quý khách có sản phẩm thuộc diện này, xin ngừng\ndùng và làm thủ tục tại “Cổng tiếp nhận đổi hàng qua mạng” hướng dẫn dưới đây. Sau khi tiếp nhận xong, khoảng\n10 ngày chúng tôi sẽ gửi sản phẩm đổi mới. Với sản phẩm hiện có, xin xem “Hướng dẫn cách gửi trả” trong hộp hàng\nđổi và gửi trả bằng “phiếu cước người nhận trả (着払い)”.",
+    "translation": "Kính gửi quý khách. Lần này, một phần sản phẩm “Fresh Lips” do công ty chúng tôi bán ra (sản xuất năm nay) bị phát hiện có lỗi. Do đó, chúng tôi quyết định tự thu hồi. Nếu quý khách có sản phẩm thuộc diện này, xin ngừng dùng và làm thủ tục tại “Cổng tiếp nhận đổi hàng qua mạng” hướng dẫn dưới đây. Sau khi tiếp nhận xong, khoảng 10 ngày chúng tôi sẽ gửi sản phẩm đổi mới. Với sản phẩm hiện có, xin xem “Hướng dẫn cách gửi trả” trong hộp hàng đổi và gửi trả bằng “phiếu cước người nhận trả (着払い)”.",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -133,7 +172,7 @@
           "ネットで手続きをして、交換商品を受領後、欠陥商品を返送する"
         ],
         "correct_option": 4,
-        "explanation": "Đúng thứ tự trong thông báo: đăng ký net → nhận hàng đổi → sau đó gửi trả hàng lỗi.\nB. Bài ôn tập tổng hợp (復習問題 1–23)\nTrộn đủ 4 loại câu hỏi và cả ba định dạng (văn ngang, văn bản kinh doanh…). Làm liền mạch như thi thật, canh khoảng\n1,5–2 phút/bài."
+        "explanation": "Đúng thứ tự trong thông báo: đăng ký net → nhận hàng đổi → sau đó gửi trả hàng lỗi. B. Bài ôn tập tổng hợp (復習問題 1–23) Trộn đủ 4 loại câu hỏi và cả ba định dạng (văn ngang, văn bản kinh doanh…). Làm liền mạch như thi thật, canh khoảng 1,5–2 phút/bài."
       }
     ]
   },
@@ -144,7 +183,21 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題1 Chủ nghĩa thành quả",
     "passage": "成果主義型賃金制度を導入する企業が増えているが、成果主義についての誤解が多く、かえって混\n乱が生じている。社員の働きによって賃金の額に差をつければ、全体の人件費は増えるのが普通で\nある。だから、経費削減のため人件費に手をつけるなら、二つの方法しかない。社員全体の給料の\n水準を下げるか、社員数を減らすしかない。一般的な給料の水準であるにもかかわらず、人件費を\nカットしなければならないとしたら、それは経営の方法に問題がある証拠なのである。",
-    "translation": "Số doanh nghiệp áp dụng chế độ lương theo thành quả đang tăng, nhưng có nhiều hiểu lầm về nó, ngược lại\ncòn gây rối loạn. Nếu chênh lệch mức lương theo hiệu quả làm việc thì thông thường tổng chi phí nhân sự sẽ tăng.\nVì vậy, để cắt giảm chi phí mà đụng đến quỹ lương thì chỉ có hai cách: hạ mặt bằng lương của toàn bộ nhân viên,\nhoặc giảm số nhân viên. Nếu mặt bằng lương vốn đã bình thường mà vẫn buộc phải cắt chi phí nhân sự, thì đó chính\nlà bằng chứng cho thấy cách quản lý có vấn đề.",
+    "translation": "Số doanh nghiệp áp dụng chế độ lương theo thành quả đang tăng, nhưng có nhiều hiểu lầm về nó, ngược lại còn gây rối loạn. Nếu chênh lệch mức lương theo hiệu quả làm việc thì thông thường tổng chi phí nhân sự sẽ tăng. Vì vậy, để cắt giảm chi phí mà đụng đến quỹ lương thì chỉ có hai cách: hạ mặt bằng lương của toàn bộ nhân viên, hoặc giảm số nhân viên. Nếu mặt bằng lương vốn đã bình thường mà vẫn buộc phải cắt chi phí nhân sự, thì đó chính là bằng chứng cho thấy cách quản lý có vấn đề.",
+    "highlights": [
+      {
+        "term": "にもかかわらず",
+        "reading": "",
+        "meaning": "mặc dù / bất chấp · Ngữ pháp nghịch tiếp mạnh — trọng tâm nằm ở vế sau",
+        "kind": "grammar"
+      },
+      {
+        "term": "かえって",
+        "reading": "",
+        "meaning": "ngược lại / trái lại còn · Kết quả đi ngược lại với kỳ vọng ban đầu",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -167,7 +220,8 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題2 Leo núi & thời gian chuẩn",
     "passage": "山登りの案内書を開くと、どれにも標準コース、標準タイムが書かれていて、けっこうこれがくせ\nものだ。素人が歩くのだから、コースを外れるようなことはしないけれど、どうやら若い登山者に\n標準を合わせている場合が多く、時間どおりにはなかなかいかないものなのだ。大自然の中を歩く\nときくらい時間のことは考えずに気ままに歩かせてくれよとも思うが、これが400～500mの低山な\nらともかく、2000mを超える高山ともなるとそうも言ってられない。命にかかわってくるからだ。",
-    "translation": "Mở sách hướng dẫn leo núi ra, quyển nào cũng ghi lộ trình chuẩn, thời gian chuẩn, mà cái này khá phiền. Vì\nngười nghiệp dư đi nên chẳng dám đi chệch lộ trình, nhưng có vẻ thời gian chuẩn phần lớn tính theo người leo trẻ,\nnên khó mà đi đúng giờ được. Cũng có lúc muốn “ít ra khi đi giữa thiên nhiên thì cho tôi thong thả đừng nghĩ đến\ngiờ giấc”, nhưng nếu là núi thấp 400–500m thì còn được, chứ núi cao trên 2000m thì không thể nói vậy — vì liên\nquan đến tính mạng.",
+    "translation": "Mở sách hướng dẫn leo núi ra, quyển nào cũng ghi lộ trình chuẩn, thời gian chuẩn, mà cái này khá phiền. Vì người nghiệp dư đi nên chẳng dám đi chệch lộ trình, nhưng có vẻ thời gian chuẩn phần lớn tính theo người leo trẻ, nên khó mà đi đúng giờ được. Cũng có lúc muốn “ít ra khi đi giữa thiên nhiên thì cho tôi thong thả đừng nghĩ đến giờ giấc”, nhưng nếu là núi thấp 400–500m thì còn được, chứ núi cao trên 2000m thì không thể nói vậy — vì liên quan đến tính mạng.",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -190,7 +244,15 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題3 Sự lão hóa",
     "passage": "45歳を過ぎたある休日の朝のことだった。私は、いつものように朝食後、新聞を読んでいて、ふと\n我に返った。新聞の活字が妙に見づらく、メガネ（もちろん近視）をはずして読んでいる自分に気\nがついたのだ。一瞬、「老化」という言葉が頭に浮かんで、暗い気持ちになった。知らぬ間に身体\nは、衰えへと向かっている。意識はそれに追いつかない。むしろ逆行したままだ。忙しさは年々加\n速していくようにさえ思える。このギャップが広がりゆくことこそが「老化」なのではないか、そ\nう思うようになった。",
-    "translation": "Đó là buổi sáng một ngày nghỉ khi tôi đã ngoài 45. Như thường lệ, sau bữa sáng tôi đọc báo, rồi chợt sực tỉnh.\nChữ trên báo tự dưng khó nhìn, và tôi nhận ra mình đang tháo kính (dĩ nhiên là kính cận) ra để đọc. Trong khoảnh\nkhắc, từ “lão hóa” hiện lên trong đầu khiến tôi thấy nặng nề. Cơ thể đang tiến dần đến suy yếu mà tôi không hay. Ý\nthức thì không theo kịp; thậm chí cứ đi ngược lại. Cảm giác sự bận rộn mỗi năm một tăng tốc. Chính việc khoảng\ncách này ngày càng rộng ra mới là “lão hóa” chăng — tôi bắt đầu nghĩ vậy.",
+    "translation": "Đó là buổi sáng một ngày nghỉ khi tôi đã ngoài 45. Như thường lệ, sau bữa sáng tôi đọc báo, rồi chợt sực tỉnh. Chữ trên báo tự dưng khó nhìn, và tôi nhận ra mình đang tháo kính (dĩ nhiên là kính cận) ra để đọc. Trong khoảnh khắc, từ “lão hóa” hiện lên trong đầu khiến tôi thấy nặng nề. Cơ thể đang tiến dần đến suy yếu mà tôi không hay. Ý thức thì không theo kịp; thậm chí cứ đi ngược lại. Cảm giác sự bận rộn mỗi năm một tăng tốc. Chính việc khoảng cách này ngày càng rộng ra mới là “lão hóa” chăng — tôi bắt đầu nghĩ vậy.",
+    "highlights": [
+      {
+        "term": "むしろ",
+        "reading": "",
+        "meaning": "đúng hơn là / thà ~ còn hơn · Thể hiện sự lựa chọn/đánh giá nghiêng về vế sau",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -213,7 +275,15 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題4 Ước mơ",
     "passage": "若いころは、だれもが夢を追いかける。この国にはこんなに物があふれているのに希望だけがない\nとも言われているようだが、夢を抱く人がいないのではなく、夢はかなわないものだと思わされて\nいて、いつまでも夢を追いかけるのは子どもっぽいことだと周りの大人に言われ続け、いつのまに\nか夢を忘れてしまうように社会ができあがっている、というのが事実に近いだろう。そうして、自\n分も「夢はかなわないから夢なんだ」と考えるようになる。",
-    "translation": "Thời trẻ, ai cũng đuổi theo ước mơ. Người ta bảo đất nước này vật chất tràn ngập mà lại thiếu mỗi hy vọng;\nnhưng không phải là không có người ôm mộng, mà là người ta bị làm cho tin rằng ước mơ không thành hiện thực\nđược, rồi liên tục bị người lớn xung quanh bảo rằng cứ đuổi theo mộng mãi là trẻ con, để rồi lúc nào không hay ước\nmơ bị lãng quên — xã hội được dựng lên theo kiểu ấy, đó mới gần với sự thật. Và thế là chính mình cũng đâm ra nghĩ\n“vì không thành nên mới gọi là mơ”.",
+    "translation": "Thời trẻ, ai cũng đuổi theo ước mơ. Người ta bảo đất nước này vật chất tràn ngập mà lại thiếu mỗi hy vọng; nhưng không phải là không có người ôm mộng, mà là người ta bị làm cho tin rằng ước mơ không thành hiện thực được, rồi liên tục bị người lớn xung quanh bảo rằng cứ đuổi theo mộng mãi là trẻ con, để rồi lúc nào không hay ước mơ bị lãng quên — xã hội được dựng lên theo kiểu ấy, đó mới gần với sự thật. Và thế là chính mình cũng đâm ra nghĩ “vì không thành nên mới gọi là mơ”.",
+    "highlights": [
+      {
+        "term": "だが",
+        "reading": "",
+        "meaning": "nhưng / tuy vậy · Mốc bẻ hướng sang phe đối lập / ý chính",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -236,7 +306,8 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題5 Bản chất nữ tính",
     "passage": "私は「子どもを産み、育てる」という女性の生理的特徴をもっと強調したい。これは、男性には決\nして体験のできない女性の特権だからだ。赤ちゃんを胸に抱いて母乳を与えている母親の姿ほど美\nしい光景は、この世に存在しないだろう。ここにこそ女性性の本質がある。我が子に母乳を与える\nことで自分自身も幸せな気持ちになれること。これこそが女性の本質であり、この気持ちがわかる\nかどうかが、女性か男性かを分ける大切なポイントなのだ。",
-    "translation": "Tôi muốn nhấn mạnh hơn nữa đặc điểm sinh lý “sinh và nuôi con” của người phụ nữ. Bởi đó là đặc quyền của\nphụ nữ mà đàn ông không bao giờ trải nghiệm được. Trên đời này có lẽ không cảnh nào đẹp hơn hình ảnh người mẹ\nôm con vào lòng cho bú. Chính ở đây có bản chất của nữ tính. Việc cho con bú mà bản thân mình cũng thấy hạnh\nphúc — đó mới là bản chất của người phụ nữ, và việc có thấu được cảm giác ấy hay không mới là điểm mấu chốt\nphân biệt nữ hay nam.",
+    "translation": "Tôi muốn nhấn mạnh hơn nữa đặc điểm sinh lý “sinh và nuôi con” của người phụ nữ. Bởi đó là đặc quyền của phụ nữ mà đàn ông không bao giờ trải nghiệm được. Trên đời này có lẽ không cảnh nào đẹp hơn hình ảnh người mẹ ôm con vào lòng cho bú. Chính ở đây có bản chất của nữ tính. Việc cho con bú mà bản thân mình cũng thấy hạnh phúc — đó mới là bản chất của người phụ nữ, và việc có thấu được cảm giác ấy hay không mới là điểm mấu chốt phân biệt nữ hay nam.",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -259,7 +330,8 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題6 “Đàn ông ăn chay”",
     "passage": "「草食男子」という言葉が流行ったことがあったけれど、こんな言い方も「肉食」が当たり前の社\n会に日本がなってしまったからで、昔は日本人も、魚は別にして肉など食べてはいなかったことを\n忘れている。また、草食動物の筋肉が肉食動物の筋肉に比べて弱いなんてことはないことも忘れて\nいる。「草食」という言葉で、おとなしく弱々しい男子をイメージするのは、だから、まったくの\n偏見なのだ。なぜこんなバランスを失った社会になってしまったのか考えさせられる。",
-    "translation": "Từng có thời từ “đàn ông ăn chay (thảo thực)” thịnh hành, nhưng cách nói này cũng chỉ vì Nhật đã thành một\nxã hội coi “ăn thịt” là chuyện đương nhiên; người ta quên rằng xưa kia người Nhật (trừ cá ra) đâu có ăn thịt. Người\nta cũng quên rằng chẳng có chuyện cơ bắp động vật ăn cỏ yếu hơn động vật ăn thịt. Vậy nên, việc dùng chữ “ăn\nchay” để hình dung ra chàng trai hiền lành yếu ớt hoàn toàn là định kiến. Không khỏi khiến ta nghĩ vì sao xã hội lại\nmất cân bằng đến thế.",
+    "translation": "Từng có thời từ “đàn ông ăn chay (thảo thực)” thịnh hành, nhưng cách nói này cũng chỉ vì Nhật đã thành một xã hội coi “ăn thịt” là chuyện đương nhiên; người ta quên rằng xưa kia người Nhật (trừ cá ra) đâu có ăn thịt. Người ta cũng quên rằng chẳng có chuyện cơ bắp động vật ăn cỏ yếu hơn động vật ăn thịt. Vậy nên, việc dùng chữ “ăn chay” để hình dung ra chàng trai hiền lành yếu ớt hoàn toàn là định kiến. Không khỏi khiến ta nghĩ vì sao xã hội lại mất cân bằng đến thế.",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -282,7 +354,15 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題7 “Cô gái leo núi”",
     "passage": "女性がファッションに敏感なのは、常に、他者からの視線を気にしているからで、すぐに鏡に映っ\nた自分をイメージできるからだろう。そんな女性たちが山に進出し始めて結構なにぎわいを見せ、\n「山ガール」なんて言葉も生まれている。色鮮やかでファッショナブルなかっこうをした女性たち\nが険しい山を登っていく。だれが山を登ろうと自由だが、一瞬の判断ミスが命取りにもなる山で、\nあんまり他者からの視線を気にするのはどうかと思う。",
-    "translation": "Phụ nữ nhạy với thời trang là vì họ luôn để ý ánh nhìn của người khác, và có thể hình dung ngay hình ảnh mình\nphản chiếu trong gương. Những cô gái như thế bắt đầu “tiến quân” lên núi khá nhộn nhịp, đến mức sinh ra cả từ “cô\ngái leo núi (yama girl)”. Những cô gái ăn mặc sặc sỡ, thời trang leo lên những ngọn núi hiểm trở. Ai leo núi là quyền\ntự do của người đó, nhưng ở núi mà một sai lầm phán đoán trong khoảnh khắc có thể mất mạng, thì tôi thấy để ý\nánh nhìn người khác quá mức là điều đáng bàn.",
+    "translation": "Phụ nữ nhạy với thời trang là vì họ luôn để ý ánh nhìn của người khác, và có thể hình dung ngay hình ảnh mình phản chiếu trong gương. Những cô gái như thế bắt đầu “tiến quân” lên núi khá nhộn nhịp, đến mức sinh ra cả từ “cô gái leo núi (yama girl)”. Những cô gái ăn mặc sặc sỡ, thời trang leo lên những ngọn núi hiểm trở. Ai leo núi là quyền tự do của người đó, nhưng ở núi mà một sai lầm phán đoán trong khoảnh khắc có thể mất mạng, thì tôi thấy để ý ánh nhìn người khác quá mức là điều đáng bàn.",
+    "highlights": [
+      {
+        "term": "だが",
+        "reading": "",
+        "meaning": "nhưng / tuy vậy · Mốc bẻ hướng sang phe đối lập / ý chính",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -305,7 +385,21 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題8 Văn học",
     "passage": "音楽が音を使った芸術であり、絵画が色を使った芸術であるならば、文学は言葉を使った芸術であ\nることになる。しかし、音楽や絵画に比べてそれがわかりにくいのは、言葉には具体性が欠けてい\nるからであり、特に文字で書かれた小説は音楽性も乏しく、直接人間の感覚に訴えてくるものはな\nいといえる。にもかかわらず、この世に存在しない音楽や美しい幻想を描けるものと言えば、文学\nをおいてほかにないというのも事実なのである。",
-    "translation": "Nếu âm nhạc là nghệ thuật dùng âm thanh, hội họa là nghệ thuật dùng màu sắc, thì văn học là nghệ thuật dùng\nngôn từ. Tuy nhiên, so với âm nhạc và hội họa thì văn học khó cảm hơn, vì ngôn từ thiếu tính cụ thể; đặc biệt tiểu\nthuyết viết bằng chữ thì nghèo nhạc tính, có thể nói không có gì trực tiếp đánh vào giác quan con người. Ấy vậy mà,\nnói về khả năng vẽ nên thứ âm nhạc không tồn tại trên đời hay những ảo tưởng đẹp đẽ, thì ngoài văn học ra không\ncó gì khác — đó cũng là sự thật.",
+    "translation": "Nếu âm nhạc là nghệ thuật dùng âm thanh, hội họa là nghệ thuật dùng màu sắc, thì văn học là nghệ thuật dùng ngôn từ. Tuy nhiên, so với âm nhạc và hội họa thì văn học khó cảm hơn, vì ngôn từ thiếu tính cụ thể; đặc biệt tiểu thuyết viết bằng chữ thì nghèo nhạc tính, có thể nói không có gì trực tiếp đánh vào giác quan con người. Ấy vậy mà, nói về khả năng vẽ nên thứ âm nhạc không tồn tại trên đời hay những ảo tưởng đẹp đẽ, thì ngoài văn học ra không có gì khác — đó cũng là sự thật.",
+    "highlights": [
+      {
+        "term": "にもかかわらず",
+        "reading": "",
+        "meaning": "mặc dù / bất chấp · Ngữ pháp nghịch tiếp mạnh — trọng tâm nằm ở vế sau",
+        "kind": "grammar"
+      },
+      {
+        "term": "しかし",
+        "reading": "",
+        "meaning": "tuy nhiên / nhưng · Mốc bẻ hướng cực quan trọng — ý tác giả thường nằm sau しかし",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -317,7 +411,7 @@
           "音楽的な面は劣るが、色彩的には他のどれよりも優れた芸術である"
         ],
         "correct_option": 2,
-        "explanation": "にもかかわらず (đảo hướng) → tuy trừu tượng/thiếu cụ thể NHƯNG vẽ được điều mà nghệ thuật khác không\n→ 2."
+        "explanation": "にもかかわらず (đảo hướng) → tuy trừu tượng/thiếu cụ thể NHƯNG vẽ được điều mà nghệ thuật khác không → 2."
       }
     ]
   },
@@ -328,7 +422,15 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題9 Tỷ lệ tự cung lương thực",
     "passage": "日本は世界でも数少ない農産物輸入国であり、先進国の中でも特に食料自給率が低い。日本が国際\n協調の立場から諸外国の農産物を積極的に輸入しなければならないのは当然である。しかし、地球\n環境の悪化や異常気象による不作、国際情勢の急激な変化などによって、農産物の輸入量が急に減\nった場合を考えると、輸入に依存した現状には不安が残る。特に、小麦をはじめとした主要穀物や\n肉類などは、食料安全保障の立場から農産物の自給体制を確立する必要がある。",
-    "translation": "Nhật là một trong số ít nước nhập khẩu nông sản trên thế giới, và trong các nước phát triển thì tỷ lệ tự cung\nlương thực đặc biệt thấp. Việc Nhật, ở lập trường hợp tác quốc tế, phải tích cực nhập nông sản của các nước là điều\nđương nhiên. Nhưng, nghĩ đến trường hợp lượng nhập nông sản đột ngột giảm do môi trường xấu đi, mất mùa vì\nthời tiết bất thường, hay tình hình quốc tế biến động gấp, thì hiện trạng lệ thuộc nhập khẩu vẫn để lại nỗi lo. Đặc\nbiệt, với các loại ngũ cốc chủ lực như lúa mì và thịt, xét từ góc độ an ninh lương thực, cần thiết lập thể chế tự cung\nnông sản.",
+    "translation": "Nhật là một trong số ít nước nhập khẩu nông sản trên thế giới, và trong các nước phát triển thì tỷ lệ tự cung lương thực đặc biệt thấp. Việc Nhật, ở lập trường hợp tác quốc tế, phải tích cực nhập nông sản của các nước là điều đương nhiên. Nhưng, nghĩ đến trường hợp lượng nhập nông sản đột ngột giảm do môi trường xấu đi, mất mùa vì thời tiết bất thường, hay tình hình quốc tế biến động gấp, thì hiện trạng lệ thuộc nhập khẩu vẫn để lại nỗi lo. Đặc biệt, với các loại ngũ cốc chủ lực như lúa mì và thịt, xét từ góc độ an ninh lương thực, cần thiết lập thể chế tự cung nông sản.",
+    "highlights": [
+      {
+        "term": "しかし",
+        "reading": "",
+        "meaning": "tuy nhiên / nhưng · Mốc bẻ hướng cực quan trọng — ý tác giả thường nằm sau しかし",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -351,7 +453,15 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題10 Nhà dùng toàn điện",
     "passage": "オール電化住宅というと、いかにも先進的で便利な生活が送れるようにイメージしがちだが、電気\nに依存した生活が人間的に価値のある生活かというと別問題だ。暖房一つ取っても、スイッチを押\nすだけで自動的に部屋の温度を調節してくれるのがいいか、面倒だがいちいち燃料をストーブの中\nに入れて燃やすのがいいか。目の前で燃える炎を見て暖まる一時の心の豊かさは何物にも代えられ\nないと思われるのだがどうだろう。意見の分かれるところである。",
-    "translation": "Nói đến nhà dùng toàn điện, người ta dễ hình dung một cuộc sống tiên tiến, tiện nghi; nhưng cuộc sống lệ\nthuộc vào điện có phải là cuộc sống giàu chất người hay không lại là chuyện khác. Chỉ riêng chuyện sưởi: nhấn nút là\nmáy tự điều chỉnh nhiệt độ phòng thì tốt, hay lích kích cho nhiên liệu vào lò rồi đốt thì tốt? Cái sự phong phú trong\ntâm hồn khi ngồi sưởi nhìn ngọn lửa cháy trước mắt, tôi thấy chẳng gì thay thế được — bạn nghĩ sao? Đây là chỗ ý\nkiến chia rẽ.",
+    "translation": "Nói đến nhà dùng toàn điện, người ta dễ hình dung một cuộc sống tiên tiến, tiện nghi; nhưng cuộc sống lệ thuộc vào điện có phải là cuộc sống giàu chất người hay không lại là chuyện khác. Chỉ riêng chuyện sưởi: nhấn nút là máy tự điều chỉnh nhiệt độ phòng thì tốt, hay lích kích cho nhiên liệu vào lò rồi đốt thì tốt? Cái sự phong phú trong tâm hồn khi ngồi sưởi nhìn ngọn lửa cháy trước mắt, tôi thấy chẳng gì thay thế được — bạn nghĩ sao? Đây là chỗ ý kiến chia rẽ.",
+    "highlights": [
+      {
+        "term": "だが",
+        "reading": "",
+        "meaning": "nhưng / tuy vậy · Mốc bẻ hướng sang phe đối lập / ý chính",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -374,7 +484,8 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題11 Email nơi công sở",
     "passage": "今では会社内のやり取りはほとんどメールで行われており、社員は常に新着メールに意識を奪わ\nれ、ずっと対応に追われてしまうこともある。現代人が、ゲームやインターネットに何時間も没頭\nし、対人関係を忘れがちになるように、社員同士が面と向かってコミュニケーションをとる場面が\nほとんどなくなってきているというわけだ。こんな状況が、何かのきっかけで精神を病んだ状態に\n追い込むのだろう。現代人に鬱病が多いというのもうなずける。",
-    "translation": "Ngày nay trao đổi trong công ty hầu hết qua email, nhân viên luôn bị thư mới cuốn hút tâm trí, có khi cứ mãi\nbị việc phúc đáp cuốn theo. Giống như người hiện đại chìm đắm hàng giờ vào game hay internet mà quên đi quan\nhệ với người khác, cảnh nhân viên giao tiếp trực diện với nhau gần như đã biến mất. Tình cảnh này, chỉ cần một cái\ncớ nào đó, sẽ đẩy người ta vào trạng thái bệnh tâm thần. Chuyện người hiện đại nhiều người trầm cảm cũng dễ hiểu.",
+    "translation": "Ngày nay trao đổi trong công ty hầu hết qua email, nhân viên luôn bị thư mới cuốn hút tâm trí, có khi cứ mãi bị việc phúc đáp cuốn theo. Giống như người hiện đại chìm đắm hàng giờ vào game hay internet mà quên đi quan hệ với người khác, cảnh nhân viên giao tiếp trực diện với nhau gần như đã biến mất. Tình cảnh này, chỉ cần một cái cớ nào đó, sẽ đẩy người ta vào trạng thái bệnh tâm thần. Chuyện người hiện đại nhiều người trầm cảm cũng dễ hiểu.",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -397,7 +508,15 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題12 Người trẻ lệ thuộc số liệu",
     "passage": "今の若者を見ていると、何でもインターネットで検索したり、あるいは、客観的であろうとして、\nすぐに確率や平均などの数値を求める。数値やグラフがあれば一目瞭然、わかりやすいということ\nなのだが、それに頼りすぎているように思えてならない。数値が表している現実が見えなくなって\nいるのではないか。だから、現実を目の前にしていても、数値がないと判断できないなんてことが\n起きる。すぐに数値を借用して、騙されてしまうことにもなる。",
-    "translation": "Nhìn người trẻ bây giờ, cái gì cũng tra internet, hoặc để tỏ ra khách quan thì lập tức đòi các con số như xác\nsuất, trung bình. Có số liệu, có biểu đồ thì nhìn phát hiểu ngay, dễ hiểu thật, nhưng tôi cứ thấy họ lệ thuộc vào đó\nquá mức. Chẳng phải cái hiện thực mà con số biểu thị đang trở nên vô hình sao? Vì thế, dù hiện thực ngay trước mắt\nmà không có con số thì lại không phán đoán được. Vội vay mượn con số rồi cũng có khi bị lừa.",
+    "translation": "Nhìn người trẻ bây giờ, cái gì cũng tra internet, hoặc để tỏ ra khách quan thì lập tức đòi các con số như xác suất, trung bình. Có số liệu, có biểu đồ thì nhìn phát hiểu ngay, dễ hiểu thật, nhưng tôi cứ thấy họ lệ thuộc vào đó quá mức. Chẳng phải cái hiện thực mà con số biểu thị đang trở nên vô hình sao? Vì thế, dù hiện thực ngay trước mắt mà không có con số thì lại không phán đoán được. Vội vay mượn con số rồi cũng có khi bị lừa.",
+    "highlights": [
+      {
+        "term": "だが",
+        "reading": "",
+        "meaning": "nhưng / tuy vậy · Mốc bẻ hướng sang phe đối lập / ý chính",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -420,7 +539,8 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題13 Quyền tác giả",
     "passage": "著作権を保護すると言うと聞こえはいいが、それはもともとインターネットによる情報通信が発達\nする以前の考え方に基づくもので、本やCDや絵画を出版物などの商品として手に入れるしかなかっ\nた時代の考え方である。それらをコピーしてインターネットを通して共有しようとすることが、\n即、著作権の侵害として違法行為になるのか、それともインターネットの利用法として自然な行為\nであり、個人の自由として守られるべきことなのか、21世紀を生きる人間として、よくよく考えな\nければならない。",
-    "translation": "Nói “bảo vệ quyền tác giả” thì nghe hay, nhưng vốn nó dựa trên lối nghĩ của thời trước khi truyền thông internet\nphát triển — thời mà sách, CD, tranh chỉ có thể có được dưới dạng hàng hóa xuất bản. Việc sao chép chúng rồi chia\nsẻ qua internet — liệu ngay lập tức là xâm phạm quyền tác giả, thành hành vi phạm pháp; hay là một cách dùng\ninternet tự nhiên, một quyền tự do cá nhân đáng được bảo vệ — là con người sống ở thế kỷ 21, ta phải suy nghĩ thật\nkỹ.",
+    "translation": "Nói “bảo vệ quyền tác giả” thì nghe hay, nhưng vốn nó dựa trên lối nghĩ của thời trước khi truyền thông internet phát triển — thời mà sách, CD, tranh chỉ có thể có được dưới dạng hàng hóa xuất bản. Việc sao chép chúng rồi chia sẻ qua internet — liệu ngay lập tức là xâm phạm quyền tác giả, thành hành vi phạm pháp; hay là một cách dùng internet tự nhiên, một quyền tự do cá nhân đáng được bảo vệ — là con người sống ở thế kỷ 21, ta phải suy nghĩ thật kỹ.",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -443,7 +563,15 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題14 Nhà khoa học nói dối",
     "passage": "科学者は人間である。当然のことだ。だが、科学者が個人の利益を優先しないと考えがちなのは、\n「それでも地球は回っている」と唱えたガリレオのイメージで科学者を見てしまうからで、科学者\nも人間である以上、お金や名誉欲しさに真実をゆがめることもあるだろう。だが、科学が真理を追\n究する学問である以上、科学者のうそは非常に大きな影響を与えることを忘れてはならない。虚偽\nはいずれ証明され、真理だけが残るのだから。",
-    "translation": "Nhà khoa học là con người. Đương nhiên. Nhưng ta hay nghĩ nhà khoa học không đặt lợi ích cá nhân lên trên\nlà vì nhìn họ qua hình ảnh Galileo — người từng nói “Dù sao Trái Đất vẫn quay”; còn một khi nhà khoa học cũng là\ncon người thì cũng có thể vì tiền hay danh mà bóp méo sự thật. Song, một khi khoa học là ngành truy cầu chân lý,\nthì không được quên rằng lời nói dối của nhà khoa học gây ảnh hưởng vô cùng lớn. Bởi sự giả dối rồi cũng sẽ bị vạch\ntrần, và chỉ chân lý mới còn lại.",
+    "translation": "Nhà khoa học là con người. Đương nhiên. Nhưng ta hay nghĩ nhà khoa học không đặt lợi ích cá nhân lên trên là vì nhìn họ qua hình ảnh Galileo — người từng nói “Dù sao Trái Đất vẫn quay”; còn một khi nhà khoa học cũng là con người thì cũng có thể vì tiền hay danh mà bóp méo sự thật. Song, một khi khoa học là ngành truy cầu chân lý, thì không được quên rằng lời nói dối của nhà khoa học gây ảnh hưởng vô cùng lớn. Bởi sự giả dối rồi cũng sẽ bị vạch trần, và chỉ chân lý mới còn lại.",
+    "highlights": [
+      {
+        "term": "だが",
+        "reading": "",
+        "meaning": "nhưng / tuy vậy · Mốc bẻ hướng sang phe đối lập / ý chính",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -466,7 +594,8 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題15 Định nghĩa “năng lượng tự nhiên”",
     "passage": "自然エネルギーというとすぐに風力発電や太陽光発電を連想する。けれども、石油や石炭などの化\n石燃料もまた自然の産物であることに変わりなく、それを利用する以上、自然エネルギーと言って\n差し支えないだろう。いや、そんなことを言ったら、原子力発電だって、ウラン鉱石という自然の\n産物を利用していることになる。だからだろうか、同じものを「再生可能エネルギー」と呼ぶこと\nもあるが、これはこれで定義がまた難しいようだ。",
-    "translation": "Nói đến năng lượng tự nhiên là người ta liên tưởng ngay đến điện gió, điện mặt trời. Thế nhưng, dầu mỏ hay\nthan đá — nhiên liệu hóa thạch — cũng vẫn là sản vật của tự nhiên, một khi sử dụng chúng thì gọi là năng lượng tự\nnhiên cũng chẳng sao. Không, nói vậy thì điện hạt nhân cũng thành ra đang dùng quặng urani — một sản vật tự\nnhiên. Có lẽ vì thế mà cùng một thứ lại có khi được gọi là “năng lượng tái tạo”, nhưng cái này thì định nghĩa cũng lại\nkhó.",
+    "translation": "Nói đến năng lượng tự nhiên là người ta liên tưởng ngay đến điện gió, điện mặt trời. Thế nhưng, dầu mỏ hay than đá — nhiên liệu hóa thạch — cũng vẫn là sản vật của tự nhiên, một khi sử dụng chúng thì gọi là năng lượng tự nhiên cũng chẳng sao. Không, nói vậy thì điện hạt nhân cũng thành ra đang dùng quặng urani — một sản vật tự nhiên. Có lẽ vì thế mà cùng một thứ lại có khi được gọi là “năng lượng tái tạo”, nhưng cái này thì định nghĩa cũng lại khó.",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -489,7 +618,15 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題16 Sự giám sát",
     "passage": "今では、国家が国民一人一人の情報を管理する時代となっていて、極端な場合、携帯電話を通して\n個人の居場所をすぐに特定でき、メールの内容さえ把握できるようになっているという。テロリズ\nムの防止のためとはいえ、いやな世の中になったものだ。これでは、監視の目を逃れるためには、\nホームレスにでもなるしかないだろう。いや、たとえホームレスになっても、公園に備え付けられ\nた監視カメラが目を光らせている。カメラに石を投げれば、すぐに警察が捜査を開始するだろう。",
-    "translation": "Ngày nay đã thành thời đại nhà nước quản lý thông tin từng người dân; cực đoan hơn, nghe nói qua điện thoại\ndi động có thể xác định ngay vị trí một cá nhân, thậm chí nắm được cả nội dung email. Dù là để phòng chống khủng\nbố đi nữa, thì cũng thành một thế giới thật khó chịu. Thế này thì muốn thoát khỏi con mắt giám sát chỉ còn cách đi\nlàm người vô gia cư. Không, dù có thành vô gia cư thì camera giám sát lắp ở công viên vẫn soi mói. Ném đá vào\ncamera là cảnh sát lập tức mở điều tra ngay.",
+    "translation": "Ngày nay đã thành thời đại nhà nước quản lý thông tin từng người dân; cực đoan hơn, nghe nói qua điện thoại di động có thể xác định ngay vị trí một cá nhân, thậm chí nắm được cả nội dung email. Dù là để phòng chống khủng bố đi nữa, thì cũng thành một thế giới thật khó chịu. Thế này thì muốn thoát khỏi con mắt giám sát chỉ còn cách đi làm người vô gia cư. Không, dù có thành vô gia cư thì camera giám sát lắp ở công viên vẫn soi mói. Ném đá vào camera là cảnh sát lập tức mở điều tra ngay.",
+    "highlights": [
+      {
+        "term": "とはいえ",
+        "reading": "",
+        "meaning": "tuy nói vậy nhưng · Nhượng bộ vế trước, nhấn mạnh vế sau",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -512,7 +649,8 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題18 Lão hóa & trẻ thơ",
     "passage": "人は年老いて後、だんだん子供に返っていくものだ。（略：老いと子供の類似と相違を論じる随\n筆）",
-    "translation": "Con người sau khi về già, dần dần trở lại như trẻ con. (Lược: đoạn tùy bút bàn về nét giống và khác giữa tuổi\ngià và tuổi thơ.)",
+    "translation": "Con người sau khi về già, dần dần trở lại như trẻ con. (Lược: đoạn tùy bút bàn về nét giống và khác giữa tuổi già và tuổi thơ.)",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -535,7 +673,15 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題21 Công văn — đề nghị báo lại giá",
     "passage": "拝啓 平素は格別のご高配を賜り、厚くお礼申しあげます。早速お見積書をお送りいただきありが\nとうございました。しかしながら、昨今の当業界の厳しい状況においては、ご提示いただいた価格\nでの注文は難しいのが現状です。また、率直に申しまして、他社見積りと比較しても5%の開きがあ\nることを考え合わせますと、長年お付き合いいただいている貴社に発注したいとは思うものの、な\nかなか困難な状況です。つきましては、お忙しい中大変恐縮ですが、事情をご賢察の上、再度お見\n積りいただきたく、ご依頼申し上げます。敬具",
-    "translation": "Kính thư. Cảm ơn quý công ty đã luôn hết mực chiếu cố. Cảm ơn đã nhanh chóng gửi bảng báo giá. Tuy nhiên,\ntrong tình hình khó khăn hiện nay của ngành, thực tế là rất khó đặt hàng với mức giá quý công ty đưa ra. Thêm nữa,\nnói thẳng thì so với báo giá của công ty khác vẫn chênh 5%; dù rất muốn đặt hàng ở quý công ty đã gắn bó nhiều\nnăm, nhưng quả là khó. Do đó, tuy rất ngại làm phiền lúc bận rộn, chúng tôi kính mong quý công ty thấu hiểu tình\nhình và báo giá lại một lần nữa. Kính bút.",
+    "translation": "Kính thư. Cảm ơn quý công ty đã luôn hết mực chiếu cố. Cảm ơn đã nhanh chóng gửi bảng báo giá. Tuy nhiên, trong tình hình khó khăn hiện nay của ngành, thực tế là rất khó đặt hàng với mức giá quý công ty đưa ra. Thêm nữa, nói thẳng thì so với báo giá của công ty khác vẫn chênh 5%; dù rất muốn đặt hàng ở quý công ty đã gắn bó nhiều năm, nhưng quả là khó. Do đó, tuy rất ngại làm phiền lúc bận rộn, chúng tôi kính mong quý công ty thấu hiểu tình hình và báo giá lại một lần nữa. Kính bút.",
+    "highlights": [
+      {
+        "term": "しかし",
+        "reading": "",
+        "meaning": "tuy nhiên / nhưng · Mốc bẻ hướng cực quan trọng — ý tác giả thường nằm sau しかし",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -547,7 +693,7 @@
           "見積価格引き上げの依頼"
         ],
         "correct_option": 3,
-        "explanation": "Giá đưa ra “khó đặt hàng”, chênh 5% với đối thủ, xin “再度お見積り” → muốn báo giá THẤP hơn → 3. (Bảng\nđáp án scan bị lỗi ghi “2”, nhưng đọc kỹ nội dung thì đúng là 3.)"
+        "explanation": "Giá đưa ra “khó đặt hàng”, chênh 5% với đối thủ, xin “再度お見積り” → muốn báo giá THẤP hơn → 3. (Bảng đáp án scan bị lỗi ghi “2”, nhưng đọc kỹ nội dung thì đúng là 3.)"
       }
     ]
   },
@@ -558,7 +704,8 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題22 Email — mời hợp tác kinh doanh",
     "passage": "いつもお世話になっております。さて、先日ご説明申し上げました梅田学園駅前ビル出店の計画で\nございますが、この度、ビル2階に60平方メートルほどの権利を取得する運びとなりました。弊社で\nは、そのスペースを利用して、英会話を主とした外国語の会話教室をオープンする計画を進めてお\nります。英会話学院の経営に関して高い実績とノウハウをお持ちの貴社と、弊社が抱えている欧米\n諸国出身の優秀な講師陣とが手に手を携えれば、必ず好評を博するものと確信しております。何と\nぞ、ご参画をお願いしたく、企画書を添付いたしましたので、ご検討のほど、よろしくお願い申し\n上げます。",
-    "translation": "Cảm ơn quý công ty đã luôn giúp đỡ. Vậy [xin vào việc], về kế hoạch mở cửa hàng ở tòa nhà trước ga Umeda\nGakuen mà chúng tôi đã trình bày hôm trước: lần này chúng tôi đã có được quyền sử dụng khoảng 60 m² ở tầng 2\ntòa nhà. Công ty chúng tôi đang xúc tiến kế hoạch mở một lớp hội thoại ngoại ngữ, chủ yếu là hội thoại tiếng Anh,\ntại không gian đó. Nếu quý công ty — vốn có thành tích và bí quyết cao trong kinh doanh học viện Anh ngữ — bắt\ntay cùng đội ngũ giảng viên xuất sắc đến từ các nước Âu-Mỹ mà chúng tôi đang có, thì nhất định sẽ được đánh giá\ncao. Kính mong quý công ty tham gia; chúng tôi đã đính kèm bản kế hoạch, rất mong quý công ty xem xét.",
+    "translation": "Cảm ơn quý công ty đã luôn giúp đỡ. Vậy [xin vào việc], về kế hoạch mở cửa hàng ở tòa nhà trước ga Umeda Gakuen mà chúng tôi đã trình bày hôm trước: lần này chúng tôi đã có được quyền sử dụng khoảng 60 m² ở tầng 2 tòa nhà. Công ty chúng tôi đang xúc tiến kế hoạch mở một lớp hội thoại ngoại ngữ, chủ yếu là hội thoại tiếng Anh, tại không gian đó. Nếu quý công ty — vốn có thành tích và bí quyết cao trong kinh doanh học viện Anh ngữ — bắt tay cùng đội ngũ giảng viên xuất sắc đến từ các nước Âu-Mỹ mà chúng tôi đang có, thì nhất định sẽ được đánh giá cao. Kính mong quý công ty tham gia; chúng tôi đã đính kèm bản kế hoạch, rất mong quý công ty xem xét.",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -581,7 +728,21 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題23 Thông tri đòi nợ",
     "passage": "通知書 貴社は、東京都新宿区A町1丁目の上田物産株式会社から、買掛金100万円で商品事務机を\n購入しておられます。しかしながら、すでにその支払日を過ぎて半年が経過しております。当社\nは、上記上田物産株式会社に対し、金100万円の債権を所有しておりますが、同社はその後倒産し、\n貴社に対しても売掛金の支払いを催促した様子は見られません。つきましては、上記債務を当社に\nお支払いいただきたく、ご通知いたします。",
-    "translation": "Thông tri. Quý công ty (Yamaguchi Shoji) đã mua hàng là bàn làm việc với khoản phải trả 1 triệu yên từ công ty\nUeda Bussan (ở phường Shinjuku, Tokyo). Tuy nhiên, đã quá hạn thanh toán và trôi qua nửa năm. Công ty chúng tôi\n(Moriyama Kogyo) đang nắm khoản nợ 1 triệu yên đối với Ueda Bussan nói trên; song công ty đó sau đó đã phá sản,\nvà cũng không thấy có động thái đòi quý công ty thanh toán khoản phải thu. Do đó, chúng tôi thông báo mong quý\ncông ty trả khoản nợ nói trên cho công ty chúng tôi.",
+    "translation": "Thông tri. Quý công ty (Yamaguchi Shoji) đã mua hàng là bàn làm việc với khoản phải trả 1 triệu yên từ công ty Ueda Bussan (ở phường Shinjuku, Tokyo). Tuy nhiên, đã quá hạn thanh toán và trôi qua nửa năm. Công ty chúng tôi (Moriyama Kogyo) đang nắm khoản nợ 1 triệu yên đối với Ueda Bussan nói trên; song công ty đó sau đó đã phá sản, và cũng không thấy có động thái đòi quý công ty thanh toán khoản phải thu. Do đó, chúng tôi thông báo mong quý công ty trả khoản nợ nói trên cho công ty chúng tôi.",
+    "highlights": [
+      {
+        "term": "しかし",
+        "reading": "",
+        "meaning": "tuy nhiên / nhưng · Mốc bẻ hướng cực quan trọng — ý tác giả thường nằm sau しかし",
+        "kind": "grammar"
+      },
+      {
+        "term": "に対して",
+        "reading": "",
+        "meaning": "đối với / trái với · Chỉ đối tượng hoặc sự đối lập",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -593,7 +754,7 @@
           "山口商事が上田物産に支払いを催促すること"
         ],
         "correct_option": 1,
-        "explanation": "Moriyama (người gửi) có quyền đòi nợ với Ueda (đã phá sản); Yamaguchi nợ Ueda nhưng chưa trả → yêu cầu\nYamaguchi trả thẳng cho Moriyama → 1.\nBảng tra đáp án nhanh — Đọc hiểu đoản văn\nDùng để tự chấm sau khi làm hết. (練習 = bài luyện kèm ví dụ; 復習 = bài ôn tập.)"
+        "explanation": "Moriyama (người gửi) có quyền đòi nợ với Ueda (đã phá sản); Yamaguchi nợ Ueda nhưng chưa trả → yêu cầu Yamaguchi trả thẳng cho Moriyama → 1. Bảng tra đáp án nhanh — Đọc hiểu đoản văn Dùng để tự chấm sau khi làm hết. (練習 = bài luyện kèm ví dụ; 復習 = bài ôn tập.)"
       }
     ]
   },
@@ -604,7 +765,15 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題1 Văn hóa dân salaryman",
     "passage": "日本の伝統的なサラリーマン文化はもはや過去のものとなってしまったのだろうか。仕事が終わっ\nた後で同僚といっしょにビールや酒を飲むことは、日本のサラリーマンの日課の一部だった。かつ\nて、課長からの誘いは、部下にとってはある意味絶対的なもので、断れるものではなかった。しか\nし、今の若い世代は、それよりも社外の友人たちと過ごす方を選ぶ。上司の誘いを簡単に断って、\n平気でいられる。ある大手証券会社の部長は、「私の部署の若者は、私と飲みに出かけることを残\n業だと考えているようだ」と嘆く。また、年に一度の社員旅行を行う会社も減ってきていると言\nう。「自分の週末をどうして上司や同僚と温泉で過ごさなければならないの？」と語るのはある貿\n易会社の女性社員。「それで、私たちの部署は、伝統的なサラリーマン文化をやめるように決めた\nんです。」と。情報通信の発達した現代社会では、ソーシャル・ネットワークを利用して簡単に友\nだちの輪を広げることができる。会社の内部だけの閉じられた人間関係に縛られるのは、可能性を\n放棄するようなものだろう。多様な人間関係を結ぶようになった現代人は、一日の時間が限られて\nいる以上、当然、時間は有効に使わなければと考えるのはしかたのないことなのだろう。",
-    "translation": "Phải chăng văn hóa dân công sở (salaryman) truyền thống của Nhật đã thành chuyện của quá khứ? Việc sau\ngiờ làm đi uống bia rượu với đồng nghiệp từng là một phần nếp sinh hoạt của dân công sở Nhật. Xưa kia, lời mời của\ntrưởng phòng với cấp dưới ở một nghĩa nào đó là tuyệt đối, không thể từ chối. Nhưng thế hệ trẻ nay lại chọn dành\nthời gian cho bạn bè ngoài công ty hơn; từ chối lời mời của sếp một cách nhẹ nhàng mà vẫn thản nhiên. Một trưởng\nphòng công ty chứng khoán lớn than: “Đám trẻ ở bộ phận tôi hình như coi việc đi nhậu với tôi là tăng ca.” Số công\nty tổ chức du lịch công ty mỗi năm một lần cũng giảm. Một nữ nhân viên công ty thương mại nói: “Cớ gì cuối tuần\ncủa tôi lại phải đi tắm suối nước nóng với sếp và đồng nghiệp?”, “Thế nên bộ phận chúng tôi quyết định bỏ cái văn\nhóa salaryman truyền thống đó.” Trong xã hội hiện đại thông tin phát triển, người ta dễ dàng mở rộng vòng bạn bè\nqua mạng xã hội. Bị trói vào quan hệ khép kín chỉ trong nội bộ công ty thì chẳng khác nào từ bỏ các khả năng khác.\nNgười hiện đại đã kết nối đa dạng hơn, mà thời gian một ngày có hạn, nên việc họ nghĩ phải dùng thời gian cho hiệu\nquả cũng là điều dễ hiểu.",
+    "translation": "Phải chăng văn hóa dân công sở (salaryman) truyền thống của Nhật đã thành chuyện của quá khứ? Việc sau giờ làm đi uống bia rượu với đồng nghiệp từng là một phần nếp sinh hoạt của dân công sở Nhật. Xưa kia, lời mời của trưởng phòng với cấp dưới ở một nghĩa nào đó là tuyệt đối, không thể từ chối. Nhưng thế hệ trẻ nay lại chọn dành thời gian cho bạn bè ngoài công ty hơn; từ chối lời mời của sếp một cách nhẹ nhàng mà vẫn thản nhiên. Một trưởng phòng công ty chứng khoán lớn than: “Đám trẻ ở bộ phận tôi hình như coi việc đi nhậu với tôi là tăng ca.” Số công ty tổ chức du lịch công ty mỗi năm một lần cũng giảm. Một nữ nhân viên công ty thương mại nói: “Cớ gì cuối tuần của tôi lại phải đi tắm suối nước nóng với sếp và đồng nghiệp?”, “Thế nên bộ phận chúng tôi quyết định bỏ cái văn hóa salaryman truyền thống đó.” Trong xã hội hiện đại thông tin phát triển, người ta dễ dàng mở rộng vòng bạn bè qua mạng xã hội. Bị trói vào quan hệ khép kín chỉ trong nội bộ công ty thì chẳng khác nào từ bỏ các khả năng khác. Người hiện đại đã kết nối đa dạng hơn, mà thời gian một ngày có hạn, nên việc họ nghĩ phải dùng thời gian cho hiệu quả cũng là điều dễ hiểu.",
+    "highlights": [
+      {
+        "term": "にとって",
+        "reading": "",
+        "meaning": "đối với (lập trường) · Xác định góc nhìn/chủ thể được đề cập",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -651,7 +820,21 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題2 Chuông gió que sắt",
     "passage": "鉄の風鈴というと、お寺の鐘を小さくしたようなものを連想するが、火箸でできた風鈴がある。鋼\n鉄の火箸を4本ぶら下げて、その真ん中に薄い歯車のような形をした振り子が下げてあり、風が吹く\nとその鉄の振り子が周りの4本の鉄の棒に触れて絶妙な涼しい音を響かせる。4本は形が異なり、そ\nの組み合わせで音がまた複雑になる。この風鈴の考案自体はまだ半世紀前のことだが、製鉄の技術\nは先祖代々受け継がれ、その伝統の技だ。その独特の音は内外の有名なミュージシャンが注目する\nほどで、鉄の棒を炉で熱する温度の調整や、形を整えるために熱した鉄を鎚で打つのだが、その打\nつ回数で音の響きが微妙に変わってくるため、全てを熟知した職人の手によるほかはなく、生産の\n機械化は不可能なのだそうだ。1900年にも及ぶ技術の継承がそれを可能にした。まさに神業だと言\nえよう。人間が築き上げてきた文化というものは、このような技術の積み重ねに支えられている。\n実は、私たちの周りにもそのような伝統技術はたくさん残っている。ところが、それを気づかなく\nさせているのが、何でもコンピュータの計算で割り切ろうとするデジタル思考ではないか。それは\n個人を伝統から切り離し、無力化しているように思えてならない。",
-    "translation": "Nói đến chuông gió bằng sắt, người ta liên tưởng đến thứ như quả chuông chùa thu nhỏ; nhưng có loại chuông\ngió làm từ que gắp than (hibashi). Bốn que sắt thép treo lơ lửng, ở giữa treo một con lắc hình như bánh răng mỏng;\ngió thổi thì con lắc sắt chạm vào bốn thanh sắt xung quanh, ngân lên âm thanh mát lành tuyệt diệu. Bốn thanh hình\ndạng khác nhau, tổ hợp lại khiến âm thanh càng phức tạp. Bản thân việc nghĩ ra chiếc chuông này mới nửa thế kỷ\ntrước, nhưng kỹ thuật luyện sắt thì được truyền từ đời tổ tiên — đó là ngón nghề truyền thống. Âm thanh độc đáo\nấy khiến cả nhạc sĩ nổi tiếng trong và ngoài nước chú ý; việc điều nhiệt độ nung thanh sắt trong lò, hay gõ búa lên\nsắt nung để chỉnh hình — số lần gõ làm âm ngân biến đổi tinh tế — nên chỉ có thể do bàn tay người thợ tinh thông\ntất cả, không thể cơ giới hóa sản xuất. Sự truyền nghề dài tới 1900 năm đã làm nên điều đó. Quả là thần kỹ. Cái gọi\nlà văn hóa mà con người xây dựng nên được nâng đỡ bởi sự tích lũy kỹ thuật như thế. Thực ra quanh ta còn nhiều\nkỹ thuật truyền thống như vậy. Thế nhưng, cái khiến ta không nhận ra chúng chính là lối tư duy số hóa — cái gì cũng\nmuốn quy về phép tính máy tính. Tôi cứ thấy nó tách cá nhân khỏi truyền thống và làm ta trở nên bất lực.",
+    "translation": "Nói đến chuông gió bằng sắt, người ta liên tưởng đến thứ như quả chuông chùa thu nhỏ; nhưng có loại chuông gió làm từ que gắp than (hibashi). Bốn que sắt thép treo lơ lửng, ở giữa treo một con lắc hình như bánh răng mỏng; gió thổi thì con lắc sắt chạm vào bốn thanh sắt xung quanh, ngân lên âm thanh mát lành tuyệt diệu. Bốn thanh hình dạng khác nhau, tổ hợp lại khiến âm thanh càng phức tạp. Bản thân việc nghĩ ra chiếc chuông này mới nửa thế kỷ trước, nhưng kỹ thuật luyện sắt thì được truyền từ đời tổ tiên — đó là ngón nghề truyền thống. Âm thanh độc đáo ấy khiến cả nhạc sĩ nổi tiếng trong và ngoài nước chú ý; việc điều nhiệt độ nung thanh sắt trong lò, hay gõ búa lên sắt nung để chỉnh hình — số lần gõ làm âm ngân biến đổi tinh tế — nên chỉ có thể do bàn tay người thợ tinh thông tất cả, không thể cơ giới hóa sản xuất. Sự truyền nghề dài tới 1900 năm đã làm nên điều đó. Quả là thần kỹ. Cái gọi là văn hóa mà con người xây dựng nên được nâng đỡ bởi sự tích lũy kỹ thuật như thế. Thực ra quanh ta còn nhiều kỹ thuật truyền thống như vậy. Thế nhưng, cái khiến ta không nhận ra chúng chính là lối tư duy số hóa — cái gì cũng muốn quy về phép tính máy tính. Tôi cứ thấy nó tách cá nhân khỏi truyền thống và làm ta trở nên bất lực.",
+    "highlights": [
+      {
+        "term": "ところが",
+        "reading": "",
+        "meaning": "thế nhưng / tuy nhiên · Bẻ hướng bất ngờ — chú ý nội dung phía sau",
+        "kind": "grammar"
+      },
+      {
+        "term": "だが",
+        "reading": "",
+        "meaning": "nhưng / tuy vậy · Mốc bẻ hướng sang phe đối lập / ý chính",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -698,7 +881,21 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題3 Điểm số & thành công",
     "passage": "普通、学校の成績が良ければ将来が約束されると思いがちだが、だれが将来成功するか予測する場\n合は、あまり役に立たない。学校で行われるテストの成績が人生における成功の要因として占める\n割合は20%程度に過ぎない。残りの80%は、他の要因で占められている。例えば、サラリーマンの\n最終的な地位は、ほとんどテストの成績とは関係のない要因によって決定される。だからといっ\nて、成績がまったく参考にならないというわけでもない。高校1年で、どんなにがんばっても、数学\nのテストが毎回クラスの平均点以下しか得点できない人は、数学者になろうとしないほうがいいだ\nろう。しかし、自分で会社を経営したり、国会議員になりたいのなら、夢をあきらめるべきではな\nい。考えてみてほしい。高校で社長になるための勉強をするだろうか。そうではないし、歌手にな\nるための方法を先生が教えてくれるわけでもない。高校3年間で習うのはごく一般的な知識に過ぎな\nい。それが役に立つのは、せいぜい大学に進学するときだけだろう。本当の人生はそれから先に待\nっている。そこから先の道は自分独りで試行錯誤しながら切り開いていかなければならない。人間\n関係も大事だし、運も左右するだろう。他の要因が大きいというのはそういう意味なのだ。",
-    "translation": "Người ta thường nghĩ học giỏi thì tương lai được đảm bảo, nhưng khi dự đoán ai sẽ thành công thì điểm số\nchẳng giúp được mấy. Tỷ lệ mà điểm thi ở trường chiếm trong các yếu tố dẫn đến thành công của đời người chỉ\nkhoảng 20%. 80% còn lại do các yếu tố khác. Chẳng hạn, địa vị cuối cùng của một nhân viên công sở phần lớn do\nnhững yếu tố gần như không liên quan đến điểm thi quyết định. Nhưng nói vậy không có nghĩa điểm số hoàn toàn\nvô ích. Người lớp 10 dù cố mấy mà điểm toán lần nào cũng dưới trung bình lớp thì đừng nên làm nhà toán học. Song,\nnếu muốn tự điều hành công ty hay làm nghị sĩ thì đừng bỏ ước mơ. Thử nghĩ mà xem: ở cấp ba người ta có học để\nlàm giám đốc không? Không, mà thầy cô cũng chẳng dạy cách để thành ca sĩ. Ba năm cấp ba chỉ học kiến thức chung\nchung; nó hữu ích lắm thì cũng chỉ tới lúc thi lên đại học. Cuộc đời thật đang đợi ở phía sau đó. Con đường phía\ntrước phải tự mình mò mẫm mà mở lối. Quan hệ con người cũng quan trọng, may mắn cũng chi phối. “Các yếu tố\nkhác lớn hơn” là theo nghĩa đó.",
+    "translation": "Người ta thường nghĩ học giỏi thì tương lai được đảm bảo, nhưng khi dự đoán ai sẽ thành công thì điểm số chẳng giúp được mấy. Tỷ lệ mà điểm thi ở trường chiếm trong các yếu tố dẫn đến thành công của đời người chỉ khoảng 20%. 80% còn lại do các yếu tố khác. Chẳng hạn, địa vị cuối cùng của một nhân viên công sở phần lớn do những yếu tố gần như không liên quan đến điểm thi quyết định. Nhưng nói vậy không có nghĩa điểm số hoàn toàn vô ích. Người lớp 10 dù cố mấy mà điểm toán lần nào cũng dưới trung bình lớp thì đừng nên làm nhà toán học. Song, nếu muốn tự điều hành công ty hay làm nghị sĩ thì đừng bỏ ước mơ. Thử nghĩ mà xem: ở cấp ba người ta có học để làm giám đốc không? Không, mà thầy cô cũng chẳng dạy cách để thành ca sĩ. Ba năm cấp ba chỉ học kiến thức chung chung; nó hữu ích lắm thì cũng chỉ tới lúc thi lên đại học. Cuộc đời thật đang đợi ở phía sau đó. Con đường phía trước phải tự mình mò mẫm mà mở lối. Quan hệ con người cũng quan trọng, may mắn cũng chi phối. “Các yếu tố khác lớn hơn” là theo nghĩa đó.",
+    "highlights": [
+      {
+        "term": "しかし",
+        "reading": "",
+        "meaning": "tuy nhiên / nhưng · Mốc bẻ hướng cực quan trọng — ý tác giả thường nằm sau しかし",
+        "kind": "grammar"
+      },
+      {
+        "term": "だが",
+        "reading": "",
+        "meaning": "nhưng / tuy vậy · Mốc bẻ hướng sang phe đối lập / ý chính",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -745,7 +942,15 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題4 “Đứt gãy giao tiếp”",
     "passage": "「ディスコミュニケーション」というのは和製英語で、コミュニケーションが取れない、コミュニ\nケーション不全の状態を表すが、昔なら「世代間の断絶」といった意味に近いのだろう。今では、\n親子の話が通じないというだけでなく、同じ世代でも趣味が違ったり専門が違ったりすれば話が合\nわず沈黙がちになる。ディスコミュニケーションは至るところで起きている。むしろ、私たちはデ\nィスコミュニケーションの社会を渡り歩いて、コミュニケーションへの道を模索していると考えた\nほうがいいのではとさえ思う。先日も若い友人に「ディスコミュニケーションについて、どう思う\nか」とたずねたら「あれ、けっこう好きなんですよね」と言うから、変だなあと思いながら聞いて\nいたら「ぼく、ちょうど高校生の頃だったから、いっしょうけんめい読んでたんですよ」と言う。\n何のことはない。マンガの話だった。これもディスコミュニケーションの一例だと二人で笑った。\n人と人が本当に理解しあえるとは思わないけれど、こうして見ると、つくづく現代人は孤独だなあ\nと思う。いっしょに暮らす家族がいたって、そうなのだ。本当に細い細いコミュニケーションの糸\nを頼りに生きているのがわかる。その糸が切れてしまったら……世間を騒がす事件は、きっとそこら\n辺から起きているのだろう。",
-    "translation": "“Discommunication” là từ tiếng Anh kiểu Nhật, chỉ trạng thái không giao tiếp được, giao tiếp trục trặc; xưa thì\ngần nghĩa với “sự đứt gãy giữa các thế hệ”. Nay không chỉ cha mẹ - con cái nói không hiểu nhau, mà ngay cùng thế\nhệ nếu khác sở thích hay chuyên môn cũng khó hợp chuyện, dễ rơi vào im lặng. Discommunication xảy ra khắp nơi.\nThậm chí tôi nghĩ nên xem như chúng ta đang lội qua một xã hội đứt gãy giao tiếp để dò tìm con đường giao tiếp.\nHôm nọ tôi hỏi một người bạn trẻ nghĩ gì về “discommunication”, cậu ta bảo “Cái đó em thích lắm”; tôi thấy lạ, nghe\ntiếp thì cậu nói “Đúng hồi cấp ba nên em đọc mê lắm.” Hóa ra chẳng có gì — cậu đang nói về một bộ truyện tranh\n(tên na ná). Hai chúng tôi cười, bảo đây cũng là một ví dụ của discommunication. Tôi không nghĩ người với người\nthật sự hiểu được nhau, nhưng nhìn thế này mới thấy người hiện đại cô đơn biết mấy. Dù có gia đình sống cùng cũng\nvậy. Ta sống nhờ vào một sợi chỉ giao tiếp mảnh mai. Nếu sợi chỉ ấy đứt… những vụ việc gây chấn động dư luận hẳn\nnảy sinh từ chỗ đó.",
+    "translation": "“Discommunication” là từ tiếng Anh kiểu Nhật, chỉ trạng thái không giao tiếp được, giao tiếp trục trặc; xưa thì gần nghĩa với “sự đứt gãy giữa các thế hệ”. Nay không chỉ cha mẹ - con cái nói không hiểu nhau, mà ngay cùng thế hệ nếu khác sở thích hay chuyên môn cũng khó hợp chuyện, dễ rơi vào im lặng. Discommunication xảy ra khắp nơi. Thậm chí tôi nghĩ nên xem như chúng ta đang lội qua một xã hội đứt gãy giao tiếp để dò tìm con đường giao tiếp. Hôm nọ tôi hỏi một người bạn trẻ nghĩ gì về “discommunication”, cậu ta bảo “Cái đó em thích lắm”; tôi thấy lạ, nghe tiếp thì cậu nói “Đúng hồi cấp ba nên em đọc mê lắm.” Hóa ra chẳng có gì — cậu đang nói về một bộ truyện tranh (tên na ná). Hai chúng tôi cười, bảo đây cũng là một ví dụ của discommunication. Tôi không nghĩ người với người thật sự hiểu được nhau, nhưng nhìn thế này mới thấy người hiện đại cô đơn biết mấy. Dù có gia đình sống cùng cũng vậy. Ta sống nhờ vào một sợi chỉ giao tiếp mảnh mai. Nếu sợi chỉ ấy đứt… những vụ việc gây chấn động dư luận hẳn nảy sinh từ chỗ đó.",
+    "highlights": [
+      {
+        "term": "むしろ",
+        "reading": "",
+        "meaning": "đúng hơn là / thà ~ còn hơn · Thể hiện sự lựa chọn/đánh giá nghiêng về vế sau",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -792,7 +997,45 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題5 “Thật lòng” và “vỏ ngoài”",
     "passage": "よく日本人は「本音」と「建前」が違うので、わかりにくいと外国人から言われる。日本人の女性\nをお茶に誘ったら、「また、今度……」と言われ、次に誘ったら、いやな顔をされた、と言うのはよ\nく聞く話だ。はっきりダメだと言えないことが問題なのではなく、本音と反対の言葉を発すること\nが問題なのである。それが日本人の間では常識になっていて、相手にとっては「うそ」を言ってい\nることになることを自覚していない。「本音」に対して、「本心」という言葉がある。「本音」が\nあくまでも「建前」と対になった言葉であり、マイナスのイメージを持つことが多いのに対し、こ\nちらは、ある言動をとった人の本当の気持ちという意味で、特別な意味はない。つまり、「本音」\nには、本当のことを言えない、言ってはいけないという規制の意識があって、日本人の心を屈折さ\nせていると言える。ここが外国人にはわかりにくいのである。が、たとえば、戦争に負けた日本が\nアメリカに占領されていたころのことを考えるといいだろう。負けた国の国民は勝った国に対して\n言いたいことを言えなくなるものだ。そんな屈折した心性を日本人は歴史の中でずっと抱えてきた\nのだと言えよう。",
-    "translation": "Người nước ngoài hay bảo người Nhật khó hiểu vì “thật lòng (honne)” và “vỏ ngoài (tatemae)” khác nhau.\nChuyện thường nghe: rủ một phụ nữ Nhật đi uống trà thì bị đáp “Để lần khác…”, lần sau rủ lại thì bị nhăn mặt. Vấn\nđề không phải là không nói thẳng “không được”, mà là phát ra lời trái với thật lòng. Điều đó thành lẽ thường trong\nngười Nhật, và họ không tự ý thức rằng với đối phương thì đó là “nói dối”. Đối lại với “honne” có từ “bản tâm\n(honshin)”. “Honne” luôn là từ đi cặp với “tatemae”, thường mang hình ảnh tiêu cực; còn “honshin” nghĩa là tâm ý\nthật của người có một lời nói/hành động nào đó, không có nghĩa đặc biệt. Nói cách khác, “honne” có ý thức tự kiềm\nchế — không thể/không được nói ra sự thật — làm tâm hồn người Nhật uốn khúc. Chỗ này người nước ngoài khó\nhiểu. Nhưng thử nghĩ đến thời Nhật thua trận, bị Mỹ chiếm đóng: dân nước bại trận thì không nói được điều muốn\nnói với nước thắng. Có thể nói người Nhật đã ôm cái tâm tính uốn khúc ấy suốt chiều dài lịch sử.",
+    "translation": "Người nước ngoài hay bảo người Nhật khó hiểu vì “thật lòng (honne)” và “vỏ ngoài (tatemae)” khác nhau. Chuyện thường nghe: rủ một phụ nữ Nhật đi uống trà thì bị đáp “Để lần khác…”, lần sau rủ lại thì bị nhăn mặt. Vấn đề không phải là không nói thẳng “không được”, mà là phát ra lời trái với thật lòng. Điều đó thành lẽ thường trong người Nhật, và họ không tự ý thức rằng với đối phương thì đó là “nói dối”. Đối lại với “honne” có từ “bản tâm (honshin)”. “Honne” luôn là từ đi cặp với “tatemae”, thường mang hình ảnh tiêu cực; còn “honshin” nghĩa là tâm ý thật của người có một lời nói/hành động nào đó, không có nghĩa đặc biệt. Nói cách khác, “honne” có ý thức tự kiềm chế — không thể/không được nói ra sự thật — làm tâm hồn người Nhật uốn khúc. Chỗ này người nước ngoài khó hiểu. Nhưng thử nghĩ đến thời Nhật thua trận, bị Mỹ chiếm đóng: dân nước bại trận thì không nói được điều muốn nói với nước thắng. Có thể nói người Nhật đã ôm cái tâm tính uốn khúc ấy suốt chiều dài lịch sử.",
+    "highlights": [
+      {
+        "term": "つまり",
+        "reading": "",
+        "meaning": "tức là / nói tóm lại · Dấu hiệu câu tóm tắt ý chính của tác giả",
+        "kind": "grammar"
+      },
+      {
+        "term": "にとって",
+        "reading": "",
+        "meaning": "đối với (lập trường) · Xác định góc nhìn/chủ thể được đề cập",
+        "kind": "grammar"
+      },
+      {
+        "term": "に対して",
+        "reading": "",
+        "meaning": "đối với / trái với · Chỉ đối tượng hoặc sự đối lập",
+        "kind": "grammar"
+      },
+      {
+        "term": "うそ",
+        "reading": "",
+        "meaning": "Cụm từ khóa / căn cứ thầy cô chú ý trong hướng dẫn giải",
+        "kind": "note"
+      },
+      {
+        "term": "本音",
+        "reading": "",
+        "meaning": "Cụm từ khóa / căn cứ thầy cô chú ý trong hướng dẫn giải",
+        "kind": "note"
+      },
+      {
+        "term": "本心",
+        "reading": "",
+        "meaning": "Cụm từ khóa / căn cứ thầy cô chú ý trong hướng dẫn giải",
+        "kind": "note"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -839,7 +1082,21 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題6 Dân số & thanh niên nghèo",
     "passage": "「世界人口白書」によると、現在、世界の人口は約65億人で、そのうち半分近くの約30億人は25歳\n未満で、今日の若者世代は史上最大規模となっている。しかし、その15〜24歳の若者12億人のうち\n5億人以上が、1日2ドル以下で生活しており、貧困状態におかれ雇用の見込みもないと言う。家族の\n生活を支えるため、また妊娠や結婚のために、十分な教育を受けないまま学業を断念せざるを得な\nい若者も数多くいる。大勢の青少年がこのような状態であることが、いつまでも続く社会不安の原\n因となっているのだ。そこで、白書が強調しているのは、②男性からの協力である。もちろん、直\n接差別を受け被害を受けている女性への投資と教育が必要であることは言うまでもない。しかし、\n男性の存在なくして女性の妊娠・出産もありえないように、この世から女性への差別をなくすため\nには、男性の協力なくしては実現不可能なのである。女性への差別は、現実の社会を支えている男\n性中心の考え方が生み出しているからにほかならない。毎年、出産前の性の選別、乳児殺し、育児\n放棄によって、アジアを中心に、少なくとも6000万人の女児が「消失」している。日本の人口の半\n分が毎年消えていることの責任を世の男性は自覚するべきであろう。",
-    "translation": "Theo “Sách trắng dân số thế giới”, hiện dân số thế giới khoảng 6,5 tỷ, trong đó gần một nửa (~3 tỷ) dưới 25\ntuổi; thế hệ thanh niên hôm nay có quy mô lớn nhất lịch sử. Song, trong 1,2 tỷ thanh niên 15–24 tuổi ấy, hơn 500\ntriệu sống dưới 2 đô-la/ngày, ở trong cảnh nghèo và không có triển vọng việc làm. Nhiều thanh niên buộc phải bỏ\nhọc giữa chừng vì phải nuôi gia đình, hoặc vì mang thai, kết hôn, mà chưa được học hành đầy đủ. Việc đông đảo\nthanh thiếu niên ở trong tình cảnh này chính là nguyên nhân của bất ổn xã hội kéo dài. Ở đó, điều sách trắng nhấn\nmạnh là ②sự hợp tác từ phía nam giới. Dĩ nhiên, không cần nói cũng biết cần đầu tư và giáo dục cho phụ nữ —\nnhững người trực tiếp chịu phân biệt và thiệt thòi. Nhưng, cũng như không có nam giới thì phụ nữ không thể mang\nthai, sinh nở, muốn xóa nạn phân biệt với phụ nữ khỏi thế giới này thì không thể thực hiện nếu thiếu sự hợp tác của\nnam giới. Bởi phân biệt với phụ nữ chính do lối nghĩ lấy nam giới làm trung tâm — cái đang nâng đỡ xã hội thực tại\n— sinh ra. Mỗi năm, do chọn lọc giới tính trước sinh, giết hại trẻ sơ sinh, bỏ rơi con, chủ yếu ở châu Á, ít nhất 60\ntriệu bé gái “biến mất”. Nam giới trên đời nên tự ý thức trách nhiệm về việc mỗi năm biến mất một lượng bằng nửa\ndân số Nhật.",
+    "translation": "Theo “Sách trắng dân số thế giới”, hiện dân số thế giới khoảng 6,5 tỷ, trong đó gần một nửa (~3 tỷ) dưới 25 tuổi; thế hệ thanh niên hôm nay có quy mô lớn nhất lịch sử. Song, trong 1,2 tỷ thanh niên 15–24 tuổi ấy, hơn 500 triệu sống dưới 2 đô-la/ngày, ở trong cảnh nghèo và không có triển vọng việc làm. Nhiều thanh niên buộc phải bỏ học giữa chừng vì phải nuôi gia đình, hoặc vì mang thai, kết hôn, mà chưa được học hành đầy đủ. Việc đông đảo thanh thiếu niên ở trong tình cảnh này chính là nguyên nhân của bất ổn xã hội kéo dài. Ở đó, điều sách trắng nhấn mạnh là ②sự hợp tác từ phía nam giới. Dĩ nhiên, không cần nói cũng biết cần đầu tư và giáo dục cho phụ nữ — những người trực tiếp chịu phân biệt và thiệt thòi. Nhưng, cũng như không có nam giới thì phụ nữ không thể mang thai, sinh nở, muốn xóa nạn phân biệt với phụ nữ khỏi thế giới này thì không thể thực hiện nếu thiếu sự hợp tác của nam giới. Bởi phân biệt với phụ nữ chính do lối nghĩ lấy nam giới làm trung tâm — cái đang nâng đỡ xã hội thực tại — sinh ra. Mỗi năm, do chọn lọc giới tính trước sinh, giết hại trẻ sơ sinh, bỏ rơi con, chủ yếu ở châu Á, ít nhất 60 triệu bé gái “biến mất”. Nam giới trên đời nên tự ý thức trách nhiệm về việc mỗi năm biến mất một lượng bằng nửa dân số Nhật.",
+    "highlights": [
+      {
+        "term": "にほかならない",
+        "reading": "",
+        "meaning": "không gì khác chính là · Ngữ pháp khẳng định mạnh (chủ trương của tác giả)",
+        "kind": "grammar"
+      },
+      {
+        "term": "しかし",
+        "reading": "",
+        "meaning": "tuy nhiên / nhưng · Mốc bẻ hướng cực quan trọng — ý tác giả thường nằm sau しかし",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -886,7 +1143,27 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題7 Chế độ tuyển dụng trọn đời",
     "passage": "かつて日本の会社では、終身雇用制度によって、社員は会社の利益のために個人を犠牲にすること\nを要求されてきた。その代わり、会社は社員を「家族」のように考え、社員が忠実である限り、定\n年退職までクビにすることはなかった。ところが、このシステムに変化が見られるようになり、\n「日本の会社員の60%が、チャンスが来れば会社を替わりたいと思っている」という調査結果も示\nされている。会社よりも個人の生き方が優先される時代になったということだろう。①この傾向\nは、②会社にとっても都合がいい。会社としては、不景気の上、価格競争は激しさを増すばかり\nで、経費削減を迫られるため、人件費を抑えざるを得ないのだ。そのため、正社員を減らし、非正\n規雇用を増やすことになる。期間限定の契約社員や派遣社員を増やすことで、同じ仕事をしても正\n社員より給料を安くすることができるし、退職金も払わなくて済む。ただ、このような会社の効率\n化が会社の質を高めるかどうかは疑問である。新しい価値を産み出そうとする会社が社員を機械の\nように扱うのが果たして進歩と言えるのかというと、どうみてもそんなことはあり得ないのであ\nる。",
-    "translation": "Xưa, ở công ty Nhật, chế độ tuyển dụng trọn đời đòi hỏi nhân viên hy sinh cá nhân vì lợi ích công ty. Đổi lại,\ncông ty coi nhân viên như “gia đình”, và chừng nào nhân viên còn trung thành thì không sa thải cho đến khi nghỉ\nhưu. Thế nhưng hệ thống này bắt đầu thay đổi; có khảo sát cho thấy “60% nhân viên công ty Nhật muốn đổi công ty\nnếu có cơ hội”. Hẳn là đã đến thời đại lối sống cá nhân được ưu tiên hơn công ty. ①Xu hướng này ②cũng có lợi\ncho công ty. Với công ty, giữa suy thoái và cạnh tranh giá ngày càng gay gắt, bị buộc cắt giảm chi phí nên đành phải\nkìm chi phí nhân sự. Do đó, họ giảm nhân viên chính thức, tăng lao động phi chính thức. Tăng nhân viên hợp đồng\nthời hạn hay nhân viên phái cử thì cùng một việc vẫn trả lương thấp hơn nhân viên chính thức, lại khỏi trả trợ cấp\nthôi việc. Song, việc “tối ưu hóa” như thế có nâng chất lượng công ty hay không thì đáng ngờ. Một công ty muốn tạo\ngiá trị mới mà đối xử với nhân viên như máy móc — liệu có gọi là tiến bộ được không? Nhìn kiểu gì cũng thấy là\nkhông thể.",
+    "translation": "Xưa, ở công ty Nhật, chế độ tuyển dụng trọn đời đòi hỏi nhân viên hy sinh cá nhân vì lợi ích công ty. Đổi lại, công ty coi nhân viên như “gia đình”, và chừng nào nhân viên còn trung thành thì không sa thải cho đến khi nghỉ hưu. Thế nhưng hệ thống này bắt đầu thay đổi; có khảo sát cho thấy “60% nhân viên công ty Nhật muốn đổi công ty nếu có cơ hội”. Hẳn là đã đến thời đại lối sống cá nhân được ưu tiên hơn công ty. ①Xu hướng này ②cũng có lợi cho công ty. Với công ty, giữa suy thoái và cạnh tranh giá ngày càng gay gắt, bị buộc cắt giảm chi phí nên đành phải kìm chi phí nhân sự. Do đó, họ giảm nhân viên chính thức, tăng lao động phi chính thức. Tăng nhân viên hợp đồng thời hạn hay nhân viên phái cử thì cùng một việc vẫn trả lương thấp hơn nhân viên chính thức, lại khỏi trả trợ cấp thôi việc. Song, việc “tối ưu hóa” như thế có nâng chất lượng công ty hay không thì đáng ngờ. Một công ty muốn tạo giá trị mới mà đối xử với nhân viên như máy móc — liệu có gọi là tiến bộ được không? Nhìn kiểu gì cũng thấy là không thể.",
+    "highlights": [
+      {
+        "term": "ざるを得ない",
+        "reading": "",
+        "meaning": "đành phải / không thể không · Ngữ pháp N2/N1: bắt buộc phải làm dù không muốn",
+        "kind": "grammar"
+      },
+      {
+        "term": "ところが",
+        "reading": "",
+        "meaning": "thế nhưng / tuy nhiên · Bẻ hướng bất ngờ — chú ý nội dung phía sau",
+        "kind": "grammar"
+      },
+      {
+        "term": "にとって",
+        "reading": "",
+        "meaning": "đối với (lập trường) · Xác định góc nhìn/chủ thể được đề cập",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -933,7 +1210,15 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題8 Cái tên",
     "passage": "あなたは自分の名前について、どう感じているでしょうか。たいていの親は、その時代の流行に左\n右されて、他人から見たらおおげさで、まるでマンガの主人公のようなかっこいい名前をつけたが\nるものです。女の子だったら、「映美（＝エイミー）」や「有沙（＝アリサ）」など、将来国際人\nとして活躍することを想定して英語名の発音に近い名前をつける場合が増えているそうです。いい\nかげんな名前に見えても、そこには、そのときの親の生活や心情が表れていて、なにか強い必然性\nを感じさせます。ところが、本人はどうかというと、「親の心、子知らず」で、せっかくの名前に\n満足し誇りに思っている人は、案外少ないのではないでしょうか。わたしは、けれども、名前に対\nするそうした親の思いを大切にしたいと考えています。そこには生まれてからずっと、その時その\n時の感情を込めて、わたしの名を呼んだ親の存在があって、それを消し去ることはできません。も\nし、自分の名前がどうしてもしっくりこなくて、好きになれない人がいたとしたら、それは不幸な\nことではないでしょうか。自分の名前を否定するということは親との関係を否定するということに\nなるからです。人は他者から名前を呼ばれて初めて自分をしっかり認めることができるわけで、そ\nれがなければ心の安定はけっして得られないでしょう。",
-    "translation": "Bạn cảm thấy thế nào về cái tên của mình? Đa số cha mẹ bị cuốn theo mốt của thời đại, thích đặt cho con\nnhững cái tên “ngầu”, người ngoài nhìn thấy phóng đại như nhân vật truyện tranh. Nghe nói với con gái, ngày càng\nnhiều trường hợp đặt tên gần với âm tên tiếng Anh — như “Emi (= Amy)”, “Arisa (= Alisa)” — với hình dung con sẽ\nvươn ra quốc tế. Dù cái tên trông có vẻ tùy tiện, trong đó vẫn hiện lên đời sống và tâm tình của cha mẹ lúc ấy, khiến\nta cảm thấy một sự tất yếu mạnh mẽ nào đó. Thế nhưng còn bản thân người mang tên thì sao? “Lòng cha mẹ, con\nnào thấu”, số người hài lòng và tự hào về cái tên quý ấy hóa ra lại ít. Nhưng tôi thì muốn trân trọng tấm lòng đó của\ncha mẹ đặt vào cái tên. Ở đó có sự hiện diện của cha mẹ — người đã gọi tên tôi bằng cảm xúc từng lúc từng lúc suốt\ntừ khi tôi sinh ra — và điều đó không thể xóa đi. Nếu ai đó thấy cái tên mình mãi không hợp, không thể ưa nổi, thì\nchẳng phải là điều bất hạnh sao? Vì phủ nhận cái tên mình tức là phủ nhận quan hệ với cha mẹ. Con người phải được\nngười khác gọi tên thì mới nhận rõ được chính mình; thiếu điều đó thì tuyệt nhiên không có được sự bình ổn trong\ntâm.",
+    "translation": "Bạn cảm thấy thế nào về cái tên của mình? Đa số cha mẹ bị cuốn theo mốt của thời đại, thích đặt cho con những cái tên “ngầu”, người ngoài nhìn thấy phóng đại như nhân vật truyện tranh. Nghe nói với con gái, ngày càng nhiều trường hợp đặt tên gần với âm tên tiếng Anh — như “Emi (= Amy)”, “Arisa (= Alisa)” — với hình dung con sẽ vươn ra quốc tế. Dù cái tên trông có vẻ tùy tiện, trong đó vẫn hiện lên đời sống và tâm tình của cha mẹ lúc ấy, khiến ta cảm thấy một sự tất yếu mạnh mẽ nào đó. Thế nhưng còn bản thân người mang tên thì sao? “Lòng cha mẹ, con nào thấu”, số người hài lòng và tự hào về cái tên quý ấy hóa ra lại ít. Nhưng tôi thì muốn trân trọng tấm lòng đó của cha mẹ đặt vào cái tên. Ở đó có sự hiện diện của cha mẹ — người đã gọi tên tôi bằng cảm xúc từng lúc từng lúc suốt từ khi tôi sinh ra — và điều đó không thể xóa đi. Nếu ai đó thấy cái tên mình mãi không hợp, không thể ưa nổi, thì chẳng phải là điều bất hạnh sao? Vì phủ nhận cái tên mình tức là phủ nhận quan hệ với cha mẹ. Con người phải được người khác gọi tên thì mới nhận rõ được chính mình; thiếu điều đó thì tuyệt nhiên không có được sự bình ổn trong tâm.",
+    "highlights": [
+      {
+        "term": "ところが",
+        "reading": "",
+        "meaning": "thế nhưng / tuy nhiên · Bẻ hướng bất ngờ — chú ý nội dung phía sau",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -980,7 +1265,21 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題9 Công ty theo đuổi hạnh phúc nhân viên",
     "passage": "日本にも社員の幸福を追求する会社がある。会社の利益でも株主の利益でもない。「社員の幸福」\nを追求するのである。その会社は、内部留保をゼロにして、つまり、会社の利益は社員に分配し\nて、会社にお金を残さないようにするため、冬のボーナスが400〜500万円にも及ぶという。当然、\n銀行からの借り入れもゼロだが、新しい店舗を出すときにはどうするかというと、社員から出資を\n募るのだという。また、社内ではネットワークを通じて徹底的な情報公開が行われていて、会社の\n経営状況を始め、社長も含め社員全員の給料もすべて社員に公開されている。新しい企画について\nも、ネットに公開して3日間だれからも異議がなければ、即決定となるため、この会社には、課長や\n部長などの中間管理職が存在しない。いちいち稟議書を書いて上司の判子をもらう必要もないの\nだ。このシステムを作った初代の社長は、「情報公開することで独裁者を作らなければ会社は長続\nきします。公開できないというのは、公開すると大変な問題になるからできないだけだ」と言って\nのける。社員の幸福を追求すれば、こんな理想のシステムを作ることも可能なのである。",
-    "translation": "Ở Nhật cũng có công ty theo đuổi hạnh phúc của nhân viên. Không phải lợi ích công ty, cũng không phải lợi ích\ncổ đông, mà theo đuổi “hạnh phúc của nhân viên”. Công ty đó để lợi nhuận giữ lại bằng không — tức chia hết lợi\nnhuận cho nhân viên, không giữ tiền lại — nên thưởng đông có khi lên tới 4–5 triệu yên. Đương nhiên vay ngân hàng\ncũng bằng không; vậy khi mở cửa hàng mới thì sao? Nghe nói họ kêu gọi nhân viên góp vốn. Trong nội bộ, thông tin\nđược công khai triệt để qua mạng: từ tình hình kinh doanh đến lương của toàn bộ nhân viên kể cả giám đốc đều\ncông khai cho nhân viên. Với dự án mới, công khai lên mạng, sau 3 ngày không ai phản đối là quyết định ngay, nên\ncông ty này không có cấp quản lý trung gian như trưởng phòng, trưởng ban; cũng chẳng cần viết tờ trình rồi xin dấu\ncấp trên. Vị giám đốc đời đầu tạo ra hệ thống này nói thẳng: “Công khai thông tin để không sinh ra kẻ độc tài thì công\nty mới bền. Không công khai được chẳng qua vì công khai ra sẽ thành vấn đề lớn nên mới không làm được.” Nếu\ntheo đuổi hạnh phúc của nhân viên, thì việc tạo ra một hệ thống lý tưởng như thế cũng là điều khả thi.",
+    "translation": "Ở Nhật cũng có công ty theo đuổi hạnh phúc của nhân viên. Không phải lợi ích công ty, cũng không phải lợi ích cổ đông, mà theo đuổi “hạnh phúc của nhân viên”. Công ty đó để lợi nhuận giữ lại bằng không — tức chia hết lợi nhuận cho nhân viên, không giữ tiền lại — nên thưởng đông có khi lên tới 4–5 triệu yên. Đương nhiên vay ngân hàng cũng bằng không; vậy khi mở cửa hàng mới thì sao? Nghe nói họ kêu gọi nhân viên góp vốn. Trong nội bộ, thông tin được công khai triệt để qua mạng: từ tình hình kinh doanh đến lương của toàn bộ nhân viên kể cả giám đốc đều công khai cho nhân viên. Với dự án mới, công khai lên mạng, sau 3 ngày không ai phản đối là quyết định ngay, nên công ty này không có cấp quản lý trung gian như trưởng phòng, trưởng ban; cũng chẳng cần viết tờ trình rồi xin dấu cấp trên. Vị giám đốc đời đầu tạo ra hệ thống này nói thẳng: “Công khai thông tin để không sinh ra kẻ độc tài thì công ty mới bền. Không công khai được chẳng qua vì công khai ra sẽ thành vấn đề lớn nên mới không làm được.” Nếu theo đuổi hạnh phúc của nhân viên, thì việc tạo ra một hệ thống lý tưởng như thế cũng là điều khả thi.",
+    "highlights": [
+      {
+        "term": "つまり",
+        "reading": "",
+        "meaning": "tức là / nói tóm lại · Dấu hiệu câu tóm tắt ý chính của tác giả",
+        "kind": "grammar"
+      },
+      {
+        "term": "だが",
+        "reading": "",
+        "meaning": "nhưng / tuy vậy · Mốc bẻ hướng sang phe đối lập / ý chính",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -1027,7 +1326,15 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題10 Chữ Hán “思” (tư)",
     "passage": "漢字の「思」という字は、本来、上半分は頭脳を上から眺め、脳が四つに分かれている様子を表\nし、下半分は心臓を表したもので、五つの血管が心臓に出入りする様子を表していると言われる。\nつまり、「脳＝あたま」と「心臓＝こころ」の両方を組み合わせた文字というわけで、頭が心の声\nに耳を傾けているところを描いた、まことに本質的な象形文字なのである。「あたま」だけを働か\nせるのでなく、「こころ」も働かせる。でないと、「思う」ことはできない、ということだろう。\n考えてみれば、大都市での生活は、お金や時間の計算に追われ、頭を働かせることばかりで、気が\nつけば情報の海の中で溺れそうになっていることさえある。そんなに忙しく頭を回転させている\n人々の中で、じっと、もの思いにふけっている人がいたら、それこそ「頭がおかしい」のではない\nかと疑われかねない。それほど心の声は聞こえにくくなっているということだ。私たちは、心が悲\n鳴を上げているのに、耳にふたをして平静を装っているだけなのではなかろうか。心の働きを無視\nし続ければ、いずれ精神のバランスを崩してしまうだろうということを、「思」という字の成り立\nちは教えてくれている。",
-    "translation": "Chữ Hán “思” (tư), vốn dĩ nửa trên là hình nhìn bộ não từ trên xuống, thể hiện bộ não chia làm bốn phần; nửa\ndưới thể hiện trái tim, với năm mạch máu ra vào tim. Tức là, đó là chữ ghép cả “não = đầu” và “tim = lòng”, vẽ cảnh\ncái đầu đang lắng nghe tiếng nói của con tim — quả là một chữ tượng hình đúng bản chất. Không chỉ vận dụng “cái\nđầu” mà còn vận dụng “con tim”; nếu không thì không thể “nghĩ (思う)” được. Ngẫm mà xem, sống ở đô thị lớn,\nngười ta bị cuốn theo tính toán tiền bạc, thời gian, chỉ vận cái đầu, đến lúc nhận ra thì gần như chết đuối trong biển\nthông tin. Giữa những người quay cuồng cái đầu như thế, nếu có ai ngồi lặng lẽ trầm tư thì dễ bị nghi là “đầu óc có\nvấn đề”. Tiếng nói con tim đã trở nên khó nghe đến thế. Phải chăng chúng ta, dù con tim đang gào thét, vẫn bịt tai\nlại giả vờ bình thản? Rằng cứ tiếp tục phớt lờ hoạt động của con tim thì rồi sẽ đổ vỡ cân bằng tinh thần — chính sự\ncấu thành của chữ “思” dạy ta điều đó.",
+    "translation": "Chữ Hán “思” (tư), vốn dĩ nửa trên là hình nhìn bộ não từ trên xuống, thể hiện bộ não chia làm bốn phần; nửa dưới thể hiện trái tim, với năm mạch máu ra vào tim. Tức là, đó là chữ ghép cả “não = đầu” và “tim = lòng”, vẽ cảnh cái đầu đang lắng nghe tiếng nói của con tim — quả là một chữ tượng hình đúng bản chất. Không chỉ vận dụng “cái đầu” mà còn vận dụng “con tim”; nếu không thì không thể “nghĩ (思う)” được. Ngẫm mà xem, sống ở đô thị lớn, người ta bị cuốn theo tính toán tiền bạc, thời gian, chỉ vận cái đầu, đến lúc nhận ra thì gần như chết đuối trong biển thông tin. Giữa những người quay cuồng cái đầu như thế, nếu có ai ngồi lặng lẽ trầm tư thì dễ bị nghi là “đầu óc có vấn đề”. Tiếng nói con tim đã trở nên khó nghe đến thế. Phải chăng chúng ta, dù con tim đang gào thét, vẫn bịt tai lại giả vờ bình thản? Rằng cứ tiếp tục phớt lờ hoạt động của con tim thì rồi sẽ đổ vỡ cân bằng tinh thần — chính sự cấu thành của chữ “思” dạy ta điều đó.",
+    "highlights": [
+      {
+        "term": "つまり",
+        "reading": "",
+        "meaning": "tức là / nói tóm lại · Dấu hiệu câu tóm tắt ý chính của tác giả",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -1063,7 +1370,7 @@
           "大都市の生活には頭の回転が必要だが、たまにはじっくり考えたほうがいい"
         ],
         "correct_option": 2,
-        "explanation": "— 心の働きを無視すると精神のバランスを崩す → nhắc dùng con tim.\nBảng tra đáp án — Trung văn (中文)\nĐề mẫu (例題)\nBài"
+        "explanation": "— 心の働きを無視すると精神のバランスを崩す → nhắc dùng con tim. Bảng tra đáp án — Trung văn (中文) Đề mẫu (例題) Bài"
       }
     ]
   },
@@ -1074,7 +1381,21 @@
     "source": "Tettei Training N1 読解",
     "title": "練習問題11 Trường văn — Stress & thần kinh tự chủ",
     "passage": "ストレスについての研究は意外に古く、1世紀も前から続けられている。人間は実生活の上で、実に\nさまざまなストレスを受けるが、最も心的負担が大きいのは、配偶者の死亡だと言われている。即\nち、結婚した男女の一方が死亡したときである。これに代表される家族間・男女間のトラブルは、\n失恋や離婚なども心的負担が大きい。それから、仕事の関係でのストレスも大きく、会社の倒産や\n解雇による失業、転職も重大な問題だ。経済的な問題としては自己破産もあり、毎年3万人以上にも\nのぼる自殺者の二大原因の一つは経済的問題だと言われる。さらに、交通事故や違法行為で裁判沙\n汰になることも大きい。以上に加えて、自分自身の健康状態もストレスになる。自殺者の二大原因\nのもう一つが健康問題である。ストレスを研究していくと、胃潰瘍や高血圧、心臓病などの病気だ\nけでなく、電車の事故やいろいろな事件までもが、何らかの心的な動揺やショックを受けた後に引\nき起こされていることが明らかになってきた。ストレスと人間の生理との関係で注目されるのが自\n律神経の作用である。自律神経は交感神経と副交感神経から成り、体を緊張させるのが交感神経\nで、弛緩させるのが副交感神経である。健康な体は両者のバランスが取れているが、ストレスを受\nけた体は、緊張が続くことにより交感神経優位の状態になり、副交感神経を働かせられなくなる。\nこうなると、身体全体のバランスが崩れ、睡眠不足にもなり、免疫力も弱まる。よって、ストレス\nを回避するには、普段から副交感神経を働かせる方法を身につけておくことだ。要するに、リラッ\nクスして自分の体を癒やす方法を身につけることである。",
-    "translation": "Nghiên cứu về stress hóa ra khá lâu đời, đã tiến hành từ cả một thế kỷ trước. Con người trong đời thực chịu\nđủ loại stress, nhưng gánh nặng tâm lý lớn nhất được cho là cái chết của người bạn đời — tức khi một trong hai vợ\nchồng qua đời. Tiêu biểu cho nhóm này là rắc rối trong gia đình, giữa nam nữ; thất tình, ly hôn cũng nặng nề. Kế đến,\nstress liên quan công việc cũng lớn: thất nghiệp do công ty phá sản hay bị sa thải, chuyển việc đều nghiêm trọng. Về\nkinh tế có cả phá sản cá nhân; một trong hai nguyên nhân lớn của hơn 30.000 ca tự tử mỗi năm được cho là vấn đề\nkinh tế. Thêm nữa, ra tòa vì tai nạn giao thông hay phạm pháp cũng nặng. Ngoài ra, sức khỏe của chính mình cũng\nlà stress — nguyên nhân lớn thứ hai của tự tử là vấn đề sức khỏe. Nghiên cứu stress cho thấy không chỉ các bệnh\nnhư loét dạ dày, cao huyết áp, tim mạch, mà cả tai nạn tàu điện lẫn đủ vụ việc đều xảy ra sau khi con người chịu một\nchấn động hay cú sốc tâm lý. Trong quan hệ giữa stress và sinh lý, cái được chú ý là tác dụng của hệ thần kinh tự chủ.\nHệ này gồm thần kinh giao cảm và phó giao cảm: giao cảm làm cơ thể căng, phó giao cảm làm giãn. Cơ thể khỏe thì\nhai bên cân bằng; nhưng cơ thể chịu stress, do căng thẳng kéo dài, rơi vào trạng thái giao cảm chiếm ưu thế, không\nvận được phó giao cảm. Khi đó cân bằng toàn cơ thể sụp đổ, thiếu ngủ, sức đề kháng cũng yếu. Vậy, để tránh stress,\nthường ngày hãy tập cách vận hành phó giao cảm. Tóm lại, là học lấy cách thư giãn để tự chữa lành cơ thể mình.",
+    "translation": "Nghiên cứu về stress hóa ra khá lâu đời, đã tiến hành từ cả một thế kỷ trước. Con người trong đời thực chịu đủ loại stress, nhưng gánh nặng tâm lý lớn nhất được cho là cái chết của người bạn đời — tức khi một trong hai vợ chồng qua đời. Tiêu biểu cho nhóm này là rắc rối trong gia đình, giữa nam nữ; thất tình, ly hôn cũng nặng nề. Kế đến, stress liên quan công việc cũng lớn: thất nghiệp do công ty phá sản hay bị sa thải, chuyển việc đều nghiêm trọng. Về kinh tế có cả phá sản cá nhân; một trong hai nguyên nhân lớn của hơn 30.000 ca tự tử mỗi năm được cho là vấn đề kinh tế. Thêm nữa, ra tòa vì tai nạn giao thông hay phạm pháp cũng nặng. Ngoài ra, sức khỏe của chính mình cũng là stress — nguyên nhân lớn thứ hai của tự tử là vấn đề sức khỏe. Nghiên cứu stress cho thấy không chỉ các bệnh như loét dạ dày, cao huyết áp, tim mạch, mà cả tai nạn tàu điện lẫn đủ vụ việc đều xảy ra sau khi con người chịu một chấn động hay cú sốc tâm lý. Trong quan hệ giữa stress và sinh lý, cái được chú ý là tác dụng của hệ thần kinh tự chủ. Hệ này gồm thần kinh giao cảm và phó giao cảm: giao cảm làm cơ thể căng, phó giao cảm làm giãn. Cơ thể khỏe thì hai bên cân bằng; nhưng cơ thể chịu stress, do căng thẳng kéo dài, rơi vào trạng thái giao cảm chiếm ưu thế, không vận được phó giao cảm. Khi đó cân bằng toàn cơ thể sụp đổ, thiếu ngủ, sức đề kháng cũng yếu. Vậy, để tránh stress, thường ngày hãy tập cách vận hành phó giao cảm. Tóm lại, là học lấy cách thư giãn để tự chữa lành cơ thể mình.",
+    "highlights": [
+      {
+        "term": "要するに",
+        "reading": "",
+        "meaning": "tóm lại là · Dấu hiệu câu chốt ý chính toàn bài",
+        "kind": "grammar"
+      },
+      {
+        "term": "一方",
+        "reading": "",
+        "meaning": "mặt khác / trong khi đó · Mốc so sánh 2 mặt đối lập (cực A vs cực B)",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -1122,7 +1443,7 @@
           "意識的に自分の体をリラックスさせる方法を身につけておくといい"
         ],
         "correct_option": 4,
-        "explanation": "— 副交感神経を働かせる=リラックスして体を癒やす方法 → 4.\nB. Hiểu chủ trương (主張理解)\n主張理解 hỏi ý kiến/chủ trương xuyên suốt cả bài và lý do. Bài thường có kết cấu: nêu vấn đề → ví dụ → ý\nkiến; (có thể lặp một vòng nữa) → kết luận. Bắt được vài từ khóa lớn là gói được cả bài."
+        "explanation": "— 副交感神経を働かせる=リラックスして体を癒やす方法 → 4. B. Hiểu chủ trương (主張理解) 主張理解 hỏi ý kiến/chủ trương xuyên suốt cả bài và lý do. Bài thường có kết cấu: nêu vấn đề → ví dụ → ý kiến; (có thể lặp một vòng nữa) → kết luận. Bắt được vài từ khóa lớn là gói được cả bài."
       }
     ]
   },
@@ -1133,7 +1454,21 @@
     "source": "Tettei Training N1 読解",
     "title": "練習問題12 Chủ trương — Trách nhiệm xã hội của doanh nghiệp (CSR)",
     "passage": "企業の社会的責任（CSR）という言葉がある。企業組織が巨大化しグローバル化すればするほど、そ\nの社会的な影響力も大きくなるのだから、企業も社会の一員として責任を果たさなければならない\nと考えるのは当然のことだ。企業が規模を拡大できるほどの利益を上げられたとしたら、それは商\n品を購入してくれた消費者のおかげであり、利益がさらに増大したときは、消費者への恩返しとし\nて余剰利益を社会に還元する。このような社会貢献を実現する基になる考え方が企業の社会的責任\nである。このことは、現代の企業が、もはやただ単に自社の利益を追求するだけの組織ではないと\nいうことを意味している。むしろ徹底した「利益の追求」は、社会と矛盾を来すまでに至ってい\nて、利益を追求するあまり、法律に違反し、環境を汚染したり、消費期限を偽って販売したりする\n会社が後を絶たない。そんなことをすれば、いずれ発覚し、倒産に追いやられることはわかってい\nる。なのに、やめられない。会社が「利益を追求する」ための組織だと信じて疑わないからであ\nる。かといって、利益があり余っているからと、美術館や音楽ホールなど文化施設をやたらに造る\n企業もあるが、それが宣伝の効果を狙っただけのものであることも多く、決してほめられたことで\nはない。文化というものは一朝一夕に形成されるものではなく、長い時間をかけて築かれるものだ\nからだ。企業が誤解してはいけないのは、ここのところだ。大企業の中の人間はともすると自分た\nちが社会を作っていると勘違いしがちだが、企業の歴史などたかが知れている。企業はあくまでも\n社会の一員であるにすぎず、社会の長い歴史の中のほんの一部分でしかない。その社会の中で現に\n生きている人々とどのように関わるのか、どのようにして文化の一端を担うのか、そこに社会的責\n任が問われているのである。",
-    "translation": "Có một cụm từ là “trách nhiệm xã hội của doanh nghiệp (CSR)”. Tổ chức doanh nghiệp càng khổng lồ, càng\ntoàn cầu hóa thì sức ảnh hưởng xã hội càng lớn, nên nghĩ rằng doanh nghiệp cũng phải làm tròn trách nhiệm như\nmột thành viên của xã hội là điều đương nhiên. Nếu doanh nghiệp kiếm được lợi nhuận đủ để mở rộng quy mô, thì\nđó là nhờ người tiêu dùng đã mua sản phẩm; và khi lợi nhuận tăng thêm thì hoàn lại phần lợi dư cho xã hội như một\nsự đền đáp. Lối nghĩ làm nền cho việc đóng góp xã hội như thế chính là CSR. Điều này nghĩa là doanh nghiệp hiện đại\nkhông còn chỉ là tổ chức thuần túy mưu cầu lợi ích riêng. Trái lại, việc “mưu cầu lợi ích” đến cùng đã đến mức mâu\nthuẫn với xã hội; không ít công ty vì quá chạy theo lợi mà vi phạm pháp luật, gây ô nhiễm, hay gian dối hạn dùng để\nbán. Làm vậy thì sớm muộn bị phát giác, bị đẩy đến phá sản — biết vậy mà vẫn không bỏ được, vì tin chắc công ty là\ntổ chức để “mưu cầu lợi ích”. Mặt khác, cũng có doanh nghiệp thấy dư lợi thì xây bừa bảo tàng, hội trường âm nhạc,\nnhưng nhiều khi chỉ nhằm quảng cáo, chẳng đáng khen — bởi văn hóa không hình thành một sớm một chiều mà\nđược dựng nên qua thời gian dài. Chỗ doanh nghiệp không được hiểu lầm chính là ở đây. Người trong doanh nghiệp\nlớn dễ ngộ nhận rằng mình đang tạo nên xã hội, nhưng lịch sử của doanh nghiệp chẳng đáng là bao. Doanh nghiệp\nrốt cuộc chỉ là một thành viên của xã hội, chỉ là một phần nhỏ trong chiều dài lịch sử. Quan hệ ra sao với những con\nngười đang thực sự sống trong xã hội đó, gánh vác một phần văn hóa thế nào — trách nhiệm xã hội được đặt ra ở\nđó.",
+    "translation": "Có một cụm từ là “trách nhiệm xã hội của doanh nghiệp (CSR)”. Tổ chức doanh nghiệp càng khổng lồ, càng toàn cầu hóa thì sức ảnh hưởng xã hội càng lớn, nên nghĩ rằng doanh nghiệp cũng phải làm tròn trách nhiệm như một thành viên của xã hội là điều đương nhiên. Nếu doanh nghiệp kiếm được lợi nhuận đủ để mở rộng quy mô, thì đó là nhờ người tiêu dùng đã mua sản phẩm; và khi lợi nhuận tăng thêm thì hoàn lại phần lợi dư cho xã hội như một sự đền đáp. Lối nghĩ làm nền cho việc đóng góp xã hội như thế chính là CSR. Điều này nghĩa là doanh nghiệp hiện đại không còn chỉ là tổ chức thuần túy mưu cầu lợi ích riêng. Trái lại, việc “mưu cầu lợi ích” đến cùng đã đến mức mâu thuẫn với xã hội; không ít công ty vì quá chạy theo lợi mà vi phạm pháp luật, gây ô nhiễm, hay gian dối hạn dùng để bán. Làm vậy thì sớm muộn bị phát giác, bị đẩy đến phá sản — biết vậy mà vẫn không bỏ được, vì tin chắc công ty là tổ chức để “mưu cầu lợi ích”. Mặt khác, cũng có doanh nghiệp thấy dư lợi thì xây bừa bảo tàng, hội trường âm nhạc, nhưng nhiều khi chỉ nhằm quảng cáo, chẳng đáng khen — bởi văn hóa không hình thành một sớm một chiều mà được dựng nên qua thời gian dài. Chỗ doanh nghiệp không được hiểu lầm chính là ở đây. Người trong doanh nghiệp lớn dễ ngộ nhận rằng mình đang tạo nên xã hội, nhưng lịch sử của doanh nghiệp chẳng đáng là bao. Doanh nghiệp rốt cuộc chỉ là một thành viên của xã hội, chỉ là một phần nhỏ trong chiều dài lịch sử. Quan hệ ra sao với những con người đang thực sự sống trong xã hội đó, gánh vác một phần văn hóa thế nào — trách nhiệm xã hội được đặt ra ở đó.",
+    "highlights": [
+      {
+        "term": "むしろ",
+        "reading": "",
+        "meaning": "đúng hơn là / thà ~ còn hơn · Thể hiện sự lựa chọn/đánh giá nghiêng về vế sau",
+        "kind": "grammar"
+      },
+      {
+        "term": "だが",
+        "reading": "",
+        "meaning": "nhưng / tuy vậy · Mốc bẻ hướng sang phe đối lập / ý chính",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -1181,7 +1516,7 @@
           "社会的責任を果たすために、企業はまず国際化しなければならない"
         ],
         "correct_option": 3,
-        "explanation": "— Câu kết: 社会の中の人々・文化との関わり方に社会的責任が問われる → 3.\nBảng tra đáp án — Trường văn & Chủ trương\nĐề mẫu (例題)\nBài"
+        "explanation": "— Câu kết: 社会の中の人々・文化との関わり方に社会的責任が問われる → 3. Bảng tra đáp án — Trường văn & Chủ trương Đề mẫu (例題) Bài"
       }
     ]
   },
@@ -1192,7 +1527,21 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題1 Haiku & trợ từ (に vs を)",
     "passage": "「米洗う前に蛍が二つ三つ」——昔、まだ水道のなかったころ、初夏の夕刻、川の近くで、少女が\n米を洗っていたのだろう。ふと見ると、目の前に蛍が……という情景が浮かぶ。ところが、この俳句\nを示された江戸時代のある歌人は、「これでは蛍が死んでいることになる」「蛍が飛び交うようす\nを表すことができない」と言って、「米洗う前を蛍が二つ三つ」と直すべきだと批評したという。\n続く動詞を補うとわかりやすい。「前に蛍が(いる・落ちている)」／「前を蛍が(飛んでいる・飛び\n交っている)」。「に」という助詞は、ある一定の場所を指し示し、対象が静止しているようすを表\nす。「へ」は向かう方向を示すが、見ている自分の「前へ」到着したところで動きは止まってしま\nう。「で」も動作の行われる場所・空間が限定されてしまう。いずれも蛍の自由な飛翔を表現する\nことはかなわない。こうして四つを比較してみると、俳句として最も優れたものが（ ）であるこ\nとは自ずと明らかだろう。思春期の多感な少女が、薄暗い中、川の流れを前に、何か一心に思いつ\nめて米を洗っている。ふと目を上げると、きれいに光る蛍が二、三匹、飛び交って、空へ消えて行\nった。であれば、ここはどうしても（ ）でなければならぬ。日本人の言葉に対する美意識はこう\nして磨かれ、受け継がれているのであった。",
-    "translation": "“Vo gạo trước, đom đóm dăm ba con (米洗う前に蛍が二つ三つ)” — xưa, thời chưa có nước máy, chiều đầu\nhạ, bên bờ sông, có lẽ một thiếu nữ đang vo gạo. Chợt ngước lên, trước mắt là đom đóm… một khung cảnh hiện ra.\nThế nhưng, một ca nhân thời Edo khi xem bài haiku này đã phê: “Thế này hóa ra đom đóm chết rồi”, “không tả được\ncảnh đom đóm bay lượn”, và cho rằng nên sửa thành “米洗う前を蛍が二つ三つ”. Thêm động từ vào sẽ dễ thấy:\n“前に đom đóm (đậu/rơi)” / “前を đom đóm (đang bay/bay lượn)”. Trợ từ “に” chỉ một địa điểm cố định, thể hiện\nđối tượng đứng yên; “へ” chỉ hướng đi tới nhưng đến “trước mặt mình” là chuyển động dừng lại; “で” thì giới hạn\nkhông gian của động tác. Cả ba đều không tả được sự bay lượn tự do của đom đóm. So sánh cả bốn, cái xuất sắc\nnhất cho một bài haiku là ( ) thì tự nhiên đã rõ. Một thiếu nữ tuổi dậy thì đa cảm, trong ánh chạng vạng, bên dòng\nsông, đang vo gạo mà lòng đăm đăm nghĩ ngợi. Chợt ngước lên, vài ba con đom đóm lấp lánh bay lượn rồi khuất vào\ntrời — nếu vậy thì ở đây nhất định phải là ( ). Mỹ cảm của người Nhật với ngôn từ đã được mài giũa và truyền lại\nnhư thế đấy.",
+    "translation": "“Vo gạo trước, đom đóm dăm ba con (米洗う前に蛍が二つ三つ)” — xưa, thời chưa có nước máy, chiều đầu hạ, bên bờ sông, có lẽ một thiếu nữ đang vo gạo. Chợt ngước lên, trước mắt là đom đóm… một khung cảnh hiện ra. Thế nhưng, một ca nhân thời Edo khi xem bài haiku này đã phê: “Thế này hóa ra đom đóm chết rồi”, “không tả được cảnh đom đóm bay lượn”, và cho rằng nên sửa thành “米洗う前を蛍が二つ三つ”. Thêm động từ vào sẽ dễ thấy: “前に đom đóm (đậu/rơi)” / “前を đom đóm (đang bay/bay lượn)”. Trợ từ “に” chỉ một địa điểm cố định, thể hiện đối tượng đứng yên; “へ” chỉ hướng đi tới nhưng đến “trước mặt mình” là chuyển động dừng lại; “で” thì giới hạn không gian của động tác. Cả ba đều không tả được sự bay lượn tự do của đom đóm. So sánh cả bốn, cái xuất sắc nhất cho một bài haiku là ( ) thì tự nhiên đã rõ. Một thiếu nữ tuổi dậy thì đa cảm, trong ánh chạng vạng, bên dòng sông, đang vo gạo mà lòng đăm đăm nghĩ ngợi. Chợt ngước lên, vài ba con đom đóm lấp lánh bay lượn rồi khuất vào trời — nếu vậy thì ở đây nhất định phải là ( ). Mỹ cảm của người Nhật với ngôn từ đã được mài giũa và truyền lại như thế đấy.",
+    "highlights": [
+      {
+        "term": "ところが",
+        "reading": "",
+        "meaning": "thế nhưng / tuy nhiên · Bẻ hướng bất ngờ — chú ý nội dung phía sau",
+        "kind": "grammar"
+      },
+      {
+        "term": "前を",
+        "reading": "",
+        "meaning": "Cụm từ khóa / căn cứ thầy cô chú ý trong hướng dẫn giải",
+        "kind": "note"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -1251,7 +1600,27 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題2 Chính trị & tiếng Nhật mơ hồ",
     "passage": "国を代表する首相が、退陣要求を受け、やむを得ず「一定のめどが付いた段階で若い世代への引き\n継ぎを果たす」と公表したにもかかわらず、後から、自らの発言について「辞任表明をした覚えは\nない」と態度を一転させたための大混乱を招いたのは、つい昨年のことである。前首相が直接首相\nに辞任を促し、合意を得て覚え書きを交わしたにもかかわらず、その文面に「辞任」の2字がなかっ\nたために起きたことであった。さらに、この首相は、「一定のめどが付くまで」というあいまいな\n言葉を盾に、首相在任期間の引き延ばしを図った。前首相は交渉の席で、辞任の時期については\n「国政での重要な二つの案件を解決した段階で」と明確に断っていたし、首相もそれに異を唱えな\nかった。両者の間では、「一定のめど」とはそういう意味だった。にもかかわらず、首相は後に、\nその解釈を自分の都合のいいように変えてしまったのである。これもあいまいな表現を好んで使\nい、明確に断言することを嫌う日本人の国民性が引き起こしたものではなかろうか。欧米のような\n契約社会では、起こり得ないことである。個人の性格の問題だとする解釈も成り立つかもしれない\nが、それよりは、同じ日本人だから起きたことと考えるほうが事実に近いだろう。それにしても、\n同じ日本人が日本人の性格を利用して相手を騙すような社会になってしまったことを象徴している\nようで、暗い気持ちになる。若い世代がこれをどう受け止めたか気になるところである。",
-    "translation": "Việc một vị thủ tướng đại diện quốc gia, bị đòi từ chức, đành công bố “sẽ bàn giao cho thế hệ trẻ khi đã có một\ntriển vọng nhất định (一定のめど)”, thế mà sau đó lại lật ngược thái độ, bảo “tôi không nhớ mình đã tuyên bố từ\nchức”, gây đại loạn — mới xảy ra năm ngoái. Dù cựu thủ tướng đã trực tiếp thúc thủ tướng từ chức, đạt đồng thuận\nvà trao đổi văn bản ghi nhớ, nhưng vì trong văn bản ấy thiếu hai chữ “từ chức” nên sự việc mới xảy ra. Hơn nữa, vị\nthủ tướng này lấy cụm từ mơ hồ “cho đến khi có triển vọng nhất định” làm lá chắn để kéo dài nhiệm kỳ. Tại bàn đàm\nphán, cựu thủ tướng đã nói rõ về thời điểm từ chức là “khi giải quyết xong hai vấn đề quốc chính quan trọng”, và\nthủ tướng cũng không phản đối. Giữa hai người, “một triển vọng nhất định” nghĩa là như thế. Vậy mà sau đó thủ\ntướng đổi cách hiểu theo hướng có lợi cho mình. Phải chăng đây cũng do quốc dân tính của người Nhật — thích\ndùng cách nói mơ hồ, ngại khẳng định dứt khoát — gây ra? Ở xã hội hợp đồng như Âu-Mỹ thì không thể xảy ra. Có\nthể lý giải là do tính cách cá nhân, nhưng nghĩ rằng “vì cùng là người Nhật nên mới xảy ra” thì gần sự thật hơn. Dẫu\nvậy, nó như biểu tượng cho việc xã hội đã thành nơi người Nhật lợi dụng chính tính cách người Nhật để lừa nhau,\nkhiến lòng nặng trĩu. Không rõ thế hệ trẻ tiếp nhận điều này ra sao.",
+    "translation": "Việc một vị thủ tướng đại diện quốc gia, bị đòi từ chức, đành công bố “sẽ bàn giao cho thế hệ trẻ khi đã có một triển vọng nhất định (一定のめど)”, thế mà sau đó lại lật ngược thái độ, bảo “tôi không nhớ mình đã tuyên bố từ chức”, gây đại loạn — mới xảy ra năm ngoái. Dù cựu thủ tướng đã trực tiếp thúc thủ tướng từ chức, đạt đồng thuận và trao đổi văn bản ghi nhớ, nhưng vì trong văn bản ấy thiếu hai chữ “từ chức” nên sự việc mới xảy ra. Hơn nữa, vị thủ tướng này lấy cụm từ mơ hồ “cho đến khi có triển vọng nhất định” làm lá chắn để kéo dài nhiệm kỳ. Tại bàn đàm phán, cựu thủ tướng đã nói rõ về thời điểm từ chức là “khi giải quyết xong hai vấn đề quốc chính quan trọng”, và thủ tướng cũng không phản đối. Giữa hai người, “một triển vọng nhất định” nghĩa là như thế. Vậy mà sau đó thủ tướng đổi cách hiểu theo hướng có lợi cho mình. Phải chăng đây cũng do quốc dân tính của người Nhật — thích dùng cách nói mơ hồ, ngại khẳng định dứt khoát — gây ra? Ở xã hội hợp đồng như Âu-Mỹ thì không thể xảy ra. Có thể lý giải là do tính cách cá nhân, nhưng nghĩ rằng “vì cùng là người Nhật nên mới xảy ra” thì gần sự thật hơn. Dẫu vậy, nó như biểu tượng cho việc xã hội đã thành nơi người Nhật lợi dụng chính tính cách người Nhật để lừa nhau, khiến lòng nặng trĩu. Không rõ thế hệ trẻ tiếp nhận điều này ra sao.",
+    "highlights": [
+      {
+        "term": "にもかかわらず",
+        "reading": "",
+        "meaning": "mặc dù / bất chấp · Ngữ pháp nghịch tiếp mạnh — trọng tâm nằm ở vế sau",
+        "kind": "grammar"
+      },
+      {
+        "term": "辞任",
+        "reading": "",
+        "meaning": "Cụm từ khóa / căn cứ thầy cô chú ý trong hướng dẫn giải",
+        "kind": "note"
+      },
+      {
+        "term": "重要な二つの案件を解決した段階で",
+        "reading": "",
+        "meaning": "Cụm từ khóa / căn cứ thầy cô chú ý trong hướng dẫn giải",
+        "kind": "note"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -1310,7 +1679,15 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題3 Nhân viên thư viện “Trả sách à?”",
     "passage": "私がよく利用する図書館でのこと。前は市民の中から選ばれた年配の人が利用者の対応をしていた\nのですが、最近、職員が替わり、ユニホームを着て、てきぱきと仕事をこなすようになりました。\n言葉づかいも統一され、一応プロとして仕事をしているのが伝わってきて、好感を持てました。と\nころが、ある日、私が借りた本を返しにカウンターの前に立ち、本を差し出すと、若い男性職員が\n「返却ですか？」と言うのでした。私は一瞬答えに詰まりました。カウンターは入口のすぐそば\nで、行列もなく、私は外から入って来て、だれもいないカウンターの前に立ったのです。細かいこ\nとですが、それがずっと引っかかっていました。観察してみると、あんな聞き方をするのはその若\nい職員だけで、しかも本と一緒に利用カードを出さない人に対しては、一様に「返却ですか？」と\n聞くことがわかりました。すごくまじめで、だれに対しても同じ言葉を口にしています。きっと最\n初に業務の説明を受けたときに、「利用者がカウンターの前に立ったら、貸し出しか、返却か、確\n認すること」と教えられたのでしょう。彼はそれを忠実に守っているだけなのでしょう。そう思う\nと、そんな些細なことにどうして自分は引っかかったのかと反省です。他人のちょっとした態度に\n不愉快な思いをするのは、自分に他人の事情をおしはかる心のゆとりがないからではないか、と。\n人は皆それぞれの事情を抱えて生きている、それを忘れないようにしたいものです。",
-    "translation": "Chuyện ở thư viện tôi hay tới. Trước kia người tiếp khách là những vị lớn tuổi được chọn từ dân trong vùng,\nnhưng gần đây nhân viên đổi mới: mặc đồng phục, làm việc nhanh nhẹn, lời lẽ nhất quán, ra dáng làm chuyên nghiệp,\nkhiến tôi có thiện cảm. Thế nhưng một hôm, khi tôi trả sách, đứng trước quầy chìa sách ra, một nam nhân viên trẻ\nhỏi “Trả sách ạ?”. Tôi khựng lại một thoáng. Quầy ngay sát cửa vào, không có ai xếp hàng, tôi từ ngoài đi vào và đứng\ntrước quầy trống không. Chuyện nhỏ, nhưng cứ lấn cấn trong tôi mãi. Quan sát thì thấy chỉ mình cậu nhân viên trẻ\nấy hỏi kiểu đó, và với những ai không đưa thẻ cùng sách thì cậu đều hỏi “Trả sách ạ?”. Cậu rất nghiêm túc, với ai\ncũng nói đúng câu ấy. Hẳn là lúc được hướng dẫn công việc, cậu được dạy “khi khách đứng trước quầy thì xác nhận\nlà mượn hay trả”, và cậu chỉ đang tuân thủ trung thành thôi. Nghĩ vậy, tôi tự vấn sao mình lại lấn cấn vì chuyện cỏn\ncon thế. Chuyện khó chịu vì thái độ nhỏ nhặt của người khác, phải chăng vì bản thân tôi thiếu sự thư thái trong lòng\nđể suy xét hoàn cảnh của người ta? Ai cũng sống với hoàn cảnh riêng — tôi muốn đừng quên điều đó.",
+    "translation": "Chuyện ở thư viện tôi hay tới. Trước kia người tiếp khách là những vị lớn tuổi được chọn từ dân trong vùng, nhưng gần đây nhân viên đổi mới: mặc đồng phục, làm việc nhanh nhẹn, lời lẽ nhất quán, ra dáng làm chuyên nghiệp, khiến tôi có thiện cảm. Thế nhưng một hôm, khi tôi trả sách, đứng trước quầy chìa sách ra, một nam nhân viên trẻ hỏi “Trả sách ạ?”. Tôi khựng lại một thoáng. Quầy ngay sát cửa vào, không có ai xếp hàng, tôi từ ngoài đi vào và đứng trước quầy trống không. Chuyện nhỏ, nhưng cứ lấn cấn trong tôi mãi. Quan sát thì thấy chỉ mình cậu nhân viên trẻ ấy hỏi kiểu đó, và với những ai không đưa thẻ cùng sách thì cậu đều hỏi “Trả sách ạ?”. Cậu rất nghiêm túc, với ai cũng nói đúng câu ấy. Hẳn là lúc được hướng dẫn công việc, cậu được dạy “khi khách đứng trước quầy thì xác nhận là mượn hay trả”, và cậu chỉ đang tuân thủ trung thành thôi. Nghĩ vậy, tôi tự vấn sao mình lại lấn cấn vì chuyện cỏn con thế. Chuyện khó chịu vì thái độ nhỏ nhặt của người khác, phải chăng vì bản thân tôi thiếu sự thư thái trong lòng để suy xét hoàn cảnh của người ta? Ai cũng sống với hoàn cảnh riêng — tôi muốn đừng quên điều đó.",
+    "highlights": [
+      {
+        "term": "に対して",
+        "reading": "",
+        "meaning": "đối với / trái với · Chỉ đối tượng hoặc sự đối lập",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -1369,7 +1746,21 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題4 Chủ nghĩa tư bản & “vốn văn hóa”",
     "passage": "資本というと、すぐに余ったお金すなわち財力を思い浮かべるが、それは資本主義経済が利益の追\n求しか目的としていないからである。かつては、「アメリカン・ドリーム」といって、だれもが一\n攫千金を夢見てアメリカへ渡ったものだった。それが今では、いくら時が経っても、夢をかなえら\nれるのはたった1%の人だけで、あとの99%は貧しいままだということがわかってしまった。1%の\n人の夢のために、あとの99%の人々が利用されるのが、アメリカ型の資本主義制度である。なぜか\nと言えば、資本を単なるお金と考え、利益だけを追求する社会では、結局、一部の富裕層の利益が\n増大するばかりで、社会の富は偏る一方で、平等に分配されないからだ。これに対し、人々が地域\n社会で長い時間をかけて無意識に産出し受け継いできた文化こそが資本であるという考え方があ\nる。例えばある地域に、大資本が手がける日本酒の工場と、代々受け継がれてきた造り酒屋がある\nとしよう。大量生産大量消費で薄利多売しか方法のない工場では、価格競争で他社に負ければ、い\nずれ工場閉鎖は免れない。それに引き換え、その地域ならではの自然が産み出した材料を使い、磨\nき上げられた伝統の技術で造りだした世界に唯一の酒は、海外でも有名になるかもしれない。価格\nは高くても注文が途切れず、安定した生産を続けられる。その地域の自然と文化が商品を生み出す\nことを知っているからだ。そうして、味の追求は進み、商品の価値は高められ、労働の質も、生活\nの質も高まるのである。",
-    "translation": "Nói đến “vốn (tư bản)”, người ta nghĩ ngay đến tiền dư, tức tài lực — bởi kinh tế tư bản chủ nghĩa chỉ lấy mưu\ncầu lợi nhuận làm mục đích. Xưa, có cái gọi là “Giấc mơ Mỹ”, ai cũng mộng một bước làm giàu mà sang Mỹ. Nay thì\nrõ: dù bao lâu, người thực hiện được giấc mơ chỉ 1%, còn 99% vẫn nghèo. Vì giấc mơ của 1% mà 99% còn lại bị lợi\ndụng — đó là chế độ tư bản kiểu Mỹ. Vì sao? Vì trong xã hội coi vốn chỉ là tiền và chỉ chạy theo lợi nhuận, rốt cuộc\nchỉ lợi ích của một nhóm giàu tăng lên, của cải xã hội lệch mãi, không được phân phối công bằng. Ngược lại, có quan\nđiểm cho rằng chính văn hóa mà cộng đồng địa phương vô thức tạo ra và kế thừa qua thời gian dài mới là vốn. Ví\ndụ, ở một vùng có nhà máy rượu sake do đại tư bản làm và một xưởng rượu gia truyền. Nhà máy sản xuất – tiêu thụ\nđại trà, chỉ bán rẻ lời mỏng, thua cạnh tranh giá thì sớm muộn đóng cửa. Trái lại, thứ rượu độc nhất vô nhị làm từ\nnguyên liệu do thiên nhiên riêng của vùng và kỹ thuật truyền thống mài giũa, có thể nổi tiếng cả ở nước ngoài; giá\ncao mà đơn không dứt, sản xuất ổn định — vì họ biết chính thiên nhiên và văn hóa của vùng làm ra sản phẩm. Nhờ\nđó, việc theo đuổi hương vị tiến xa, giá trị sản phẩm được nâng lên, và cả chất lượng lao động lẫn chất lượng sống\nđều tăng.",
+    "translation": "Nói đến “vốn (tư bản)”, người ta nghĩ ngay đến tiền dư, tức tài lực — bởi kinh tế tư bản chủ nghĩa chỉ lấy mưu cầu lợi nhuận làm mục đích. Xưa, có cái gọi là “Giấc mơ Mỹ”, ai cũng mộng một bước làm giàu mà sang Mỹ. Nay thì rõ: dù bao lâu, người thực hiện được giấc mơ chỉ 1%, còn 99% vẫn nghèo. Vì giấc mơ của 1% mà 99% còn lại bị lợi dụng — đó là chế độ tư bản kiểu Mỹ. Vì sao? Vì trong xã hội coi vốn chỉ là tiền và chỉ chạy theo lợi nhuận, rốt cuộc chỉ lợi ích của một nhóm giàu tăng lên, của cải xã hội lệch mãi, không được phân phối công bằng. Ngược lại, có quan điểm cho rằng chính văn hóa mà cộng đồng địa phương vô thức tạo ra và kế thừa qua thời gian dài mới là vốn. Ví dụ, ở một vùng có nhà máy rượu sake do đại tư bản làm và một xưởng rượu gia truyền. Nhà máy sản xuất – tiêu thụ đại trà, chỉ bán rẻ lời mỏng, thua cạnh tranh giá thì sớm muộn đóng cửa. Trái lại, thứ rượu độc nhất vô nhị làm từ nguyên liệu do thiên nhiên riêng của vùng và kỹ thuật truyền thống mài giũa, có thể nổi tiếng cả ở nước ngoài; giá cao mà đơn không dứt, sản xuất ổn định — vì họ biết chính thiên nhiên và văn hóa của vùng làm ra sản phẩm. Nhờ đó, việc theo đuổi hương vị tiến xa, giá trị sản phẩm được nâng lên, và cả chất lượng lao động lẫn chất lượng sống đều tăng.",
+    "highlights": [
+      {
+        "term": "すなわち",
+        "reading": "",
+        "meaning": "tức là / nói cách khác · Từ nối giải thích lại — vế sau diễn giải rõ vế trước",
+        "kind": "grammar"
+      },
+      {
+        "term": "一方",
+        "reading": "",
+        "meaning": "mặt khác / trong khi đó · Mốc so sánh 2 mặt đối lập (cực A vs cực B)",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -1428,7 +1819,33 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題5 Fukushima & “chủ nghĩa quy giản”",
     "passage": "福島原子力発電所の事故の原因について、結局は津波による電源喪失が挙げられているようだが、\nこのように巨大で複雑な施設で起きた事故をたった一つの原因で説明しようとすることに土台無理\nがある。そこには巨大で複雑な人間組織も関わっているからだ。ところが現実には利権の絡んだ政\n治的な判断に左右され、原因を一つだけに絞り、その解決策を示すことで安全を訴え、原発の再稼\n働に加担する科学者が現れる。もはや科学的真実の究明とは無縁の話になってしまう。①これでは\n科学とは言えない。事故の要因は複雑に絡み合っている。地震で外部電源の鉄塔が倒れ、津波で非\n常用電源も喪失し、原子炉内に破断が生じ、電力会社と現場の連携不足もあった。何よりも、以前\nから津波による事故の可能性を指摘されていたにもかかわらず対処して来なかった、という人為的\nなミスも原因の一つだ。要するに、このような複雑系の事故は、システムの問題なのであって、そ\nれに対処しない限り、問題は解決されない。これは健康・医療の問題でも同様である。心臓病のよ\nうな慢性の病気に関しては、サプリメントのような単一のビタミンやミネラルによる健康効果は認\nめられていない。これに対し、野菜中心の食習慣に変えることで顕著な効果が科学的に証明されて\nいる。野菜をわざわざ栄養素に分解して特定の物質だけを摂取するのでなく、野菜をまるごと食べ\nることが大事なのであって、単独の栄養素が病気に与える効果を研究することなどほとんど意味を\n持たない。いずれも、全体の状況をシステムとして捉え追究することを忘れた②要素還元主義が、\n事態の混乱を招いているということである。",
-    "translation": "Về nguyên nhân sự cố nhà máy điện hạt nhân Fukushima, rốt cuộc người ta nêu là mất nguồn điện do sóng\nthần; nhưng cố giải thích một sự cố ở cơ sở khổng lồ, phức tạp như thế bằng chỉ MỘT nguyên nhân thì về căn bản\nđã vô lý, vì trong đó còn có cả tổ chức con người khổng lồ, phức tạp dính líu. Thế nhưng thực tế, bị chi phối bởi phán\nđoán chính trị vướng lợi ích, có những nhà khoa học chốt nguyên nhân vào đúng một cái, đưa ra giải pháp cho cái\nđó để kêu gọi “an toàn” và tiếp tay cho việc tái vận hành nhà máy. Chuyện đã thành vô can với việc truy tìm sự thật\nkhoa học. ①Thế này thì không gọi là khoa học được. Các yếu tố của sự cố đan xen phức tạp: động đất làm đổ cột\nđiện ngoài, sóng thần làm mất nguồn khẩn cấp, lò phản ứng nứt vỡ, công ty điện và hiện trường phối hợp kém. Hơn\nhết, dù trước đó đã bị cảnh báo khả năng sự cố do sóng thần mà không xử lý — sai sót do con người cũng là một\nnguyên nhân. Tóm lại, sự cố kiểu hệ phức tạp như thế là vấn đề của HỆ THỐNG; chừng nào chưa xử lý điều đó thì\nvấn đề không giải quyết được. Với sức khỏe – y tế cũng vậy: với bệnh mạn như tim mạch, chưa có bằng chứng về\nhiệu quả của từng vitamin/khoáng đơn lẻ kiểu thực phẩm chức năng; ngược lại, đổi sang thói quen ăn nhiều rau thì\nhiệu quả rõ rệt được khoa học chứng minh. Điều quan trọng là ăn cả cây rau, chứ không phải tách rau thành dưỡng\nchất rồi chỉ nạp một chất; nghiên cứu hiệu quả của từng dưỡng chất đơn lẻ với bệnh gần như vô nghĩa. Cả hai đều\ncho thấy ②chủ nghĩa quy giản (要素還元主義) — quên nắm bắt toàn cục như một hệ thống — đang gây ra sự hỗn\nloạn.",
+    "translation": "Về nguyên nhân sự cố nhà máy điện hạt nhân Fukushima, rốt cuộc người ta nêu là mất nguồn điện do sóng thần; nhưng cố giải thích một sự cố ở cơ sở khổng lồ, phức tạp như thế bằng chỉ MỘT nguyên nhân thì về căn bản đã vô lý, vì trong đó còn có cả tổ chức con người khổng lồ, phức tạp dính líu. Thế nhưng thực tế, bị chi phối bởi phán đoán chính trị vướng lợi ích, có những nhà khoa học chốt nguyên nhân vào đúng một cái, đưa ra giải pháp cho cái đó để kêu gọi “an toàn” và tiếp tay cho việc tái vận hành nhà máy. Chuyện đã thành vô can với việc truy tìm sự thật khoa học. ①Thế này thì không gọi là khoa học được. Các yếu tố của sự cố đan xen phức tạp: động đất làm đổ cột điện ngoài, sóng thần làm mất nguồn khẩn cấp, lò phản ứng nứt vỡ, công ty điện và hiện trường phối hợp kém. Hơn hết, dù trước đó đã bị cảnh báo khả năng sự cố do sóng thần mà không xử lý — sai sót do con người cũng là một nguyên nhân. Tóm lại, sự cố kiểu hệ phức tạp như thế là vấn đề của HỆ THỐNG; chừng nào chưa xử lý điều đó thì vấn đề không giải quyết được. Với sức khỏe – y tế cũng vậy: với bệnh mạn như tim mạch, chưa có bằng chứng về hiệu quả của từng vitamin/khoáng đơn lẻ kiểu thực phẩm chức năng; ngược lại, đổi sang thói quen ăn nhiều rau thì hiệu quả rõ rệt được khoa học chứng minh. Điều quan trọng là ăn cả cây rau, chứ không phải tách rau thành dưỡng chất rồi chỉ nạp một chất; nghiên cứu hiệu quả của từng dưỡng chất đơn lẻ với bệnh gần như vô nghĩa. Cả hai đều cho thấy ②chủ nghĩa quy giản (要素還元主義) — quên nắm bắt toàn cục như một hệ thống — đang gây ra sự hỗn loạn.",
+    "highlights": [
+      {
+        "term": "にもかかわらず",
+        "reading": "",
+        "meaning": "mặc dù / bất chấp · Ngữ pháp nghịch tiếp mạnh — trọng tâm nằm ở vế sau",
+        "kind": "grammar"
+      },
+      {
+        "term": "要するに",
+        "reading": "",
+        "meaning": "tóm lại là · Dấu hiệu câu chốt ý chính toàn bài",
+        "kind": "grammar"
+      },
+      {
+        "term": "ところが",
+        "reading": "",
+        "meaning": "thế nhưng / tuy nhiên · Bẻ hướng bất ngờ — chú ý nội dung phía sau",
+        "kind": "grammar"
+      },
+      {
+        "term": "だが",
+        "reading": "",
+        "meaning": "nhưng / tuy vậy · Mốc bẻ hướng sang phe đối lập / ý chính",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -1487,7 +1904,33 @@
     "source": "Tettei Training N1 読解",
     "title": "復習問題6 Chết não & hiến tạng",
     "passage": "医療技術の発達は、事故で脳死状態になった者からの臓器移植を可能にした。ここで、①「脳死」\nという新たな死の定義が必要となったのである。もともと死の定義とされていたのは、心臓の鼓動\nの停止、肺呼吸の停止、瞳孔の反応がなくなることの三つであった。ところが科学の発達により、\n心臓も呼吸も人工的に動かすことが可能となり、いわゆる植物状態で延命できるようになった。そ\nこで、不可逆的な脳機能の停止をもって脳死とする新しい死の概念が生まれた。脳だけは代替が利\nかないからである。では、その「死」とは一体だれのものなのか。医療現場ではすぐ答えが出る。\n移植する臓器の所有者である本人の②「自己の死」なのだ、と。自分自身を認識し判断する「自\n己」が消えてなくなることが「死」なのだ、と。ところが、一人の人が死ねば、そのそばには必\nず、その死を悲しむ家族の存在がある。たとえ脳が死んだとしても、愛する人の体がそこにあっ\nて、あたたかい血が流れている以上、それを「死」とは受け止められない人たちがいる。この家族\nの心情を、科学と法律で割り切るわけにはいかない。「脳死＝自己の消失」ではあっても、「自己\nの消失＝人の死」ではない。そう考えると、脳死を死と直結するような考え方は、あまりにも「自\n己」中心的な考えのように思える。たとえ脳死と判定されても、その人の意思はドナーカードとし\nて言葉として存在している。その意思が、それを受け入れた家族の意思を伴って臓器を提供するの\nであり、その意思は臓器として存在し続ける。そう考えなければ、脳死と判定された瞬間、その体\nは商品として値段が付けられ取り引きされることになる。そんなことは人としてあってはならない\nことだろう。",
-    "translation": "Sự phát triển của y học đã khiến việc cấy ghép tạng từ người rơi vào chết não do tai nạn trở nên khả thi. Ở đây,\n①định nghĩa mới về cái chết gọi là “chết não” trở nên cần thiết. Vốn dĩ, ba tiêu chí định nghĩa cái chết là: tim ngừng\nđập, phổi ngừng thở, đồng tử mất phản ứng. Nhưng nhờ khoa học phát triển, tim và hô hấp đều có thể vận hành\nnhân tạo, người ta duy trì được sự sống ở trạng thái “thực vật”. Do đó, khái niệm chết mới ra đời: lấy việc ngừng\nchức năng não không thể đảo ngược làm “chết não” — vì chỉ riêng não là không thể thay thế. Vậy, cái “chết” ấy rốt\ncuộc là của ai? Ở hiện trường y tế thì có ngay đáp án: đó là ②“cái chết của bản ngã (自己の死)” của chính người sở\nhữu tạng được cấy ghép — rằng cái “bản ngã” nhận thức và phán đoán về chính mình biến mất chính là “chết”.\nNhưng, một người chết đi thì bên cạnh luôn có gia đình đau buồn. Dù não đã chết, chừng nào thân thể người thân\nyêu còn đó, máu ấm còn chảy, thì vẫn có những người không thể chấp nhận đó là “cái chết”. Tâm tình của gia đình\nnày không thể phân định dứt khoát chỉ bằng khoa học và luật pháp. “Chết não = mất bản ngã” thì đúng, nhưng “mất\nbản ngã = cái chết của con người” thì không. Nghĩ vậy, cách quan niệm gắn thẳng chết não với cái chết dường như\nquá “lấy bản ngã làm trung tâm”. Dù bị phán chết não, ý nguyện của người đó vẫn tồn tại dưới dạng ngôn từ trên\nthẻ hiến tạng. Chính ý nguyện đó, cùng với ý nguyện của gia đình đã chấp nhận nó, hiến tặng tạng; và ý nguyện ấy\ntiếp tục tồn tại dưới hình hài của tạng hiến. Nếu không nghĩ vậy, thì ngay khoảnh khắc bị phán chết não, thân thể ấy\nsẽ bị gắn giá như hàng hóa và đem giao dịch. Điều đó, với tư cách con người, lẽ ra không được phép xảy ra.",
+    "translation": "Sự phát triển của y học đã khiến việc cấy ghép tạng từ người rơi vào chết não do tai nạn trở nên khả thi. Ở đây, ①định nghĩa mới về cái chết gọi là “chết não” trở nên cần thiết. Vốn dĩ, ba tiêu chí định nghĩa cái chết là: tim ngừng đập, phổi ngừng thở, đồng tử mất phản ứng. Nhưng nhờ khoa học phát triển, tim và hô hấp đều có thể vận hành nhân tạo, người ta duy trì được sự sống ở trạng thái “thực vật”. Do đó, khái niệm chết mới ra đời: lấy việc ngừng chức năng não không thể đảo ngược làm “chết não” — vì chỉ riêng não là không thể thay thế. Vậy, cái “chết” ấy rốt cuộc là của ai? Ở hiện trường y tế thì có ngay đáp án: đó là ②“cái chết của bản ngã (自己の死)” của chính người sở hữu tạng được cấy ghép — rằng cái “bản ngã” nhận thức và phán đoán về chính mình biến mất chính là “chết”. Nhưng, một người chết đi thì bên cạnh luôn có gia đình đau buồn. Dù não đã chết, chừng nào thân thể người thân yêu còn đó, máu ấm còn chảy, thì vẫn có những người không thể chấp nhận đó là “cái chết”. Tâm tình của gia đình này không thể phân định dứt khoát chỉ bằng khoa học và luật pháp. “Chết não = mất bản ngã” thì đúng, nhưng “mất bản ngã = cái chết của con người” thì không. Nghĩ vậy, cách quan niệm gắn thẳng chết não với cái chết dường như quá “lấy bản ngã làm trung tâm”. Dù bị phán chết não, ý nguyện của người đó vẫn tồn tại dưới dạng ngôn từ trên thẻ hiến tạng. Chính ý nguyện đó, cùng với ý nguyện của gia đình đã chấp nhận nó, hiến tặng tạng; và ý nguyện ấy tiếp tục tồn tại dưới hình hài của tạng hiến. Nếu không nghĩ vậy, thì ngay khoảnh khắc bị phán chết não, thân thể ấy sẽ bị gắn giá như hàng hóa và đem giao dịch. Điều đó, với tư cách con người, lẽ ra không được phép xảy ra.",
+    "highlights": [
+      {
+        "term": "わけにはいかない",
+        "reading": "",
+        "meaning": "không thể (vì lý do xã hội/đạo đức) · Ngữ pháp N2/N1 chỉ sự không thể làm",
+        "kind": "grammar"
+      },
+      {
+        "term": "ところが",
+        "reading": "",
+        "meaning": "thế nhưng / tuy nhiên · Bẻ hướng bất ngờ — chú ý nội dung phía sau",
+        "kind": "grammar"
+      },
+      {
+        "term": "いわゆる",
+        "reading": "",
+        "meaning": "cái gọi là · Báo hiệu sắp giải thích/định nghĩa thuật ngữ",
+        "kind": "grammar"
+      },
+      {
+        "term": "自己",
+        "reading": "",
+        "meaning": "Cụm từ khóa / căn cứ thầy cô chú ý trong hướng dẫn giải",
+        "kind": "note"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -1535,7 +1978,7 @@
           "脳死と判定され臓器を移植した後も、本人の意思は存在し続ける"
         ],
         "correct_option": 2,
-        "explanation": "— 「自己の消失＝人の死」ではない、脳死を死と直結する考えは自己中心的 → 2.\nBảng tra đáp án — Trường văn & Chủ trương (復習 1–6)\nBài"
+        "explanation": "— 「自己の消失＝人の死」ではない、脳死を死と直結する考えは自己中心的 → 2. Bảng tra đáp án — Trường văn & Chủ trương (復習 1–6) Bài"
       }
     ]
   },
@@ -1547,6 +1990,26 @@
     "title": "例題13 Giáo dục tiếng Anh ở tiểu học",
     "passage": "文章 A\n外国語を学ぶことは大切である。国際社会では、違った国の人々とコミュニケーションし、文化を理解\nするだけでなく、その過程で、わたしたちの文化や価値観が相対的なものであることを認識させられる\nからだ。とはいえ、まだ自国語の教育も十分になされていない段階で、英語を義務教育として学ばせる\nことに意義があるかというと、はなはだ疑問である。中学、高校の6年間を要しても、なかなか英語を身\nにつけられないのが日本人である。6年間かけて覚えられないなら、さらに前の段階からというのは、ど\nうなのか。長ければいいというものではないだろう。そこには教える側の不備を問う視点が欠けている\nように思える。\nDịch A: Học ngoại ngữ là điều quan trọng. Bởi trong xã hội quốc tế, ta không chỉ giao tiếp với người nước khác và hiểu văn\nhóa họ, mà trong quá trình đó còn buộc phải nhận ra văn hóa và giá trị quan của mình chỉ là tương đối. Tuy vậy, khi giáo\ndục tiếng mẹ đẻ còn chưa đầy đủ mà đã bắt học tiếng Anh như môn bắt buộc thì có ý nghĩa hay không, tôi rất nghi ngờ.\nNgười Nhật dù mất 6 năm cấp hai, cấp ba vẫn khó thạo tiếng Anh. Nếu 6 năm chưa nhớ nổi thì bắt đầu sớm hơn nữa liệu\ncó ổn? Dài đâu hẳn là tốt. Ở đó dường như thiếu góc nhìn xét đến sự bất cập của phía người dạy.\n文章 B\n本来、言語というものは、生活の中で自然に身についていくものだ。ただ、その外国語の習得は大人に\n比べて子どものほうがはるかに早い。子どもは遊びを通して言葉を覚えていくからで、そういう意味で\nは、小学校に上がる前から子どもに英語を体験させようとするのは自然なことだと言える。むしろ小学\n校に上がってからでは遅いくらいで、頭の柔軟な子どもの時期に身につけた言葉は忘れることもないだ\nろう。これからも国際化が進み、特に日本人にとっては英語の習得は避けられないのだから、それを教\nえるのは早ければ早いほどいいだろう。\nDịch B: Vốn dĩ ngôn ngữ là thứ tự nhiên thấm vào trong đời sống. Có điều, việc học ngoại ngữ thì trẻ con nhanh hơn hẳn\nngười lớn, vì trẻ học từ qua chơi đùa; theo nghĩa đó, cho trẻ trải nghiệm tiếng Anh từ trước khi vào tiểu học là điều tự\nnhiên. Thậm chí lên tiểu học mới học là hơi muộn; ngôn ngữ học được ở thời trẻ con đầu óc mềm dẻo thì cũng khó quên.\nToàn cầu hóa còn tiến tới, riêng với người Nhật thì học tiếng Anh là điều không tránh khỏi, nên dạy càng sớm càng tốt.",
     "translation": "",
+    "highlights": [
+      {
+        "term": "とはいえ",
+        "reading": "",
+        "meaning": "tuy nói vậy nhưng · Nhượng bộ vế trước, nhấn mạnh vế sau",
+        "kind": "grammar"
+      },
+      {
+        "term": "むしろ",
+        "reading": "",
+        "meaning": "đúng hơn là / thà ~ còn hơn · Thể hiện sự lựa chọn/đánh giá nghiêng về vế sau",
+        "kind": "grammar"
+      },
+      {
+        "term": "にとって",
+        "reading": "",
+        "meaning": "đối với (lập trường) · Xác định góc nhìn/chủ thể được đề cập",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -1570,7 +2033,7 @@
           "外国語学習は幼児期が最も適している。"
         ],
         "correct_option": 2,
-        "explanation": "— A: 英語学習は大切/避けられない; B: 習得は避けられない → cả hai thấy cần thiết cao (2). (①chỉ A,\n③④ chỉ B)"
+        "explanation": "— A: 英語学習は大切/避けられない; B: 習得は避けられない → cả hai thấy cần thiết cao (2). (①chỉ A, ③④ chỉ B)"
       }
     ]
   },
@@ -1582,6 +2045,7 @@
     "title": "練習問題13 Chủ nghĩa năng lực (能力主義)",
     "passage": "文章 A\n制度というものは、放っておけば必ず慢性化して、中にいる人間を怠惰にさせてしまうものだ。公務員\nの組織と民間の会社組織を比べてみればいい。いつ倒産するかわからない民間の会社は、リスクを負っ\nている分、活気にあふれている。日々改善に励む職場からは、新しい価値が産まれてくる。それに引き\n換え、変わりばえのしない役所では、職員が機械のように働いている。両者を分けるものこそが競争原\n理である。競争原理の導入されない組織は退廃する。そして、従業員の生活に直接響く競争原理こそ\nが、成果主義、能力主義の賃金制度なのであった。\nDịch A: Chế độ mà cứ để mặc thì tất sẽ trở nên trì trệ, khiến người bên trong lười biếng. Cứ so tổ chức công chức với tổ\nchức công ty tư nhân sẽ rõ. Công ty tư nhân không biết lúc nào phá sản, vì gánh rủi ro nên tràn đầy sinh khí; nơi làm việc\nngày ngày nỗ lực cải tiến sẽ sinh ra giá trị mới. Trái lại, ở công sở nhà nước không mấy đổi thay, nhân viên làm việc như\nmáy. Cái phân định hai bên chính là nguyên lý cạnh tranh. Tổ chức không có nguyên lý cạnh tranh thì suy đồi. Và chính\nnguyên lý cạnh tranh — thứ tác động trực tiếp đến đời sống nhân viên — là chế độ lương theo thành quả, theo năng lực.\n文章 B\n例えば、プロスポーツの選手を例に取ってみよう。彼らは、能力主義の世界で働いており、将来が保証\nされていないため、必死になって仕事をする。有名になれば高収入を得られるが、長くは続かない。だ\nから無理をしてがんばる。そのため体はボロボロになる。これが人間的な仕事と言えるだろうか。能力\n主義というのは、結局、弱肉強食の世界の考え方であって、強い者だけが生き残るという考え方にほか\nならない。そのような社員を野生動物のようにあつかう会社を、はたしてこの文明の発達した21世紀の\n会社だと言えるだろうか。\nDịch B: Ví dụ, hãy lấy vận động viên thể thao chuyên nghiệp. Họ làm việc trong thế giới của chủ nghĩa năng lực, tương lai\nkhông được đảm bảo nên phải liều mạng làm. Nổi tiếng thì thu nhập cao nhưng không kéo dài, nên phải gắng quá sức, cơ\nthể tàn tạ. Đây có gọi là công việc mang tính người không? Chủ nghĩa năng lực rốt cuộc là lối nghĩ của thế giới cá lớn nuốt\ncá bé, chỉ kẻ mạnh sống sót. Một công ty đối xử với nhân viên như thú hoang như thế, liệu có gọi là công ty của thế kỷ 21\nvăn minh phát triển này được không?",
     "translation": "",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -1617,6 +2081,14 @@
     "title": "例題14 “Ăn riêng lẻ” (個食) — cùng chủ đề, khác luận điểm",
     "passage": "文章 A\n個人化の進む現代社会では、家庭を営むのは難しい。母親が仕事を持つ家庭では、子どもを保育園に預\nけたりしなくてはならないし、子どもが大きくなれば、家族全員がそろうことも珍しくなる。そういう\n家庭では、食事さえ個別に取るしかない。母親が疲れて帰って料理を作っても、父親はいつ帰ってくる\nかわからない。おなかをすかせた子どもに、父親が帰って来るまで待てというのは酷というものだ。\n「個食」を社会問題として取り上げる者もいるが、いいとか悪いとかいう問題ではない。そういうこと\nが起きている必然性を理解できなければ、何も解決しないということである。\nDịch A: Trong xã hội hiện đại ngày càng cá nhân hóa, gây dựng một gia đình là khó. Ở gia đình có mẹ đi làm thì phải gửi\ncon nhà trẻ; con lớn lên thì cả nhà tụ họp đủ mặt cũng thành hiếm. Ở những gia đình như vậy, đến bữa ăn cũng đành ăn\nriêng. Mẹ mệt mỏi về nấu ăn thì cha lại không biết mấy giờ về; bảo đứa con đang đói phải đợi đến khi cha về thì thật nhẫn\ntâm. Có người nêu “ăn riêng (個食)” như một vấn đề xã hội, nhưng đây không phải chuyện tốt hay xấu. Nếu không hiểu\nđược cái tất yếu khiến điều đó xảy ra thì chẳng giải quyết được gì.\n文章 B\n「個食」という言葉の響きは、確かに良い響きとは言えないな、と思う。メディアが取り上げるときも\n何か悪いことをしているようなイメージで論じられる。だが、「個性の尊重」とかいって個人主義を推\n奨してきたのはだれだったか。だれだって、一家だんらんの食事がいいと思っている。最初から、自分\n一人で食事をしたいと思う人はいないだろう。やむをえずやっているんだ。だから、家族三人が同時に\n家にいるのに別々に食事をする「個食」と、事情があって別々に食べるのとは分けて考えなければなら\nないだろう。家族は愛情を食べて育って行くのだから。\nDịch B: Cái âm hưởng của từ “ăn riêng (個食)” quả thật khó gọi là hay. Khi truyền thông nhắc tới cũng bàn với hình ảnh\nnhư đang làm điều gì xấu. Nhưng, ai là kẻ đã cổ vũ chủ nghĩa cá nhân với danh nghĩa “tôn trọng cá tính”? Ai cũng nghĩ bữa\ncơm sum vầy là tốt. Chẳng ai ngay từ đầu muốn ăn một mình cả — họ làm vậy vì bất đắc dĩ. Do đó, phải phân biệt: “ăn\nriêng” kiểu ba người trong nhà cùng có mặt mà ăn riêng, khác với việc vì hoàn cảnh mà ăn riêng. Bởi gia đình lớn lên nhờ\năn bằng tình thương.",
     "translation": "",
+    "highlights": [
+      {
+        "term": "だが",
+        "reading": "",
+        "meaning": "nhưng / tuy vậy · Mốc bẻ hướng sang phe đối lập / ý chính",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -1652,6 +2124,14 @@
     "title": "練習問題14 Âm nhạc (音楽)",
     "passage": "文章 A\n音楽は絵画とちがって形が残らない。けれども、直接聞く人に訴え、感動を与えるという意味では、絵\n画に比べ影響力ははるかに大きい。今日では、インターネットによっていい音楽はまたたく間に全世界\nに届けられるようになった。音楽が言葉や文化の壁を超えて広まるのは、音楽を作る人、演奏する人、\n歌う人の感動がそのまま聞く人に伝わるからだろう。「音は沈黙から生まれてくる」という言葉がある\nが、私たちは音楽を聞きながら、その沈黙の空間に参加しているのではないか。私たちは、音楽を聞く\nたびに、その作曲家と演奏家と一緒に音楽を創造する現場を共有しているのだ。\nDịch A: Âm nhạc khác hội họa ở chỗ không lưu lại hình hài. Nhưng ở nghĩa đánh thẳng vào người nghe, trao cảm động, thì\nsức ảnh hưởng của nó lớn hơn hội họa nhiều. Ngày nay, nhờ internet, âm nhạc hay lan ra toàn thế giới trong nháy mắt.\nÂm nhạc vượt qua rào cản ngôn ngữ và văn hóa mà lan tỏa, có lẽ vì cảm động của người sáng tác, người diễn tấu, người\nhát truyền y nguyên đến người nghe. Có câu “âm thanh sinh ra từ sự tĩnh lặng”; phải chăng khi nghe nhạc, ta đang tham\ndự vào cái không gian tĩnh lặng ấy? Mỗi lần nghe nhạc, ta cùng nhà soạn nhạc và người diễn tấu chia sẻ cái hiện trường\nsáng tạo âm nhạc.\n文章 B\n今や音楽というと、すぐに思い浮かぶのは、歌の内容を画像で表した音楽ビデオになってしまった。そ\nこではさまざまな電子音が組み合わされ、歌手の声さえも加工されている。それに加えて、衣装のデザ\nインやダンスの要素も取り入れられ、さらには演劇の要素も組み入れられ、まさに総合芸術の様相を呈\nしている。それはそれで、そういう音楽を求める人がいて市場が形成されているからで、否定すべきこ\nとではないが、今でも純粋に音楽の美を追い求めている人々がいることを忘れてはいけない。そのよう\nな試みは、一般には理解されず、細々と活動を続けるしかないものだ。むしろ、それが芸術の本来の在\nり方だというべきなのだろう。\nDịch B: Ngày nay nhắc đến âm nhạc, cái hiện lên ngay là music video — thể hiện nội dung bài hát bằng hình ảnh. Ở đó đủ\nloại âm điện tử được phối trộn, đến cả giọng ca sĩ cũng bị xử lý; thêm nữa là yếu tố thiết kế trang phục, vũ đạo, rồi cả yếu\ntố kịch, quả là mang dáng dấp một nghệ thuật tổng hợp. Điều đó cũng chẳng nên phủ nhận, vì có người cần thứ nhạc ấy\nnên thị trường hình thành; nhưng đừng quên vẫn còn những người thuần túy theo đuổi cái đẹp của âm nhạc. Những nỗ\nlực như thế thường không được số đông hiểu, đành âm thầm hoạt động. Thậm chí, nên nói đó mới là dáng vẻ vốn có của\nnghệ thuật.",
     "translation": "",
+    "highlights": [
+      {
+        "term": "むしろ",
+        "reading": "",
+        "meaning": "đúng hơn là / thà ~ còn hơn · Thể hiện sự lựa chọn/đánh giá nghiêng về vế sau",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -1663,7 +2143,7 @@
           "Aは音楽の普遍性について、Bは現在の音楽の様相について述べている。"
         ],
         "correct_option": 4,
-        "explanation": "— A: vượt rào cản ngôn ngữ/văn hóa (phổ quát); B: music video, nghệ thuật tổng hợp (dáng vẻ hiện nay) →\n4."
+        "explanation": "— A: vượt rào cản ngôn ngữ/văn hóa (phổ quát); B: music video, nghệ thuật tổng hợp (dáng vẻ hiện nay) → 4."
       },
       {
         "q_num": 2,
@@ -1675,7 +2155,7 @@
           "Aはとても肯定的とは言えないが、Bはかなり肯定的に考えている。"
         ],
         "correct_option": 1,
-        "explanation": "— A nói chung về sức mạnh nhạc (không chê nhạc nay); B: “否定すべきことではない” → cả hai không tiêu\ncực (1).\nBài ôn tập tổng hợp (統合理解 復習問題 1–4)\nBốn cặp A/B về các chủ đề tranh luận. Canh ~3,5 phút/cặp."
+        "explanation": "— A nói chung về sức mạnh nhạc (không chê nhạc nay); B: “否定すべきことではない” → cả hai không tiêu cực (1). Bài ôn tập tổng hợp (統合理解 復習問題 1–4) Bốn cặp A/B về các chủ đề tranh luận. Canh ~3,5 phút/cặp."
       }
     ]
   },
@@ -1687,6 +2167,7 @@
     "title": "復習問題1 Tiền bạc (お金)",
     "passage": "文章 A\n日本のように経済の発展した国で、なぜ毎年3万人以上の人が自殺するのかを考えると、消費が中心にな\nった社会の問題点が見えてくる。消費が中心ということは、お金が中心ということだ。「人はパンのた\nめのみに生きるのではない」と言ったって、そのパンを買うためにもお金が必要なのであって、その現\n実を忘れてはいけない。問題なのは、普通の生活をしていた人が会社の都合で急に失業してしまった場\n合だ。急に貧しくなり、一度この状態に陥ると、元の生活に戻ることは不可能に近い。まずは、だれも\nが安心して生活を送れるよう、社会にセーフティネットを設けることが先決だろう。\nDịch A: Ở một nước kinh tế phát triển như Nhật, khi nghĩ vì sao mỗi năm hơn 30.000 người tự tử, ta thấy ra vấn đề của\nmột xã hội lấy tiêu dùng làm trung tâm. Tiêu dùng làm trung tâm nghĩa là tiền làm trung tâm. Dù có nói “người ta không\nsống chỉ vì bánh mì”, thì để mua cái bánh ấy cũng cần tiền — đừng quên hiện thực đó. Vấn đề là khi một người đang sống\nbình thường bỗng mất việc vì hoàn cảnh công ty: đột ngột nghèo đi, và một khi rơi vào cảnh này thì gần như không thể\nquay lại đời sống cũ. Trước hết, để ai cũng sống an tâm, việc lập lưới an sinh cho xã hội là điều cần làm đầu tiên.\n文章 B\n現代社会では、お金がなければ何もできないとよく言われる。消費社会という側面から見れば確かにそ\nういう考えも成り立つが、決してそんなことはない。お金があれば何でもできるかというと、そうでも\nない。せいぜい買いたいものが買えるくらいで、自分が満足できる人生を送れるかどうかは別問題であ\nる。生活の質を高めるには、自分なりの哲学や美学が必要になってくる。それにもお金が必要ではない\nか、という問いが返ってくるが、それは否定しないけれど、要はお金の使い道を自分で決めることが大\n事なのであって、テレビやネットで宣伝されている商品を買うことでは決してないのである。\nDịch B: Trong xã hội hiện đại, người ta hay nói không có tiền thì chẳng làm được gì. Nhìn từ khía cạnh xã hội tiêu dùng thì\nlối nghĩ đó cũng có lý, nhưng hoàn toàn không phải vậy. Có tiền thì làm được mọi thứ ư? Cũng không. Cùng lắm là mua\nđược thứ muốn mua, còn có sống được một đời mình thấy mãn nguyện hay không lại là chuyện khác. Muốn nâng chất\nlượng sống thì cần có triết lý và mỹ học riêng của mình. Sẽ có người vặn lại “cái đó chẳng phải cũng cần tiền sao?”; tôi\nkhông phủ nhận, nhưng điều cốt yếu là TỰ MÌNH quyết định cách tiêu tiền, chứ tuyệt nhiên không phải là mua những món\nđược quảng cáo trên tivi hay mạng.",
     "translation": "",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -1698,7 +2179,7 @@
           "切実にお金を必要とする人がいることを忘れてはいけない。"
         ],
         "correct_option": 1,
-        "explanation": "— A: お金が必要な現実を忘れるな; B: cũng thừa nhận お金は必要 (không phủ nhận) → chung: tiền là cần\nthiết (1)."
+        "explanation": "— A: お金が必要な現実を忘れるな; B: cũng thừa nhận お金は必要 (không phủ nhận) → chung: tiền là cần thiết (1)."
       },
       {
         "q_num": 2,
@@ -1710,7 +2191,7 @@
           "Aは否定的に述べ、Bは問題点を指摘し、社会保障が必要と述べている。"
         ],
         "correct_option": 1,
-        "explanation": "— A nhấn “tiền là hiện thực cần thiết” (thiên chấp nhận); B: “お金がすべてではない” (phản đối). ④ sai vì\nセーフティネット là của A."
+        "explanation": "— A nhấn “tiền là hiện thực cần thiết” (thiên chấp nhận); B: “お金がすべてではない” (phản đối). ④ sai vì セーフティネット là của A."
       }
     ]
   },
@@ -1722,6 +2203,20 @@
     "title": "復習問題2 Tự nhiên & nhân tạo",
     "passage": "文章 A\n自然と人工を分離して考えるのは誤りであろう。人間もまた自然の一部であることは否定のしようがな\nいからであり、どんなに人工的な大都市であっても、それは自然が形を変えたものに過ぎず、自然の法\n則から逃れた別世界であるわけではない。都市に住む人間も空気を吸って生きており、空気がなければ\n生きてはいけない。であれば、自然環境を保護するために自然への働きかけをストップするのではな\nく、むしろ積極的に自然に向かう必要があるだろう。人間の脳もまた自然の産物であり、その脳が産み\n出した科学技術もまた自然作用の一部に過ぎない。\nDịch A: Tách tự nhiên và nhân tạo ra để nghĩ có lẽ là sai lầm. Bởi không thể phủ nhận con người cũng là một phần của tự\nnhiên; dù đô thị lớn có nhân tạo đến đâu thì cũng chỉ là tự nhiên đổi hình dạng, chứ không phải một thế giới khác thoát\nkhỏi quy luật tự nhiên. Người sống ở đô thị cũng hít khí mà sống, không có không khí thì không sống nổi. Vậy thì, để bảo\nvệ môi trường tự nhiên, ta không nên DỪNG tác động vào tự nhiên, mà trái lại cần chủ động hướng tới tự nhiên. Bộ não\ncon người cũng là sản vật của tự nhiên, và khoa học kỹ thuật do bộ não đó sinh ra cũng chỉ là một phần của tác dụng tự\nnhiên.\n文章 B\n人間は自然と共に生きており、自然のしくみから離れては生きていけない存在である。従って、人間が\n健康に生活し、健全な社会を維持していくには、できるだけ自然に手を加えず、自然と調和のとれた生\n活を送る必要がある。人間の産業的な自然開発を、自然の生態系が持つ復元力の範囲内にとどめ、持続\n可能な社会を築かなければならない。そのためには発達した科学技術を利用して、自然の生態系の維持\nに働きかけ、生物の多様性を守っていく必要がある。それが環境保全である。\nDịch B: Con người sống cùng tự nhiên, là tồn tại không thể sống tách khỏi cơ chế của tự nhiên. Do đó, để con người sống\nkhỏe mạnh và duy trì một xã hội lành mạnh, cần sống hòa hợp với tự nhiên, hạn chế tối đa việc can thiệp vào tự nhiên.\nPhải giữ việc khai thác tự nhiên mang tính công nghiệp của con người trong phạm vi sức phục hồi của hệ sinh thái, để dựng\nnên một xã hội bền vững. Muốn vậy, cần dùng khoa học kỹ thuật phát triển để tác động vào việc duy trì hệ sinh thái, bảo\nvệ đa dạng sinh học. Đó chính là bảo tồn môi trường.",
     "translation": "",
+    "highlights": [
+      {
+        "term": "わけではない",
+        "reading": "",
+        "meaning": "không hẳn là / không có nghĩa là · Ngữ pháp phủ định nhẹ — bẫy hay gặp ở câu hỏi ý tác giả",
+        "kind": "grammar"
+      },
+      {
+        "term": "むしろ",
+        "reading": "",
+        "meaning": "đúng hơn là / thà ~ còn hơn · Thể hiện sự lựa chọn/đánh giá nghiêng về vế sau",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -1757,6 +2252,20 @@
     "title": "復習問題3 Viết văn (書くこと)",
     "passage": "文章 A\n文章を書くとき、よく「ありのままに書け」と言われる。しかし、それは不可能だ。書くということ\nは、現実の一部を主観によって切り取り、脚色することだ。もし、ありのままに書いていたら、起きて\nから寝るまで、起こったことや考えたことの何から何まで書かなくてはいけなくなる。そんなことがで\nきるはずがない。書くためには、ある特定の事がらを選ばなければならない。選ぶということは、すで\nにそれだけで、ありのままの現実から離れてしまうことなのだ。書くからには、必然的に、主観によっ\nて現実を変形させることになるのである。\nDịch A: Khi viết văn, người ta hay bảo “hãy viết đúng như thực”. Nhưng điều đó bất khả. Viết là dùng chủ quan cắt lấy một\nphần hiện thực rồi tô vẽ. Nếu viết đúng y như thực thì từ lúc dậy đến lúc ngủ, mọi việc xảy ra và mọi điều nghĩ đều phải\nviết ra hết — làm sao có chuyện đó. Để viết, phải chọn lấy một sự việc nhất định. Mà việc chọn, tự nó, đã là rời khỏi hiện\nthực đúng-như-thực rồi. Đã viết thì tất yếu sẽ dùng chủ quan làm biến dạng hiện thực.\n文章 B\n芸術表現というものは、あまり技巧に走らず、その時の心の動きをそのまま表すよう心がけるべきだろ\nう。というか、むしろ、そのためにこそ技術は駆使されるべきだ。それは言葉で表す際も変わらない。\n胸に響く感動があって、それを表す言葉を探す。それにぴったり合った言葉が見つかるまで、じっと待\nつ。が、そのものずばりを言い表す言葉というのは、意外にすんなり浮かんでくるものだ。文章を何度\nも書き直すより、自然に浮かんできた言葉をそのまま書いたほうが表現として優れているというのも、\nまた一つの真実である。\nDịch B: Biểu đạt nghệ thuật thì nên cố gắng đừng chạy theo kỹ xảo, mà thể hiện y nguyên rung động của lòng lúc ấy. Đúng\nhơn, chính vì mục đích đó mà kỹ thuật mới nên được vận dụng. Diễn đạt bằng ngôn từ cũng vậy. Có một cảm động ngân\nlên trong lòng, rồi ta đi tìm từ để diễn tả nó; cứ lặng lẽ đợi đến khi tìm ra từ khớp nhất. Mà cái từ nói trúng phóc điều đó,\nbất ngờ thay, lại thường bật ra một cách trơn tru. Việc viết đi viết lại nhiều lần chi bằng viết y nguyên cái từ tự nhiên bật\nra — về mặt biểu đạt lại hay hơn; đó cũng là một sự thật.",
     "translation": "",
+    "highlights": [
+      {
+        "term": "むしろ",
+        "reading": "",
+        "meaning": "đúng hơn là / thà ~ còn hơn · Thể hiện sự lựa chọn/đánh giá nghiêng về vế sau",
+        "kind": "grammar"
+      },
+      {
+        "term": "しかし",
+        "reading": "",
+        "meaning": "tuy nhiên / nhưng · Mốc bẻ hướng cực quan trọng — ý tác giả thường nằm sau しかし",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -1792,6 +2301,20 @@
     "title": "復習問題4 Tự kỷ trung tâm (自己中心)",
     "passage": "文章 A\n自己中心という言葉は、悪いイメージで語られることが多いが、現実にこの社会は、個人を中心にして\nでき上がっていて、人は生まれてすぐに名前を付けられ、個人として一生を過ごすのである。だから、\n自己中心を悪く言うのは、自己と自己が衝突して相手を従わせようとする場合に限られる。逆に、自己\nを大事にする者は、相手の自己も尊重するわけで、相互の主張を客観的に判断しようとするものだ。単\nなる自分勝手とは違う。\nDịch A: Từ “tự kỷ trung tâm” thường bị nói với hình ảnh xấu, nhưng thực tế xã hội này được dựng nên lấy cá nhân làm\ntrung tâm: người ta vừa sinh ra đã được đặt tên, sống cả đời như một cá nhân. Vì thế, nói xấu “tự kỷ trung tâm” chỉ đúng\ntrong trường hợp cái tôi này đụng cái tôi kia và muốn bắt đối phương phục tùng. Ngược lại, người biết coi trọng cái tôi của\nmình cũng tôn trọng cái tôi của người khác, và cố phán đoán khách quan các quan điểm của cả hai bên. Nó khác với sự ích\nkỷ đơn thuần.\n文章 B\n人間は社会的動物である。このことを忘れないようにしたい。そうでありながら、現在の大都市で暮ら\nす人々の孤立化は進む一方だ。だれもが自己中心で、人と人との距離は広がる一方、人間関係は希薄に\nなるばかりだ。個人の自由を尊重するのはいい。自己中心の世界に住むのもいい。それには歴史の必然\n性を認めざるを得ないだろうが、本当は個人が無力化しているだけではないのか。社会との関わりを忘\nれた個人は無力である。自己にこだわるとそれが見えなくなる。個人主義の思わぬ弱点がそこにある。\nDịch B: Con người là động vật xã hội. Mong đừng quên điều này. Vậy mà, sự cô lập của người dân đô thị lớn ngày nay cứ\ntiến tới. Ai cũng tự kỷ trung tâm, khoảng cách người với người cứ rộng ra, quan hệ con người cứ nhạt đi. Tôn trọng tự do\ncá nhân là tốt. Sống trong thế giới lấy mình làm trung tâm cũng được. Điều đó buộc phải thừa nhận có cái tất yếu của lịch\nsử, nhưng thật ra chẳng phải cá nhân chỉ đang bị vô lực hóa hay sao? Cá nhân quên đi mối quan hệ với xã hội thì vô lực.\nCứ khư khư cái tôi thì không thấy điều đó. Nhược điểm bất ngờ của chủ nghĩa cá nhân nằm ở đó.",
     "translation": "",
+    "highlights": [
+      {
+        "term": "ざるを得ない",
+        "reading": "",
+        "meaning": "đành phải / không thể không · Ngữ pháp N2/N1: bắt buộc phải làm dù không muốn",
+        "kind": "grammar"
+      },
+      {
+        "term": "一方",
+        "reading": "",
+        "meaning": "mặt khác / trong khi đó · Mốc so sánh 2 mặt đối lập (cực A vs cực B)",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -1803,7 +2326,7 @@
           "自己中心である人は、思いやりのある人である。"
         ],
         "correct_option": 2,
-        "explanation": "— A: tự kỷ ≠ ích kỷ (có mặt tích cực); B: “自由を尊重するのはいい…必然性を認めざるを得ない” → cùng\ncông nhận có điểm hợp lý (2)."
+        "explanation": "— A: tự kỷ ≠ ích kỷ (có mặt tích cực); B: “自由を尊重するのはいい…必然性を認めざるを得ない” → cùng công nhận có điểm hợp lý (2)."
       },
       {
         "q_num": 2,
@@ -1815,7 +2338,7 @@
           "Aは客観的な考え方だと述べ、Bは主観的だと述べている。"
         ],
         "correct_option": 3,
-        "explanation": "— A bênh vực (tự kỷ ≠ ích kỷ, còn tôn trọng người khác) = 肯定; B cảnh báo vô lực hóa = 否定 → 3.\nBảng tra đáp án — Hiểu tổng hợp (統合理解)\nĐề mẫu & bài luyện\nBài"
+        "explanation": "— A bênh vực (tự kỷ ≠ ích kỷ, còn tôn trọng người khác) = 肯定; B cảnh báo vô lực hóa = 否定 → 3. Bảng tra đáp án — Hiểu tổng hợp (統合理解) Đề mẫu & bài luyện Bài"
       }
     ]
   },
@@ -1827,6 +2350,7 @@
     "title": "例題15 Khóa học mở của Đại học Toshi (公開講座)",
     "passage": "📋 案内 (Bản tin/thông tin)\n【都市大学 公開講座 案内】〈生涯学習の部〉\n① 教養講座1「人と自然の共生を考える」 期間：6月30日・9月29日・10月20日の土曜（計3回）／場所：中\n央キャンパス／締切：開講1カ月前\n② 教養講座2「放射線の科学」 期間：6月29日〜9月28日 毎週金曜／場所：中央キャンパス／締切：定員に\nなり次第\n③ スポーツ教室「弓道」 期間：5月12日〜6月10日 毎週土・日曜／場所：富士見キャンパス／締切：定員に\nなり次第\n④ 芸術教室「日本画」 期間：4月18日〜6月20日 毎週水曜／場所：富士見キャンパス／締切：開講1カ月前\n【申込方法】受講申込書に、返信用封筒（住所・氏名記入、90円切手貼付）を添えて郵送。\n※スポーツ教室は「スポーツ安全保険」への加入希望の有無を記載。加入を希望しない方は、加入済みの傷害\n保険の名称を記載（スポーツ教室受講者は、いずれかの保険への加入が必須）。\n【受講決定】募集人員を超えた場合は抽選または先着順。締切が「定員になり次第」の講座は先着順。\n【受講料】受講決定通知の到着後、指定期日までに納入。\n▸ Dịch những điểm cần để giải:\n· Bốn khóa: ① Giáo dưỡng “Con người & tự nhiên chung sống” (3 buổi thứ Bảy: 30/6, 29/9, 20/10). ② “Khoa học phóng\nxạ” (thứ Sáu hằng tuần, 29/6–28/9). ③ Thể thao “Cung đạo” (thứ Bảy & Chủ nhật hằng tuần, 12/5–10/6). ④ Nghệ\nthuật “Tranh Nhật” (thứ Tư hằng tuần, 18/4–20/6).\n· Cách đăng ký: gửi bưu điện phiếu đăng ký kèm phong bì hồi âm (ghi địa chỉ – họ tên, dán tem 90 yên).\n· Lớp thể thao: bắt buộc tham gia bảo hiểm; ghi rõ “muốn tham gia bảo hiểm an toàn thể thao” HOẶC tên bảo hiểm tai\nnạn đã có.\n· Khóa ghi hạn “khi đủ chỉ tiêu (定員になり次第)” = xét theo thứ tự đăng ký trước (先着順). Học phí nộp SAU khi có\nthông báo trúng tuyển.",
     "translation": "",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -1850,7 +2374,7 @@
           "傷害保険に加入し、受講料を納入後、受講申込書と返信用封筒を同封してできるだけ早く郵送する"
         ],
         "correct_option": 2,
-        "explanation": "— ③ 先着順 → gửi sớm; chỉ cần ghi 加入希望 (chưa cần đóng học phí lúc đăng ký) → 2. (③④ sai vì bắt\nnộp học phí sớm.)"
+        "explanation": "— ③ 先着順 → gửi sớm; chỉ cần ghi 加入希望 (chưa cần đóng học phí lúc đăng ký) → 2. (③④ sai vì bắt nộp học phí sớm.)"
       }
     ]
   },
@@ -1862,6 +2386,7 @@
     "title": "練習問題15 Cuộc thi video “Thích Yamaoka!” (動画コンテスト)",
     "passage": "📋 案内 (Bản tin/thông tin)\n【「いいね！ヤマオカ」動画コンテスト 作品募集】\n◆カテゴリー：①おもしろ動画 ②めずらし動画 ③感動動画 ④PR動画（山岡の町を世界に紹介）\n◆募集期間：7月1日〜9月30日。◆応募方法：当サイトの「エントリーフォーム」に必須事項〔氏名・性別・\n応募カテゴリー・住所・電話番号・メールアドレス・作品タイトル・作品の長さ・作品のアピールポイント〕\nを記入の上、作品をアップロード。※DVDでの応募は受け付けません。※一次審査通過者には、さらに詳しい\n「作品紹介（資料添付可）」を提出していただきます。\n◆応募規定：一人何作品でも可。作品は1〜3分。応募者は応募作品の著作者であること（国内外未発表・未展\n示・他コンテスト未参加のものに限る）。プロ・アマ、国籍・年齢・職業は問わない。但し、④に関して\nは、応募者は山岡市在住の方に限る。作品に使用する楽曲・効果音はオリジナル曲・フリー音源を使用のこ\nと。グループでの応募も可（代表者名を明記）。\n▸ Dịch những điểm cần để giải:\n· Bốn hạng mục: ① hài; ② hiếm lạ; ③ cảm động; ④ PR (giới thiệu thị trấn Yamaoka ra thế giới).\n· Điều kiện: ai cũng dự được (pro/nghiệp dư, không phân biệt quốc tịch/tuổi/nghề); tác phẩm 1–3 phút; người dự phải\nlà TÁC GIẢ của tác phẩm (chưa công bố/triển lãm/dự thi ở đâu). NHẠC & hiệu ứng phải là nhạc gốc hoặc nguồn miễn\nphí. Nhóm cũng dự được.\n· 但し書き (ngoại lệ): riêng hạng mục ④ chỉ dành cho người CƯ TRÚ tại thành phố Yamaoka.\n· Cách nộp: điền “Entry Form” (bắt buộc có “điểm nhấn của tác phẩm” 作品のアピールポイント) rồi tải tác phẩm lên.\nKHÔNG nhận DVD. Bản “giới thiệu tác phẩm” chi tiết chỉ nộp SAU khi qua vòng 1.",
     "translation": "",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -1873,7 +2398,7 @@
           "川島さん：勤務する山岡市内の会社の紹介ビデオを制作、PR動画部門に応募。現住所は隣の中山市。"
         ],
         "correct_option": 3,
-        "explanation": "— Tanaka: dùng nhạc phim (không phải gốc/miễn phí) → loại. Takahashi: dùng hình tin tức TV cũ (không phải\ntác giả/đã công bố) → loại. Kawashima: ④ đòi cư trú Yamaoka, mà ở Nakayama → loại. Chỉ Ueda hợp lệ → 3."
+        "explanation": "— Tanaka: dùng nhạc phim (không phải gốc/miễn phí) → loại. Takahashi: dùng hình tin tức TV cũ (không phải tác giả/đã công bố) → loại. Kawashima: ④ đòi cư trú Yamaoka, mà ở Nakayama → loại. Chỉ Ueda hợp lệ → 3."
       },
       {
         "q_num": 2,
@@ -1885,7 +2410,7 @@
           "エントリーフォームに作品のアピールポイントを記入する。"
         ],
         "correct_option": 4,
-        "explanation": "— “作品のアピールポイント” là mục BẮT BUỘC của Entry Form → 4. (① chỉ sau vòng 1; ② không nhận\nDVD; ③ “tổng số” không có trong mục bắt buộc.)\nBài ôn tập tìm kiếm thông tin (復習問題 1–4)\nBốn tư liệu thực tế: tour xe buýt, nông trại thị dân, hệ đặt chỗ cơ sở công cộng, chợ thiết kế. Nhớ: gạch điều kiện\ncủa nhân vật → dò từng dòng → coi chừng 但し書き."
+        "explanation": "— “作品のアピールポイント” là mục BẮT BUỘC của Entry Form → 4. (① chỉ sau vòng 1; ② không nhận DVD; ③ “tổng số” không có trong mục bắt buộc.) Bài ôn tập tìm kiếm thông tin (復習問題 1–4) Bốn tư liệu thực tế: tour xe buýt, nông trại thị dân, hệ đặt chỗ cơ sở công cộng, chợ thiết kế. Nhớ: gạch điều kiện của nhân vật → dò từng dòng → coi chừng 但し書き."
       }
     ]
   },
@@ -1897,6 +2422,7 @@
     "title": "復習問題1 Tour xe buýt tham quan Tokyo (つばめバス)",
     "passage": "📋 案内 (Bản tin/thông tin)\n① 東京半日コース：9:30〜12:00の間30分おきに6回出発。浅草と東京タワーで下車見物。東京スカイツリー\nは車窓から見物。昼食なし。所要4時間。大人5000円/子供3000円。毎日運行。\n② 二大タワー展望コース：東京タワー展望→浅草で散策・昼食→東京スカイツリー展望（スカイツリータウン\nで80分自由散策）。10時発。所要6時間。大人8000円/子供5000円。毎日運行。\n③ オープンバスコース：2階建てオープンバス。所要約1時間半、途中下車なし。※英語・中国語・韓国語・\nスペイン語の自動案内あり。10〜16時に4回出発。大人1500円/子供800円。毎日運行。\n④ 夜景ドライブコース：東京ゲートブリッジ→お台場（自由散策50分）→レインボーブリッジ。夜のスカイツ\nリー・タワーは車窓から。18時発。所要3時間半。金・土・日曜運行。\n⑤ 江戸の味満腹コース：築地（朝食）→浅草（昼食）→上野（うなぎ）。9時発。所要10時間。火・木・土曜\n運行。\n▸ Dịch những điểm cần để giải:\n· ① Nửa ngày: 9:30–12:00, XUỐNG xe ngắm ở Asakusa & Tháp Tokyo; Skytree chỉ ngắm QUA CỬA KÍNH. Chạy MỖI\nNGÀY.\n· ② Hai tháp ngắm cảnh: LÊN ngắm Tháp Tokyo & Skytree (tự do dạo 80 phút ở Skytree Town). Chạy mỗi ngày, trẻ em\n5000¥.\n· ③ Xe buýt mui trần: KHÔNG xuống xe giữa chặng; có thuyết minh tự động tiếng Anh/Trung/Hàn/Tây Ban Nha. Mỗi\nngày.\n· ④ Ngắm cảnh đêm: Skytree/Tháp chỉ ngắm qua cửa kính; chạy THỨ SÁU–BẢY–CN. ⑤ Ẩm thực Edo: 10 tiếng, chạy\nTHỨ BA–NĂM–BẢY.",
     "translation": "",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -1908,7 +2434,7 @@
           "4つ"
         ],
         "correct_option": 1,
-        "explanation": "— Cần: LÊN Skytree ngắm (展望) + chạy Chủ nhật + có giá trẻ em. Chỉ ② đạt cả ba (①④ chỉ ngắm qua\nkính; ⑤ không chạy CN; ③ không展望) → 1 tour."
+        "explanation": "— Cần: LÊN Skytree ngắm (展望) + chạy Chủ nhật + có giá trẻ em. Chỉ ② đạt cả ba (①④ chỉ ngắm qua kính; ⑤ không chạy CN; ③ không展望) → 1 tour."
       },
       {
         "q_num": 2,
@@ -1920,7 +2446,7 @@
           "①と②と⑤"
         ],
         "correct_option": 1,
-        "explanation": "— ① đạt: nửa ngày, có xuống xe dạo, chạy mỗi ngày, về trước trưa. ③ “途中下車なし” (không xuống xe)\n→ loại. Chỉ ① → đáp án 1."
+        "explanation": "— ① đạt: nửa ngày, có xuống xe dạo, chạy mỗi ngày, về trước trưa. ③ “途中下車なし” (không xuống xe) → loại. Chỉ ① → đáp án 1."
       }
     ]
   },
@@ -1932,6 +2458,7 @@
     "title": "復習問題2 Nông trại thị dân Sakura (市民農園)",
     "passage": "📋 案内 (Bản tin/thông tin)\n【募集する農園・区画数】1.東町農園 145区画（1区画 約40㎡）／2.西町農園 80区画（約30㎡）／3.北町農園\n70区画（約30㎡）／4.南町農園 120区画（約50㎡）\n【貸付条件】市内在住の方に限る。1世帯につき、いずれかの農園の1区画のみ申込可（複数申込は無効）。\n【利用料】1年5,000円。【募集期間】1/6〜1/27（当日消印有効）。\n【申込方法】往復はがきに住所・氏名・電話番号・希望農園・（現在利用中の方は）利用農園を明記の上、市\n役所農政課へ郵送又は持参。\n【利用者の決定】希望農園ごとに抽選。※現在利用中の方が当選した場合、その区画を継続利用可。継続を希\n望しない方は、はがきに明記すること。\n▸ Dịch những điểm cần để giải:\n· 4 nông trại: Higashi 145 ô (~40㎡) · Nishi 80 ô (~30㎡) · Kita 70 ô (~30㎡) · Minami 120 ô (~50㎡). Ô NHỎ nhất = Nishi &\nKita (30㎡); ô LỚN nhất = Minami (50㎡).\n· Bốc thăm theo từng nông trại. Cùng số người đăng ký thì nông trại NHIỀU Ô hơn → xác suất trúng cao hơn.\n· Đăng ký bằng bưu thiếp khứ hồi, ghi nông trại muốn thuê + (nếu đang thuê) nông trại đang dùng; gửi bưu điện HOẶC\nnộp trực tiếp. Nếu KHÔNG muốn tiếp tục ô cũ thì phải ghi rõ.",
     "translation": "",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -1943,7 +2470,7 @@
           "南町農園"
         ],
         "correct_option": 2,
-        "explanation": "— Ô nhỏ nhất = Nishi & Kita (30㎡). Cùng số người, nhiều ô hơn = xác suất cao hơn → Nishi (80 ô) > Kita (70\nô) → 2."
+        "explanation": "— Ô nhỏ nhất = Nishi & Kita (30㎡). Cùng số người, nhiều ô hơn = xác suất cao hơn → Nishi (80 ô) > Kita (70 ô) → 2."
       },
       {
         "q_num": 2,
@@ -1955,7 +2482,7 @@
           "往復はがきに「南町農園希望」「現在西町農園利用、継続は希望せず」と書いて、直接申し込む。"
         ],
         "correct_option": 4,
-        "explanation": "— Rộng nhất = Minami (50㎡) → muốn Minami; chuyển đi nên KHÔNG tiếp tục ô Nishi. (Nộp trực tiếp hay\nbưu điện đều được) → 4."
+        "explanation": "— Rộng nhất = Minami (50㎡) → muốn Minami; chuyển đi nên KHÔNG tiếp tục ô Nishi. (Nộp trực tiếp hay bưu điện đều được) → 4."
       }
     ]
   },
@@ -1967,6 +2494,7 @@
     "title": "復習問題3 Hệ đặt chỗ cơ sở công cộng “Himawari Net”",
     "passage": "📋 案内 (Bản tin/thông tin)\n【集会施設の利用者登録】登録できるのは16歳以上。各集会施設の窓口へ必要書類を持参（郵送・HP不\n可）。\n◎ひまわりカード登録団体：5人以上で、3分の2以上が市内在住・在勤・在学者で構成。会則（規約）と名簿\nを備える。政治・宗教・営利目的の団体は不可。代表者は市内在住・在勤・在学であること。必要書類＝代表\n者本人確認＋構成員名簿（市民が2/3以上）＋会則。\n◎市内団体：市内在住・在勤・在学の方が1人以上含まれる2名以上の団体。必要書類＝代表者本人確認＋構成\n員名簿（市民が1人以上）。\n◎市外団体：市外の方だけの2名以上。◎市内個人／市外個人：本人確認できるもの。\n※本人確認できるもの＝運転免許証、住民票、健康保険証、パスポートなど。※ひまわりカード団体は利用料\nが半額になる。\n▸ Dịch những điểm cần để giải:\n· Đăng ký từ 16 tuổi. “Đoàn thể thẻ Himawari” (được giảm nửa phí): ≥5 người, ≥2/3 là người cư trú/làm việc/học tại\nthành phố; cần HỘI QUY (会則) + danh sách + đại diện là người trong thành phố; KHÔNG nhận đoàn thể chính trị/tôn\ngiáo/vụ lợi.\n· “Đoàn thể trong thành phố”: ≥2 người, có ≥1 người trong thành phố; chỉ cần giấy tờ đại diện + danh sách (KHÔNG cần\nhội quy).\n· Giấy tờ xác minh danh tính = bằng lái, giấy cư trú (住民票), thẻ bảo hiểm y tế, hộ chiếu…",
     "translation": "",
+    "highlights": [],
     "questions": [
       {
         "q_num": 1,
@@ -1978,7 +2506,7 @@
           "高橋さん：市内の会社員。同僚とバスケチームを結成し、スポーツ施設利用のため登録。"
         ],
         "correct_option": 2,
-        "explanation": "— Cần ≥5 người → loại Nakayama (4 người). Cấp hai <16 tuổi → loại Ueno. Takahashi đăng ký cơ sở THỂ\nTHAO (không phải 集会施設) → loại. Tanaka (10 người, tình nguyện, trong thành phố) → 2."
+        "explanation": "— Cần ≥5 người → loại Nakayama (4 người). Cấp hai <16 tuổi → loại Ueno. Takahashi đăng ký cơ sở THỂ THAO (không phải 集会施設) → loại. Tanaka (10 người, tình nguyện, trong thành phố) → 2."
       },
       {
         "q_num": 2,
@@ -1990,7 +2518,7 @@
           "アリさんのパスポートと登録料"
         ],
         "correct_option": 3,
-        "explanation": "— 2 người + có người trong thành phố = “Đoàn thể trong thành phố” → chỉ cần giấy tờ ĐẠI DIỆN (住民票 của\nAli) + danh sách; KHÔNG cần hội quy → 3."
+        "explanation": "— 2 người + có người trong thành phố = “Đoàn thể trong thành phố” → chỉ cần giấy tờ ĐẠI DIỆN (住民票 của Ali) + danh sách; KHÔNG cần hội quy → 3."
       }
     ]
   },
@@ -2002,6 +2530,14 @@
     "title": "復習問題4 Chợ thiết kế (デザイン・マーケット出展募集)",
     "passage": "📋 案内 (Bản tin/thông tin)\n【出展】オリジナルであれば審査なしでだれでも参加可。出展料 1日 10,000〜30,000円。\n【申込】インターネット・携帯電話・郵送・fax、または直接来所で申込可。入金確認が完了した順にブース\nの場所を決定。※ネット申込の場合、自動返信メールで契約IDを通知（出展者紹介・追加オプションの申込で\n必要）。\n【料金支払い】直接入金・銀行振込・現金書留・各種オンライン決済（クレジット/コンビニ、ただしインタ\nーネット申込の場合のみ）。申込日より10日以内に支払い。※金融機関発行の振込明細書等をもって領収証に\n代える。\n【出展者紹介（希望者のみ）】締切8月31日までに、当HPの申込フォーム又は郵送にて、紹介文（300字）・\n写真（4枚まで）を送付。\n【事前申請（必要な方のみ）】火気・消防申請（火を使う等）。演奏・パフォーマンス申請＝演奏やパフォー\nマンスをする方は必ず事前（当日1カ月前まで）に申請。\n▸ Dịch những điểm cần để giải:\n· Ai cũng dự được (miễn là bản gốc, KHÔNG có vòng thẩm định). Đăng ký qua: internet / điện thoại / bưu điện / fax / đến\ntrực tiếp.\n· Thanh toán: nộp trực tiếp / chuyển khoản ngân hàng / thư bảo đảm tiền mặt / thanh toán online (thẻ, cửa hàng tiện\nlợi — CHỈ KHI đăng ký qua internet). Giấy báo chuyển khoản dùng thay biên lai.\n· Giới thiệu người dự (tùy chọn): trước 31/8, gửi bài giới thiệu (300 chữ) + ảnh (tối đa 4) qua form HP HOẶC bưu điện.\n· Đăng ký trước (nếu cần): xin phép phòng cháy (nếu dùng lửa); xin phép BIỂU DIỄN nếu có chơi nhạc/biểu diễn (chậm\nnhất 1 tháng trước ngày sự kiện).",
     "translation": "",
+    "highlights": [
+      {
+        "term": "ただし",
+        "reading": "",
+        "meaning": "tuy nhiên (điều kiện kèm theo) · Lưu ý điều kiện hạn chế / ngoại lệ",
+        "kind": "grammar"
+      }
+    ],
     "questions": [
       {
         "q_num": 1,
@@ -2013,7 +2549,7 @@
           "直接事務所で申し込み、料金はオンライン決済で払う。"
         ],
         "correct_option": 2,
-        "explanation": "— Không có thẩm định (①sai). Chuyển khoản không cần gửi bản sao (③sai). Online chỉ khi đăng ký internet,\nnên “trực tiếp + online” (④) sai. Điện thoại + thư bảo đảm tiền mặt hợp lệ → 2."
+        "explanation": "— Không có thẩm định (①sai). Chuyển khoản không cần gửi bản sao (③sai). Online chỉ khi đăng ký internet, nên “trực tiếp + online” (④) sai. Điện thoại + thư bảo đảm tiền mặt hợp lệ → 2."
       },
       {
         "q_num": 2,
@@ -2025,7 +2561,7 @@
           "紹介文と写真を郵送して、演奏の事前申請をする。"
         ],
         "correct_option": 4,
-        "explanation": "— Chơi nhạc → cần xin phép BIỂU DIỄN (không phải phòng cháy → ②sai). Giới thiệu gửi qua form HP HOẶC\nbưu điện (không phải email → ①sai). Mã hợp đồng tự cấp, không “xin” (③sai) → 4.\nBảng tra đáp án — Tìm kiếm thông tin (情報検索)\nĐề mẫu & bài luyện\nBài"
+        "explanation": "— Chơi nhạc → cần xin phép BIỂU DIỄN (không phải phòng cháy → ②sai). Giới thiệu gửi qua form HP HOẶC bưu điện (không phải email → ①sai). Mã hợp đồng tự cấp, không “xin” (③sai) → 4. Bảng tra đáp án — Tìm kiếm thông tin (情報検索) Đề mẫu & bài luyện Bài"
       }
     ]
   }

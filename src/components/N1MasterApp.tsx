@@ -1274,11 +1274,24 @@ export default function N1MasterApp() {
                               >
                                 <RotateCcw className="w-3.5 h-3.5" /> Xếp lại
                               </button>
+                              {!starChecked && (
+                                <button
+                                  onClick={() => setStarChecked(true)}
+                                  className="px-4 py-2 rounded-xl text-xs font-bold bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-800 cursor-pointer"
+                                >
+                                  💡 Hướng dẫn giải
+                                </button>
+                              )}
                             </div>
 
                             {starChecked && (
                               <div className="p-4 rounded-xl bg-[#f7f4ed] dark:bg-[#162024] border border-[#e3dec9] dark:border-slate-800 space-y-2 text-sm">
-                                {starSlots[currentStar.star - 1] === currentStar.answer - 1 ? (
+                                {starSlots[currentStar.star - 1] === null ? (
+                                  <div className="text-[#004646] dark:text-[#27c4b5] font-bold">
+                                    💡 Hướng dẫn giải — Vị trí ★ là: {currentStar.answer}.{" "}
+                                    {currentStar.choices[currentStar.answer - 1]}
+                                  </div>
+                                ) : starSlots[currentStar.star - 1] === currentStar.answer - 1 ? (
                                   <div className="text-[#004646] dark:text-[#27c4b5] font-bold flex items-center gap-1.5">
                                     <CheckCircle2 className="w-4 h-4" /> Chính xác! Vị trí ★ là:{" "}
                                     {currentStar.answer}. {currentStar.choices[currentStar.answer - 1]}
@@ -1454,10 +1467,25 @@ export default function N1MasterApp() {
                               })}
                             </div>
 
+                            {qSelected === null && (
+                              <div>
+                                <button
+                                  onClick={() => setQSelected(0)}
+                                  className="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-800 cursor-pointer"
+                                >
+                                  💡 Xem hướng dẫn giải
+                                </button>
+                              </div>
+                            )}
+
                             {qSelected !== null && (
                               <div className="p-4 rounded-xl bg-[#f7f4ed] dark:bg-[#162024] border border-[#e3dec9] dark:border-slate-800 space-y-2 text-sm">
                                 <div className="font-bold">
-                                  {qSelected === currentGrammarQuiz.correct_option ? (
+                                  {qSelected === 0 ? (
+                                    <span className="text-[#004646] dark:text-[#27c4b5]">
+                                      💡 Hướng dẫn giải — Đáp án đúng là số {currentGrammarQuiz.correct_option}
+                                    </span>
+                                  ) : qSelected === currentGrammarQuiz.correct_option ? (
                                     <span className="text-[#004646] dark:text-[#27c4b5] flex items-center gap-1.5">
                                       <CheckCircle2 className="w-4 h-4" /> Chính xác!
                                     </span>
@@ -1748,10 +1776,25 @@ export default function N1MasterApp() {
                               })}
                             </div>
 
+                            {vSelected === null && (
+                              <div>
+                                <button
+                                  onClick={() => setVSelected(0)}
+                                  className="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-800 cursor-pointer"
+                                >
+                                  💡 Xem hướng dẫn giải
+                                </button>
+                              </div>
+                            )}
+
                             {vSelected !== null && (
                               <div className="p-4 rounded-xl bg-[#f7f4ed] dark:bg-[#162024] border border-[#e3dec9] dark:border-slate-800 space-y-2 text-sm">
                                 <div className="font-bold">
-                                  {vSelected === currentVocabQuiz.correct_option ? (
+                                  {vSelected === 0 ? (
+                                    <span className="text-[#004646] dark:text-[#27c4b5]">
+                                      💡 Hướng dẫn giải — Đáp án đúng là số {currentVocabQuiz.correct_option}
+                                    </span>
+                                  ) : vSelected === currentVocabQuiz.correct_option ? (
                                     <span className="text-[#004646] dark:text-[#27c4b5] flex items-center gap-1.5">
                                       <CheckCircle2 className="w-4 h-4" /> Chính xác!
                                     </span>

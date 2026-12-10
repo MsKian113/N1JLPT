@@ -11,10 +11,13 @@ import {
   Lightbulb,
   RotateCcw,
   Shuffle,
+  Square,
   Volume2,
+  X,
   XCircle,
 } from "lucide-react";
-import type { DokkaiPassage } from "@/lib/types";
+import type { DokkaiHighlight, DokkaiPassage } from "@/lib/types";
+import { useJapaneseTTS } from "@/lib/tts";
 
 const CATEGORY_LABELS: Record<DokkaiPassage["category"], string> = {
   short: "Đoản văn (短文)",
@@ -24,16 +27,37 @@ const CATEGORY_LABELS: Record<DokkaiPassage["category"], string> = {
   info: "Tìm thông tin (情報検索)",
 };
 
-function speakJp(text: string) {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-  window.speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text.slice(0, 600));
-  u.lang = "ja-JP";
-  u.rate = 0.95;
-  window.speechSynthesis.speak(u);
+/**
+ * Split passage text into plain spans and highlighted interactive spans
+ * (longest terms matched first so e.g. それだけではない wins over だけではない).
+ */
+function buildHighlightedSegments(
+  text: string,
+  highlights: DokkaiHighlight[]
+): Array<{ text: string; highlight?: DokkaiHighlight }> {
+  if (!highlights || highlights.length === 0) return [{ text }];
+  const sorted = [...highlights]
+    .filter((h) => h.term && h.term.length >= 2)
+    .sort((a, b) => b.term.length - a.term.length);
+  if (sorted.length === 0) return [{ text }];
+
+  const escaped = sorted.map((h) =>
+    h.term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+  );
+  const regex = new RegExp(`(${escaped.join("|")})`, "g");
+  const byTerm = new Map(sorted.map((h) => [h.term, h]));
+
+  const parts = text.split(regex);
+  return parts
+    .filter((p) => p.length > 0)
+    .map((p) => {
+      const h = byTerm.get(p);
+      return h ? { text: p, highlight: h } : { text: p };
+    });
 }
 
 export default function DokkaiPracticeView() {
+  const { speakingKey, speakOrStop, stop } = useJapaneseTTS();
   const [passages, setPassages] = useState<DokkaiPassage[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -48,6 +72,8 @@ export default function DokkaiPracticeView() {
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const [checked, setChecked] = useState(false);
   const [showTranslation, setShowTranslation] = useState(false);
+  const [showGuide, setShowGuide] = useState(false);
+  const [activeHighlight, setActiveHighlight] = useState<DokkaiHighlight | null>(null);
 
   useEffect(() => {
     let active = true;
@@ -90,12 +116,15 @@ export default function DokkaiPracticeView() {
   }, [levelPassages, category, sourceFilter]);
 
   useEffect(() => {
+    stop();
     setOrder(filteredPassages.map((p) => p.id));
     setIdx(0);
     setAnswers({});
     setChecked(false);
     setShowTranslation(false);
-  }, [filteredPassages]);
+    setShowGuide(false);
+    setActiveHighlight(null);
+  }, [filteredPassages, stop]);
 
   const currentPassage = useMemo(() => {
     if (order.length === 0) return undefined;
@@ -103,11 +132,22 @@ export default function DokkaiPracticeView() {
     return passages.find((p) => p.id === id);
   }, [passages, order, idx]);
 
+  const highlightedSegments = useMemo(() => {
+    if (!currentPassage) return [];
+    return buildHighlightedSegments(
+      currentPassage.passage,
+      currentPassage.highlights || []
+    );
+  }, [currentPassage]);
+
   const goTo = (nextIdx: number) => {
+    stop();
     setIdx(nextIdx);
     setAnswers({});
     setChecked(false);
     setShowTranslation(false);
+    setShowGuide(false);
+    setActiveHighlight(null);
   };
 
   if (loading) {
@@ -130,9 +170,10 @@ export default function DokkaiPracticeView() {
   const correctCount = currentPassage
     ? currentPassage.questions.filter((q, qi) => answers[qi] === q.correct_option).length
     : 0;
+  const highlightCount = currentPassage?.highlights?.length || 0;
 
   return (
-    <div className="space-y-4">
+    <div className="space-y-4 pb-20">
       {/* Filter toolbar */}
       <div className="flex flex-wrap gap-2 items-center justify-between bg-white dark:bg-[#111c20] p-3 rounded-2xl border border-[#d9e3e4] dark:border-slate-800">
         <div className="flex flex-wrap gap-2 items-center">
@@ -231,13 +272,31 @@ export default function DokkaiPracticeView() {
                   Bài {idx + 1} / {order.length}
                 </span>
               </div>
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center gap-2">
                 <button
-                  onClick={() => speakJp(currentPassage.passage)}
-                  className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-700 hover:border-[#27c4b5] cursor-pointer"
-                  title="Nghe đọc đoạn văn"
+                  onClick={() =>
+                    speakOrStop(currentPassage.passage, `dokkai-${currentPassage.id}`)
+                  }
+                  className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-bold border cursor-pointer transition ${
+                    speakingKey === `dokkai-${currentPassage.id}`
+                      ? "bg-[#ed3838] text-white border-[#ed3838]"
+                      : "bg-[#f8fbfa] dark:bg-[#0b1215] border-[#d9e3e4] dark:border-slate-700 hover:border-[#27c4b5]"
+                  }`}
+                  title={
+                    speakingKey === `dokkai-${currentPassage.id}`
+                      ? "Dừng đọc"
+                      : "Nghe đọc đoạn văn"
+                  }
                 >
-                  <Volume2 className="w-3.5 h-3.5 text-[#004646] dark:text-[#27c4b5]" /> Nghe
+                  {speakingKey === `dokkai-${currentPassage.id}` ? (
+                    <>
+                      <Square className="w-3 h-3 fill-current" /> Dừng
+                    </>
+                  ) : (
+                    <>
+                      <Volume2 className="w-3.5 h-3.5 text-[#004646] dark:text-[#27c4b5]" /> Nghe
+                    </>
+                  )}
                 </button>
                 {currentPassage.translation && (
                   <button
@@ -248,17 +307,77 @@ export default function DokkaiPracticeView() {
                     {showTranslation ? "Ẩn dịch" : "Xem dịch"}
                   </button>
                 )}
+                <button
+                  onClick={() => setShowGuide((v) => !v)}
+                  className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-bold cursor-pointer transition ${
+                    showGuide
+                      ? "bg-[#004646] text-[#27c4b5]"
+                      : "bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-800"
+                  }`}
+                >
+                  <Lightbulb className="w-3.5 h-3.5" />
+                  {showGuide ? "Ẩn hướng dẫn giải" : "Hướng dẫn giải"}
+                </button>
               </div>
             </div>
 
-            <h3 className="text-base font-extrabold text-[#004646] dark:text-[#27c4b5] flex items-center gap-2">
-              <BookOpen className="w-4 h-4 shrink-0" />
-              <span>{currentPassage.title}</span>
-            </h3>
+            <div className="space-y-1">
+              <h3 className="text-base font-extrabold text-[#004646] dark:text-[#27c4b5] flex items-center gap-2">
+                <BookOpen className="w-4 h-4 shrink-0" />
+                <span>{currentPassage.title}</span>
+              </h3>
+              {highlightCount > 0 && (
+                <div className="flex flex-wrap items-center gap-3 text-[11px] text-[#667279] dark:text-slate-400">
+                  <span>Chạm cụm gạch chân để xem nghĩa:</span>
+                  <span className="inline-flex items-center gap-1">
+                    <span className="w-3 h-0.5 bg-[#0284c7] inline-block" /> Ngữ pháp / Mốc nối
+                  </span>
+                  <span className="inline-flex items-center gap-1">
+                    <span className="w-3 h-0.5 bg-[#ed3838] inline-block" /> Từ vựng
+                  </span>
+                  <span className="inline-flex items-center gap-1">
+                    <span className="w-3 h-0.5 bg-amber-500 inline-block" /> Chú ý thầy cô
+                  </span>
+                </div>
+              )}
+            </div>
 
-            {/* Passage text */}
-            <div className="p-4 sm:p-5 rounded-xl bg-[#f7f4ed] dark:bg-[#0b1215] border border-[#e3dec9] dark:border-slate-800 font-jp text-[15px] sm:text-base leading-loose whitespace-pre-line text-slate-900 dark:text-slate-100">
-              {currentPassage.passage}
+            {/* Interactive Passage Text with Color-Coded Underlines */}
+            <div className="p-4 sm:p-5 rounded-xl bg-[#f7f4ed] dark:bg-[#0b1215] border border-[#e3dec9] dark:border-slate-800 font-jp text-[16px] sm:text-[17px] leading-[2.1] whitespace-pre-line text-slate-900 dark:text-slate-100">
+              {highlightedSegments.map((seg, si) => {
+                if (!seg.highlight) return <React.Fragment key={si}>{seg.text}</React.Fragment>;
+                const h = seg.highlight;
+                const isSelected = activeHighlight?.term === h.term;
+                const underlineStyle =
+                  h.kind === "grammar"
+                    ? isSelected
+                      ? "bg-[#0284c7] text-white border-b-2 border-[#0284c7]"
+                      : "border-b-2 border-[#0284c7] hover:bg-[#0284c7]/12 text-[#0369a1] dark:text-[#38bdf8]"
+                    : h.kind === "vocab"
+                      ? isSelected
+                        ? "bg-[#ed3838] text-white border-b-2 border-[#ed3838]"
+                        : "border-b-2 border-[#ed3838] hover:bg-[#ed3838]/12"
+                      : isSelected
+                        ? "bg-amber-500 text-white border-b-2 border-amber-500"
+                        : "border-b-2 border-amber-500 bg-amber-100/50 dark:bg-amber-900/20 hover:bg-amber-200/60";
+                return (
+                  <span
+                    key={si}
+                    role="button"
+                    tabIndex={0}
+                    onClick={() => setActiveHighlight(isSelected ? null : h)}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter" || e.key === " ") {
+                        e.preventDefault();
+                        setActiveHighlight(isSelected ? null : h);
+                      }
+                    }}
+                    className={`cursor-pointer rounded-xs px-0.5 transition ${underlineStyle}`}
+                  >
+                    {seg.text}
+                  </span>
+                );
+              })}
             </div>
 
             {/* Optional Translation */}
@@ -273,10 +392,26 @@ export default function DokkaiPracticeView() {
               </div>
             )}
 
+            {/* Structure & Strategy Analysis Guide (KHỐI 3 & KHỐI 5 from Shinkanzen N2) */}
+            {(checked || showGuide) && currentPassage.analysis && (
+              <div className="p-4 rounded-xl bg-[#f7f4ed] dark:bg-[#162024] border border-[#d9e3e4] dark:border-slate-700 space-y-1.5">
+                <div className="text-xs font-extrabold text-[#004646] dark:text-[#27c4b5] uppercase tracking-wider flex items-center gap-1.5">
+                  <Lightbulb className="w-3.5 h-3.5" /> Hướng dẫn giải &amp; Phân tích cấu trúc bài đọc
+                </div>
+                <div className="text-xs sm:text-sm leading-relaxed whitespace-pre-line text-slate-800 dark:text-slate-200">
+                  {currentPassage.analysis}
+                </div>
+              </div>
+            )}
+
             {/* Questions */}
             <div className="space-y-4 pt-2">
               {currentPassage.questions.map((q, qi) => {
                 const chosen = answers[qi];
+                const explLines = (q.explanation || "")
+                  .split("\n")
+                  .map((l) => l.trim())
+                  .filter(Boolean);
                 return (
                   <div
                     key={qi}
@@ -323,20 +458,46 @@ export default function DokkaiPracticeView() {
                       })}
                     </div>
 
-                    {checked && (
-                      <div className="pt-2 space-y-1.5 text-xs">
-                        {chosen === q.correct_option ? (
-                          <div className="text-[#004646] dark:text-[#27c4b5] font-bold flex items-center gap-1.5">
-                            <CheckCircle2 className="w-4 h-4" /> Chính xác! (Đáp án {q.correct_option})
-                          </div>
+                    {(checked || showGuide) && (
+                      <div className="pt-2 space-y-2 text-xs">
+                        {checked ? (
+                          chosen === q.correct_option ? (
+                            <div className="text-[#004646] dark:text-[#27c4b5] font-bold flex items-center gap-1.5">
+                              <CheckCircle2 className="w-4 h-4" /> Chính xác! (Đáp án {q.correct_option})
+                            </div>
+                          ) : (
+                            <div className="text-[#ed3838] font-bold flex items-center gap-1.5">
+                              <XCircle className="w-4 h-4" /> Chưa đúng — Đáp án đúng là {q.correct_option}
+                            </div>
+                          )
                         ) : (
-                          <div className="text-[#ed3838] font-bold flex items-center gap-1.5">
-                            <XCircle className="w-4 h-4" /> Chưa đúng — Đáp án đúng là {q.correct_option}
+                          <div className="text-[#004646] dark:text-[#27c4b5] font-bold">
+                            Đáp án đúng: {q.correct_option}
                           </div>
                         )}
-                        {q.explanation && (
-                          <div className="p-3 rounded-lg bg-[#f7f4ed] dark:bg-[#162024] border border-[#e3dec9] dark:border-slate-700 text-slate-700 dark:text-slate-300 whitespace-pre-line leading-relaxed">
-                            {q.explanation}
+                        {explLines.length > 0 && (
+                          <div className="p-3 rounded-xl bg-[#f7f4ed] dark:bg-[#162024] border border-[#e3dec9] dark:border-slate-700 space-y-1.5 leading-relaxed">
+                            {explLines.map((line, li) => {
+                              const isGood = line.includes("✅");
+                              const isBad = line.includes("❌");
+                              const isTip = line.startsWith("💡") || line.startsWith("※");
+                              return (
+                                <div
+                                  key={li}
+                                  className={`px-2.5 py-1.5 rounded-lg ${
+                                    isGood
+                                      ? "bg-[#eefaf8] dark:bg-[#0d2e2d] text-[#004646] dark:text-[#27c4b5] font-semibold"
+                                      : isBad
+                                        ? "bg-white/70 dark:bg-[#111c20] text-slate-700 dark:text-slate-300"
+                                        : isTip
+                                          ? "bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200 font-medium"
+                                          : "text-slate-700 dark:text-slate-300"
+                                  }`}
+                                >
+                                  {line}
+                                </div>
+                              );
+                            })}
                           </div>
                         )}
                       </div>
@@ -347,7 +508,7 @@ export default function DokkaiPracticeView() {
             </div>
 
             {/* 30-second tip (Shinkanzen N2) */}
-            {checked && currentPassage.tip && (
+            {(checked || showGuide) && currentPassage.tip && (
               <div className="p-3.5 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800/60 text-xs text-amber-900 dark:text-amber-200 flex items-start gap-2">
                 <Lightbulb className="w-4 h-4 shrink-0 mt-0.5 text-amber-600" />
                 <div>
@@ -401,6 +562,66 @@ export default function DokkaiPracticeView() {
                   Bài tiếp <ChevronRight className="w-4 h-4" />
                 </button>
               </div>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Floating Bottom Popup when tapping an underlined phrase */}
+      {activeHighlight && (
+        <div className="fixed bottom-3 left-3 right-3 z-50 max-w-2xl mx-auto">
+          <div className="rounded-2xl bg-[#004646] text-white shadow-xl border border-[#27c4b5]/40 p-4 space-y-1.5">
+            <div className="flex items-start justify-between gap-2">
+              <div className="min-w-0 flex flex-wrap items-center gap-2">
+                <span
+                  className={`px-2 py-0.5 rounded-full text-[10px] font-bold uppercase ${
+                    activeHighlight.kind === "grammar"
+                      ? "bg-[#0284c7] text-white"
+                      : activeHighlight.kind === "vocab"
+                        ? "bg-[#ed3838] text-white"
+                        : "bg-amber-500 text-slate-950"
+                  }`}
+                >
+                  {activeHighlight.kind === "grammar"
+                    ? "Ngữ pháp / Mốc nối"
+                    : activeHighlight.kind === "vocab"
+                      ? "Từ vựng"
+                      : "Chú ý thầy cô"}
+                </span>
+                <span className="font-jp text-base sm:text-lg font-bold text-[#27c4b5]">
+                  {activeHighlight.term}
+                </span>
+                {activeHighlight.reading && (
+                  <span className="font-jp-sans text-xs text-white/75">
+                    ({activeHighlight.reading})
+                  </span>
+                )}
+              </div>
+              <div className="flex items-center gap-1.5 shrink-0">
+                <button
+                  onClick={() =>
+                    speakOrStop(activeHighlight.term, "dokkai-hl", 0.92)
+                  }
+                  className="p-1.5 rounded-full bg-[#003838] hover:bg-white/15 transition cursor-pointer"
+                  title={speakingKey === "dokkai-hl" ? "Dừng" : "Nghe cụm này"}
+                >
+                  {speakingKey === "dokkai-hl" ? (
+                    <Square className="w-3.5 h-3.5 text-[#ff8585] fill-current" />
+                  ) : (
+                    <Volume2 className="w-4 h-4 text-[#27c4b5]" />
+                  )}
+                </button>
+                <button
+                  onClick={() => setActiveHighlight(null)}
+                  className="p-1.5 rounded-full bg-[#003838] hover:bg-white/15 transition cursor-pointer"
+                  title="Đóng"
+                >
+                  <X className="w-4 h-4 text-white" />
+                </button>
+              </div>
+            </div>
+            <div className="text-sm font-semibold text-white leading-snug">
+              → {activeHighlight.meaning}
             </div>
           </div>
         </div>

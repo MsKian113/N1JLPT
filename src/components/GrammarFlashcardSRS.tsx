@@ -18,14 +18,11 @@ interface Props {
   onOpenDetail: (grammarId: number) => void;
 }
 
+import { speakJapaneseTTS } from "@/lib/tts";
+
 function speakJapanese(text: string) {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-  window.speechSynthesis.cancel();
   const cleaned = text.replace(/^[①②③④⑤⑥⑦⑧⑨⑩\d.\s～〜]+/, "").trim();
-  const utter = new SpeechSynthesisUtterance(cleaned);
-  utter.lang = "ja-JP";
-  utter.rate = 0.95;
-  window.speechSynthesis.speak(utter);
+  speakJapaneseTTS(cleaned, `fc-${cleaned.slice(0, 20)}`, 0.95);
 }
 
 export default function GrammarFlashcardSRS({

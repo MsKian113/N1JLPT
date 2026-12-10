@@ -1,24 +1,16 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import { Eye, EyeOff, Volume2, X } from "lucide-react";
+import { Eye, EyeOff, Square, Volume2, X } from "lucide-react";
 import type { TapReadingPassage, TapReadingSegment } from "@/lib/types";
+import { useJapaneseTTS } from "@/lib/tts";
 
 interface Props {
   passages: TapReadingPassage[];
 }
 
-function speakJapanese(text: string) {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-  window.speechSynthesis.cancel();
-  const cleaned = text.replace(/（注\d+）|\(注\d+\)/g, "").trim();
-  const utter = new SpeechSynthesisUtterance(cleaned);
-  utter.lang = "ja-JP";
-  utter.rate = 0.92;
-  window.speechSynthesis.speak(utter);
-}
-
 export default function TapReadingView({ passages }: Props) {
+  const { speakingKey, speakOrStop, stop } = useJapaneseTTS();
   const [levelFilter, setLevelFilter] = useState<string>("ALL");
   const [selectedId, setSelectedId] = useState<number>(passages[0]?.id ?? 0);
   const [activeSegKey, setActiveSegKey] = useState<string | null>(null);
@@ -63,6 +55,7 @@ export default function TapReadingView({ passages }: Props) {
               <button
                 key={lv}
                 onClick={() => {
+                  stop();
                   setLevelFilter(lv);
                   const nextList =
                     lv === "ALL" ? passages : passages.filter((p) => p.level === lv);
@@ -86,6 +79,7 @@ export default function TapReadingView({ passages }: Props) {
         <select
           value={current.id}
           onChange={(e) => {
+            stop();
             setSelectedId(Number(e.target.value));
             setActiveSeg(null);
             setActiveSegKey(null);
@@ -115,10 +109,22 @@ export default function TapReadingView({ passages }: Props) {
 
           <div className="flex items-center gap-2">
             <button
-              onClick={() => speakJapanese(fullJpText)}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border border-[#d9e3e4] dark:border-slate-700 hover:bg-[#e6f0f2] dark:hover:bg-slate-800 cursor-pointer"
+              onClick={() => speakOrStop(fullJpText, `tap-full-${current.id}`, 0.92)}
+              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer transition ${
+                speakingKey === `tap-full-${current.id}`
+                  ? "bg-[#ed3838] text-white border-[#ed3838]"
+                  : "border-[#d9e3e4] dark:border-slate-700 hover:bg-[#e6f0f2] dark:hover:bg-slate-800"
+              }`}
             >
-              <Volume2 className="w-3.5 h-3.5 text-[#004646] dark:text-[#27c4b5]" /> Nghe cả bài
+              {speakingKey === `tap-full-${current.id}` ? (
+                <>
+                  <Square className="w-3 h-3 fill-current" /> Dừng
+                </>
+              ) : (
+                <>
+                  <Volume2 className="w-3.5 h-3.5 text-[#004646] dark:text-[#27c4b5]" /> Nghe cả bài
+                </>
+              )}
             </button>
             <button
               onClick={() => setShowFullTranslation((s) => !s)}
@@ -230,11 +236,15 @@ export default function TapReadingView({ passages }: Props) {
               </div>
               <div className="flex items-center gap-1.5 shrink-0">
                 <button
-                  onClick={() => speakJapanese(activeSeg.text)}
+                  onClick={() => speakOrStop(activeSeg.text, "tap-seg", 0.92)}
                   className="p-1.5 rounded-full bg-[#003838] hover:bg-white/15 transition cursor-pointer"
-                  title="Nghe cụm này"
+                  title={speakingKey === "tap-seg" ? "Dừng" : "Nghe cụm này"}
                 >
-                  <Volume2 className="w-4 h-4 text-[#27c4b5]" />
+                  {speakingKey === "tap-seg" ? (
+                    <Square className="w-3.5 h-3.5 text-[#ff8585] fill-current" />
+                  ) : (
+                    <Volume2 className="w-4 h-4 text-[#27c4b5]" />
+                  )}
                 </button>
                 <button
                   onClick={() => {
