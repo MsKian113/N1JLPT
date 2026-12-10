@@ -29,10 +29,12 @@ function sha256(text: string): string {
 
 function buildJlptPrompt(text: string, context?: string): string {
   return [
-    "Bạn là giáo viên luyện thi JLPT chuyên nghiệp.",
-    "Hãy dịch đoạn/câu tiếng Nhật sau sang tiếng Việt tự nhiên, sát nghĩa gốc.",
-    "Nếu có mẫu ngữ pháp hoặc từ vựng JLPT quan trọng, viết thêm 1-2 dòng ngắn giải thích ở mục 'note'.",
-    'Trả về JSON thuần theo đúng định dạng: {"translation": "...", "note": "..."} (không bọc markdown ```json).',
+    "Bạn là giảng viên tiếng Nhật JLPT N1–N3 người Việt Nam giàu kinh nghiệm.",
+    "Nhiệm vụ: dịch đoạn/câu tiếng Nhật dưới đây sang tiếng Việt THẬT TỰ NHIÊN, mượt mà, đúng văn phong tiếng Việt và đúng sắc thái ngữ pháp JLPT (không dịch word-by-word kiểu máy dịch).",
+    "Yêu cầu:",
+    "- Giữ đúng mạch văn, đối chiếu chủ ngữ ẩn trong tiếng Nhật cho rõ nghĩa.",
+    "- Ở mục 'note', giải thích ngắn gọn 1–3 ý (gạch đầu dòng) về mẫu ngữ pháp JLPT hoặc từ vựng/thành ngữ khó xuất hiện trong câu.",
+    'Trả về duy nhất 1 JSON hợp lệ: {"translation": "...", "note": "..."} (không thêm văn bản ngoài JSON).',
     context ? `Ngữ cảnh: ${context}` : "",
     `Tiếng Nhật:\n${text}`,
   ]
@@ -56,7 +58,21 @@ function parseJsonResult(raw: string): { translation: string; note: string } {
       };
     }
   } catch {
-    // Fallback to raw text if model didn't return strict JSON
+    // Try extracting JSON object from surrounding text
+    const m = cleaned.match(/\{[\s\S]*\}/);
+    if (m) {
+      try {
+        const parsed = JSON.parse(m[0]) as { translation?: string; note?: string };
+        if (parsed.translation) {
+          return {
+            translation: parsed.translation.trim(),
+            note: (parsed.note || "").trim(),
+          };
+        }
+      } catch {
+        // fall through
+      }
+    }
   }
   return { translation: cleaned, note: "" };
 }
@@ -64,33 +80,58 @@ function parseJsonResult(raw: string): { translation: string; note: string } {
 async function translateWithGemini(
   text: string,
   context?: string
-): Promise<{ translation: string; note: string } | null> {
+): Promise<{ translation: string; note: string; model: string } | null> {
   const apiKey = process.env.GEMINI_API_KEY?.trim();
   if (!apiKey) return null;
 
-  const endpoint = apiKey.startsWith("AQ.")
-    ? `https://aiplatform.googleapis.com/v1/publishers/google/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`
-    : `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`;
+  const isVertex = apiKey.startsWith("AQ.");
+  const models = ["gemini-2.5-flash", "gemini-2.0-flash"];
+  const endpoints: Array<{ url: string; model: string }> = [];
 
-  const res = await fetch(endpoint, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      contents: [{ role: "user", parts: [{ text: buildJlptPrompt(text, context) }] }],
-      generationConfig: {
-        temperature: 0.2,
-        responseMimeType: "application/json",
-      },
-    }),
-    signal: AbortSignal.timeout(15000),
-  });
-  if (!res.ok) return null;
-  const data = (await res.json()) as {
-    candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
-  };
-  const out = data.candidates?.[0]?.content?.parts?.[0]?.text;
-  if (!out) return null;
-  return parseJsonResult(out);
+  for (const model of models) {
+    if (isVertex) {
+      endpoints.push({
+        url: `https://aiplatform.googleapis.com/v1/publishers/google/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`,
+        model,
+      });
+      endpoints.push({
+        url: `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`,
+        model,
+      });
+    } else {
+      endpoints.push({
+        url: `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`,
+        model,
+      });
+    }
+  }
+
+  for (const ep of endpoints) {
+    try {
+      const res = await fetch(ep.url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          contents: [{ role: "user", parts: [{ text: buildJlptPrompt(text, context) }] }],
+          generationConfig: {
+            temperature: 0.2,
+          },
+        }),
+        signal: AbortSignal.timeout(15000),
+      });
+      if (!res.ok) continue;
+      const data = (await res.json()) as {
+        candidates?: Array<{ content?: { parts?: Array<{ text?: string }> } }>;
+      };
+      const out = data.candidates?.[0]?.content?.parts?.[0]?.text;
+      if (!out) continue;
+      const parsed = parseJsonResult(out);
+      return { ...parsed, model: ep.model };
+    } catch {
+      continue;
+    }
+  }
+  return null;
 }
 
 async function translateWithAiGateway(
@@ -159,9 +200,17 @@ async function translateFreeGtx(text: string): Promise<{ translation: string; no
 
 export async function POST(req: NextRequest) {
   try {
-    const body = (await req.json()) as { text?: string; context?: string };
+    const body = (await req.json()) as {
+      text?: string;
+      context?: string;
+      forceRefresh?: boolean;
+    };
     const text = (body.text || "").trim();
     const context = (body.context || "").trim();
+    const forceRefresh = Boolean(body.forceRefresh);
+    const hasAiKey = Boolean(
+      process.env.GEMINI_API_KEY?.trim() || process.env.AI_GATEWAY_API_KEY?.trim()
+    );
 
     if (!text) {
       return NextResponse.json({ error: "Thiếu nội dung tiếng Nhật cần dịch." }, { status: 400 });
@@ -173,8 +222,8 @@ export async function POST(req: NextRequest) {
     const hash = sha256(text);
     const sql = getSql();
 
-    // 1. Check Neon Postgres cache first (instant & 0 API cost!)
-    if (sql) {
+    // 1. Check Neon Postgres cache first (auto-upgrade if cached with free-translate and AI key is now configured!)
+    if (sql && !forceRefresh) {
       try {
         await ensureTranslationTable();
         const rows = await sql`
@@ -184,12 +233,15 @@ export async function POST(req: NextRequest) {
           LIMIT 1
         `;
         if (rows.length > 0) {
-          return NextResponse.json({
-            translation: rows[0].translation_vi,
-            note: rows[0].note_vi || "",
-            provider: rows[0].provider,
-            cached: true,
-          });
+          const cachedProvider = String(rows[0].provider || "");
+          if (!(cachedProvider === "free-translate" && hasAiKey)) {
+            return NextResponse.json({
+              translation: rows[0].translation_vi,
+              note: rows[0].note_vi || "",
+              provider: cachedProvider,
+              cached: true,
+            });
+          }
         }
       } catch (e) {
         console.warn("Neon cache read skipped:", e);
@@ -201,8 +253,11 @@ export async function POST(req: NextRequest) {
     let provider = "free";
 
     try {
-      result = await translateWithGemini(text, context);
-      if (result) provider = "gemini-2.5-flash";
+      const gem = await translateWithGemini(text, context);
+      if (gem) {
+        result = { translation: gem.translation, note: gem.note };
+        provider = gem.model;
+      }
     } catch (e) {
       console.warn("Gemini translate failed, falling back:", e);
     }

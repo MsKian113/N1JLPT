@@ -243,7 +243,7 @@ export default function N1MasterApp() {
     setLoading(true);
     setError(null);
     try {
-      const dataRes = await fetch("/api/data");
+      const dataRes = await fetch("/api/data?v=20260410b", { cache: "no-cache" });
       if (!dataRes.ok) throw new Error("Không tải được dữ liệu từ API");
       const payload: AppDataPayload = await dataRes.json();
       setData(payload);

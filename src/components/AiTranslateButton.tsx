@@ -64,7 +64,7 @@ export default function AiTranslateButton({
     setResult(readLocalCache(cacheKey));
   }, [cacheKey]);
 
-  const handleTranslate = async () => {
+  const handleTranslate = async (forceRefresh = false) => {
     if (loading) return;
     setLoading(true);
     setError(null);
@@ -72,7 +72,7 @@ export default function AiTranslateButton({
       const res = await fetch("/api/translate", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ text, context }),
+        body: JSON.stringify({ text, context, forceRefresh }),
       });
       const json = (await res.json()) as CachedTranslation & { error?: string };
       if (!res.ok || json.error) {
@@ -95,7 +95,7 @@ export default function AiTranslateButton({
 
   if (result) {
     const badge =
-      result.provider === "gemini-2.5-flash"
+      result.provider?.startsWith("gemini")
         ? "Gemini AI"
         : result.provider === "vercel-ai-gateway"
           ? "AI Gateway"
@@ -106,12 +106,21 @@ export default function AiTranslateButton({
           <span className="text-[11px] font-extrabold text-[#004646] dark:text-[#27c4b5] uppercase tracking-wider inline-flex items-center gap-1">
             <Sparkles className="w-3.5 h-3.5" /> Bản dịch ({badge})
           </span>
-          <button
-            onClick={() => setResult(null)}
-            className="text-[11px] text-[#667279] hover:underline cursor-pointer"
-          >
-            Ẩn
-          </button>
+          <div className="flex items-center gap-2">
+            <button
+              onClick={() => handleTranslate(true)}
+              disabled={loading}
+              className="text-[11px] font-semibold text-[#004646] dark:text-[#27c4b5] hover:underline cursor-pointer disabled:opacity-50"
+            >
+              {loading ? "Đang dịch..." : "Dịch lại"}
+            </button>
+            <button
+              onClick={() => setResult(null)}
+              className="text-[11px] text-[#667279] hover:underline cursor-pointer"
+            >
+              Ẩn
+            </button>
+          </div>
         </div>
         <div className="whitespace-pre-line leading-relaxed text-slate-800 dark:text-slate-200">
           {result.translation}
@@ -128,7 +137,7 @@ export default function AiTranslateButton({
   return (
     <div className="inline-flex flex-col items-start gap-1">
       <button
-        onClick={handleTranslate}
+        onClick={() => handleTranslate(false)}
         disabled={loading}
         className={`inline-flex items-center gap-1.5 rounded-xl font-bold bg-[#eefaf8] dark:bg-[#0d2424] text-[#004646] dark:text-[#27c4b5] border border-[#27c4b5]/60 hover:bg-[#d8f5f0] dark:hover:bg-[#133636] disabled:opacity-50 cursor-pointer transition ${
           compact ? "px-2.5 py-1 text-xs" : "px-3.5 py-1.5 text-xs"
