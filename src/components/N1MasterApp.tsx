@@ -35,6 +35,7 @@ import GrammarFlashcardSRS, { type SrsCardState } from "./GrammarFlashcardSRS";
 import { computeNextSrsState, getSrsBadge, type SrsRating } from "@/lib/srs";
 import TapReadingView from "./TapReadingView";
 import DokkaiPracticeView from "./DokkaiPracticeView";
+import StarStrategyGuide from "./StarStrategyGuide";
 import AiTranslateButton from "./AiTranslateButton";
 import RubyText from "./RubyText";
 
@@ -518,26 +519,37 @@ export default function N1MasterApp() {
       {/* Clean 3-Pillar Editorial Header */}
       <header className="sticky top-0 z-40 shadow-xs">
         <div className="bg-[#004646] text-white">
-          <div className="max-w-[1140px] mx-auto px-4 py-2.5 flex flex-wrap items-center justify-between gap-3">
-            <div className="flex items-center gap-2.5">
-              <div className="w-8 h-8 rounded-lg bg-[#003838] border border-[#27c4b5]/40 text-[#27c4b5] flex items-center justify-center font-extrabold text-sm">
-                N1
+          <div className="max-w-[1140px] mx-auto px-3 sm:px-4 py-2 sm:py-2.5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 sm:gap-3">
+            {/* Brand + Mobile Theme Button on Row 1 */}
+            <div className="flex items-center justify-between gap-2">
+              <div className="flex items-center gap-2">
+                <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-[#003838] border border-[#27c4b5]/40 text-[#27c4b5] flex items-center justify-center font-extrabold text-xs sm:text-sm">
+                  N1
+                </div>
+                <div>
+                  <h1 className="font-bold text-sm sm:text-base leading-tight tracking-tight">
+                    JLPT Master
+                  </h1>
+                  <p className="text-[11px] text-white/70 hidden sm:block">
+                    Học Ngữ Pháp (SRS) · Luyện Tập Toàn Diện
+                  </p>
+                </div>
               </div>
-              <div>
-                <h1 className="font-bold text-sm sm:text-base leading-tight tracking-tight">
-                  N1 JLPT Master
-                </h1>
-                <p className="text-[11px] text-white/70 hidden sm:block">
-                  Học Ngữ Pháp (SRS) · Luyện Tập Toàn Diện
-                </p>
-              </div>
+
+              <button
+                onClick={toggleTheme}
+                className="sm:hidden p-1.5 rounded-full bg-[#003838] border border-white/15 hover:bg-white/10 transition cursor-pointer"
+                title="Đổi giao diện Sáng / Tối"
+              >
+                {dark ? <Sun className="w-4 h-4 text-[#27c4b5]" /> : <Moon className="w-4 h-4 text-white" />}
+              </button>
             </div>
 
-            {/* 3 Main Pillars */}
-            <nav className="flex items-center gap-1 p-1 rounded-xl bg-[#003838] border border-white/10">
+            {/* 3 Main Pillars (gọn 1 hàng trên mobile, không rớt chữ) */}
+            <nav className="grid grid-cols-3 sm:flex items-center gap-1 p-1 rounded-xl bg-[#003838] border border-white/10">
               {(
                 [
-                  { key: "learn", label: "Học Ngữ Pháp", icon: BookOpen },
+                  { key: "learn", label: "Ngữ Pháp", icon: BookOpen },
                   { key: "practice", label: "Luyện Tập", icon: Target },
                   { key: "review", label: "Ôn Tập", icon: Repeat },
                 ] as const
@@ -551,20 +563,20 @@ export default function N1MasterApp() {
                       setPillar(item.key);
                       if (item.key === "practice") setPracticeMode("hub");
                     }}
-                    className={`flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer ${
+                    className={`flex items-center justify-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer whitespace-nowrap ${
                       active
                         ? "bg-[#27c4b5] text-[#003838] shadow-xs"
                         : "text-white/80 hover:text-white hover:bg-white/10"
                     }`}
                   >
-                    <Icon className="w-3.5 h-3.5" />
+                    <Icon className="w-3.5 h-3.5 shrink-0" />
                     <span>{item.label}</span>
                   </button>
                 );
               })}
             </nav>
 
-            <div className="flex items-center gap-2">
+            <div className="hidden sm:flex items-center gap-2">
               <div className="hidden md:flex items-center gap-3 text-xs font-semibold px-3 py-1.5 rounded-full bg-[#003838] border border-white/10">
                 <span className="text-[#27c4b5]">
                   Thuộc: {masteredGrammar.size}/{data?.grammarPoints.length ?? 0}
@@ -1132,9 +1144,10 @@ export default function N1MasterApp() {
                       <TapReadingView passages={data.tapReadings || []} />
                     )}
 
-                    {/* PRACTICE MODE A: ĐIỀN SAO (N1 · N2 · N3) */}
+                    {/* PRACTICE MODE A: ĐIỀN SAO (N3 · N2 · N1) */}
                     {practiceMode === "star" && (
                       <div className="space-y-4">
+                        <StarStrategyGuide level={starLevel} />
                         <div className="flex flex-wrap gap-2 items-center justify-between bg-white dark:bg-[#111c20] p-3 rounded-2xl border border-[#d9e3e4] dark:border-slate-800">
                           <div className="flex flex-wrap gap-2 items-center">
                             <div className="inline-flex rounded-lg p-0.5 bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800">

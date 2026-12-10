@@ -70,10 +70,10 @@ export function getSrsBadge(
   }
   const diff = st.dueAt - now;
   if (diff <= 0) {
-    return { kind: "due", label: `Đến hạn · Hộp ${st.box}/5` };
+    return { kind: "due", label: `Hạn · H${st.box}` };
   }
   if (st.box < 3) {
-    return { kind: "learning", label: `Ôn sau ${formatDurationVi(diff)}` };
+    return { kind: "learning", label: `Sau ${formatDurationVi(diff)}` };
   }
-  return { kind: "scheduled", label: `Đã thuộc · ${formatDurationVi(diff)}` };
+  return { kind: "scheduled", label: `Thuộc · ${formatDurationVi(diff)}` };
 }
