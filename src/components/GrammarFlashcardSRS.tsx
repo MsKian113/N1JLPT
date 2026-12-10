@@ -146,38 +146,28 @@ export default function GrammarFlashcardSRS({
   const firstExample = currentCard?.examples?.[0];
 
   return (
-    <div className="space-y-5">
-      {/* SRS Session Stats */}
-      <div className="grid grid-cols-3 gap-2.5">
-        <div className="p-3 rounded-xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 flex items-center justify-between">
-          <span className="text-xs text-[#667279] dark:text-slate-400">Chưa ôn</span>
-          <span className="text-sm font-extrabold text-[#004646] dark:text-[#27c4b5]">
-            {Math.max(0, queue.length - sessionLearning.size)}
+    <div className="space-y-3">
+      {/* Compact 1-Line SRS Stats + Controls */}
+      <div className="flex flex-wrap items-center justify-between gap-2 text-xs bg-white dark:bg-[#111c20] px-3 py-2 rounded-xl border border-[#d9e3e4] dark:border-slate-800">
+        <div className="flex items-center gap-3 font-bold">
+          <span className="text-[#004646] dark:text-[#27c4b5]">
+            Mới: {Math.max(0, queue.length - sessionLearning.size)}
+          </span>
+          <span className="text-amber-600 dark:text-amber-400">
+            Học lại: {sessionLearning.size}
+          </span>
+          <span className="text-emerald-600 dark:text-emerald-400">
+            Nhớ: {sessionDone}
           </span>
         </div>
-        <div className="p-3 rounded-xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 flex items-center justify-between">
-          <span className="text-xs text-[#667279] dark:text-slate-400">Đang học lại</span>
-          <span className="text-sm font-extrabold text-amber-600 dark:text-amber-400">
-            {sessionLearning.size}
-          </span>
-        </div>
-        <div className="p-3 rounded-xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 flex items-center justify-between">
-          <span className="text-xs text-[#667279] dark:text-slate-400">Đã nhớ phiên này</span>
-          <span className="text-sm font-extrabold text-emerald-600 dark:text-emerald-400">
-            {sessionDone}
-          </span>
-        </div>
-      </div>
 
-      {/* Controls */}
-      <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex flex-wrap items-center gap-1.5">
           <select
             value={groupFilter}
             onChange={(e) => setGroupFilter(Number(e.target.value))}
-            className="px-3 py-1.5 rounded-xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 font-semibold max-w-xs"
+            className="px-2 py-1 rounded-lg bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800 font-semibold max-w-[175px] truncate"
           >
-            <option value={0}>Tất cả 13 nhóm ({grammarPoints.length} mẫu)</option>
+            <option value={0}>Tất cả ({grammarPoints.length} mẫu)</option>
             {grammarGroups.map(([id, name]) => (
               <option key={id} value={id}>
                 Nhóm {id}: {name}
@@ -185,37 +175,35 @@ export default function GrammarFlashcardSRS({
             ))}
           </select>
 
-          <label className="flex items-center gap-1.5 font-semibold cursor-pointer select-none px-2 text-[#004646] dark:text-[#27c4b5]">
+          <label className="flex items-center gap-1 font-semibold cursor-pointer select-none px-1.5 text-[#004646] dark:text-[#27c4b5]">
             <input
               type="checkbox"
               checked={dueOnly}
               onChange={(e) => setDueOnly(e.target.checked)}
             />
-            Chỉ thẻ đến hạn SRS
+            Đến hạn
           </label>
 
           <button
             onClick={() => buildQueue(true)}
-            className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 font-semibold hover:bg-[#e6f0f2] dark:hover:bg-slate-800 cursor-pointer"
+            title="Xáo trộn"
+            className="p-1.5 rounded-lg border border-[#d9e3e4] dark:border-slate-800 hover:bg-[#e6f0f2] dark:hover:bg-slate-800 cursor-pointer"
           >
-            <Shuffle className="w-3.5 h-3.5" /> Xáo trộn
+            <Shuffle className="w-3.5 h-3.5" />
           </button>
 
           <button
             onClick={() => buildQueue(false)}
-            className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 font-semibold hover:bg-[#e6f0f2] dark:hover:bg-slate-800 cursor-pointer"
+            title="Học lại"
+            className="p-1.5 rounded-lg border border-[#d9e3e4] dark:border-slate-800 hover:bg-[#e6f0f2] dark:hover:bg-slate-800 cursor-pointer"
           >
-            <RotateCcw className="w-3.5 h-3.5" /> Học lại
+            <RotateCcw className="w-3.5 h-3.5" />
           </button>
         </div>
-
-        <span className="font-bold text-[#667279] dark:text-slate-400">
-          {queue.length > 0 ? `Còn ${queue.length} thẻ · ${pct}%` : "Hoàn thành phiên!"}
-        </span>
       </div>
 
-      {/* Progress Bar */}
-      <div className="w-full h-2 rounded-full bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 overflow-hidden">
+      {/* Slim Progress Bar */}
+      <div className="w-full h-1.5 rounded-full bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 overflow-hidden">
         <div
           className="h-full bg-[#27c4b5] transition-all duration-300"
           style={{ width: `${pct}%` }}
@@ -224,14 +212,14 @@ export default function GrammarFlashcardSRS({
 
       {/* Flashcard Stage */}
       {!currentCard ? (
-        <div className="max-w-2xl mx-auto p-8 rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 text-center space-y-3">
-          <div className="text-2xl font-extrabold text-[#004646] dark:text-[#27c4b5]">
+        <div className="max-w-2xl mx-auto p-6 rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 text-center space-y-3">
+          <div className="text-xl font-extrabold text-[#004646] dark:text-[#27c4b5]">
             🎉 お疲れ様でした！
           </div>
-          <p className="text-sm text-[#667279] dark:text-slate-400">
+          <p className="text-xs text-[#667279] dark:text-slate-400">
             Bạn đã ôn hết tất cả thẻ ngữ pháp đến hạn trong nhóm này!
           </p>
-          <div className="flex justify-center gap-2 pt-2">
+          <div className="flex justify-center gap-2 pt-1">
             <button
               onClick={() => setDueOnly(false)}
               className="px-4 py-2 rounded-xl text-xs font-bold bg-[#004646] text-white cursor-pointer"
@@ -248,78 +236,75 @@ export default function GrammarFlashcardSRS({
         </div>
       ) : (
         <>
+          {/* Auto-sizing 3D Flip Card (grid-stacked faces -> ZERO internal scrollbar!) */}
           <div className="perspective-1000 max-w-2xl mx-auto">
             <div
               onClick={() => setFlipped((f) => !f)}
-              className={`relative w-full min-h-[340px] transition-transform duration-500 preserve-3d cursor-pointer ${
+              className={`grid grid-cols-1 transition-transform duration-500 preserve-3d cursor-pointer ${
                 flipped ? "rotate-y-180" : ""
               }`}
             >
               {/* FRONT FACE */}
-              <div className="absolute inset-0 backface-hidden rounded-2xl bg-white dark:bg-[#111c20] border-2 border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] shadow-md p-6 sm:p-8 flex flex-col justify-between">
+              <div className="[grid-area:1/1] backface-hidden rounded-2xl bg-white dark:bg-[#111c20] border-2 border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] shadow-sm p-4 sm:p-6 flex flex-col justify-between min-h-[250px] sm:min-h-[280px]">
                 <div className="flex items-center justify-between gap-2">
-                  <span className="px-3 py-1 rounded-full text-xs font-bold bg-[#004646] text-[#27c4b5]">
+                  <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-[#004646] text-[#27c4b5]">
                     N1 · #{String(currentCard.id).padStart(3, "0")} · Nhóm {currentCard.group_id}
                   </span>
-                  <div className="flex items-center gap-2">
+                  <div className="flex items-center gap-1.5">
                     <button
                       onClick={(e) => {
                         e.stopPropagation();
                         setShowHint((h) => !h);
                       }}
-                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold border border-[#d9e3e4] dark:border-slate-700 hover:bg-[#f7f4ed] dark:hover:bg-slate-800 cursor-pointer"
+                      className="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[11px] font-semibold border border-[#d9e3e4] dark:border-slate-700 hover:bg-[#f7f4ed] dark:hover:bg-slate-800 cursor-pointer"
                     >
-                      <Lightbulb className="w-3.5 h-3.5 text-amber-500" /> Gợi ý cấu trúc
+                      <Lightbulb className="w-3.5 h-3.5 text-amber-500" /> Gợi ý
                     </button>
                     <button
                       onClick={(e) => {
                         e.stopPropagation();
                         speakJapanese(currentCard.pattern);
                       }}
-                      className="w-8 h-8 rounded-full border border-[#d9e3e4] dark:border-slate-700 flex items-center justify-center text-[#004646] dark:text-[#27c4b5] hover:bg-[#e6f0f2] dark:hover:bg-slate-800 cursor-pointer"
+                      className="w-7 h-7 rounded-full border border-[#d9e3e4] dark:border-slate-700 flex items-center justify-center text-[#004646] dark:text-[#27c4b5] hover:bg-[#e6f0f2] dark:hover:bg-slate-800 cursor-pointer"
                       title="Nghe phát âm mẫu"
                     >
-                      <Volume2 className="w-4 h-4" />
+                      <Volume2 className="w-3.5 h-3.5" />
                     </button>
                   </div>
                 </div>
 
-                <div className="text-center space-y-3 my-auto py-4">
+                <div className="text-center space-y-2.5 my-auto py-4">
                   <div className="font-jp text-3xl sm:text-5xl font-bold tracking-tight text-[#004646] dark:text-white leading-snug">
                     {currentCard.pattern}
                   </div>
                   {showHint && currentCard.structure && (
-                    <div className="inline-block px-4 py-2 rounded-xl bg-[#f7f4ed] dark:bg-[#18262b] border border-[#e3dec9] dark:border-slate-700 font-jp-sans text-xs font-semibold text-slate-700 dark:text-slate-200 whitespace-pre-line">
+                    <div className="inline-block px-3 py-1.5 rounded-lg bg-[#f7f4ed] dark:bg-[#18262b] border border-[#e3dec9] dark:border-slate-700 font-jp-sans text-xs font-semibold text-slate-700 dark:text-slate-200 whitespace-pre-line">
                       {currentCard.structure}
                     </div>
                   )}
                 </div>
 
-                <div className="text-center text-xs text-[#667279] dark:text-slate-400 pt-2 border-t border-dashed border-[#d9e3e4] dark:border-slate-800">
-                  Bấm vào thẻ (hoặc phím{" "}
-                  <kbd className="px-1.5 py-0.5 rounded bg-[#f8fbfa] dark:bg-slate-800 border border-[#d9e3e4] dark:border-slate-700 font-mono">
-                    Space
-                  </kbd>
-                  ) để lật xem nghĩa & ví dụ
+                <div className="text-center text-[11px] text-[#667279] dark:text-slate-400 pt-2 border-t border-dashed border-[#d9e3e4] dark:border-slate-800">
+                  Chạm vào thẻ (hoặc phím Space) để lật xem nghĩa
                 </div>
               </div>
 
               {/* BACK FACE */}
-              <div className="absolute inset-0 backface-hidden rotate-y-180 rounded-2xl bg-white dark:bg-[#111c20] border-2 border-[#27c4b5] shadow-md p-5 sm:p-7 flex flex-col justify-between overflow-y-auto">
+              <div className="[grid-area:1/1] backface-hidden rotate-y-180 rounded-2xl bg-white dark:bg-[#111c20] border-2 border-[#27c4b5] shadow-sm p-4 sm:p-5 flex flex-col justify-between gap-2.5">
                 <div className="flex items-center justify-between gap-2 pb-2 border-b border-[#d9e3e4] dark:border-slate-800">
-                  <span className="font-jp font-bold text-lg text-[#004646] dark:text-[#27c4b5]">
+                  <span className="font-jp font-bold text-base sm:text-lg text-[#004646] dark:text-[#27c4b5]">
                     {currentCard.pattern}
                   </span>
-                  <div className="flex items-center gap-2">
+                  <div className="flex items-center gap-1.5 shrink-0">
                     {firstExample && (
                       <button
                         onClick={(e) => {
                           e.stopPropagation();
                           speakJapanese(firstExample.jp);
                         }}
-                        className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold border border-[#d9e3e4] dark:border-slate-700 hover:bg-[#e6f0f2] dark:hover:bg-slate-800 cursor-pointer"
+                        className="inline-flex items-center gap-1 px-2 py-1 rounded-full text-[11px] font-semibold border border-[#d9e3e4] dark:border-slate-700 hover:bg-[#e6f0f2] dark:hover:bg-slate-800 cursor-pointer"
                       >
-                        <Volume2 className="w-3.5 h-3.5" /> Nghe ví dụ
+                        <Volume2 className="w-3.5 h-3.5" /> Nghe
                       </button>
                     )}
                     <button
@@ -327,100 +312,77 @@ export default function GrammarFlashcardSRS({
                         e.stopPropagation();
                         onOpenDetail(currentCard.id);
                       }}
-                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-[#e6f0f2] dark:bg-[#133133] text-[#004646] dark:text-[#27c4b5] cursor-pointer"
+                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-bold bg-[#e6f0f2] dark:bg-[#133133] text-[#004646] dark:text-[#27c4b5] cursor-pointer"
                     >
                       <BookOpen className="w-3.5 h-3.5" /> Chi tiết
                     </button>
                   </div>
                 </div>
 
-                <div className="space-y-3 my-auto py-2">
-                  <div>
-                    <div className="text-[11px] uppercase font-bold text-[#667279] dark:text-slate-400">
-                      Nghĩa tiếng Việt
-                    </div>
-                    <div className="text-lg font-extrabold text-slate-900 dark:text-white mt-0.5">
-                      {currentCard.meaning}
-                    </div>
+                <div className="space-y-2.5">
+                  <div className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white leading-snug">
+                    {currentCard.meaning}
                   </div>
 
                   {currentCard.core && (
-                    <div className="p-3 rounded-xl border-l-4 border-[#ed3838] bg-[#ffebeb] dark:bg-[#3a1618] text-xs leading-relaxed">
+                    <div className="px-3 py-2 rounded-xl border-l-4 border-[#ed3838] bg-[#ffebeb] dark:bg-[#3a1618] text-xs leading-relaxed">
                       <strong className="text-[#ed3838] dark:text-[#ff8585]">★ Cốt lõi: </strong>
                       <span className="text-slate-900 dark:text-slate-100">{currentCard.core}</span>
                     </div>
                   )}
 
-                  <div className="p-3 rounded-xl bg-[#f7f4ed] dark:bg-[#18262b] border border-[#e3dec9] dark:border-slate-700 space-y-1">
+                  <div className="px-3 py-2.5 rounded-xl bg-[#f7f4ed] dark:bg-[#18262b] border border-[#e3dec9] dark:border-slate-700 space-y-1.5">
                     {currentCard.structure && (
-                      <div className="font-jp-sans text-xs font-bold text-[#004646] dark:text-[#27c4b5] whitespace-pre-line">
-                        {currentCard.structure}
+                      <div className="font-jp-sans text-xs font-bold text-[#004646] dark:text-[#27c4b5]">
+                        {currentCard.structure.split("\n").filter(Boolean).join("  ／  ")}
                       </div>
                     )}
                     {firstExample && (
-                      <>
-                        <div className="font-jp text-sm font-bold pt-1 text-slate-900 dark:text-white">
+                      <div className="space-y-0.5 pt-1 border-t border-dashed border-[#e3dec9] dark:border-slate-700">
+                        <div className="font-jp text-sm font-bold text-slate-900 dark:text-white leading-relaxed">
                           {firstExample.jp}
                         </div>
                         <div className="text-xs text-[#667279] dark:text-slate-400">
-                          {firstExample.vi}
+                          → {firstExample.vi}
                         </div>
-                      </>
+                      </div>
                     )}
                   </div>
-                </div>
-
-                <div className="text-center text-xs text-[#667279] dark:text-slate-400">
-                  Chọn mức độ nhớ bên dưới (hoặc phím 1–4) 👇
                 </div>
               </div>
             </div>
           </div>
 
-          {/* 4 SRS Rating Buttons */}
-          <div className="max-w-2xl mx-auto space-y-2">
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          {/* Compact 4 SRS Rating Buttons */}
+          <div className="max-w-2xl mx-auto space-y-1.5">
+            <div className="grid grid-cols-4 gap-1.5 sm:gap-2.5">
               <button
                 onClick={() => handleRate("again")}
-                className="p-3 rounded-xl border border-[#d9e3e4] dark:border-slate-800 bg-white dark:bg-[#111c20] hover:border-[#ed3838] transition text-center cursor-pointer"
+                className="py-2.5 px-1.5 sm:p-3 rounded-xl border border-[#d9e3e4] dark:border-slate-800 bg-white dark:bg-[#111c20] hover:border-[#ed3838] transition text-center cursor-pointer"
               >
-                <div className="text-xs font-extrabold text-[#ed3838]">1 · Quên</div>
-                <div className="text-[11px] text-[#667279] dark:text-slate-400 mt-0.5">
-                  Ôn lại sau 1 phút
-                </div>
+                <div className="text-xs font-extrabold text-[#ed3838]">Quên</div>
+                <div className="text-[10px] text-[#667279] dark:text-slate-400">1 phút</div>
               </button>
               <button
                 onClick={() => handleRate("hard")}
-                className="p-3 rounded-xl border border-[#d9e3e4] dark:border-slate-800 bg-white dark:bg-[#111c20] hover:border-amber-500 transition text-center cursor-pointer"
+                className="py-2.5 px-1.5 sm:p-3 rounded-xl border border-[#d9e3e4] dark:border-slate-800 bg-white dark:bg-[#111c20] hover:border-amber-500 transition text-center cursor-pointer"
               >
-                <div className="text-xs font-extrabold text-amber-600 dark:text-amber-400">
-                  2 · Khó
-                </div>
-                <div className="text-[11px] text-[#667279] dark:text-slate-400 mt-0.5">
-                  Ôn lại sau 10 phút
-                </div>
+                <div className="text-xs font-extrabold text-amber-600 dark:text-amber-400">Khó</div>
+                <div className="text-[10px] text-[#667279] dark:text-slate-400">10 phút</div>
               </button>
               <button
                 onClick={() => handleRate("good")}
-                className="p-3 rounded-xl border border-[#d9e3e4] dark:border-slate-800 bg-white dark:bg-[#111c20] hover:border-[#27c4b5] transition text-center cursor-pointer"
+                className="py-2.5 px-1.5 sm:p-3 rounded-xl border border-[#d9e3e4] dark:border-slate-800 bg-white dark:bg-[#111c20] hover:border-[#27c4b5] transition text-center cursor-pointer"
               >
-                <div className="text-xs font-extrabold text-emerald-600 dark:text-emerald-400">
-                  3 · Nhớ
-                </div>
-                <div className="text-[11px] text-[#667279] dark:text-slate-400 mt-0.5">
-                  Hẹn ôn 1–7 ngày
-                </div>
+                <div className="text-xs font-extrabold text-emerald-600 dark:text-emerald-400">Nhớ</div>
+                <div className="text-[10px] text-[#667279] dark:text-slate-400">1–7 ngày</div>
               </button>
               <button
                 onClick={() => handleRate("easy")}
-                className="p-3 rounded-xl border border-[#d9e3e4] dark:border-slate-800 bg-white dark:bg-[#111c20] hover:border-[#004646] transition text-center cursor-pointer"
+                className="py-2.5 px-1.5 sm:p-3 rounded-xl border border-[#d9e3e4] dark:border-slate-800 bg-white dark:bg-[#111c20] hover:border-[#004646] transition text-center cursor-pointer"
               >
-                <div className="text-xs font-extrabold text-[#004646] dark:text-[#27c4b5]">
-                  4 · Rất dễ
-                </div>
-                <div className="text-[11px] text-[#667279] dark:text-slate-400 mt-0.5">
-                  Hẹn ôn 4–30 ngày
-                </div>
+                <div className="text-xs font-extrabold text-[#004646] dark:text-[#27c4b5]">Dễ</div>
+                <div className="text-[10px] text-[#667279] dark:text-slate-400">4–30 ngày</div>
               </button>
             </div>
             {toastMsg && (

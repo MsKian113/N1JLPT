@@ -4,26 +4,26 @@
     "group_id": 1,
     "group_name": "Thời điểm – Liên tiếp – Bối cảnh",
     "pattern": "～が早",
-    "meaning": "Vừa mới … thì lập tức …\n★",
-    "core": "Hai hành động gần như đồng thời; nhấn mạnh tốc độ, vế sau là sự việc thực tế đã xảy\nra.",
-    "structure": "V 辞書形 ＋ が早\nいか\nV た形 ＋ が早\nいか",
-    "explanation": "Diễn tả ngay khi hành động A vừa xảy ra (thậm chí chưa kịp xong) thì B đã xảy ra. Thường dùng để\nmiêu tả sự việc trong quá khứ hoặc một thói quen, nhấn mạnh rằng B diễn ra nhanh đến mức đáng\nngạc nhiên.",
+    "meaning": "Vừa mới … thì lập tức …",
+    "core": "Hai hành động gần như đồng thời; nhấn mạnh tốc độ, vế sau là sự việc thực tế đã xảy ra.",
+    "structure": "V 辞書形 ＋ が早いか\nV た形 ＋ が早いか",
+    "explanation": "Diễn tả ngay khi hành động A vừa xảy ra (thậm chí chưa kịp xong) thì B đã xảy ra. Thường dùng để miêu tả sự việc trong quá khứ hoặc một thói quen, nhấn mạnh rằng B diễn ra nhanh đến mức đáng ngạc nhiên.",
     "examples": [
       {
-        "jp": "① 息子は家に帰ってくるが早",
-        "vi": "いか、かばんを放 り出 して遊びに行った。 → Con trai tôi vừa về đến nhà đã quẳng cặp sách rồi chạy đi chơi."
+        "jp": "① 息子は家に帰ってくるが早いか、かばんを放り出して遊びに行った。",
+        "vi": "Con trai tôi vừa về đến nhà đã quẳng cặp sách rồi chạy đi chơi."
       },
       {
-        "jp": "② ベルが鳴るが早",
-        "vi": "いか、生徒たちは教室を飛び出した。 → Chuông vừa reo là học sinh đã lao ra khỏi lớp."
+        "jp": "② ベルが鳴るが早いか、生徒たちは教室を飛び出した。",
+        "vi": "Chuông vừa reo là học sinh đã lao ra khỏi lớp."
       },
       {
-        "jp": "③ 彼は給料をもらうが早",
-        "vi": "いか、全部使ってしまう。 → Anh ta cứ vừa nhận lương là tiêu sạch."
+        "jp": "③ 彼は給料をもらうが早いか、全部使ってしまう。",
+        "vi": "Anh ta cứ vừa nhận lương là tiêu sạch."
       },
       {
-        "jp": "④ シャッターが上がるが早",
-        "vi": "いか、客が店内になだれ込 んだ。 → Cửa cuốn vừa kéo lên là khách đã ùa vào trong tiệm."
+        "jp": "④ シャッターが上がるが早いか、客が店内になだれ込んだ。",
+        "vi": "Cửa cuốn vừa kéo lên là khách đã ùa vào trong tiệm."
       }
     ],
     "comparison": "⇄  ～たとたん(に)    N3\nB xảy ra ngay sau A và thường là điều bất ngờ ngoài ý muốn. 「が早\nいか」 nhấn mạnh tốc độ, sắc\nthái văn viết, cứng hơn.\n⇄  ～次第    N2\n「ngay sau khi … thì sẽ」, hướng về tương lai, vế sau là ý chí hoặc yêu cầu (分かり次第ご連絡しま\nす). 「が早\nいか」 không dùng vế sau ý chí.\n⇄  ～かと思うと    N2\nVế sau là sự việc bất ngờ, chủ thể không phải người nói; gần nghĩa nhưng 「が早\nいか」 trang trọng\nvà nhấn mạnh tốc độ hơn.",
@@ -34,22 +34,22 @@
     "group_id": 1,
     "group_name": "Thời điểm – Liên tiếp – Bối cảnh",
     "pattern": "～や否",
-    "meaning": "Vừa … thì ngay lập tức …\n★",
+    "meaning": "Vừa … thì ngay lập tức …",
     "core": "B là phản ứng tức thì trước A; văn viết, trang trọng.",
-    "structure": "V 辞書形 ＋ や否\nや\nV 辞書形 ＋ や",
-    "explanation": "Ngay khi A xảy ra thì B xảy ra, B thường là phản ứng trực tiếp đối với A. Đây là cách nói văn viết,\nhay gặp trong báo chí, tiểu thuyết. Dạng rút gọn 「～や」 còn cứng hơn.",
+    "structure": "V 辞書形 ＋ や否や\nV 辞書形 ＋ や",
+    "explanation": "Ngay khi A xảy ra thì B xảy ra, B thường là phản ứng trực tiếp đối với A. Đây là cách nói văn viết, hay gặp trong báo chí, tiểu thuyết. Dạng rút gọn 「～や」 còn cứng hơn.",
     "examples": [
       {
-        "jp": "① 彼女はその知らせを聞くや否",
-        "vi": "や、泣き崩れた。 → Vừa nghe tin ấy, cô ấy liền khóc ngất."
+        "jp": "① 彼女はその知らせを聞くや否や、泣き崩れた。",
+        "vi": "Vừa nghe tin ấy, cô ấy liền khóc ngất."
       },
       {
-        "jp": "② 新製品は発売されるや否",
-        "vi": "や、たちまち売り切れた。 → Sản phẩm mới vừa được bán ra là đã hết sạch ngay."
+        "jp": "② 新製品は発売されるや否や、たちまち売り切れた。",
+        "vi": "Sản phẩm mới vừa được bán ra là đã hết sạch ngay."
       },
       {
-        "jp": "③ 犯人は警官の姿を見るや、一目散",
-        "vi": "に逃 げ出 した。 → Thủ phạm vừa thấy bóng cảnh sát là chạy biến."
+        "jp": "③ 犯人は警官の姿を見るや、一目散に逃げ出した。",
+        "vi": "Thủ phạm vừa thấy bóng cảnh sát là chạy biến."
       }
     ],
     "comparison": "⇄  ～とすぐ(に)    N4\nTrung tính, vế sau có thể là ý chí (家に帰るとすぐ宿題をしよう). 「や否\nや」 không dùng vế sau ý chí,\nmệnh lệnh.\n⇄  ～たとたん    N3\nNhấn mạnh sự bất ngờ; 「や否\nや」 trang trọng hơn và thường diễn tả phản ứng chủ động trước A.\n⇄  ～が早\nいか    N1\nRất gần nghĩa. 「が早\nいか」 nhấn mạnh 'nhanh đến mức', 「や否\nや」 nhấn mạnh 'phản ứng tức thì'.",
@@ -60,10 +60,10 @@
     "group_id": 1,
     "group_name": "Thời điểm – Liên tiếp – Bối cảnh",
     "pattern": "～なり",
-    "meaning": "Vừa … xong là liền …\n★",
+    "meaning": "Vừa … xong là liền …",
     "core": "Cùng một chủ ngữ; hành động sau thường bất ngờ, khác thường.",
     "structure": "V 辞書形 ＋ なり",
-    "explanation": "Ngay sau khi làm A, người đó liền làm B, và B thường khiến người xung quanh bất ngờ. Chủ ngữ\ncủa hai vế bắt buộc là một và thường là ngôi thứ ba.",
+    "explanation": "Ngay sau khi làm A, người đó liền làm B, và B thường khiến người xung quanh bất ngờ. Chủ ngữ của hai vế bắt buộc là một và thường là ngôi thứ ba.",
     "examples": [
       {
         "jp": "① 父は部屋に入ってくるなり、大声で怒鳴り始めた。",
@@ -86,10 +86,10 @@
     "group_id": 1,
     "group_name": "Thời điểm – Liên tiếp – Bối cảnh",
     "pattern": "～そばから",
-    "meaning": "Vừa … xong thì lại …\n★",
+    "meaning": "Vừa … xong thì lại …",
     "core": "Việc lặp đi lặp lại, công sức vừa bỏ ra liền bị xóa; sắc thái chán nản.",
     "structure": "V 辞書形 ＋ そばから\nV た形 ＋ そばから",
-    "explanation": "Ngay sau khi làm A thì B xảy ra, khiến A trở nên vô ích, và chuyện này lặp lại nhiều lần. Người nói\nthường cảm thấy bực bội, bất lực.",
+    "explanation": "Ngay sau khi làm A thì B xảy ra, khiến A trở nên vô ích, và chuyện này lặp lại nhiều lần. Người nói thường cảm thấy bực bội, bất lực.",
     "examples": [
       {
         "jp": "① 子どもたちは、片付けるそばから部屋を散らかしていく。",
@@ -112,10 +112,10 @@
     "group_id": 1,
     "group_name": "Thời điểm – Liên tiếp – Bối cảnh",
     "pattern": "～てからというもの",
-    "meaning": "Kể từ khi … thì (đã thay đổi hẳn)\n★",
+    "meaning": "Kể từ khi … thì (đã thay đổi hẳn)",
     "core": "Mốc A gây ra thay đổi lớn, trạng thái mới kéo dài đến hiện tại.",
     "structure": "V て ＋ からというもの",
-    "explanation": "Lấy sự kiện A làm mốc, sau đó tình trạng thay đổi rõ rệt và tiếp tục kéo dài. Người nói thường mang\ncảm xúc mạnh (ngạc nhiên, cảm khái) về sự thay đổi đó.",
+    "explanation": "Lấy sự kiện A làm mốc, sau đó tình trạng thay đổi rõ rệt và tiếp tục kéo dài. Người nói thường mang cảm xúc mạnh (ngạc nhiên, cảm khái) về sự thay đổi đó.",
     "examples": [
       {
         "jp": "① 子どもが生まれてからというもの、夫はお酒をやめて早く帰るようになった。",
@@ -138,22 +138,22 @@
     "group_id": 1,
     "group_name": "Thời điểm – Liên tiếp – Bối cảnh",
     "pattern": "～を皮切",
-    "meaning": "Bắt đầu từ … rồi tiếp nối, lan rộng\n★",
+    "meaning": "Bắt đầu từ … rồi tiếp nối, lan rộng",
     "core": "A là điểm khởi đầu, sau đó hàng loạt sự việc cùng loại phát triển mạnh.",
-    "structure": "N ＋ を皮切\nりに(して)\nN ＋ を皮切\nりとして",
-    "explanation": "A là cái đầu tiên trong một chuỗi sự việc cùng loại, sau A thì các sự việc tiếp theo diễn ra liên tục, sôi\nđộng, lan rộng.",
+    "structure": "N ＋ を皮切りに(して)\nN ＋ を皮切りとして",
+    "explanation": "A là cái đầu tiên trong một chuỗi sự việc cùng loại, sau A thì các sự việc tiếp theo diễn ra liên tục, sôi động, lan rộng.",
     "examples": [
       {
-        "jp": "① このバンドは、東京公演を皮切",
-        "vi": "りに全国ツアーを開始する。 → Ban nhạc này khởi động tour diễn toàn quốc, mở màn bằng đêm diễn ở Tokyo."
+        "jp": "① このバンドは、東京公演を皮切りに全国ツアーを開始する。",
+        "vi": "Ban nhạc này khởi động tour diễn toàn quốc, mở màn bằng đêm diễn ở Tokyo."
       },
       {
-        "jp": "② 彼の発言",
-        "vi": "を皮切 りに、参加者から次々と反対意見が出た。 → Mở đầu bằng phát biểu của anh ấy, các ý kiến phản đối lần lượt nổ ra."
+        "jp": "② 彼の発言を皮切りに、参加者から次々と反対意見が出た。",
+        "vi": "Mở đầu bằng phát biểu của anh ấy, các ý kiến phản đối lần lượt nổ ra."
       },
       {
-        "jp": "③ 駅前の店を皮切",
-        "vi": "りに、その会社は市内に十店舗を展開した。 → Khởi đầu từ cửa hàng trước ga, công ty đó đã mở 10 chi nhánh trong thành phố."
+        "jp": "③ 駅前の店を皮切りに、その会社は市内に十店舗を展開した。",
+        "vi": "Khởi đầu từ cửa hàng trước ga, công ty đó đã mở 10 chi nhánh trong thành phố."
       }
     ],
     "comparison": "⇄  ～から    N5\nChỉ điểm bắt đầu đơn thuần. 「皮切\nりに」 nhấn mạnh sự phát triển, lan rộng sau đó.\n⇄  ～をきっかけに    N2\nA là nguyên nhân, cơ hội dẫn đến thay đổi. 「皮切\nりに」: A là cái đầu tiên trong chuỗi sự việc cùng\nloại.",
@@ -164,26 +164,26 @@
     "group_id": 1,
     "group_name": "Thời điểm – Liên tiếp – Bối cảnh",
     "pattern": "～を限",
-    "meaning": "Kể từ … sẽ chấm dứt / Dốc hết (sức)\n★",
+    "meaning": "Kể từ … sẽ chấm dứt / Dốc hết (sức)",
     "core": "Lấy mốc thời gian làm điểm kết thúc của một việc vốn đang kéo dài.",
-    "structure": "N(thời gian) ＋ を限\nりに",
-    "explanation": "Việc vẫn đang diễn ra sẽ kết thúc tại mốc A, sau đó không còn nữa. Ngoài ra, 「声を限\nりに」 là\nthành ngữ nghĩa là 'gào hết sức'.",
+    "structure": "N(thời gian) ＋ を限りに",
+    "explanation": "Việc vẫn đang diễn ra sẽ kết thúc tại mốc A, sau đó không còn nữa. Ngoài ra, 「声を限 りに」 là thành ngữ nghĩa là 'gào hết sức'.",
     "examples": [
       {
-        "jp": "① 本日を限",
-        "vi": "りに、この店は閉店いたします。 → Hôm nay là ngày cuối cùng, cửa hàng sẽ đóng cửa."
+        "jp": "① 本日を限りに、この店は閉店いたします。",
+        "vi": "Hôm nay là ngày cuối cùng, cửa hàng sẽ đóng cửa."
       },
       {
-        "jp": "② 今年度を限",
-        "vi": "りに、彼は現役を引退する。 → Hết năm tài khóa này, anh ấy sẽ giải nghệ."
+        "jp": "② 今年度を限りに、彼は現役を引退する。",
+        "vi": "Hết năm tài khóa này, anh ấy sẽ giải nghệ."
       },
       {
-        "jp": "③ 今日を限",
-        "vi": "りにたばこをやめる。 → Kể từ hôm nay tôi bỏ thuốc lá."
+        "jp": "③ 今日を限りにたばこをやめる。",
+        "vi": "Kể từ hôm nay tôi bỏ thuốc lá."
       },
       {
-        "jp": "④ 遭難",
-        "vi": "者は声を限 りに助けを求めた。 → Người gặp nạn đã gào hết sức kêu cứu."
+        "jp": "④ 遭難者は声を限りに助けを求めた。",
+        "vi": "Người gặp nạn đã gào hết sức kêu cứu."
       }
     ],
     "comparison": "⇄  ～まで(で)    N5\nChỉ giới hạn. 「を限\nりに」 trang trọng, nhấn mạnh sự chấm dứt hoàn toàn.\n⇄  ～をもって    N1\nCũng chỉ mốc kết thúc nhưng mang tính thông báo chính thức; 「を限\nりに」 có sắc thái 'lần cuối, từ\nnay không còn'.",
@@ -194,10 +194,10 @@
     "group_id": 1,
     "group_name": "Thời điểm – Liên tiếp – Bối cảnh",
     "pattern": "～をもって",
-    "meaning": "(1) Lấy mốc … (2) Bằng, với (phương tiện)\n★",
+    "meaning": "(1) Lấy mốc … (2) Bằng, với (phương tiện)",
     "core": "Từ trang trọng dùng trong thông báo, văn bản chính thức.",
     "structure": "N ＋ をもって\nN ＋ をもちまして (lịch sự hơn)",
-    "explanation": "Nghĩa (1): chỉ thời điểm kết thúc hoặc bắt đầu, dùng trong thông báo, nghi lễ. Nghĩa (2): chỉ phương\ntiện, cách thức, thường đi với danh từ trừu tượng.",
+    "explanation": "Nghĩa (1): chỉ thời điểm kết thúc hoặc bắt đầu, dùng trong thông báo, nghi lễ. Nghĩa (2): chỉ phương tiện, cách thức, thường đi với danh từ trừu tượng.",
     "examples": [
       {
         "jp": "① 本日の営業は午後8 時をもちまして終了いたします。",
@@ -224,18 +224,18 @@
     "group_id": 1,
     "group_name": "Thời điểm – Liên tiếp – Bối cảnh",
     "pattern": "～にあって",
-    "meaning": "Trong (hoàn cảnh, thời đại, cương vị) …\n★",
+    "meaning": "Trong (hoàn cảnh, thời đại, cương vị) …",
     "core": "Nhấn mạnh hoàn cảnh đặc biệt; 「にあっても」 = dù ở hoàn cảnh đó vẫn …",
     "structure": "N ＋ にあって／にあっては／にあっても",
-    "explanation": "Chỉ hoàn cảnh, thời đại, vị trí đặc biệt mà người hoặc sự vật đang ở. 「にあっては」 nhấn mạnh\n'chính vì ở đó nên …', còn 「にあっても」 mang nghĩa nghịch tiếp 'dù ở đó vẫn …'.",
+    "explanation": "Chỉ hoàn cảnh, thời đại, vị trí đặc biệt mà người hoặc sự vật đang ở. 「にあっては」 nhấn mạnh 'chính vì ở đó nên …', còn 「にあっても」 mang nghĩa nghịch tiếp 'dù ở đó vẫn …'.",
     "examples": [
       {
-        "jp": "① 不況",
-        "vi": "下にあって、この会社は売り上げを伸ばし続けている。 → Trong bối cảnh suy thoái, công ty này vẫn tiếp tục tăng doanh thu."
+        "jp": "① 不況下にあって、この会社は売り上げを伸ばし続けている。",
+        "vi": "Trong bối cảnh suy thoái, công ty này vẫn tiếp tục tăng doanh thu."
       },
       {
-        "jp": "② 社長という立場にあっては、軽率",
-        "vi": "な発言 は許されない。 → Ở cương vị giám đốc thì không được phép phát ngôn khinh suất."
+        "jp": "② 社長という立場にあっては、軽率な発言は許されない。",
+        "vi": "Ở cương vị giám đốc thì không được phép phát ngôn khinh suất."
       },
       {
         "jp": "③ 彼は苦境にあっても、決して笑顔を忘れなかった。",
@@ -250,10 +250,10 @@
     "group_id": 1,
     "group_name": "Thời điểm – Liên tiếp – Bối cảnh",
     "pattern": "～につけ",
-    "meaning": "(1) Mỗi khi … là lại … (2) Dù … hay … đều\n★",
+    "meaning": "(1) Mỗi khi … là lại … (2) Dù … hay … đều",
     "core": "Mỗi lần gặp kích thích A, cảm xúc hoặc suy nghĩ B tự nhiên trỗi dậy.",
-    "structure": "V 辞書形 ＋ につけ\nA／V ＋ につけ ＋ A／V ＋ につけ\n何かにつけ",
-    "explanation": "Nghĩa (1): mỗi khi nhìn, nghe, nghĩ về A thì tự nhiên nảy sinh cảm xúc B. Nghĩa (2): 「～につけ～に\nつけ」 nghĩa là 'dù trường hợp nào thì cũng'.",
+    "structure": "V 辞書形 ＋ につけ\nA／V ＋ につけ ＋ A／V ＋ につけ何かにつけ",
+    "explanation": "Nghĩa (1): mỗi khi nhìn, nghe, nghĩ về A thì tự nhiên nảy sinh cảm xúc B. Nghĩa (2): 「～につけ～に つけ」 nghĩa là 'dù trường hợp nào thì cũng'.",
     "examples": [
       {
         "jp": "① この写真を見るにつけ、故郷の家族を思い出す。",
@@ -280,10 +280,10 @@
     "group_id": 2,
     "group_name": "Không chỉ... mà còn – Song song – Kết hợp",
     "pattern": "～もさることながら",
-    "meaning": "A thì đã đành, nhưng B còn hơn thế\n★",
+    "meaning": "A thì đã đành, nhưng B còn hơn thế",
     "core": "Công nhận A, nhưng trọng tâm đặt vào B, thứ còn đáng nói hơn.",
     "structure": "N ＋ もさることながら",
-    "explanation": "Người nói thừa nhận A là quan trọng hoặc đáng khen, nhưng muốn nhấn mạnh B còn đáng chú ý\nhơn nữa. Thường dùng trong đánh giá tích cực hoặc trung tính.",
+    "explanation": "Người nói thừa nhận A là quan trọng hoặc đáng khen, nhưng muốn nhấn mạnh B còn đáng chú ý hơn nữa. Thường dùng trong đánh giá tích cực hoặc trung tính.",
     "examples": [
       {
         "jp": "① この店は、料理の味もさることながら、店員のサービスが素晴らしい。",
@@ -294,8 +294,8 @@
         "vi": "Sản phẩm của anh ấy, thiết kế thì đã đành, tính dễ sử dụng còn được đánh giá rất cao."
       },
       {
-        "jp": "③ 試験に合格するには、努力もさることながら、効率",
-        "vi": "的な勉強法が大切だ。 → Để đỗ kỳ thi, nỗ lực là đương nhiên, nhưng phương pháp học hiệu quả còn quan trọng hơn."
+        "jp": "③ 試験に合格するには、努力もさることながら、効率的な勉強法が大切だ。",
+        "vi": "Để đỗ kỳ thi, nỗ lực là đương nhiên, nhưng phương pháp học hiệu quả còn quan trọng hơn."
       }
     ],
     "comparison": "⇄  ～だけでなく    N3\nLiệt kê ngang hàng. 「もさることながら」 dồn trọng tâm vào B.\n⇄  ～はもちろん    N2\nA là đương nhiên, B cũng vậy, trọng tâm cân bằng. 「もさることながら」 trang trọng và nghiêng hẳn\nvề B.\n⇄  ～はおろか    N1\nThường dùng cho vế phủ định, tiêu cực; 「もさることながら」 thường dùng khi đánh giá tích cực.",
@@ -306,10 +306,10 @@
     "group_id": 2,
     "group_name": "Không chỉ... mà còn – Song song – Kết hợp",
     "pattern": "～はおろか",
-    "meaning": "Đừng nói A, ngay cả B cũng (không) …\n★",
+    "meaning": "Đừng nói A, ngay cả B cũng (không) …",
     "core": "A là mức hiển nhiên; ngay cả B ở mức cực đoan cũng … (thường phủ định, bất mãn).",
     "structure": "N ＋ はおろか",
-    "explanation": "A thì đương nhiên rồi, ngay cả B (mức độ thấp hơn hoặc cực đoan hơn) cũng như vậy. Thường dùng\nvới câu phủ định và thể hiện sự bất mãn, ngạc nhiên.",
+    "explanation": "A thì đương nhiên rồi, ngay cả B (mức độ thấp hơn hoặc cực đoan hơn) cũng như vậy. Thường dùng với câu phủ định và thể hiện sự bất mãn, ngạc nhiên.",
     "examples": [
       {
         "jp": "① 忙しくて、旅行はおろか、近所の散歩さえできない。",
@@ -332,10 +332,10 @@
     "group_id": 2,
     "group_name": "Không chỉ... mà còn – Song song – Kết hợp",
     "pattern": "～にとどまらず",
-    "meaning": "Không chỉ dừng lại ở … mà còn lan rộng\n★",
+    "meaning": "Không chỉ dừng lại ở … mà còn lan rộng",
     "core": "Phạm vi của sự việc vượt ra ngoài A.",
     "structure": "N ＋ にとどまらず",
-    "explanation": "Sự việc không chỉ giới hạn trong phạm vi A mà còn mở rộng ra phạm vi lớn hơn. Danh từ đi trước\nthường là một phạm vi về địa lý, lĩnh vực hoặc thời gian.",
+    "explanation": "Sự việc không chỉ giới hạn trong phạm vi A mà còn mở rộng ra phạm vi lớn hơn. Danh từ đi trước thường là một phạm vi về địa lý, lĩnh vực hoặc thời gian.",
     "examples": [
       {
         "jp": "① 環境問題は一国にとどまらず、世界全体の問題だ。",
@@ -346,8 +346,8 @@
         "vi": "Sự nổi tiếng của ca sĩ đó không chỉ trong nước mà lan khắp các nước châu Á."
       },
       {
-        "jp": "③ 被害は農作物にとどまらず、住宅にまで及",
-        "vi": "んだ。 → Thiệt hại không chỉ ở nông sản mà còn lan đến cả nhà cửa."
+        "jp": "③ 被害は農作物にとどまらず、住宅にまで及んだ。",
+        "vi": "Thiệt hại không chỉ ở nông sản mà còn lan đến cả nhà cửa."
       }
     ],
     "comparison": "⇄  ～だけでなく    N3\nLiệt kê đơn thuần; 「にとどまらず」 nhấn mạnh việc vượt qua giới hạn phạm vi.\n⇄  ～ばかりか    N2\nThường kèm cảm xúc ngạc nhiên; 「にとどまらず」 thiên về phạm vi (地域・分野).",
@@ -358,18 +358,18 @@
     "group_id": 2,
     "group_name": "Không chỉ... mà còn – Song song – Kết hợp",
     "pattern": "ただ～のみならず",
-    "meaning": "Không chỉ đơn thuần … mà còn …\n★",
+    "meaning": "Không chỉ đơn thuần … mà còn …",
     "core": "Phiên bản văn viết của 「だけでなく」; 「ただ」 tăng sắc thái nhấn mạnh.",
-    "structure": "(ただ) N／普通形 ＋ のみならず\nN である ＋ のみならず\nただ～のみ (= chỉ)",
-    "explanation": "「のみ」 là cách nói văn viết của 「だけ」, nên 「のみならず」 tương đương 「だけでなく」.\nThêm 「ただ」 ở đầu để nhấn mạnh. Riêng 「ただ～のみ」 nghĩa là 'chỉ có …'.",
+    "structure": "(ただ) N／普通形 ＋ のみならず\nN である ＋ のみならずただ～のみ (= chỉ)",
+    "explanation": "「のみ」 là cách nói văn viết của 「だけ」, nên 「のみならず」 tương đương 「だけでなく」. Thêm 「ただ」 ở đầu để nhấn mạnh. Riêng 「ただ～のみ」 nghĩa là 'chỉ có …'.",
     "examples": [
       {
         "jp": "① この問題は、ただ一企業のみならず、業界全体に関わる。",
         "vi": "Vấn đề này không chỉ của riêng một doanh nghiệp mà liên quan đến toàn ngành."
       },
       {
-        "jp": "② 彼はただ優秀であるのみならず、人柄",
-        "vi": "も素晴らしい。 → Anh ấy không chỉ giỏi mà nhân cách cũng tuyệt vời."
+        "jp": "② 彼はただ優秀であるのみならず、人柄も素晴らしい。",
+        "vi": "Anh ấy không chỉ giỏi mà nhân cách cũng tuyệt vời."
       },
       {
         "jp": "③ やるべきことはやった。今はただ結果を待つのみだ。",
@@ -384,10 +384,10 @@
     "group_id": 2,
     "group_name": "Không chỉ... mà còn – Song song – Kết hợp",
     "pattern": "ひとり～だけでなく",
-    "meaning": "Không chỉ riêng … (mà cả tập thể)\n★",
+    "meaning": "Không chỉ riêng … (mà cả tập thể)",
     "core": "Vấn đề không thuộc riêng một cá thể mà liên quan đến phạm vi rộng hơn.",
-    "structure": "ひとり N ＋ だけでなく／のみならず\nひとり N ＋ だけの問題ではない",
-    "explanation": "「ひとり」 ở đây nghĩa là 'chỉ riêng', dùng để đặt một cá nhân, tổ chức hay quốc gia đối lập với tổng\nthể. Thường dùng khi bàn về các vấn đề xã hội.",
+    "structure": "ひとり N ＋ だけでなく／のみならずひとり N ＋ だけの問題ではない",
+    "explanation": "「ひとり」 ở đây nghĩa là 'chỉ riêng', dùng để đặt một cá nhân, tổ chức hay quốc gia đối lập với tổng thể. Thường dùng khi bàn về các vấn đề xã hội.",
     "examples": [
       {
         "jp": "① 少子化は、ひとり日本だけの問題ではない。",
@@ -410,22 +410,22 @@
     "group_id": 2,
     "group_name": "Không chỉ... mà còn – Song song – Kết hợp",
     "pattern": "～と相",
-    "meaning": "Kết hợp với …, cộng hưởng với …\n★",
+    "meaning": "Kết hợp với …, cộng hưởng với …",
     "core": "Hai yếu tố cộng hưởng, tạo hiệu quả lớn hơn từng yếu tố riêng lẻ.",
-    "structure": "N ＋ と相\nまって\nN と N が相\nまって",
-    "explanation": "Yếu tố A và B tác động lẫn nhau, làm cho kết quả trở nên mạnh mẽ hơn. Kết quả có thể tích cực\nhoặc tiêu cực.",
+    "structure": "N ＋ と相まって\nN と N が相まって",
+    "explanation": "Yếu tố A và B tác động lẫn nhau, làm cho kết quả trở nên mạnh mẽ hơn. Kết quả có thể tích cực hoặc tiêu cực.",
     "examples": [
       {
-        "jp": "① 美しい景色と相",
-        "vi": "まって、その料理は一層おいしく感じられた。 → Cộng hưởng với phong cảnh đẹp, món ăn đó càng thấy ngon hơn."
+        "jp": "① 美しい景色と相まって、その料理は一層おいしく感じられた。",
+        "vi": "Cộng hưởng với phong cảnh đẹp, món ăn đó càng thấy ngon hơn."
       },
       {
-        "jp": "② 円安と観光ブームが相",
-        "vi": "まって、外国人観光客が急増した。 → Đồng yên yếu cộng hưởng với cơn sốt du lịch khiến khách nước ngoài tăng vọt."
+        "jp": "② 円安と観光ブームが相まって、外国人観光客が急増した。",
+        "vi": "Đồng yên yếu cộng hưởng với cơn sốt du lịch khiến khách nước ngoài tăng vọt."
       },
       {
-        "jp": "③ 彼の努力は、生まれ持った才能と相",
-        "vi": "まって、大きな成果 を生んだ。 → Nỗ lực của anh ấy kết hợp với tài năng bẩm sinh đã tạo nên thành quả lớn."
+        "jp": "③ 彼の努力は、生まれ持った才能と相まって、大きな成果を生んだ。",
+        "vi": "Nỗ lực của anh ấy kết hợp với tài năng bẩm sinh đã tạo nên thành quả lớn."
       }
     ],
     "comparison": "⇄  ～とともに    N2\n'Cùng với', diễn ra song song. 「と相\nまって」 nhấn mạnh tác động tương hỗ tạo ra kết quả.\n⇄  ～に加えて    N2\nChỉ cộng thêm; 「と相\nまって」 có hiệu ứng nhân lên.",
@@ -436,10 +436,10 @@
     "group_id": 2,
     "group_name": "Không chỉ... mà còn – Song song – Kết hợp",
     "pattern": "～かたがた",
-    "meaning": "Nhân tiện …, đồng thời để …\n★",
+    "meaning": "Nhân tiện …, đồng thời để …",
     "core": "Một hành động mang hai mục đích; trang trọng, hay dùng trong thư từ.",
     "structure": "N ＋ かたがた",
-    "explanation": "Làm một việc (thường là đi thăm, gửi thư) đồng thời nhằm hai mục đích. Đây là cách nói lịch sự,\ntrang trọng.",
+    "explanation": "Làm một việc (thường là đi thăm, gửi thư) đồng thời nhằm hai mục đích. Đây là cách nói lịch sự, trang trọng.",
     "examples": [
       {
         "jp": "① 先日のお礼かたがた、ご挨拶に伺いました。",
@@ -462,10 +462,10 @@
     "group_id": 2,
     "group_name": "Không chỉ... mà còn – Song song – Kết hợp",
     "pattern": "～かたわら",
-    "meaning": "Bên cạnh (công việc chính), còn làm …\n★",
+    "meaning": "Bên cạnh (công việc chính), còn làm …",
     "core": "Song song việc chính và việc phụ trong một thời gian dài.",
     "structure": "V 辞書形 ＋ かたわら\nN の ＋ かたわら",
-    "explanation": "Vừa làm công việc chính A, vừa làm thêm hoạt động B. Cả hai đều diễn ra trong một khoảng thời\ngian dài của cuộc sống, không phải một lần.",
+    "explanation": "Vừa làm công việc chính A, vừa làm thêm hoạt động B. Cả hai đều diễn ra trong một khoảng thời gian dài của cuộc sống, không phải một lần.",
     "examples": [
       {
         "jp": "① 彼は会社勤めのかたわら、小説を書いている。",
@@ -488,10 +488,10 @@
     "group_id": 2,
     "group_name": "Không chỉ... mà còn – Song song – Kết hợp",
     "pattern": "～がてら",
-    "meaning": "Nhân tiện …, tranh thủ …\n★",
+    "meaning": "Nhân tiện …, tranh thủ …",
     "core": "Làm A đồng thời tranh thủ làm B, vế sau thường là hành động đi lại.",
     "structure": "V ます ＋ がてら\nN ＋ がてら",
-    "explanation": "Khi làm A thì tranh thủ làm luôn B. Vế sau thường là động từ di chuyển như 行く・来る・歩く・寄\nる.",
+    "explanation": "Khi làm A thì tranh thủ làm luôn B. Vế sau thường là động từ di chuyển như 行く・来る・歩く・寄 る.",
     "examples": [
       {
         "jp": "① 散歩がてら、コンビニまで牛乳を買いに行った。",
@@ -502,8 +502,8 @@
         "vi": "Tiễn bạn ra ga, nhân tiện tôi ghé hiệu sách."
       },
       {
-        "jp": "③ 花見がてら、久しぶりに実家",
-        "vi": "に帰った。 → Nhân dịp đi ngắm hoa, tôi về thăm nhà sau một thời gian dài."
+        "jp": "③ 花見がてら、久しぶりに実家に帰った。",
+        "vi": "Nhân dịp đi ngắm hoa, tôi về thăm nhà sau một thời gian dài."
       }
     ],
     "comparison": "⇄  ～ついでに    N3\nHành động phụ phát sinh nhờ hành động chính. Với 「がてら」, cả hai việc đều có chủ đích.\n⇄  ～かたがた    N1\nTrang trọng hơn, dùng trong thư từ.",
@@ -514,10 +514,10 @@
     "group_id": 2,
     "group_name": "Không chỉ... mà còn – Song song – Kết hợp",
     "pattern": "～にもまして",
-    "meaning": "Hơn cả …\n★",
+    "meaning": "Hơn cả …",
     "core": "A vốn đã ở mức cao, B còn cao hơn nữa.",
-    "structure": "N ＋ にもまして\n何にもまして／いつにもまして／誰にもまして",
-    "explanation": "Dùng để so sánh và nhấn mạnh: A vốn đã ở mức đáng kể, nhưng B còn vượt hơn. Các cụm 「何に\nもまして」 (hơn hết thảy) và 「いつにもまして」 (hơn mọi khi) rất hay gặp.",
+    "structure": "N ＋ にもまして何にもまして／いつにもまして／誰にもまして",
+    "explanation": "Dùng để so sánh và nhấn mạnh: A vốn đã ở mức đáng kể, nhưng B còn vượt hơn. Các cụm 「何に もまして」 (hơn hết thảy) và 「いつにもまして」 (hơn mọi khi) rất hay gặp.",
     "examples": [
       {
         "jp": "① 今年の夏は、去年にもまして暑い。",
@@ -540,14 +540,14 @@
     "group_id": 3,
     "group_name": "Nêu ví dụ cực đoan – Nhấn mạnh – Liệt kê",
     "pattern": "～すら／～ですら",
-    "meaning": "Ngay cả … (cũng)\n★",
+    "meaning": "Ngay cả … (cũng)",
     "core": "Đưa ra ví dụ cực đoan, ngầm ý 'huống chi những thứ khác'.",
     "structure": "N (＋助詞) ＋ すら\nN ＋ ですら",
-    "explanation": "Nêu một ví dụ ở mức cực đoan (dễ nhất hoặc khó nhất) để ngầm nói rằng những trường hợp khác\ncàng như vậy. Văn viết, sắc thái cứng hơn 「さえ」.",
+    "explanation": "Nêu một ví dụ ở mức cực đoan (dễ nhất hoặc khó nhất) để ngầm nói rằng những trường hợp khác càng như vậy. Văn viết, sắc thái cứng hơn 「さえ」.",
     "examples": [
       {
-        "jp": "① 疲れ果",
-        "vi": "てて、立っていることすらできなかった。 → Mệt lả đến mức ngay cả đứng cũng không nổi."
+        "jp": "① 疲れ果てて、立っていることすらできなかった。",
+        "vi": "Mệt lả đến mức ngay cả đứng cũng không nổi."
       },
       {
         "jp": "② 専門家ですら、この現象を説明できない。",
@@ -566,10 +566,10 @@
     "group_id": 3,
     "group_name": "Nêu ví dụ cực đoan – Nhấn mạnh – Liệt kê",
     "pattern": "～だに",
-    "meaning": "Chỉ cần … thôi cũng đã … / ngay cả … cũng không\n★",
+    "meaning": "Chỉ cần … thôi cũng đã … / ngay cả … cũng không",
     "core": "(1) Chỉ nghĩ hay nghe thôi đã thấy … (2) 「～だにしない」: ngay cả … cũng không.",
-    "structure": "V 辞書形 ＋ だに (想像する・考える・聞く・思う)\nN ＋ だにしない (微動\nだにしない・一顧\nだにしない)\n夢にだに思わない",
-    "explanation": "Nghĩa (1): chỉ cần tưởng tượng hoặc nghe thôi đã thấy sợ hãi, đau lòng. Nghĩa (2): dạng 「N だにし\nない」 nghĩa là 'không hề …'. Cách kết hợp rất hạn chế, gần như là thành ngữ.",
+    "structure": "V 辞書形 ＋ だに (想像する・考える・聞く・思う)\nN ＋ だにしない (微動だにしない・一顧だにしない)\n夢にだに思わない",
+    "explanation": "Nghĩa (1): chỉ cần tưởng tượng hoặc nghe thôi đã thấy sợ hãi, đau lòng. Nghĩa (2): dạng 「N だにし ない」 nghĩa là 'không hề …'. Cách kết hợp rất hạn chế, gần như là thành ngữ.",
     "examples": [
       {
         "jp": "① 地震で家が倒れるなんて、想像するだに恐ろしい。",
@@ -584,8 +584,8 @@
         "vi": "Tôi chưa từng mơ đến việc anh ấy vô địch."
       },
       {
-        "jp": "④ 兵士",
-        "vi": "たちは微動 だにしなかった。 → Những người lính không hề nhúc nhích."
+        "jp": "④ 兵士たちは微動だにしなかった。",
+        "vi": "Những người lính không hề nhúc nhích."
       }
     ],
     "comparison": "⇄  ～だけで    N4\n'Chỉ cần … là', trung tính. 「だに」 văn viết, chỉ đi với một số động từ.\n⇄  ～さえ／～すら    N3／N1\n「～だにしない」 gần với 「さえしない」 nhưng mang tính thành ngữ.",
@@ -596,10 +596,10 @@
     "group_id": 3,
     "group_name": "Nêu ví dụ cực đoan – Nhấn mạnh – Liệt kê",
     "pattern": "～たりとも",
-    "meaning": "Dù chỉ một … cũng không …\n★",
+    "meaning": "Dù chỉ một … cũng không …",
     "core": "Phủ định tuyệt đối, nhấn mạnh đơn vị nhỏ nhất; hay đi với ý chí, cấm đoán.",
     "structure": "一 ＋ 助数詞 ＋ たりとも ～ない",
-    "explanation": "Nhấn mạnh rằng ngay cả số lượng nhỏ nhất cũng không được phép, không thể. Thường gặp trong\ncâu thể hiện ý chí mạnh hoặc lệnh cấm.",
+    "explanation": "Nhấn mạnh rằng ngay cả số lượng nhỏ nhất cũng không được phép, không thể. Thường gặp trong câu thể hiện ý chí mạnh hoặc lệnh cấm.",
     "examples": [
       {
         "jp": "① 試験まであと一週間だ。一日たりとも無駄にはできない。",
@@ -622,10 +622,10 @@
     "group_id": 3,
     "group_name": "Nêu ví dụ cực đoan – Nhấn mạnh – Liệt kê",
     "pattern": "～にして",
-    "meaning": "(1) Phải là … mới (2) Ngay cả … (3) Vừa là … (4) Chỉ trong …\n★",
+    "meaning": "(1) Phải là … mới (2) Ngay cả … (3) Vừa là … (4) Chỉ trong …",
     "core": "N là mức độ đặc biệt cao hoặc hiếm; cần đọc ngữ cảnh để chọn nghĩa.",
-    "structure": "N ＋ にして\nN ＋ にしてはじめて\n一瞬にして／一夜にして",
-    "explanation": "Mẫu nhiều nghĩa. Hay gặp nhất là 「N にしてはじめて」 (phải là N mới …), 「年齢＋にして」 (đến\ntuổi … mới), 「N にして」 (ngay cả N cũng …), và 「一瞬にして」 (chỉ trong chớp mắt).",
+    "structure": "N ＋ にして\nN ＋ にしてはじめて一瞬にして／一夜にして",
+    "explanation": "Mẫu nhiều nghĩa. Hay gặp nhất là 「N にしてはじめて」 (phải là N mới …), 「年齢＋にして」 (đến tuổi … mới), 「N にして」 (ngay cả N cũng …), và 「一瞬にして」 (chỉ trong chớp mắt).",
     "examples": [
       {
         "jp": "① この難しい手術は、ベテランの彼にしてはじめて可能なことだ。",
@@ -656,10 +656,10 @@
     "group_id": 3,
     "group_name": "Nêu ví dụ cực đoan – Nhấn mạnh – Liệt kê",
     "pattern": "～からある／～からする／～からの",
-    "meaning": "Đến tận …, có tới …\n★",
+    "meaning": "Đến tận …, có tới …",
     "core": "Nhấn mạnh con số rất lớn, hàm ý 'ít nhất cũng phải …'.",
     "structure": "数量 ＋ からある (dài, nặng)\n金額 ＋ からする (giá tiền)\n数量 ＋ からの ＋ N (số người, số lượng)",
-    "explanation": "Người nói ngạc nhiên trước một con số lớn. Dạng dùng tùy theo loại số: 「からある」 cho kích\nthước, trọng lượng; 「からする」 cho giá tiền; 「からの」 thường cho số người.",
+    "explanation": "Người nói ngạc nhiên trước một con số lớn. Dạng dùng tùy theo loại số: 「からある」 cho kích thước, trọng lượng; 「からする」 cho giá tiền; 「からの」 thường cho số người.",
     "examples": [
       {
         "jp": "① 彼は100 キロからある荷物を一人で運んだ。",
@@ -682,10 +682,10 @@
     "group_id": 3,
     "group_name": "Nêu ví dụ cực đoan – Nhấn mạnh – Liệt kê",
     "pattern": "一～として～ない",
-    "meaning": "Không một … nào\n★",
+    "meaning": "Không một … nào",
     "core": "Phủ định toàn bộ, thiên về miêu tả sự thật.",
-    "structure": "一人／一つ／一日／一度 ＋ として ＋ ～ない\n誰一人として／何一つとして",
-    "explanation": "Nhấn mạnh rằng không có lấy một trường hợp nào. Thường dùng để miêu tả sự thật khách quan,\nvăn viết.",
+    "structure": "一人／一つ／一日／一度 ＋ として ＋ ～ない誰一人として／何一つとして",
+    "explanation": "Nhấn mạnh rằng không có lấy một trường hợp nào. Thường dùng để miêu tả sự thật khách quan, văn viết.",
     "examples": [
       {
         "jp": "① 会議では、誰一人として反対しなかった。",
@@ -708,22 +708,22 @@
     "group_id": 3,
     "group_name": "Nêu ví dụ cực đoan – Nhấn mạnh – Liệt kê",
     "pattern": "～であれ～であれ",
-    "meaning": "Dù là A hay B thì cũng … / Dù là … đi nữa\n★",
+    "meaning": "Dù là A hay B thì cũng … / Dù là … đi nữa",
     "core": "Không phân biệt trường hợp nào, kết luận vẫn như nhau.",
-    "structure": "N ＋ であれ ＋ N ＋ であれ\n疑問詞 ＋ であれ (何であれ・誰であれ)",
-    "explanation": "Đưa ra các trường hợp khác nhau và khẳng định kết luận ở vế sau đúng với tất cả. Dạng dùng với\ntừ để hỏi (何であれ) nghĩa là 'dù là gì đi nữa'.",
+    "structure": "N ＋ であれ ＋ N ＋ であれ疑問詞 ＋ であれ (何であれ・誰であれ)",
+    "explanation": "Đưa ra các trường hợp khác nhau và khẳng định kết luận ở vế sau đúng với tất cả. Dạng dùng với từ để hỏi (何であれ) nghĩa là 'dù là gì đi nữa'.",
     "examples": [
       {
         "jp": "① 大人であれ子どもであれ、ルールは守らなければならない。",
         "vi": "Dù là người lớn hay trẻ con thì cũng phải tuân thủ quy tắc."
       },
       {
-        "jp": "② 理由が何であれ、暴力",
-        "vi": "は許されない。 → Dù lý do là gì đi nữa, bạo lực là không thể chấp nhận."
+        "jp": "② 理由が何であれ、暴力は許されない。",
+        "vi": "Dù lý do là gì đi nữa, bạo lực là không thể chấp nhận."
       },
       {
-        "jp": "③ たとえ社長であれ、規則に違反すれば処分",
-        "vi": "される。 → Dù là giám đốc, vi phạm quy định cũng sẽ bị xử lý."
+        "jp": "③ たとえ社長であれ、規則に違反すれば処分される。",
+        "vi": "Dù là giám đốc, vi phạm quy định cũng sẽ bị xử lý."
       }
     ],
     "comparison": "⇄  ～でも～でも    N4\nVăn nói; 「であれ」 văn viết.\n⇄  ～にしても～にしても    N2\nTương tự; 「であれ」 trang trọng hơn.\n⇄  ～といえども    N1\nChỉ một đối tượng vốn được kỳ vọng ('dù là bậc thầy …'); 「であれ～であれ」 liệt kê nhiều trường\nhợp.",
@@ -734,18 +734,18 @@
     "group_id": 3,
     "group_name": "Nêu ví dụ cực đoan – Nhấn mạnh – Liệt kê",
     "pattern": "～なり～なり",
-    "meaning": "… hay … gì đó (đưa ra lựa chọn)\n★",
+    "meaning": "… hay … gì đó (đưa ra lựa chọn)",
     "core": "Gợi ý vài lựa chọn; vế sau thường là lời khuyên, đề nghị.",
     "structure": "N／V 辞書形 ＋ なり ＋ N／V 辞書形 ＋ なり",
-    "explanation": "Đưa ra một vài phương án làm ví dụ để người nghe chọn. Vế sau thường là khuyên bảo, yêu cầu,\nđề nghị.",
+    "explanation": "Đưa ra một vài phương án làm ví dụ để người nghe chọn. Vế sau thường là khuyên bảo, yêu cầu, đề nghị.",
     "examples": [
       {
         "jp": "① 分からないことがあったら、先生に聞くなり辞書で調べるなりしなさい。",
         "vi": "Có gì không hiểu thì hỏi thầy hay tra từ điển gì đó đi."
       },
       {
-        "jp": "② 休みの日は、映画を見るなり買い物に行くなりして、気分転換",
-        "vi": "したらどう？ → Ngày nghỉ thì đi xem phim hay đi mua sắm gì đó để đổi không khí xem sao?"
+        "jp": "② 休みの日は、映画を見るなり買い物に行くなりして、気分転換したらどう？",
+        "vi": "Ngày nghỉ thì đi xem phim hay đi mua sắm gì đó để đổi không khí xem sao?"
       },
       {
         "jp": "③ 困ったときは、親なり友達なりに相談してください。",
@@ -760,14 +760,14 @@
     "group_id": 3,
     "group_name": "Nêu ví dụ cực đoan – Nhấn mạnh – Liệt kê",
     "pattern": "～といい～といい",
-    "meaning": "Cả A lẫn B (đều) …\n★",
+    "meaning": "Cả A lẫn B (đều) …",
     "core": "Lấy vài khía cạnh làm ví dụ để đưa ra đánh giá tổng thể (khen hoặc chê).",
     "structure": "N ＋ といい ＋ N ＋ といい",
-    "explanation": "Người nói xem xét vài khía cạnh của một đối tượng và rút ra nhận xét chung rằng khía cạnh nào\ncũng vậy.",
+    "explanation": "Người nói xem xét vài khía cạnh của một đối tượng và rút ra nhận xét chung rằng khía cạnh nào cũng vậy.",
     "examples": [
       {
-        "jp": "① この部屋は、広さといい日当たりといい、申",
-        "vi": "し分 ない。 → Căn phòng này, cả độ rộng lẫn ánh nắng đều không chê vào đâu được."
+        "jp": "① この部屋は、広さといい日当たりといい、申し分ない。",
+        "vi": "Căn phòng này, cả độ rộng lẫn ánh nắng đều không chê vào đâu được."
       },
       {
         "jp": "② 彼女は、顔といい声といい、母親にそっくりだ。",
@@ -786,18 +786,18 @@
     "group_id": 3,
     "group_name": "Nêu ví dụ cực đoan – Nhấn mạnh – Liệt kê",
     "pattern": "～といわず～といわず",
-    "meaning": "Không kể A hay B, tất cả đều …\n★",
+    "meaning": "Không kể A hay B, tất cả đều …",
     "core": "Toàn bộ, khắp nơi, không chừa chỗ nào.",
     "structure": "N ＋ といわず ＋ N ＋ といわず",
-    "explanation": "Nêu hai ví dụ tiêu biểu để nói rằng toàn bộ đều ở trong một trạng thái nào đó. Thường miêu tả sự\nthật, hay kèm sắc thái tiêu cực.",
+    "explanation": "Nêu hai ví dụ tiêu biểu để nói rằng toàn bộ đều ở trong một trạng thái nào đó. Thường miêu tả sự thật, hay kèm sắc thái tiêu cực.",
     "examples": [
       {
         "jp": "① 子どもは、顔といわず手といわず、泥だらけになって遊んでいた。",
         "vi": "Bọn trẻ chơi đùa, mặt mũi chân tay chỗ nào cũng lấm lem bùn đất."
       },
       {
-        "jp": "② 彼は昼といわず夜といわず、研究に打",
-        "vi": "ち込 んでいる。 → Anh ấy miệt mài nghiên cứu bất kể ngày đêm."
+        "jp": "② 彼は昼といわず夜といわず、研究に打ち込んでいる。",
+        "vi": "Anh ấy miệt mài nghiên cứu bất kể ngày đêm."
       },
       {
         "jp": "③ 家の中といわず外といわず、ゴミが散らかっている。",
@@ -812,10 +812,10 @@
     "group_id": 4,
     "group_name": "Giới hạn – Đặc trưng – Tư cách – Chủ đề",
     "pattern": "～をおいて(～ない)",
-    "meaning": "Ngoài … ra thì không có (ai/cái gì) …\n★",
+    "meaning": "Ngoài … ra thì không có (ai/cái gì) …",
     "core": "Đánh giá cao: chỉ N là phù hợp nhất, không có lựa chọn nào khác.",
     "structure": "N ＋ をおいて ＋ ～ない\nN ＋ をおいてほかに(は)～ない",
-    "explanation": "Khẳng định rằng ngoài N thì không có ai hoặc cái gì thích hợp bằng. Đây là cách nói đánh giá rất\ncao, vế sau gần như luôn là phủ định.",
+    "explanation": "Khẳng định rằng ngoài N thì không có ai hoặc cái gì thích hợp bằng. Đây là cách nói đánh giá rất cao, vế sau gần như luôn là phủ định.",
     "examples": [
       {
         "jp": "① このプロジェクトのリーダーは、彼をおいてほかにいない。",
@@ -838,10 +838,10 @@
     "group_id": 4,
     "group_name": "Giới hạn – Đặc trưng – Tư cách – Chủ đề",
     "pattern": "～ならでは(の)",
-    "meaning": "Chỉ có ở … mới có / đặc trưng của …\n★",
+    "meaning": "Chỉ có ở … mới có / đặc trưng của …",
     "core": "Nét đặc trưng tốt đẹp mà chỉ N mới có.",
     "structure": "N ＋ ならではの ＋ N\nN ＋ ならでは ＋ だ／～ない",
-    "explanation": "Khen ngợi một đặc điểm độc đáo chỉ N mới có được. Danh từ trước thường là người, vùng đất, mùa,\ntổ chức.",
+    "explanation": "Khen ngợi một đặc điểm độc đáo chỉ N mới có được. Danh từ trước thường là người, vùng đất, mùa, tổ chức.",
     "examples": [
       {
         "jp": "① これは、職人ならではの技術だ。",
@@ -864,22 +864,22 @@
     "group_id": 4,
     "group_name": "Giới hạn – Đặc trưng – Tư cách – Chủ đề",
     "pattern": "～きっての",
-    "meaning": "Nhất trong (phạm vi) …\n★",
+    "meaning": "Nhất trong (phạm vi) …",
     "core": "Trong phạm vi N thì đây là số một (thường dùng để khen).",
     "structure": "N(phạm vi) ＋ きっての ＋ N",
-    "explanation": "Nói rằng ai đó hoặc cái gì đó là hàng đầu trong một tập thể, tổ chức, vùng miền. Thường dùng với\ndanh từ chỉ người.",
+    "explanation": "Nói rằng ai đó hoặc cái gì đó là hàng đầu trong một tập thể, tổ chức, vùng miền. Thường dùng với danh từ chỉ người.",
     "examples": [
       {
-        "jp": "① 彼は社内きっての切",
-        "vi": "れ者 だ。 → Anh ấy là người sắc sảo nhất trong công ty."
+        "jp": "① 彼は社内きっての切れ者だ。",
+        "vi": "Anh ấy là người sắc sảo nhất trong công ty."
       },
       {
-        "jp": "② この旅館は、町きっての老舗",
-        "vi": "として知られている。 → Lữ quán này nổi tiếng là tiệm lâu đời bậc nhất thị trấn."
+        "jp": "② この旅館は、町きっての老舗として知られている。",
+        "vi": "Lữ quán này nổi tiếng là tiệm lâu đời bậc nhất thị trấn."
       },
       {
-        "jp": "③ 彼女は学校きっての秀才",
-        "vi": "だ。 → Cô ấy là học sinh xuất sắc nhất trường."
+        "jp": "③ 彼女は学校きっての秀才だ。",
+        "vi": "Cô ấy là học sinh xuất sắc nhất trường."
       }
     ],
     "comparison": "⇄  ～で一番    N5\nTrung tính, văn nói; 「きっての」 trang trọng, mang tính khen ngợi.\n⇄  ～随一\nの    N1\nGần nghĩa (業界随一\n), 「きっての」 thường đi với danh từ chỉ tập thể (社内・町・学校).",
@@ -890,22 +890,22 @@
     "group_id": 4,
     "group_name": "Giới hạn – Đặc trưng – Tư cách – Chủ đề",
     "pattern": "～に限",
-    "meaning": "Không chỉ riêng … (mà nơi khác cũng vậy)\n★",
+    "meaning": "Không chỉ riêng … (mà nơi khác cũng vậy)",
     "core": "Sự việc (thường tiêu cực) không chỉ xảy ra với N mà ở đâu cũng có.",
-    "structure": "N ＋ に限\nったことではない",
-    "explanation": "Phủ nhận việc chỉ có N mới như vậy. Thường dùng khi nói về vấn đề, thói quen không tốt để cho\nthấy nó là hiện tượng phổ biến.",
+    "structure": "N ＋ に限ったことではない",
+    "explanation": "Phủ nhận việc chỉ có N mới như vậy. Thường dùng khi nói về vấn đề, thói quen không tốt để cho thấy nó là hiện tượng phổ biến.",
     "examples": [
       {
-        "jp": "① 彼の遅刻は今日に限",
-        "vi": "ったことではない。 → Việc anh ta đến muộn không chỉ riêng hôm nay."
+        "jp": "① 彼の遅刻は今日に限ったことではない。",
+        "vi": "Việc anh ta đến muộn không chỉ riêng hôm nay."
       },
       {
-        "jp": "② 人手不足は、この業界に限",
-        "vi": "ったことではない。 → Thiếu nhân lực không chỉ riêng ngành này."
+        "jp": "② 人手不足は、この業界に限ったことではない。",
+        "vi": "Thiếu nhân lực không chỉ riêng ngành này."
       },
       {
-        "jp": "③ ごみのポイ捨ては、若者に限",
-        "vi": "ったことではない。 → Vứt rác bừa bãi không chỉ riêng giới trẻ."
+        "jp": "③ ごみのポイ捨ては、若者に限ったことではない。",
+        "vi": "Vứt rác bừa bãi không chỉ riêng giới trẻ."
       }
     ],
     "comparison": "⇄  ～だけではない    N4\nTrung tính. 「に限\nったことではない」 thường dùng để phê phán, nhận xét một vấn đề.\n⇄  ～に限って    N2\n'Riêng … thì (lại)' (急いでいる時に限って…). Ý nghĩa gần như ngược lại.",
@@ -916,22 +916,22 @@
     "group_id": 4,
     "group_name": "Giới hạn – Đặc trưng – Tư cách – Chủ đề",
     "pattern": "～たる(もの)",
-    "meaning": "Đã là … (ở cương vị đó) thì phải …\n★",
+    "meaning": "Đã là … (ở cương vị đó) thì phải …",
     "core": "Nêu tư cách, cương vị cao và yêu cầu hành xử tương xứng.",
     "structure": "N ＋ たる ＋ もの／者 ＋ は\nN ＋ たる ＋ N",
-    "explanation": "Nói rằng người ở vị trí N cần có hành vi, phẩm chất tương xứng. Vế sau thường là 「～べきだ」\n「～てはならない」. Văn viết, cứng.",
+    "explanation": "Nói rằng người ở vị trí N cần có hành vi, phẩm chất tương xứng. Vế sau thường là 「～べきだ」 「～てはならない」. Văn viết, cứng.",
     "examples": [
       {
-        "jp": "① 教師たる者、生徒の手本",
-        "vi": "とならなければならない。 → Đã là giáo viên thì phải làm gương cho học sinh."
+        "jp": "① 教師たる者、生徒の手本とならなければならない。",
+        "vi": "Đã là giáo viên thì phải làm gương cho học sinh."
       },
       {
-        "jp": "② 一国の首相たる者が、そのような発言",
-        "vi": "をすべきではない。 → Người ở cương vị thủ tướng một nước không nên phát ngôn như vậy."
+        "jp": "② 一国の首相たる者が、そのような発言をすべきではない。",
+        "vi": "Người ở cương vị thủ tướng một nước không nên phát ngôn như vậy."
       },
       {
-        "jp": "③ プロたるもの、言",
-        "vi": "い訳 をしてはいけない。 → Đã là dân chuyên nghiệp thì không được biện minh."
+        "jp": "③ プロたるもの、言い訳をしてはいけない。",
+        "vi": "Đã là dân chuyên nghiệp thì không được biện minh."
       }
     ],
     "comparison": "⇄  ～として    N3\n'Với tư cách là', trung tính. 「たる」 nhấn mạnh phẩm giá của cương vị và đòi hỏi hành vi tương xứng.\n⇄  ～からには    N2\n'Một khi đã … thì phải'; 「たるもの」 đi với danh từ chỉ cương vị.",
@@ -942,10 +942,10 @@
     "group_id": 4,
     "group_name": "Giới hạn – Đặc trưng – Tư cách – Chủ đề",
     "pattern": "～ともなると／～ともなれば",
-    "meaning": "Khi đã đến (mức, vị trí, thời điểm) … thì đương nhiên …\n★",
+    "meaning": "Khi đã đến (mức, vị trí, thời điểm) … thì đương nhiên …",
     "core": "Khi lên đến một vị trí, mức độ đặc biệt thì tình trạng cũng thay đổi tương ứng.",
     "structure": "N／V 辞書形 ＋ ともなると／ともなれば",
-    "explanation": "Khi đạt tới một giai đoạn, cương vị, thời điểm đặc biệt thì đương nhiên có tình trạng tương ứng. Vế\nsau là kết quả mang tính hiển nhiên.",
+    "explanation": "Khi đạt tới một giai đoạn, cương vị, thời điểm đặc biệt thì đương nhiên có tình trạng tương ứng. Vế sau là kết quả mang tính hiển nhiên.",
     "examples": [
       {
         "jp": "① 社長ともなると、休日もゆっくり休めないようだ。",
@@ -968,10 +968,10 @@
     "group_id": 4,
     "group_name": "Giới hạn – Đặc trưng – Tư cách – Chủ đề",
     "pattern": "～なりに／～なりの",
-    "meaning": "Theo cách của …, tương xứng với …\n★",
+    "meaning": "Theo cách của …, tương xứng với …",
     "core": "Dù có hạn chế, vẫn làm hết sức trong khả năng hoặc lập trường của mình.",
     "structure": "N／普通形 ＋ なりに\nN ＋ なりの ＋ N\nそれなりに",
-    "explanation": "Thừa nhận N có giới hạn hoặc không hoàn hảo, nhưng trong phạm vi đó vẫn có cách làm, suy nghĩ\nphù hợp riêng. 「それなりに」 nghĩa là 'ở mức tương ứng, tạm được'.",
+    "explanation": "Thừa nhận N có giới hạn hoặc không hoàn hảo, nhưng trong phạm vi đó vẫn có cách làm, suy nghĩ phù hợp riêng. 「それなりに」 nghĩa là 'ở mức tương ứng, tạm được'.",
     "examples": [
       {
         "jp": "① 子どもは子どもなりに、家族のことを心配している。",
@@ -994,10 +994,10 @@
     "group_id": 4,
     "group_name": "Giới hạn – Đặc trưng – Tư cách – Chủ đề",
     "pattern": "～あっての",
-    "meaning": "Có … thì mới có …\n★",
+    "meaning": "Có … thì mới có …",
     "core": "A là điều kiện không thể thiếu để B tồn tại.",
     "structure": "N ＋ あっての ＋ N",
-    "explanation": "Nhấn mạnh rằng B tồn tại được là nhờ có A; nếu không có A thì B cũng không có. Thường mang\nsắc thái biết ơn.",
+    "explanation": "Nhấn mạnh rằng B tồn tại được là nhờ có A; nếu không có A thì B cũng không có. Thường mang sắc thái biết ơn.",
     "examples": [
       {
         "jp": "① お客様あっての商売です。",
@@ -1020,10 +1020,10 @@
     "group_id": 4,
     "group_name": "Giới hạn – Đặc trưng – Tư cách – Chủ đề",
     "pattern": "～をもってすれば／～をもってしても",
-    "meaning": "Nếu dùng … thì (làm được) / Dù dùng … cũng (không được)\n★",
-    "core": "N là năng lực, phương tiện rất mạnh; 「すれば」 thì làm được, 「しても」 thì vẫn\nkhông làm được.",
+    "meaning": "Nếu dùng … thì (làm được) / Dù dùng … cũng (không được)",
+    "core": "N là năng lực, phương tiện rất mạnh; 「すれば」 thì làm được, 「しても」 thì vẫn không làm được.",
     "structure": "N ＋ をもってすれば\nN ＋ をもってしても",
-    "explanation": "「をもってすれば」: với năng lực N thì việc khó cũng làm được. 「をもってしても」: dù có năng\nlực N mạnh như vậy cũng không làm được, nhấn mạnh độ khó.",
+    "explanation": "「をもってすれば」: với năng lực N thì việc khó cũng làm được. 「をもってしても」: dù có năng lực N mạnh như vậy cũng không làm được, nhấn mạnh độ khó.",
     "examples": [
       {
         "jp": "① 彼の実力をもってすれば、優勝も夢ではない。",
@@ -1046,7 +1046,7 @@
     "group_id": 4,
     "group_name": "Giới hạn – Đặc trưng – Tư cách – Chủ đề",
     "pattern": "～ときたら",
-    "meaning": "Nói đến … thì (thật là …)\n★",
+    "meaning": "Nói đến … thì (thật là …)",
     "core": "Nêu chủ đề kèm lời phàn nàn, chê trách.",
     "structure": "N ＋ ときたら",
     "explanation": "Đưa một người hoặc vật thân quen lên làm chủ đề và phàn nàn về họ. Văn nói, sắc thái bất mãn.",
@@ -1072,22 +1072,22 @@
     "group_id": 5,
     "group_name": "Căn cứ – Tiêu chuẩn – Phạm vi – Liên quan",
     "pattern": "～に即",
-    "meaning": "Phù hợp với …, bám sát …\n★",
+    "meaning": "Phù hợp với …, bám sát …",
     "core": "Căn cứ vào thực tế, sự thật hoặc quy định để hành động cho phù hợp.",
-    "structure": "N ＋ に即\nして\nN ＋ に即\nした ＋ N",
-    "explanation": "Hành động, xem xét một cách bám sát thực tế, tình hình hoặc quy định. Danh từ trước thường là 事\n実・現実・実態\n・状況・法律.",
+    "structure": "N ＋ に即して\nN ＋ に即した ＋ N",
+    "explanation": "Hành động, xem xét một cách bám sát thực tế, tình hình hoặc quy định. Danh từ trước thường là 事 実・現実・実態 ・状況・法律.",
     "examples": [
       {
-        "jp": "① 事実に即",
-        "vi": "して報告してください。 → Hãy báo cáo đúng theo sự thật."
+        "jp": "① 事実に即して報告してください。",
+        "vi": "Hãy báo cáo đúng theo sự thật."
       },
       {
-        "jp": "② 現状に即",
-        "vi": "した対策を立てる必要がある。 → Cần đề ra biện pháp phù hợp với tình hình hiện tại."
+        "jp": "② 現状に即した対策を立てる必要がある。",
+        "vi": "Cần đề ra biện pháp phù hợp với tình hình hiện tại."
       },
       {
-        "jp": "③ 法律に即",
-        "vi": "して、厳正に処分 する。 → Xử lý nghiêm minh theo đúng pháp luật."
+        "jp": "③ 法律に即して、厳正に処分する。",
+        "vi": "Xử lý nghiêm minh theo đúng pháp luật."
       }
     ],
     "comparison": "⇄  ～に基づいて    N3\n'Dựa trên' tài liệu, dữ liệu làm cơ sở. 「に即\nして」 nhấn mạnh sự phù hợp với thực tế.\n⇄  ～に沿って    N2\n'Theo' một kế hoạch, phương châm. 「に即\nして」 dùng nhiều với thực tế, sự thật.",
@@ -1098,10 +1098,10 @@
     "group_id": 5,
     "group_name": "Căn cứ – Tiêu chuẩn – Phạm vi – Liên quan",
     "pattern": "～にのっとって",
-    "meaning": "Tuân theo, căn cứ vào (quy tắc, truyền thống)\n★",
+    "meaning": "Tuân theo, căn cứ vào (quy tắc, truyền thống)",
     "core": "Làm theo đúng khuôn mẫu, quy tắc, truyền thống đã được xác lập.",
     "structure": "N ＋ にのっとって／にのっとった ＋ N",
-    "explanation": "Hành động tuân thủ chuẩn mực có sẵn như luật lệ, nghi thức, truyền thống. Kanji là 「則\nって」.",
+    "explanation": "Hành động tuân thủ chuẩn mực có sẵn như luật lệ, nghi thức, truyền thống. Kanji là 「則 って」.",
     "examples": [
       {
         "jp": "① 式は古来の伝統にのっとって行われた。",
@@ -1112,8 +1112,8 @@
         "vi": "Chúng tôi xin thề sẽ thi đấu đường hoàng theo tinh thần thể thao."
       },
       {
-        "jp": "③ 会社の規定",
-        "vi": "にのっとって処理します。 → Chúng tôi sẽ xử lý theo quy định của công ty."
+        "jp": "③ 会社の規定にのっとって処理します。",
+        "vi": "Chúng tôi sẽ xử lý theo quy định của công ty."
       }
     ],
     "comparison": "⇄  ～に従って    N3\n'Theo' trung tính. 「にのっとって」 trang trọng, dùng với quy tắc, truyền thống, nghi lễ.\n⇄  ～に即\nして    N1\nBám sát thực tế; 「にのっとって」 tuân theo khuôn phép đã định.",
@@ -1124,22 +1124,22 @@
     "group_id": 5,
     "group_name": "Căn cứ – Tiêu chuẩn – Phạm vi – Liên quan",
     "pattern": "～を踏",
-    "meaning": "Dựa trên, trên cơ sở … (rồi tiến hành bước tiếp)\n★",
+    "meaning": "Dựa trên, trên cơ sở … (rồi tiến hành bước tiếp)",
     "core": "Lấy kết quả, sự thật đã có làm nền để suy nghĩ, hành động bước tiếp theo.",
-    "structure": "N ＋ を踏\nまえて／を踏\nまえた ＋ N",
-    "explanation": "Coi A (kết quả, kinh nghiệm, ý kiến) là tiền đề, rồi trên cơ sở đó xem xét hoặc hành động. Rất hay\ndùng trong công việc, văn bản.",
+    "structure": "N ＋ を踏まえて／を踏まえた ＋ N",
+    "explanation": "Coi A (kết quả, kinh nghiệm, ý kiến) là tiền đề, rồi trên cơ sở đó xem xét hoặc hành động. Rất hay dùng trong công việc, văn bản.",
     "examples": [
       {
-        "jp": "① 前回の反省を踏",
-        "vi": "まえて、計画を見直した。 → Dựa trên những rút kinh nghiệm lần trước, chúng tôi đã xem xét lại kế hoạch."
+        "jp": "① 前回の反省を踏まえて、計画を見直した。",
+        "vi": "Dựa trên những rút kinh nghiệm lần trước, chúng tôi đã xem xét lại kế hoạch."
       },
       {
-        "jp": "② アンケート結果を踏",
-        "vi": "まえ、新商品を開発 する。 → Trên cơ sở kết quả khảo sát, chúng tôi sẽ phát triển sản phẩm mới."
+        "jp": "② アンケート結果を踏まえ、新商品を開発する。",
+        "vi": "Trên cơ sở kết quả khảo sát, chúng tôi sẽ phát triển sản phẩm mới."
       },
       {
-        "jp": "③ 現状を踏",
-        "vi": "まえた議論が求められている。 → Cần có những cuộc thảo luận dựa trên tình hình thực tế."
+        "jp": "③ 現状を踏まえた議論が求められている。",
+        "vi": "Cần có những cuộc thảo luận dựa trên tình hình thực tế."
       }
     ],
     "comparison": "⇄  ～をもとに    N3\nLấy làm nguyên liệu, chất liệu (事実をもとにした小説). 「を踏\nまえて」 là lấy làm tiền đề để bước tiếp.\n⇄  ～に基づいて    N3\nCăn cứ vào tiêu chuẩn, dữ liệu; 「を踏\nまえて」 nhấn mạnh việc đã cân nhắc A rồi mới làm.",
@@ -1150,22 +1150,22 @@
     "group_id": 5,
     "group_name": "Căn cứ – Tiêu chuẩn – Phạm vi – Liên quan",
     "pattern": "～に照",
-    "meaning": "Đối chiếu với …, xét theo …\n★",
+    "meaning": "Đối chiếu với …, xét theo …",
     "core": "So sánh với một chuẩn mực để phán đoán đúng sai.",
-    "structure": "N ＋ に照\nらして／に照\nらすと／に照\nらせば",
+    "structure": "N ＋ に照らして／に照らすと／に照らせば",
     "explanation": "Lấy luật lệ, tiền lệ, kinh nghiệm làm thước đo rồi đối chiếu để đưa ra phán đoán.",
     "examples": [
       {
-        "jp": "① 法律に照",
-        "vi": "らして判断すれば、彼の行為 は違法だ。 → Xét theo pháp luật thì hành vi của anh ta là phạm pháp."
+        "jp": "① 法律に照らして判断すれば、彼の行為は違法だ。",
+        "vi": "Xét theo pháp luật thì hành vi của anh ta là phạm pháp."
       },
       {
-        "jp": "② 過去の例に照",
-        "vi": "らしてみると、今回の対応 は適切だった。 → Đối chiếu với các trường hợp trước đây thì cách ứng phó lần này là thích hợp."
+        "jp": "② 過去の例に照らしてみると、今回の対応は適切だった。",
+        "vi": "Đối chiếu với các trường hợp trước đây thì cách ứng phó lần này là thích hợp."
       },
       {
-        "jp": "③ 自分の経験に照",
-        "vi": "らして、後輩にアドバイスした。 → Tôi đối chiếu với kinh nghiệm của bản thân để khuyên đàn em."
+        "jp": "③ 自分の経験に照らして、後輩にアドバイスした。",
+        "vi": "Tôi đối chiếu với kinh nghiệm của bản thân để khuyên đàn em."
       }
     ],
     "comparison": "⇄  ～によると    N4\nChỉ nguồn thông tin. 「に照\nらして」 là đối chiếu để phán đoán.\n⇄  ～と比べて    N4\nSo sánh hai thứ ngang hàng; 「に照\nらして」 so với một chuẩn mực.",
@@ -1176,22 +1176,22 @@
     "group_id": 5,
     "group_name": "Căn cứ – Tiêu chuẩn – Phạm vi – Liên quan",
     "pattern": "～に準",
-    "meaning": "Theo, căn cứ, tương đương với …\n★",
+    "meaning": "Theo, căn cứ, tương đương với …",
     "core": "Lấy A làm chuẩn rồi áp dụng tương tự.",
-    "structure": "N ＋ に準\nじて／に準\nじた ＋ N",
+    "structure": "N ＋ に準じて／に準じた ＋ N",
     "explanation": "Áp dụng một cách tương tự như A, coi A là chuẩn. Thường dùng trong quy định, chế độ, tiền lương.",
     "examples": [
       {
-        "jp": "① アルバイトの給料は、正社員の規定",
-        "vi": "に準 じて支払われる。 → Lương làm thêm được trả theo quy định tương đương nhân viên chính thức."
+        "jp": "① アルバイトの給料は、正社員の規定に準じて支払われる。",
+        "vi": "Lương làm thêm được trả theo quy định tương đương nhân viên chính thức."
       },
       {
-        "jp": "② 参加費は、年齢に準",
-        "vi": "じて決められている。 → Phí tham gia được quy định tùy theo độ tuổi."
+        "jp": "② 参加費は、年齢に準じて決められている。",
+        "vi": "Phí tham gia được quy định tùy theo độ tuổi."
       },
       {
-        "jp": "③ 以下の規則に準",
-        "vi": "じて行動してください。 → Hãy hành động theo các quy tắc dưới đây."
+        "jp": "③ 以下の規則に準じて行動してください。",
+        "vi": "Hãy hành động theo các quy tắc dưới đây."
       }
     ],
     "comparison": "⇄  ～に応じて    N2\n'Tùy theo' sự thay đổi của A. 「に準\nじて」 là áp dụng tương đương với chuẩn A.\n⇄  ～に従って    N3\nTuân theo; 「に準\nじて」 trang trọng, mang tính quy chế.",
@@ -1202,10 +1202,10 @@
     "group_id": 5,
     "group_name": "Căn cứ – Tiêu chuẩn – Phạm vi – Liên quan",
     "pattern": "～いかんで(は)／～いかんだ",
-    "meaning": "Tùy thuộc vào …, tùy theo …\n★",
+    "meaning": "Tùy thuộc vào …, tùy theo …",
     "core": "Kết quả thay đổi theo A; 「いかんでは」 hàm ý có thể xảy ra trường hợp xấu.",
     "structure": "N(の) ＋ いかんで／いかんによって(は)\nN(の) ＋ いかんだ",
-    "explanation": "Kết quả phụ thuộc vào A. Dạng 「いかんでは」 thường nói về một khả năng đặc biệt, có khi bất lợi.\nVăn viết của 「次第」.",
+    "explanation": "Kết quả phụ thuộc vào A. Dạng 「いかんでは」 thường nói về một khả năng đặc biệt, có khi bất lợi. Văn viết của 「次第」.",
     "examples": [
       {
         "jp": "① 試験の結果いかんで、進学できるかどうかが決まる。",
@@ -1228,18 +1228,18 @@
     "group_id": 5,
     "group_name": "Căn cứ – Tiêu chuẩn – Phạm vi – Liên quan",
     "pattern": "～いかんにかかわらず",
-    "meaning": "Bất kể … như thế nào\n★",
+    "meaning": "Bất kể … như thế nào",
     "core": "Kết quả không phụ thuộc vào A.",
-    "structure": "N(の) ＋ いかんにかかわらず\nN(の) ＋ いかんによらず\nN(の) ＋ いかんを問\nわず",
-    "explanation": "Đây là dạng phủ định của 「いかんで」: dù A thế nào thì cũng không ảnh hưởng đến vế sau. Hay\ngặp trong thông báo, quy định.",
+    "structure": "N(の) ＋ いかんにかかわらず\nN(の) ＋ いかんによらず\nN(の) ＋ いかんを問わず",
+    "explanation": "Đây là dạng phủ định của 「いかんで」: dù A thế nào thì cũng không ảnh hưởng đến vế sau. Hay gặp trong thông báo, quy định.",
     "examples": [
       {
-        "jp": "① 理由のいかんにかかわらず、提出期限を過ぎたレポートは受",
-        "vi": "け付 けません。 → Bất kể lý do gì, báo cáo nộp quá hạn sẽ không được nhận."
+        "jp": "① 理由のいかんにかかわらず、提出期限を過ぎたレポートは受け付けません。",
+        "vi": "Bất kể lý do gì, báo cáo nộp quá hạn sẽ không được nhận."
       },
       {
-        "jp": "② 国籍のいかんを問",
-        "vi": "わず、誰でも応募 できる。 → Bất kể quốc tịch, ai cũng có thể ứng tuyển."
+        "jp": "② 国籍のいかんを問わず、誰でも応募できる。",
+        "vi": "Bất kể quốc tịch, ai cũng có thể ứng tuyển."
       },
       {
         "jp": "③ 結果のいかんによらず、挑戦したことに意味がある。",
@@ -1254,22 +1254,22 @@
     "group_id": 5,
     "group_name": "Căn cứ – Tiêu chuẩn – Phạm vi – Liên quan",
     "pattern": "～に至",
-    "meaning": "Cho đến tận …\n★",
+    "meaning": "Cho đến tận …",
     "core": "Nhấn mạnh phạm vi trải rộng đến cả những chi tiết, mức độ bất ngờ.",
-    "structure": "N ＋ に至\nるまで",
-    "explanation": "Liệt kê phạm vi từ cái lớn đến cả cái nhỏ nhất, hoặc từ chỗ gần đến chỗ xa bất ngờ. Thường đi với\n「から」: 「A からB に至\nるまで」.",
+    "structure": "N ＋ に至るまで",
+    "explanation": "Liệt kê phạm vi từ cái lớn đến cả cái nhỏ nhất, hoặc từ chỗ gần đến chỗ xa bất ngờ. Thường đi với 「から」: 「A からB に至 るまで」.",
     "examples": [
       {
-        "jp": "① この店では、食料品から家具に至",
-        "vi": "るまで、何でも売っている。 → Cửa hàng này bán mọi thứ, từ thực phẩm cho đến cả đồ nội thất."
+        "jp": "① この店では、食料品から家具に至るまで、何でも売っている。",
+        "vi": "Cửa hàng này bán mọi thứ, từ thực phẩm cho đến cả đồ nội thất."
       },
       {
-        "jp": "② 彼の部屋は、机の引き出しの中に至",
-        "vi": "るまで、きれいに整理されている。 → Phòng anh ấy được sắp xếp gọn gàng đến tận bên trong ngăn bàn."
+        "jp": "② 彼の部屋は、机の引き出しの中に至るまで、きれいに整理されている。",
+        "vi": "Phòng anh ấy được sắp xếp gọn gàng đến tận bên trong ngăn bàn."
       },
       {
-        "jp": "③ 子どもからお年寄りに至",
-        "vi": "るまで、多くの人が祭りを楽しんだ。 → Từ trẻ em cho đến người già, rất nhiều người đã vui hội."
+        "jp": "③ 子どもからお年寄りに至るまで、多くの人が祭りを楽しんだ。",
+        "vi": "Từ trẻ em cho đến người già, rất nhiều người đã vui hội."
       }
     ],
     "comparison": "⇄  ～まで    N5\nChỉ điểm kết thúc trung tính. 「に至\nるまで」 nhấn mạnh 'đến cả', phạm vi bao trùm.\n⇄  ～にわたって    N2\nNhấn mạnh phạm vi thời gian, không gian rộng. 「に至\nるまで」 nhấn mạnh đến tận chi tiết.",
@@ -1280,10 +1280,10 @@
     "group_id": 5,
     "group_name": "Căn cứ – Tiêu chuẩn – Phạm vi – Liên quan",
     "pattern": "～にかかわる",
-    "meaning": "Ảnh hưởng đến, liên quan nghiêm trọng đến …\n★",
+    "meaning": "Ảnh hưởng đến, liên quan nghiêm trọng đến …",
     "core": "Liên quan đến điều hệ trọng như tính mạng, danh dự, tương lai.",
     "structure": "N ＋ にかかわる",
-    "explanation": "Không chỉ là 'liên quan', mà còn hàm ý ảnh hưởng nghiêm trọng đến những thứ quan trọng. Danh từ\ntrước thường là 命・名誉\n・将来・信用.",
+    "explanation": "Không chỉ là 'liên quan', mà còn hàm ý ảnh hưởng nghiêm trọng đến những thứ quan trọng. Danh từ trước thường là 命・名誉 ・将来・信用.",
     "examples": [
       {
         "jp": "① これは人の命にかかわる問題だ。",
@@ -1294,8 +1294,8 @@
         "vi": "Nếu làm như thế sẽ ảnh hưởng đến uy tín của công ty."
       },
       {
-        "jp": "③ 将来にかかわる大事な決断",
-        "vi": "だから、よく考えなさい。 → Đây là quyết định quan trọng ảnh hưởng đến tương lai, hãy suy nghĩ kỹ."
+        "jp": "③ 将来にかかわる大事な決断だから、よく考えなさい。",
+        "vi": "Đây là quyết định quan trọng ảnh hưởng đến tương lai, hãy suy nghĩ kỹ."
       }
     ],
     "comparison": "⇄  ～に関する    N3\n'Liên quan đến' trung tính (経済に関する本). 「にかかわる」 hàm ý mức độ hệ trọng.\n⇄  ～にかかわらず    N2\nMẫu khác hẳn: 'bất kể'. Đừng nhầm.",
@@ -1306,22 +1306,22 @@
     "group_id": 5,
     "group_name": "Căn cứ – Tiêu chuẩn – Phạm vi – Liên quan",
     "pattern": "～を機",
-    "meaning": "Nhân dịp …, lấy … làm bước ngoặt\n★",
+    "meaning": "Nhân dịp …, lấy … làm bước ngoặt",
     "core": "Lấy một sự kiện làm cơ hội để bắt đầu thay đổi.",
-    "structure": "N ＋ を機\nに\nV 普通形 ＋ のを機\nに",
-    "explanation": "Nhân một sự kiện (thường là cột mốc cuộc đời) mà bắt đầu làm điều gì mới hoặc thay đổi. Vế sau\nthường có ý chí của chủ thể.",
+    "structure": "N ＋ を機に\nV 普通形 ＋ のを機に",
+    "explanation": "Nhân một sự kiện (thường là cột mốc cuộc đời) mà bắt đầu làm điều gì mới hoặc thay đổi. Vế sau thường có ý chí của chủ thể.",
     "examples": [
       {
-        "jp": "① 結婚を機",
-        "vi": "に、仕事を辞めた。 → Nhân dịp kết hôn, tôi đã nghỉ việc."
+        "jp": "① 結婚を機に、仕事を辞めた。",
+        "vi": "Nhân dịp kết hôn, tôi đã nghỉ việc."
       },
       {
-        "jp": "② 入院したのを機",
-        "vi": "に、たばこをやめた。 → Nhân lần nhập viện, tôi đã bỏ thuốc lá."
+        "jp": "② 入院したのを機に、たばこをやめた。",
+        "vi": "Nhân lần nhập viện, tôi đã bỏ thuốc lá."
       },
       {
-        "jp": "③ 創立",
-        "vi": "50 周年を機 に、社名を変更する。 → Nhân dịp kỷ niệm 50 năm thành lập, công ty sẽ đổi tên."
+        "jp": "③ 創立50 周年を機に、社名を変更する。",
+        "vi": "Nhân dịp kỷ niệm 50 năm thành lập, công ty sẽ đổi tên."
       }
     ],
     "comparison": "⇄  ～をきっかけに    N2\nGần nghĩa; 「きっかけ」 có thể là chuyện tình cờ, nhỏ. 「を機\nに」 trang trọng, hay đi với sự kiện lớn,\ncó chủ đích.\n⇄  ～を皮切\nりに    N1\nĐiểm khởi đầu của chuỗi sự việc cùng loại; 「を機\nに」 là cơ hội để thay đổi.",
@@ -1332,10 +1332,10 @@
     "group_id": 6,
     "group_name": "Nguyên nhân – Lý do – Mục đích",
     "pattern": "～ばこそ",
-    "meaning": "Chính vì … nên mới …\n★",
-    "core": "Nhấn mạnh lý do tích cực, duy nhất; thường dùng để giải thích một hành động tưởng\nnhư tiêu cực.",
-    "structure": "V／A い ば形 ＋ こそ\nN であれ ＋ ばこそ\nA な であれ ＋ ばこそ",
-    "explanation": "Khẳng định mạnh rằng chính vì A mà mới có B. Thường dùng khi muốn nói hành động nghe có vẻ\ntiêu cực (mắng, nghiêm khắc) thật ra xuất phát từ lý do tốt đẹp. Cuối câu hay có 「のだ」.",
+    "meaning": "Chính vì … nên mới …",
+    "core": "Nhấn mạnh lý do tích cực, duy nhất; thường dùng để giải thích một hành động tưởng như tiêu cực.",
+    "structure": "V／A いば形 ＋ こそ\nN であれ ＋ ばこそ\nA なであれ ＋ ばこそ",
+    "explanation": "Khẳng định mạnh rằng chính vì A mà mới có B. Thường dùng khi muốn nói hành động nghe có vẻ tiêu cực (mắng, nghiêm khắc) thật ra xuất phát từ lý do tốt đẹp. Cuối câu hay có 「のだ」.",
     "examples": [
       {
         "jp": "① 親が厳しく叱るのは、子どもの将来を思えばこそだ。",
@@ -1358,14 +1358,14 @@
     "group_id": 6,
     "group_name": "Nguyên nhân – Lý do – Mục đích",
     "pattern": "～とあって",
-    "meaning": "Vì là … (hoàn cảnh đặc biệt) nên …\n★",
-    "core": "Lý do là một tình huống đặc biệt; vế sau là tình trạng tương ứng, thường do người nói\nquan sát thấy.",
+    "meaning": "Vì là … (hoàn cảnh đặc biệt) nên …",
+    "core": "Lý do là một tình huống đặc biệt; vế sau là tình trạng tương ứng, thường do người nói quan sát thấy.",
     "structure": "N／普通形 ＋ とあって",
-    "explanation": "Vì A là tình huống đặc biệt nên đương nhiên xảy ra B. Vế sau thường là sự việc khách quan (đông\nngười, náo nhiệt), không phải ý chí của người nói.",
+    "explanation": "Vì A là tình huống đặc biệt nên đương nhiên xảy ra B. Vế sau thường là sự việc khách quan (đông người, náo nhiệt), không phải ý chí của người nói.",
     "examples": [
       {
-        "jp": "① 連休",
-        "vi": "とあって、観光地はどこも人でいっぱいだった。 → Vì là kỳ nghỉ dài nên khu du lịch nào cũng đông nghịt người."
+        "jp": "① 連休とあって、観光地はどこも人でいっぱいだった。",
+        "vi": "Vì là kỳ nghỉ dài nên khu du lịch nào cũng đông nghịt người."
       },
       {
         "jp": "② 人気歌手が来るとあって、会場には朝から長い列ができた。",
@@ -1384,22 +1384,22 @@
     "group_id": 6,
     "group_name": "Nguyên nhân – Lý do – Mục đích",
     "pattern": "～ゆえ(に)／～ゆえの",
-    "meaning": "Vì, do …\n★",
+    "meaning": "Vì, do …",
     "core": "Cách nói lý do kiểu văn viết, cổ điển.",
     "structure": "N(の)／普通形 ＋ ゆえ(に)\nN ＋ ゆえの ＋ N\nA な／N ＋ (である)がゆえに",
-    "explanation": "Tương đương 「から・ので」 nhưng trang trọng, hay gặp trong văn viết, triết lý, báo chí. 「がゆえ\nに」 là dạng nhấn mạnh.",
+    "explanation": "Tương đương 「から・ので」 nhưng trang trọng, hay gặp trong văn viết, triết lý, báo chí. 「がゆえ に」 là dạng nhấn mạnh.",
     "examples": [
       {
-        "jp": "① 若",
-        "vi": "さゆえの過 ちだった。 → Đó là sai lầm do tuổi trẻ."
+        "jp": "① 若さゆえの過ちだった。",
+        "vi": "Đó là sai lầm do tuổi trẻ."
       },
       {
         "jp": "② 彼は正直であるがゆえに、損をすることも多い。",
         "vi": "Chính vì thật thà nên anh ấy cũng hay chịu thiệt."
       },
       {
-        "jp": "③ 貧困",
-        "vi": "ゆえに教育を受けられない子どもたちがいる。 → Có những đứa trẻ không được đi học vì nghèo đói."
+        "jp": "③ 貧困ゆえに教育を受けられない子どもたちがいる。",
+        "vi": "Có những đứa trẻ không được đi học vì nghèo đói."
       }
     ],
     "comparison": "⇄  ～から／～ので    N5／N4\nVăn nói; 「ゆえ」 văn viết.\n⇄  ～ため(に)    N3\nLý do trong văn viết trung tính; 「ゆえ」 cổ điển, trang trọng hơn.",
@@ -1410,10 +1410,10 @@
     "group_id": 6,
     "group_name": "Nguyên nhân – Lý do – Mục đích",
     "pattern": "～こととて",
-    "meaning": "Vì là … nên (mong thông cảm)\n★",
+    "meaning": "Vì là … nên (mong thông cảm)",
     "core": "Nêu lý do kèm lời xin lỗi, xin thông cảm một cách lịch sự, cổ điển.",
-    "structure": "N の ＋ こととて\n普通形 ＋ こととて",
-    "explanation": "Đưa ra hoàn cảnh để giải thích, thường đi kèm lời xin lỗi hoặc mong được tha thứ. Văn viết cổ, rất\ntrang trọng.",
+    "structure": "N の ＋ こととて普通形 ＋ こととて",
+    "explanation": "Đưa ra hoàn cảnh để giải thích, thường đi kèm lời xin lỗi hoặc mong được tha thứ. Văn viết cổ, rất trang trọng.",
     "examples": [
       {
         "jp": "① 慣れぬこととて、ご迷惑をおかけしました。",
@@ -1424,8 +1424,8 @@
         "vi": "Vì là việc trẻ con làm, mong ông bà bỏ qua cho."
       },
       {
-        "jp": "③ 休日のこととて、担当者が不在",
-        "vi": "でございます。 → Vì là ngày nghỉ nên người phụ trách không có mặt ạ."
+        "jp": "③ 休日のこととて、担当者が不在でございます。",
+        "vi": "Vì là ngày nghỉ nên người phụ trách không có mặt ạ."
       }
     ],
     "comparison": "⇄  ～ので    N4\nLý do trung tính; 「こととて」 trang trọng, kèm sắc thái xin lỗi.\n⇄  ～ものだから    N3\nLý do để biện minh trong văn nói; 「こととて」 là phiên bản trang trọng.",
@@ -1436,22 +1436,22 @@
     "group_id": 6,
     "group_name": "Nguyên nhân – Lý do – Mục đích",
     "pattern": "～手前",
-    "meaning": "Vì (đã nói, đã làm) … nên (giữ thể diện) phải …\n★",
+    "meaning": "Vì (đã nói, đã làm) … nên (giữ thể diện) phải …",
     "core": "Vì đã lỡ nói hoặc làm điều gì trước mặt người khác, nên phải giữ thể diện.",
     "structure": "V 普通形 ＋ 手前\nN の ＋ 手前",
-    "explanation": "Lý do xuất phát từ thể diện, sĩ diện: vì đã tuyên bố, hứa hẹn hoặc vì có người đang nhìn, nên không\nthể hành động khác.",
+    "explanation": "Lý do xuất phát từ thể diện, sĩ diện: vì đã tuyên bố, hứa hẹn hoặc vì có người đang nhìn, nên không thể hành động khác.",
     "examples": [
       {
-        "jp": "① みんなの前で約束した手前",
-        "vi": "、途中でやめるわけにはいかない。 → Vì đã hứa trước mặt mọi người nên tôi không thể bỏ dở giữa chừng."
+        "jp": "① みんなの前で約束した手前、途中でやめるわけにはいかない。",
+        "vi": "Vì đã hứa trước mặt mọi người nên tôi không thể bỏ dở giữa chừng."
       },
       {
-        "jp": "② 子どもの手前",
-        "vi": "、親が嘘をつくわけにはいかない。 → Trước mặt con cái, bố mẹ không thể nói dối."
+        "jp": "② 子どもの手前、親が嘘をつくわけにはいかない。",
+        "vi": "Trước mặt con cái, bố mẹ không thể nói dối."
       },
       {
-        "jp": "③ 自分から言い出した手前",
-        "vi": "、引き受けないわけにはいかなかった。 → Vì chính mình đề xuất nên tôi không thể không nhận."
+        "jp": "③ 自分から言い出した手前、引き受けないわけにはいかなかった。",
+        "vi": "Vì chính mình đề xuất nên tôi không thể không nhận."
       }
     ],
     "comparison": "⇄  ～から    N5\nLý do trung tính; 「手前\n」 nhấn mạnh lý do thể diện.\n⇄  ～以上(は)    N2\n'Một khi đã … thì phải' mang tính trách nhiệm; 「手前\n」 nhấn mạnh ánh mắt của người khác.",
@@ -1462,10 +1462,10 @@
     "group_id": 6,
     "group_name": "Nguyên nhân – Lý do – Mục đích",
     "pattern": "～ではあるまいし",
-    "meaning": "Có phải là … đâu mà …\n★",
+    "meaning": "Có phải là … đâu mà …",
     "core": "Phủ nhận một tình huống phi lý để trách móc, khuyên bảo.",
     "structure": "N ＋ ではあるまいし\nV 普通形 ＋ のではあるまいし",
-    "explanation": "Người nói đưa ra một trường hợp rõ ràng không đúng (trẻ con, thần thánh …) để phê phán hoặc\nkhuyên ai đó. Vế sau thường là chỉ trích, mệnh lệnh, khuyên nhủ.",
+    "explanation": "Người nói đưa ra một trường hợp rõ ràng không đúng (trẻ con, thần thánh …) để phê phán hoặc khuyên ai đó. Vế sau thường là chỉ trích, mệnh lệnh, khuyên nhủ.",
     "examples": [
       {
         "jp": "① 子どもではあるまいし、自分のことは自分でしなさい。",
@@ -1488,10 +1488,10 @@
     "group_id": 6,
     "group_name": "Nguyên nhân – Lý do – Mục đích",
     "pattern": "～だけのことはある",
-    "meaning": "Quả là xứng đáng, không hổ danh là …\n★",
+    "meaning": "Quả là xứng đáng, không hổ danh là …",
     "core": "Kết quả tương xứng với nỗ lực, danh tiếng; người nói công nhận và khen.",
     "structure": "普通形 ＋ だけのことはある\nN な／N ＋ だけのことはある",
-    "explanation": "Người nói thấy kết quả hoặc đặc điểm hiện tại tương xứng với lý do (nỗ lực, danh tiếng, giá tiền) và\nđánh giá cao. Dạng 「～だけのことはあって」 dùng ở giữa câu.",
+    "explanation": "Người nói thấy kết quả hoặc đặc điểm hiện tại tương xứng với lý do (nỗ lực, danh tiếng, giá tiền) và đánh giá cao. Dạng 「～だけのことはあって」 dùng ở giữa câu.",
     "examples": [
       {
         "jp": "① 毎日練習しただけのことはある。素晴らしい演奏だった。",
@@ -1514,9 +1514,9 @@
     "group_id": 6,
     "group_name": "Nguyên nhân – Lý do – Mục đích",
     "pattern": "～べく",
-    "meaning": "Để …, nhằm …\n★",
+    "meaning": "Để …, nhằm …",
     "core": "Mục đích có ý chí mạnh, văn viết trang trọng.",
-    "structure": "V 辞書形 ＋ べく\nする → すべく／するべく",
+    "structure": "V 辞書形 ＋ べくする → すべく／するべく",
     "explanation": "Thể hiện mục đích mà chủ thể quyết tâm đạt được. Văn viết, hay gặp trong báo chí, diễn văn.",
     "examples": [
       {
@@ -1528,8 +1528,8 @@
         "vi": "Nhiều tình nguyện viên đã tập trung để hỗ trợ vùng bị thiên tai."
       },
       {
-        "jp": "③ 期待に応えるべく、全力を尽",
-        "vi": "くします。 → Tôi sẽ dốc toàn lực để đáp ứng kỳ vọng."
+        "jp": "③ 期待に応えるべく、全力を尽くします。",
+        "vi": "Tôi sẽ dốc toàn lực để đáp ứng kỳ vọng."
       }
     ],
     "comparison": "⇄  ～ために    N4\nMục đích trung tính. 「べく」 văn viết, ý chí mạnh.\n⇄  ～ように    N4\nMục đích với động từ không ý chí, khả năng; 「べく」 chỉ đi với động từ ý chí.\n⇄  ～んがため(に)    N1\nÝ chí còn mạnh hơn, quyết liệt hơn.",
@@ -1540,10 +1540,10 @@
     "group_id": 6,
     "group_name": "Nguyên nhân – Lý do – Mục đích",
     "pattern": "～んがため(に)",
-    "meaning": "Nhằm mục đích …, để mà …\n★",
+    "meaning": "Nhằm mục đích …, để mà …",
     "core": "Mục đích với quyết tâm rất mạnh, sẵn sàng làm mọi thứ.",
     "structure": "V ない形 ＋ んがため(に)\nする → せんがため\nN の ＋ ための ⇒ V んがための ＋ N",
-    "explanation": "Diễn tả ý chí quyết liệt để đạt mục đích, đôi khi bất chấp. Văn viết, cổ điển. Chú ý cách chia: V ない\nbỏ ない rồi thêm んが (言う → 言わんが, する → せんが).",
+    "explanation": "Diễn tả ý chí quyết liệt để đạt mục đích, đôi khi bất chấp. Văn viết, cổ điển. Chú ý cách chia: V ない bỏ ない rồi thêm んが (言う → 言わんが, する → せんが).",
     "examples": [
       {
         "jp": "① 彼は夢を実現せんがため、全財産をつぎ込んだ。",
@@ -1566,7 +1566,7 @@
     "group_id": 6,
     "group_name": "Nguyên nhân – Lý do – Mục đích",
     "pattern": "～にかこつけて",
-    "meaning": "Lấy cớ …, viện cớ …\n★",
+    "meaning": "Lấy cớ …, viện cớ …",
     "core": "Lấy một lý do không thật sự là lý do chính để làm điều mình muốn.",
     "structure": "N ＋ にかこつけて",
     "explanation": "Dùng A làm cái cớ bề ngoài để làm B, trong khi mục đích thật là B. Sắc thái hơi tiêu cực.",
@@ -1592,10 +1592,10 @@
     "group_id": 7,
     "group_name": "Điều kiện – Giả định",
     "pattern": "～とあれば",
-    "meaning": "Nếu là (vì) … thì (sẵn sàng) …\n★",
+    "meaning": "Nếu là (vì) … thì (sẵn sàng) …",
     "core": "Nếu điều kiện đặc biệt là A thì sẵn sàng làm việc mà bình thường không làm.",
     "structure": "N／普通形 ＋ とあれば",
-    "explanation": "A là một điều kiện đặc biệt quan trọng (vì con cái, vì tiền, vì yêu cầu của ai đó); nếu là vì A thì sẵn\nlòng làm B dù B khó khăn.",
+    "explanation": "A là một điều kiện đặc biệt quan trọng (vì con cái, vì tiền, vì yêu cầu của ai đó); nếu là vì A thì sẵn lòng làm B dù B khó khăn.",
     "examples": [
       {
         "jp": "① 子どものためとあれば、どんな苦労もいとわない。",
@@ -1618,10 +1618,10 @@
     "group_id": 7,
     "group_name": "Điều kiện – Giả định",
     "pattern": "～ものなら",
-    "meaning": "Nếu có thể … thì (muốn) …\n★",
+    "meaning": "Nếu có thể … thì (muốn) …",
     "core": "Giả định một điều rất khó thực hiện, kèm mong ước hoặc thách thức.",
     "structure": "V 可能形(辞書形) ＋ ものなら",
-    "explanation": "Đi với động từ thể khả năng: nếu (giả sử) làm được việc gần như không thể thì muốn làm B. Còn\ndùng để thách thức: 'làm được thì làm thử xem'.",
+    "explanation": "Đi với động từ thể khả năng: nếu (giả sử) làm được việc gần như không thể thì muốn làm B. Còn dùng để thách thức: 'làm được thì làm thử xem'.",
     "examples": [
       {
         "jp": "① できるものなら、もう一度学生時代に戻りたい。",
@@ -1644,7 +1644,7 @@
     "group_id": 7,
     "group_name": "Điều kiện – Giả định",
     "pattern": "～(よ)うものなら",
-    "meaning": "Nếu lỡ … thì (hậu quả tồi tệ)\n★",
+    "meaning": "Nếu lỡ … thì (hậu quả tồi tệ)",
     "core": "Nếu làm A (dù chỉ một chút) thì sẽ dẫn đến kết quả rất xấu.",
     "structure": "V 意向形 ＋ ものなら",
     "explanation": "Cảnh báo rằng chỉ cần làm A là sẽ gây ra hậu quả nghiêm trọng. Thường mang tính phóng đại.",
@@ -1670,10 +1670,10 @@
     "group_id": 7,
     "group_name": "Điều kiện – Giả định",
     "pattern": "～なくして(は)",
-    "meaning": "Nếu không có … thì không thể …\n★",
+    "meaning": "Nếu không có … thì không thể …",
     "core": "A là điều kiện không thể thiếu; thiếu A thì B không thể thành.",
     "structure": "N ＋ なくして(は) ～ない",
-    "explanation": "Nhấn mạnh tầm quan trọng của A: nếu không có A thì không thể có B. Vế sau luôn phủ định hoặc\nmang nghĩa 'khó'.",
+    "explanation": "Nhấn mạnh tầm quan trọng của A: nếu không có A thì không thể có B. Vế sau luôn phủ định hoặc mang nghĩa 'khó'.",
     "examples": [
       {
         "jp": "① 皆様のご協力なくしては、この計画は成功しなかったでしょう。",
@@ -1696,10 +1696,10 @@
     "group_id": 7,
     "group_name": "Điều kiện – Giả định",
     "pattern": "～なしに(は)／～なしでは",
-    "meaning": "(1) Mà không … (2) Nếu không có … thì không …\n★",
+    "meaning": "(1) Mà không … (2) Nếu không có … thì không …",
     "core": "(1) Làm B mà không có A (thường là thiếu phép tắc) (2) Không có A thì không thể B.",
     "structure": "N ＋ なしに\nN ＋ なしに(は)／なしでは ～ない",
-    "explanation": "Nghĩa (1): hành động mà bỏ qua bước lẽ ra phải có (断りなしに). Nghĩa (2): giống 「なくしては」,\nnhấn mạnh A là điều kiện cần.",
+    "explanation": "Nghĩa (1): hành động mà bỏ qua bước lẽ ra phải có (断りなしに). Nghĩa (2): giống 「なくしては」, nhấn mạnh A là điều kiện cần.",
     "examples": [
       {
         "jp": "① 彼は断りなしに私のパソコンを使った。",
@@ -1722,22 +1722,22 @@
     "group_id": 7,
     "group_name": "Điều kiện – Giả định",
     "pattern": "～が最後",
-    "meaning": "Một khi đã … thì (không thể cứu vãn)\n★",
+    "meaning": "Một khi đã … thì (không thể cứu vãn)",
     "core": "Chỉ cần A xảy ra là sẽ dẫn đến tình trạng xấu không thể quay lại.",
     "structure": "V た形 ＋ が最後\nV た形 ＋ ら最後",
-    "explanation": "Một khi A đã xảy ra thì nhất định dẫn đến kết quả B (thường tiêu cực) và không thể đảo ngược. 「た\nら最後\n」 là dạng văn nói hơn.",
+    "explanation": "Một khi A đã xảy ra thì nhất định dẫn đến kết quả B (thường tiêu cực) và không thể đảo ngược. 「た ら最後 」 là dạng văn nói hơn.",
     "examples": [
       {
-        "jp": "① 彼はお酒を飲んだが最後",
-        "vi": "、朝まで帰ってこない。 → Anh ta mà đã uống rượu là đến sáng mới về."
+        "jp": "① 彼はお酒を飲んだが最後、朝まで帰ってこない。",
+        "vi": "Anh ta mà đã uống rượu là đến sáng mới về."
       },
       {
-        "jp": "② このゲームは一度始めたら最後",
-        "vi": "、なかなかやめられない。 → Trò chơi này một khi đã bắt đầu thì khó mà dừng lại."
+        "jp": "② このゲームは一度始めたら最後、なかなかやめられない。",
+        "vi": "Trò chơi này một khi đã bắt đầu thì khó mà dừng lại."
       },
       {
-        "jp": "③ ここで諦",
-        "vi": "めたが最後 、二度とチャンスは来ないだろう。 → Một khi bỏ cuộc ở đây thì sẽ không còn cơ hội lần nữa."
+        "jp": "③ ここで諦めたが最後 、二度とチャンスは来ないだろう。",
+        "vi": "Một khi bỏ cuộc ở đây thì sẽ không còn cơ hội lần nữa."
       }
     ],
     "comparison": "⇄  ～たら    N4\nTrung tính. 「が最後\n」 nhấn mạnh kết quả không thể cứu vãn.\n⇄  ～(よ)うものなら    N1\nCảnh báo hậu quả với việc chưa xảy ra; 「が最後\n」 nhấn mạnh 'một khi đã … thì chắc chắn'.",
@@ -1748,22 +1748,22 @@
     "group_id": 7,
     "group_name": "Điều kiện – Giả định",
     "pattern": "～ならいざ知",
-    "meaning": "Nếu là … thì đã đành (không nói làm gì), chứ …\n★",
+    "meaning": "Nếu là … thì đã đành (không nói làm gì), chứ …",
     "core": "Trường hợp A thì có thể chấp nhận, nhưng B thì không thể.",
-    "structure": "N ＋ ならいざ知\nらず\n普通形 ＋ のならいざ知\nらず",
-    "explanation": "Đưa ra trường hợp A (có thể tha thứ, ngoại lệ) để đối lập với B, trường hợp mà người nói cho là\nkhông chấp nhận được.",
+    "structure": "N ＋ ならいざ知らず普通形 ＋ のならいざ知らず",
+    "explanation": "Đưa ra trường hợp A (có thể tha thứ, ngoại lệ) để đối lập với B, trường hợp mà người nói cho là không chấp nhận được.",
     "examples": [
       {
-        "jp": "① 子どもならいざ知",
-        "vi": "らず、大人がこんなことも知らないなんて。 → Trẻ con thì không nói, chứ người lớn mà không biết chuyện này thì thật là."
+        "jp": "① 子どもならいざ知らず、大人がこんなことも知らないなんて。",
+        "vi": "Trẻ con thì không nói, chứ người lớn mà không biết chuyện này thì thật là."
       },
       {
-        "jp": "② 昔ならいざ知",
-        "vi": "らず、今は誰でもインターネットで情報を得られる。 → Ngày xưa thì không nói, chứ bây giờ ai cũng lấy được thông tin qua Internet."
+        "jp": "② 昔ならいざ知らず、今は誰でもインターネットで情報を得られる。",
+        "vi": "Ngày xưa thì không nói, chứ bây giờ ai cũng lấy được thông tin qua Internet."
       },
       {
-        "jp": "③ 初心",
-        "vi": "者ならいざ知 らず、プロがこんなミスをするとは信じられない。 → Người mới thì đã đành, chứ dân chuyên mà mắc lỗi thế này thì không tin nổi."
+        "jp": "③ 初心者ならいざ知らず、プロがこんなミスをするとは信じられない。",
+        "vi": "Người mới thì đã đành, chứ dân chuyên mà mắc lỗi thế này thì không tin nổi."
       }
     ],
     "comparison": "⇄  ～ならともかく    N2\nNghĩa gần như giống; 「いざ知\nらず」 trang trọng, văn viết.\n⇄  ～ならまだしも    N1\nRất gần nghĩa: 'A thì còn chấp nhận được, chứ B thì …'.",
@@ -1774,7 +1774,7 @@
     "group_id": 7,
     "group_name": "Điều kiện – Giả định",
     "pattern": "～ばそれまでだ",
-    "meaning": "Nếu … thì mọi thứ coi như vô ích / chấm hết\n★",
+    "meaning": "Nếu … thì mọi thứ coi như vô ích / chấm hết",
     "core": "Chỉ cần A xảy ra là mọi công sức, giá trị trở thành vô nghĩa.",
     "structure": "V ば形 ＋ それまでだ",
     "explanation": "Dù đã chuẩn bị, cố gắng đến đâu, nếu A xảy ra thì tất cả coi như hết. Hay đi với 「いくら～ても」.",
@@ -1800,10 +1800,10 @@
     "group_id": 7,
     "group_name": "Điều kiện – Giả định",
     "pattern": "～が～なら",
-    "meaning": "A như vậy thì B cũng như vậy (cha nào con nấy)\n★",
+    "meaning": "A như vậy thì B cũng như vậy (cha nào con nấy)",
     "core": "Lặp lại cùng một danh từ để phê phán: A không ra gì thì B cũng vậy.",
     "structure": "N ＋ が ＋ N ＋ なら",
-    "explanation": "Mẫu lặp danh từ để nói rằng A đã không tốt thì B cũng không tốt. Thành ngữ tiêu biểu: 親が親なら\n子も子だ.",
+    "explanation": "Mẫu lặp danh từ để nói rằng A đã không tốt thì B cũng không tốt. Thành ngữ tiêu biểu: 親が親なら 子も子だ.",
     "examples": [
       {
         "jp": "① 親が親なら子も子だ。二人とも全く反省していない。",
@@ -1826,22 +1826,22 @@
     "group_id": 7,
     "group_name": "Điều kiện – Giả định",
     "pattern": "～た日",
-    "meaning": "Nếu mà … thì (sẽ khốn đốn)\n★",
+    "meaning": "Nếu mà … thì (sẽ khốn đốn)",
     "core": "Giả định một việc mà nếu xảy ra sẽ gây hậu quả rất tệ; văn nói, phóng đại.",
     "structure": "V た形 ＋ 日には",
-    "explanation": "Người nói tưởng tượng nếu A xảy ra thì hậu quả sẽ thật khủng khiếp. Văn nói, thường mang sắc thái\nthan thở.",
+    "explanation": "Người nói tưởng tượng nếu A xảy ra thì hậu quả sẽ thật khủng khiếp. Văn nói, thường mang sắc thái than thở.",
     "examples": [
       {
-        "jp": "① こんな成績を親に見られた日",
-        "vi": "には、ただでは済まない。 → Mà để bố mẹ thấy bảng điểm thế này thì chẳng yên đâu."
+        "jp": "① こんな成績を親に見られた日には、ただでは済まない。",
+        "vi": "Mà để bố mẹ thấy bảng điểm thế này thì chẳng yên đâu."
       },
       {
-        "jp": "② 彼に運転させた日",
-        "vi": "には、命がいくつあっても足りない。 → Mà để anh ta lái xe thì có bao nhiêu mạng cũng không đủ."
+        "jp": "② 彼に運転させた日には、命がいくつあっても足りない。",
+        "vi": "Mà để anh ta lái xe thì có bao nhiêu mạng cũng không đủ."
       },
       {
-        "jp": "③ こんな雨の中で外出した日",
-        "vi": "には、風邪を引いてしまう。 → Trời mưa thế này mà ra ngoài thì cảm mất."
+        "jp": "③ こんな雨の中で外出した日には、風邪を引いてしまう。",
+        "vi": "Trời mưa thế này mà ra ngoài thì cảm mất."
       }
     ],
     "comparison": "⇄  ～たら    N4\nTrung tính. 「た日\nには」 nhấn mạnh hậu quả tệ, phóng đại.\n⇄  ～(よ)うものなら    N1\nRất gần nghĩa; 「た日\nには」 thân mật hơn.",
@@ -1852,10 +1852,10 @@
     "group_id": 8,
     "group_name": "Nghịch tiếp – Nhượng bộ",
     "pattern": "～といえども",
-    "meaning": "Dù là … đi nữa thì cũng …\n★",
+    "meaning": "Dù là … đi nữa thì cũng …",
     "core": "Dù A là đối tượng đặc biệt (được kỳ vọng) thì vẫn không ngoại lệ.",
-    "structure": "N／普通形 ＋ といえども\nたとえ／いかに ～ といえども",
-    "explanation": "Thừa nhận A (thường là người hoặc vật có vị thế đặc biệt) nhưng khẳng định vế sau vẫn đúng. Văn\nviết, trang trọng.",
+    "structure": "N／普通形 ＋ といえどもたとえ／いかに ～ といえども",
+    "explanation": "Thừa nhận A (thường là người hoặc vật có vị thế đặc biệt) nhưng khẳng định vế sau vẫn đúng. Văn viết, trang trọng.",
     "examples": [
       {
         "jp": "① 子どもといえども、ルールは守らなければならない。",
@@ -1878,7 +1878,7 @@
     "group_id": 8,
     "group_name": "Nghịch tiếp – Nhượng bộ",
     "pattern": "～とはいえ",
-    "meaning": "Dù nói là …, nhưng thực tế …\n★",
+    "meaning": "Dù nói là …, nhưng thực tế …",
     "core": "Thừa nhận sự thật A, nhưng thực tế không như người ta nghĩ.",
     "structure": "N／普通形 ＋ とはいえ",
     "explanation": "Công nhận A là sự thật, nhưng nhấn mạnh rằng kết quả hoặc thực tế khác với điều mà A gợi ra.",
@@ -1904,10 +1904,10 @@
     "group_id": 8,
     "group_name": "Nghịch tiếp – Nhượng bộ",
     "pattern": "～たところで",
-    "meaning": "Dù có … đi nữa thì cũng (vô ích)\n★",
+    "meaning": "Dù có … đi nữa thì cũng (vô ích)",
     "core": "Dù làm A thì cũng không thu được kết quả mong muốn.",
     "structure": "V た形 ＋ ところで",
-    "explanation": "Người nói phán đoán rằng có làm A cũng chẳng thay đổi được gì. Vế sau thường là phủ định, đánh\ngiá thấp. Hay đi với từ để hỏi hoặc 「いくら」.",
+    "explanation": "Người nói phán đoán rằng có làm A cũng chẳng thay đổi được gì. Vế sau thường là phủ định, đánh giá thấp. Hay đi với từ để hỏi hoặc 「いくら」.",
     "examples": [
       {
         "jp": "① 今から急いだところで、もう間に合わない。",
@@ -1930,10 +1930,10 @@
     "group_id": 8,
     "group_name": "Nghịch tiếp – Nhượng bộ",
     "pattern": "～とて",
-    "meaning": "Dù là … / Ngay cả … cũng\n★",
+    "meaning": "Dù là … / Ngay cả … cũng",
     "core": "Ngay cả A (người được cho là ngoại lệ) cũng giống như những người khác.",
     "structure": "N ＋ とて\nV た ＋ とて (= たところで)",
-    "explanation": "Nghĩa (1): 'Ngay cả A cũng …', thường dùng với người (私とて・彼とて). Nghĩa (2): 'Dù có … cũng',\ngiống 「たところで」. Văn viết, cổ.",
+    "explanation": "Nghĩa (1): 'Ngay cả A cũng …', thường dùng với người (私とて・彼とて). Nghĩa (2): 'Dù có … cũng', giống 「たところで」. Văn viết, cổ.",
     "examples": [
       {
         "jp": "① 私とて、この結果に満足しているわけではない。",
@@ -1956,10 +1956,10 @@
     "group_id": 8,
     "group_name": "Nghịch tiếp – Nhượng bộ",
     "pattern": "～ものを",
-    "meaning": "Giá mà … thì đã … vậy mà\n★",
+    "meaning": "Giá mà … thì đã … vậy mà",
     "core": "Bày tỏ tiếc nuối, trách móc: lẽ ra đã có kết quả tốt, vậy mà …",
     "structure": "普通形 ＋ ものを\nV ば ～ ものを",
-    "explanation": "Người nói tiếc nuối hoặc trách móc vì một việc lẽ ra nên làm lại không làm, dẫn đến kết quả không\ntốt. Thường đứng cuối câu.",
+    "explanation": "Người nói tiếc nuối hoặc trách móc vì một việc lẽ ra nên làm lại không làm, dẫn đến kết quả không tốt. Thường đứng cuối câu.",
     "examples": [
       {
         "jp": "① 早く病院に行けば治ったものを。",
@@ -1970,8 +1970,8 @@
         "vi": "Nếu cậu nói thì tôi đã giúp rồi, sao lại im lặng thế?"
       },
       {
-        "jp": "③ 素直に謝ればいいものを、彼は言",
-        "vi": "い訳 ばかりしている。 → Cứ thành thật xin lỗi là được, vậy mà anh ta toàn biện minh."
+        "jp": "③ 素直に謝ればいいものを、彼は言い訳ばかりしている。",
+        "vi": "Cứ thành thật xin lỗi là được, vậy mà anh ta toàn biện minh."
       }
     ],
     "comparison": "⇄  ～のに    N4\nNghịch tiếp kèm bất mãn; 「ものを」 văn viết, nhấn mạnh tiếc nuối hơn.\n⇄  ～ば～た    N3\nCâu điều kiện trái thực tế; 「ものを」 thêm cảm xúc.",
@@ -1982,22 +1982,22 @@
     "group_id": 8,
     "group_name": "Nghịch tiếp – Nhượng bộ",
     "pattern": "～と思",
-    "meaning": "Cứ tưởng là … ai ngờ …\n★",
+    "meaning": "Cứ tưởng là … ai ngờ …",
     "core": "Kết quả thực tế ngược với dự đoán của người nói.",
-    "structure": "普通形 ＋ と思\nいきや",
+    "structure": "普通形 ＋ と思いきや",
     "explanation": "Người nói đã nghĩ A, nhưng kết quả lại hoàn toàn khác. Vế sau là sự thật bất ngờ.",
     "examples": [
       {
-        "jp": "① 簡単な試験だと思",
-        "vi": "いきや、意外に難しかった。 → Cứ tưởng là kỳ thi dễ, ai ngờ lại khó bất ngờ."
+        "jp": "① 簡単な試験だと思いきや、意外に難しかった。",
+        "vi": "Cứ tưởng là kỳ thi dễ, ai ngờ lại khó bất ngờ."
       },
       {
-        "jp": "② もう帰ったかと思",
-        "vi": "いきや、彼はまだ会社にいた。 → Cứ tưởng anh ấy đã về rồi, hóa ra vẫn còn ở công ty."
+        "jp": "② もう帰ったかと思いきや、彼はまだ会社にいた。",
+        "vi": "Cứ tưởng anh ấy đã về rồi, hóa ra vẫn còn ở công ty."
       },
       {
-        "jp": "③ 雨がやんだと思",
-        "vi": "いきや、また降り出した。 → Tưởng mưa đã tạnh, ai ngờ lại đổ xuống."
+        "jp": "③ 雨がやんだと思いきや、また降り出した。",
+        "vi": "Tưởng mưa đã tạnh, ai ngờ lại đổ xuống."
       }
     ],
     "comparison": "⇄  ～と思ったが    N4\nVăn nói trung tính. 「と思\nいきや」 nhấn mạnh sự bất ngờ, văn viết.\n⇄  ～かと思うと    N2\n'Vừa … thì đã' (hai sự việc liên tiếp). Khác nghĩa.",
@@ -2008,10 +2008,10 @@
     "group_id": 8,
     "group_name": "Nghịch tiếp – Nhượng bộ",
     "pattern": "～(よ)うが／～(よ)うと",
-    "meaning": "Dù có … thì cũng (không liên quan)\n★",
+    "meaning": "Dù có … thì cũng (không liên quan)",
     "core": "Dù A thế nào đi nữa, vế sau vẫn không thay đổi.",
     "structure": "V 意向形 ＋ が／と\nA い → かろうが\nN／A な → だろうが／であろうが",
-    "explanation": "Nhượng bộ mạnh: bất kể A ra sao, quyết định hoặc trạng thái ở vế sau không bị ảnh hưởng. Hay đi\nvới từ để hỏi: 何をしようが・誰が反対しようと.",
+    "explanation": "Nhượng bộ mạnh: bất kể A ra sao, quyết định hoặc trạng thái ở vế sau không bị ảnh hưởng. Hay đi với từ để hỏi: 何をしようが・誰が反対しようと.",
     "examples": [
       {
         "jp": "① 誰が何と言おうと、私の決心は変わらない。",
@@ -2034,10 +2034,10 @@
     "group_id": 8,
     "group_name": "Nghịch tiếp – Nhượng bộ",
     "pattern": "～(よ)うが～まいが",
-    "meaning": "Dù có … hay không … thì cũng\n★",
+    "meaning": "Dù có … hay không … thì cũng",
     "core": "Dù làm hay không làm A thì kết quả cũng như nhau.",
     "structure": "V 意向形 ＋ が ＋ V 辞書形 ＋ まいが\nV 意向形 ＋ と ＋ V 辞書形 ＋ まいと",
-    "explanation": "Đặt hai khả năng đối lập (làm và không làm) để khẳng định vế sau không thay đổi. 「まい」 là dạng\nphủ định ý chí.",
+    "explanation": "Đặt hai khả năng đối lập (làm và không làm) để khẳng định vế sau không thay đổi. 「まい」 là dạng phủ định ý chí.",
     "examples": [
       {
         "jp": "① 君が来ようが来るまいが、パーティーは始める。",
@@ -2060,18 +2060,18 @@
     "group_id": 8,
     "group_name": "Nghịch tiếp – Nhượng bộ",
     "pattern": "～ないまでも",
-    "meaning": "Dù không đến mức … thì ít nhất cũng …\n★",
+    "meaning": "Dù không đến mức … thì ít nhất cũng …",
     "core": "Không đòi hỏi mức cao A, nhưng ít nhất cũng phải đạt mức thấp hơn B.",
     "structure": "V ない形 ＋ までも",
-    "explanation": "A là mức độ cao (lý tưởng), B là mức độ thấp hơn mà ít nhất cũng nên đạt. Vế sau thường có 「せ\nめて・少なくとも」 hoặc 「～べきだ」「～てほしい」.",
+    "explanation": "A là mức độ cao (lý tưởng), B là mức độ thấp hơn mà ít nhất cũng nên đạt. Vế sau thường có 「せ めて・少なくとも」 hoặc 「～べきだ」「～てほしい」.",
     "examples": [
       {
         "jp": "① 毎日とは言わないまでも、週に一度は運動したほうがいい。",
         "vi": "Không đến mức mỗi ngày, nhưng ít nhất mỗi tuần nên vận động một lần."
       },
       {
-        "jp": "② 優勝できないまでも、決勝",
-        "vi": "には進みたい。 → Dù không vô địch được thì ít nhất cũng muốn vào chung kết."
+        "jp": "② 優勝できないまでも、決勝には進みたい。",
+        "vi": "Dù không vô địch được thì ít nhất cũng muốn vào chung kết."
       },
       {
         "jp": "③ 完璧とは言えないまでも、かなりいい出来だ。",
@@ -2086,22 +2086,22 @@
     "group_id": 8,
     "group_name": "Nghịch tiếp – Nhượng bộ",
     "pattern": "～にしたところで／～にしたって",
-    "meaning": "Ngay cả … (thì cũng vậy)\n★",
+    "meaning": "Ngay cả … (thì cũng vậy)",
     "core": "Lấy một người, một lập trường cụ thể và nói rằng họ cũng không ngoại lệ.",
     "structure": "N ＋ にしたところで\nN ＋ にしたって (văn nói)",
-    "explanation": "Nêu một đối tượng (thường là người) và nói rằng dù là người đó thì cũng có hoàn cảnh hoặc suy\nnghĩ tương tự. Thường mang sắc thái bênh vực hoặc phê phán nhẹ.",
+    "explanation": "Nêu một đối tượng (thường là người) và nói rằng dù là người đó thì cũng có hoàn cảnh hoặc suy nghĩ tương tự. Thường mang sắc thái bênh vực hoặc phê phán nhẹ.",
     "examples": [
       {
         "jp": "① 私にしたところで、いい考えがあるわけではない。",
         "vi": "Ngay cả tôi cũng đâu có ý tưởng gì hay."
       },
       {
-        "jp": "② 社長にしたって、この不況",
-        "vi": "では打つ手がないだろう。 → Ngay cả giám đốc thì trong cuộc suy thoái này cũng chẳng có cách gì."
+        "jp": "② 社長にしたって、この不況では打つ手がないだろう。",
+        "vi": "Ngay cả giám đốc thì trong cuộc suy thoái này cũng chẳng có cách gì."
       },
       {
-        "jp": "③ 彼の意見にしたところで、根拠",
-        "vi": "があるわけではない。 → Ngay cả ý kiến của anh ấy cũng không phải có căn cứ."
+        "jp": "③ 彼の意見にしたところで、根拠があるわけではない。",
+        "vi": "Ngay cả ý kiến của anh ấy cũng không phải có căn cứ."
       }
     ],
     "comparison": "⇄  ～にしても    N2\nNghĩa gần như giống; 「にしたところで」 nhấn mạnh hơn.\n⇄  ～たところで    N1\nĐi với động từ: 'dù có … cũng vô ích'. Khác về cách nối.",
@@ -2112,10 +2112,10 @@
     "group_id": 9,
     "group_name": "Bất chấp – Gác lại – Đối lập",
     "pattern": "～をものともせず(に)",
-    "meaning": "Không hề nao núng trước …, bất chấp …\n★",
+    "meaning": "Không hề nao núng trước …, bất chấp …",
     "core": "Dũng cảm vượt qua khó khăn, trở ngại; người nói khen ngợi.",
     "structure": "N ＋ をものともせず(に)",
-    "explanation": "Không coi khó khăn, nguy hiểm A ra gì mà vẫn mạnh mẽ hành động. Thường miêu tả người khác\nvới sắc thái ngưỡng mộ.",
+    "explanation": "Không coi khó khăn, nguy hiểm A ra gì mà vẫn mạnh mẽ hành động. Thường miêu tả người khác với sắc thái ngưỡng mộ.",
     "examples": [
       {
         "jp": "① 彼は足のけがをものともせず、最後まで走り抜いた。",
@@ -2138,7 +2138,7 @@
     "group_id": 9,
     "group_name": "Bất chấp – Gác lại – Đối lập",
     "pattern": "～をよそに",
-    "meaning": "Phớt lờ …, mặc kệ …\n★",
+    "meaning": "Phớt lờ …, mặc kệ …",
     "core": "Không quan tâm đến lo lắng, kỳ vọng, phản đối của người xung quanh.",
     "structure": "N ＋ をよそに",
     "explanation": "Hành động mà không để tâm đến cảm xúc, ý kiến của người khác. Thường mang sắc thái phê phán.",
@@ -2148,8 +2148,8 @@
         "vi": "Mặc kệ sự lo lắng của bố mẹ, cậu con trai đã lên đường trong một chuyến đi nguy hiểm."
       },
       {
-        "jp": "② 住民の反対をよそに、工事は強行",
-        "vi": "された。 → Phớt lờ sự phản đối của người dân, công trình đã bị cưỡng chế tiến hành."
+        "jp": "② 住民の反対をよそに、工事は強行された。",
+        "vi": "Phớt lờ sự phản đối của người dân, công trình đã bị cưỡng chế tiến hành."
       },
       {
         "jp": "③ 周囲の期待をよそに、彼は試合に負けてしまった。",
@@ -2164,10 +2164,10 @@
     "group_id": 9,
     "group_name": "Bất chấp – Gác lại – Đối lập",
     "pattern": "～をおして",
-    "meaning": "Bất chấp (bệnh tật, phản đối), cố …\n★",
+    "meaning": "Bất chấp (bệnh tật, phản đối), cố …",
     "core": "Biết là có trở ngại (bệnh, phản đối) nhưng vẫn cố gắng làm.",
     "structure": "N ＋ をおして",
-    "explanation": "Bất chấp trở ngại của bản thân hoặc phản đối của người khác, vẫn cố làm. Danh từ thường là 病・\n反対・無理.",
+    "explanation": "Bất chấp trở ngại của bản thân hoặc phản đối của người khác, vẫn cố làm. Danh từ thường là 病・ 反対・無理.",
     "examples": [
       {
         "jp": "① 彼は病をおして会議に出席した。",
@@ -2190,22 +2190,22 @@
     "group_id": 9,
     "group_name": "Bất chấp – Gác lại – Đối lập",
     "pattern": "～を顧",
-    "meaning": "Không màng đến (nguy hiểm, bản thân) …\n★",
+    "meaning": "Không màng đến (nguy hiểm, bản thân) …",
     "core": "Không nghĩ đến nguy hiểm cho bản thân hay ảnh hưởng đến người khác.",
-    "structure": "N ＋ を顧\nみず",
-    "explanation": "Bỏ qua, không cân nhắc A (nguy hiểm, an toàn, gia đình) mà hành động. Có thể khen (dũng cảm)\nhoặc chê (thiếu suy nghĩ).",
+    "structure": "N ＋ を顧みず",
+    "explanation": "Bỏ qua, không cân nhắc A (nguy hiểm, an toàn, gia đình) mà hành động. Có thể khen (dũng cảm) hoặc chê (thiếu suy nghĩ).",
     "examples": [
       {
-        "jp": "① 彼は危険を顧",
-        "vi": "みず、川に飛び込んで子どもを助けた。 → Không màng nguy hiểm, anh ấy nhảy xuống sông cứu đứa bé."
+        "jp": "① 彼は危険を顧みず、川に飛び込んで子どもを助けた。",
+        "vi": "Không màng nguy hiểm, anh ấy nhảy xuống sông cứu đứa bé."
       },
       {
-        "jp": "② 家庭を顧",
-        "vi": "みず仕事ばかりしていた。 → Anh ta chỉ biết làm việc mà chẳng đoái hoài gì đến gia đình."
+        "jp": "② 家庭を顧みず仕事ばかりしていた。",
+        "vi": "Anh ta chỉ biết làm việc mà chẳng đoái hoài gì đến gia đình."
       },
       {
-        "jp": "③ 自らの身の安全を顧",
-        "vi": "みず、救助活動を続けた。 → Không màng an nguy của bản thân, họ tiếp tục công tác cứu hộ."
+        "jp": "③ 自らの身の安全を顧みず、救助活動を続けた。",
+        "vi": "Không màng an nguy của bản thân, họ tiếp tục công tác cứu hộ."
       }
     ],
     "comparison": "⇄  ～を気にせず    N3\n'Không bận tâm' trung tính.\n⇄  ～をものともせず    N1\nVượt qua khó khăn; 「を顧\nみず」 nhấn mạnh việc không nghĩ đến hậu quả.",
@@ -2216,10 +2216,10 @@
     "group_id": 9,
     "group_name": "Bất chấp – Gác lại – Đối lập",
     "pattern": "～もそこそこに",
-    "meaning": "Làm … qua loa, vội vã rồi …\n★",
+    "meaning": "Làm … qua loa, vội vã rồi …",
     "core": "Làm A một cách qua loa, không trọn vẹn vì vội làm B.",
     "structure": "N ＋ もそこそこに",
-    "explanation": "Vì vội làm B nên A chỉ làm sơ sài cho xong. A thường là việc lẽ ra nên làm đầy đủ (chào hỏi, ăn\nuống).",
+    "explanation": "Vì vội làm B nên A chỉ làm sơ sài cho xong. A thường là việc lẽ ra nên làm đầy đủ (chào hỏi, ăn uống).",
     "examples": [
       {
         "jp": "① 彼は挨拶もそこそこに、本題に入った。",
@@ -2242,10 +2242,10 @@
     "group_id": 9,
     "group_name": "Bất chấp – Gác lại – Đối lập",
     "pattern": "～はさておき",
-    "meaning": "Tạm gác … sang một bên\n★",
+    "meaning": "Tạm gác … sang một bên",
     "core": "Tạm không bàn đến A để nói về vấn đề quan trọng hơn.",
-    "structure": "N ＋ はさておき\nそれはさておき",
-    "explanation": "Đặt A sang một bên (không phải vì không quan trọng mà vì lúc này ưu tiên chuyện khác). 「それは\nさておき」 dùng để chuyển chủ đề.",
+    "structure": "N ＋ はさておきそれはさておき",
+    "explanation": "Đặt A sang một bên (không phải vì không quan trọng mà vì lúc này ưu tiên chuyện khác). 「それは さておき」 dùng để chuyển chủ đề.",
     "examples": [
       {
         "jp": "① 冗談はさておき、本題に入りましょう。",
@@ -2268,10 +2268,10 @@
     "group_id": 9,
     "group_name": "Bất chấp – Gác lại – Đối lập",
     "pattern": "～ならまだしも",
-    "meaning": "Nếu là … thì còn chấp nhận được, chứ …\n★",
+    "meaning": "Nếu là … thì còn chấp nhận được, chứ …",
     "core": "A thì còn chấp nhận được, còn B (mức độ tệ hơn) thì không thể.",
     "structure": "N／普通形 ＋ ならまだしも",
-    "explanation": "So sánh hai mức độ: A ở mức có thể chấp nhận, B ở mức không thể chấp nhận. Vế sau thường là\nphê phán, bất mãn.",
+    "explanation": "So sánh hai mức độ: A ở mức có thể chấp nhận, B ở mức không thể chấp nhận. Vế sau thường là phê phán, bất mãn.",
     "examples": [
       {
         "jp": "① 一度ならまだしも、何度も同じミスをするのは困る。",
@@ -2294,10 +2294,10 @@
     "group_id": 9,
     "group_name": "Bất chấp – Gác lại – Đối lập",
     "pattern": "～にひきかえ",
-    "meaning": "Trái ngược với …, so với … thì\n★",
+    "meaning": "Trái ngược với …, so với … thì",
     "core": "So sánh hai đối tượng có tính chất trái ngược, kèm đánh giá chủ quan.",
-    "structure": "N ＋ にひきかえ\n普通形 ＋ のにひきかえ",
-    "explanation": "Đặt A và B cạnh nhau để làm nổi bật sự khác biệt rõ rệt, thường một bên tốt và một bên xấu. Mang\nsắc thái chủ quan của người nói.",
+    "structure": "N ＋ にひきかえ普通形 ＋ のにひきかえ",
+    "explanation": "Đặt A và B cạnh nhau để làm nổi bật sự khác biệt rõ rệt, thường một bên tốt và một bên xấu. Mang sắc thái chủ quan của người nói.",
     "examples": [
       {
         "jp": "① 働き者の兄にひきかえ、弟は怠けてばかりいる。",
@@ -2308,8 +2308,8 @@
         "vi": "Trái với năm ngoái nắng nóng gay gắt, mùa hè năm nay mát mẻ."
       },
       {
-        "jp": "③ 姉が社交",
-        "vi": "的なのにひきかえ、妹は人見知りだ。 → Trái với cô chị hòa đồng, cô em lại nhút nhát."
+        "jp": "③ 姉が社交的なのにひきかえ、妹は人見知りだ。",
+        "vi": "Trái với cô chị hòa đồng, cô em lại nhút nhát."
       }
     ],
     "comparison": "⇄  ～に対して    N3\nSo sánh đối lập khách quan. 「にひきかえ」 kèm đánh giá chủ quan.\n⇄  ～に反して    N3\n'Trái với dự đoán, kỳ vọng'; 「にひきかえ」 so sánh hai đối tượng.",
@@ -2320,22 +2320,22 @@
     "group_id": 9,
     "group_name": "Bất chấp – Gác lại – Đối lập",
     "pattern": "～とは裏腹",
-    "meaning": "Trái ngược với …\n★",
+    "meaning": "Trái ngược với …",
     "core": "Bề ngoài, lời nói, kỳ vọng thì A, nhưng thực tế lại hoàn toàn ngược lại.",
-    "structure": "N ＋ とは裏腹\nに\nN ＋ と裏腹\nな ＋ N",
+    "structure": "N ＋ とは裏腹に\nN ＋ と裏腹な ＋ N",
     "explanation": "Nhấn mạnh sự đối lập giữa vẻ ngoài và thực chất, hoặc giữa kỳ vọng và kết quả.",
     "examples": [
       {
-        "jp": "① 言葉とは裏腹",
-        "vi": "に、彼女の顔は悲しそうだった。 → Trái với lời nói, gương mặt cô ấy trông buồn bã."
+        "jp": "① 言葉とは裏腹に、彼女の顔は悲しそうだった。",
+        "vi": "Trái với lời nói, gương mặt cô ấy trông buồn bã."
       },
       {
-        "jp": "② 期待とは裏腹",
-        "vi": "に、新商品は全く売れなかった。 → Trái với kỳ vọng, sản phẩm mới hoàn toàn không bán được."
+        "jp": "② 期待とは裏腹に、新商品は全く売れなかった。",
+        "vi": "Trái với kỳ vọng, sản phẩm mới hoàn toàn không bán được."
       },
       {
-        "jp": "③ 見た目とは裏腹",
-        "vi": "に、彼はとても優しい人だ。 → Trái với vẻ bề ngoài, anh ấy là người rất hiền."
+        "jp": "③ 見た目とは裏腹に、彼はとても優しい人だ。",
+        "vi": "Trái với vẻ bề ngoài, anh ấy là người rất hiền."
       }
     ],
     "comparison": "⇄  ～に反して    N3\nTrái với dự đoán, kỳ vọng; 「とは裏腹\nに」 nhấn mạnh sự đối lập giữa vẻ ngoài và bên trong.\n⇄  ～にひきかえ    N1\nSo sánh hai đối tượng; 「とは裏腹\nに」 so sánh hai mặt của cùng một đối tượng.",
@@ -2346,22 +2346,22 @@
     "group_id": 9,
     "group_name": "Bất chấp – Gác lại – Đối lập",
     "pattern": "～を差",
-    "meaning": "Bỏ qua, vượt mặt (người/việc lẽ ra phải ưu tiên)\n★",
+    "meaning": "Bỏ qua, vượt mặt (người/việc lẽ ra phải ưu tiên)",
     "core": "Bỏ qua người hoặc việc lẽ ra phải được ưu tiên; thường mang sắc thái phê phán.",
-    "structure": "N ＋ を差\nし置\nいて",
-    "explanation": "Lẽ ra A phải được ưu tiên (người trên, việc quan trọng), nhưng lại bỏ qua A để làm B. Thường dùng\nđể chỉ trích sự vô lễ.",
+    "structure": "N ＋ を差し置いて",
+    "explanation": "Lẽ ra A phải được ưu tiên (người trên, việc quan trọng), nhưng lại bỏ qua A để làm B. Thường dùng để chỉ trích sự vô lễ.",
     "examples": [
       {
-        "jp": "① 先輩を差",
-        "vi": "し置 いて、新人 の私が発言 するわけにはいかない。 → Tôi là người mới, không thể vượt mặt các đàn anh mà phát biểu."
+        "jp": "① 先輩を差し置いて、新人の私が発言するわけにはいかない。",
+        "vi": "Tôi là người mới, không thể vượt mặt các đàn anh mà phát biểu."
       },
       {
-        "jp": "② 課長を差",
-        "vi": "し置 いて、部長に直接報告するのは失礼だ。 → Bỏ qua trưởng phòng mà báo cáo thẳng lên trưởng ban là thất lễ."
+        "jp": "② 課長を差し置いて、部長に直接報告するのは失礼だ。",
+        "vi": "Bỏ qua trưởng phòng mà báo cáo thẳng lên trưởng ban là thất lễ."
       },
       {
-        "jp": "③ 何を差",
-        "vi": "し置 いても、まず家族の安全を確認すべきだ。 → Gác lại mọi thứ, trước hết phải xác nhận an toàn của gia đình."
+        "jp": "③ 何を差し置いても、まず家族の安全を確認すべきだ。",
+        "vi": "Gác lại mọi thứ, trước hết phải xác nhận an toàn của gia đình."
       }
     ],
     "comparison": "⇄  ～を飛ばして    N3\n'Bỏ qua, nhảy cóc' trung tính.\n⇄  ～はさておき    N1\nGác vấn đề sang bên (không phải người); 「を差\nし置\nいて」 thường nói về người lẽ ra được ưu tiên.",
@@ -2372,10 +2372,10 @@
     "group_id": 10,
     "group_name": "Dáng vẻ – Trạng thái – Khuynh hướng",
     "pattern": "～んばかりに",
-    "meaning": "Như thể sắp …, gần như …\n★",
+    "meaning": "Như thể sắp …, gần như …",
     "core": "Trạng thái ở mức gần như sắp xảy ra hành động đó (thực tế chưa xảy ra).",
-    "structure": "V ない形 ＋ んばかりに／んばかりの ＋ N／んばかりだ\nする → せんばかりに",
-    "explanation": "Miêu tả một trạng thái mạnh đến mức trông như sắp làm A. Ví dụ 「泣かんばかりに」 là gần như\nsắp khóc. Văn viết.",
+    "structure": "V ない形 ＋ んばかりに／んばかりの ＋ N／んばかりだする → せんばかりに",
+    "explanation": "Miêu tả một trạng thái mạnh đến mức trông như sắp làm A. Ví dụ 「泣かんばかりに」 là gần như sắp khóc. Văn viết.",
     "examples": [
       {
         "jp": "① 彼女は泣かんばかりに頼んできた。",
@@ -2398,10 +2398,10 @@
     "group_id": 10,
     "group_name": "Dáng vẻ – Trạng thái – Khuynh hướng",
     "pattern": "～とばかりに",
-    "meaning": "Như muốn nói rằng …\n★",
+    "meaning": "Như muốn nói rằng …",
     "core": "Không nói ra nhưng thái độ, cử chỉ thể hiện rõ ý đó.",
     "structure": "Câu (普通形・命令形) ＋ とばかりに",
-    "explanation": "Người đó không nói thành lời, nhưng thái độ cho thấy như đang nói 'A'. Vế trước thường là câu trích\ndẫn: 「早く帰れ」とばかりに.",
+    "explanation": "Người đó không nói thành lời, nhưng thái độ cho thấy như đang nói 'A'. Vế trước thường là câu trích dẫn: 「早く帰れ」とばかりに.",
     "examples": [
       {
         "jp": "① 店員は「早く帰れ」とばかりに、片付けを始めた。",
@@ -2424,10 +2424,10 @@
     "group_id": 10,
     "group_name": "Dáng vẻ – Trạng thái – Khuynh hướng",
     "pattern": "～ともなく／～ともなしに",
-    "meaning": "Không có chủ ý …, vô tình …\n★",
+    "meaning": "Không có chủ ý …, vô tình …",
     "core": "Làm A một cách vô thức, không có mục đích rõ ràng.",
-    "structure": "V 辞書形 ＋ ともなく／ともなしに\n疑問詞(＋助詞) ＋ ともなく",
-    "explanation": "Nghĩa (1): làm một hành động mà không có ý định rõ ràng (見るともなく見る). Nghĩa (2): với từ để\nhỏi, 'không rõ là … nào' (どこからともなく = không biết từ đâu).",
+    "structure": "V 辞書形 ＋ ともなく／ともなしに疑問詞(＋助詞) ＋ ともなく",
+    "explanation": "Nghĩa (1): làm một hành động mà không có ý định rõ ràng (見るともなく見る). Nghĩa (2): với từ để hỏi, 'không rõ là … nào' (どこからともなく = không biết từ đâu).",
     "examples": [
       {
         "jp": "① テレビを見るともなく見ていたら、友人が映っていて驚いた。",
@@ -2438,8 +2438,8 @@
         "vi": "Không cố ý nghe nhưng câu chuyện của người bên cạnh lọt vào tai."
       },
       {
-        "jp": "③ どこからともなく、いい匂いが漂",
-        "vi": "ってきた。 → Không biết từ đâu, một mùi thơm thoang thoảng bay đến."
+        "jp": "③ どこからともなく、いい匂いが漂ってきた。",
+        "vi": "Không biết từ đâu, một mùi thơm thoang thoảng bay đến."
       }
     ],
     "comparison": "⇄  なんとなく    N3\n'Không hiểu sao' trung tính. 「ともなく」 thường lặp động từ (見るともなく見る).\n⇄  ～ず(に)    N3\n'Mà không'; 「ともなく」 là 'có làm nhưng không có chủ ý'.",
@@ -2450,10 +2450,10 @@
     "group_id": 10,
     "group_name": "Dáng vẻ – Trạng thái – Khuynh hướng",
     "pattern": "～ながらに(して)",
-    "meaning": "Trong khi vẫn …, ngay từ khi …\n★",
+    "meaning": "Trong khi vẫn …, ngay từ khi …",
     "core": "Giữ nguyên trạng thái A mà vẫn có B; mang tính cố định, thành ngữ.",
     "structure": "N／V ます ＋ ながらに(して)／ながらの ＋ N",
-    "explanation": "Trạng thái A được duy trì mà vẫn xảy ra B. Kết hợp có giới hạn: 生まれながら・涙ながら・いなが\nらにして・昔ながら.",
+    "explanation": "Trạng thái A được duy trì mà vẫn xảy ra B. Kết hợp có giới hạn: 生まれながら・涙ながら・いなが らにして・昔ながら.",
     "examples": [
       {
         "jp": "① インターネットを使えば、家にいながらにして世界中の情報が手に入る。",
@@ -2480,14 +2480,14 @@
     "group_id": 10,
     "group_name": "Dáng vẻ – Trạng thái – Khuynh hướng",
     "pattern": "～ずくめ",
-    "meaning": "Toàn là …\n★",
+    "meaning": "Toàn là …",
     "core": "Bao quanh bởi toàn một thứ; thường dùng cho chuyện vui hoặc màu sắc.",
     "structure": "N ＋ ずくめ",
-    "explanation": "Mọi thứ đều là A từ đầu đến cuối. Thường dùng với 「いいこと・ごちそう・黒」, có thể tích cực\nhoặc trung tính.",
+    "explanation": "Mọi thứ đều là A từ đầu đến cuối. Thường dùng với 「いいこと・ごちそう・黒」, có thể tích cực hoặc trung tính.",
     "examples": [
       {
-        "jp": "① 今年は結婚に昇進",
-        "vi": "に、いいことずくめの一年だった。 → Năm nay kết hôn rồi thăng chức, toàn chuyện tốt đẹp."
+        "jp": "① 今年は結婚に昇進に、いいことずくめの一年だった。",
+        "vi": "Năm nay kết hôn rồi thăng chức, toàn chuyện tốt đẹp."
       },
       {
         "jp": "② 彼女は黒ずくめの服装で現れた。",
@@ -2506,10 +2506,10 @@
     "group_id": 10,
     "group_name": "Dáng vẻ – Trạng thái – Khuynh hướng",
     "pattern": "～まみれ",
-    "meaning": "Lấm lem, dính đầy …\n★",
+    "meaning": "Lấm lem, dính đầy …",
     "core": "Chất lỏng hoặc vật nhỏ bám dính đầy bề mặt, gây cảm giác khó chịu.",
     "structure": "N ＋ まみれ",
-    "explanation": "Bề mặt bị bao phủ bởi thứ dơ bẩn như bùn, mồ hôi, máu, bụi. Cũng dùng ẩn dụ: 借金まみれ (ngập\ntrong nợ).",
+    "explanation": "Bề mặt bị bao phủ bởi thứ dơ bẩn như bùn, mồ hôi, máu, bụi. Cũng dùng ẩn dụ: 借金まみれ (ngập trong nợ).",
     "examples": [
       {
         "jp": "① 子どもたちは泥まみれになって遊んでいた。",
@@ -2520,8 +2520,8 @@
         "vi": "Anh ấy làm việc mồ hôi nhễ nhại."
       },
       {
-        "jp": "③ 借金まみれの生活から抜",
-        "vi": "け出 したい。 → Tôi muốn thoát khỏi cuộc sống ngập trong nợ nần."
+        "jp": "③ 借金まみれの生活から抜け出したい。",
+        "vi": "Tôi muốn thoát khỏi cuộc sống ngập trong nợ nần."
       }
     ],
     "comparison": "⇄  ～だらけ    N3\n'Đầy …' dùng rộng hơn (傷だらけ・ゴミだらけ). 「まみれ」 chỉ dùng cho thứ bám dính trên bề mặt.\n⇄  ～ずくめ    N1\nToàn là, thường tích cực; 「まみれ」 tiêu cực.",
@@ -2532,10 +2532,10 @@
     "group_id": 10,
     "group_name": "Dáng vẻ – Trạng thái – Khuynh hướng",
     "pattern": "～めく",
-    "meaning": "Có vẻ như …, mang dáng dấp …\n★",
+    "meaning": "Có vẻ như …, mang dáng dấp …",
     "core": "Có dấu hiệu, yếu tố của A (dù chưa hoàn toàn là A).",
     "structure": "N ＋ めく／めいた ＋ N",
-    "explanation": "Bắt đầu mang dáng vẻ, dấu hiệu của A. Hay gặp: 春めく (chớm xuân), 皮肉めいた (mang giọng mỉa\nmai), 謎めいた (bí ẩn).",
+    "explanation": "Bắt đầu mang dáng vẻ, dấu hiệu của A. Hay gặp: 春めく (chớm xuân), 皮肉めいた (mang giọng mỉa mai), 謎めいた (bí ẩn).",
     "examples": [
       {
         "jp": "① 日差しが暖かくなり、だんだん春めいてきた。",
@@ -2558,7 +2558,7 @@
     "group_id": 10,
     "group_name": "Dáng vẻ – Trạng thái – Khuynh hướng",
     "pattern": "～じみる",
-    "meaning": "Có vẻ như …, nhuốm …\n★",
+    "meaning": "Có vẻ như …, nhuốm …",
     "core": "Mang dáng vẻ hoặc tính chất của A, thường là tính chất không tốt.",
     "structure": "N ＋ じみる／じみた ＋ N",
     "explanation": "Dùng để chê: hành vi trẻ con (子どもじみた), bẩn thỉu (汗じみた), lỗi thời (年寄りじみた).",
@@ -2584,14 +2584,14 @@
     "group_id": 10,
     "group_name": "Dáng vẻ – Trạng thái – Khuynh hướng",
     "pattern": "～きらいがある",
-    "meaning": "Có khuynh hướng …, hay …\n★",
+    "meaning": "Có khuynh hướng …, hay …",
     "core": "Có xu hướng tự nhiên dễ làm điều không tốt.",
     "structure": "V 辞書形／V ない形 ＋ きらいがある\nN の ＋ きらいがある",
-    "explanation": "Chỉ khuynh hướng không tốt của người hoặc nhóm người. Văn viết, dùng để nhận xét, phê bình một\ncách tế nhị.",
+    "explanation": "Chỉ khuynh hướng không tốt của người hoặc nhóm người. Văn viết, dùng để nhận xét, phê bình một cách tế nhị.",
     "examples": [
       {
-        "jp": "① 彼は物事を悲観",
-        "vi": "的に考えるきらいがある。 → Anh ấy có khuynh hướng suy nghĩ bi quan về mọi chuyện."
+        "jp": "① 彼は物事を悲観的に考えるきらいがある。",
+        "vi": "Anh ấy có khuynh hướng suy nghĩ bi quan về mọi chuyện."
       },
       {
         "jp": "② 最近の若者は、すぐに結果を求めるきらいがある。",
@@ -2610,22 +2610,22 @@
     "group_id": 10,
     "group_name": "Dáng vẻ – Trạng thái – Khuynh hướng",
     "pattern": "～始末",
-    "meaning": "Rốt cuộc đến mức …, kết cục là …\n★",
+    "meaning": "Rốt cuộc đến mức …, kết cục là …",
     "core": "Kết quả tồi tệ sau một quá trình xấu dần; người nói bất mãn.",
-    "structure": "V 辞書形 ＋ 始末\nだ\nこの始末\nだ",
-    "explanation": "Sau một chuỗi tình trạng xấu, cuối cùng dẫn đến một kết cục thậm chí còn tệ hơn. 「この始末\nだ」\nnghĩa là 'ra nông nỗi này'.",
+    "structure": "V 辞書形 ＋ 始末だ\nこの始末だ",
+    "explanation": "Sau một chuỗi tình trạng xấu, cuối cùng dẫn đến một kết cục thậm chí còn tệ hơn. 「この始末 だ」 nghĩa là 'ra nông nỗi này'.",
     "examples": [
       {
-        "jp": "① 彼は毎日遅刻し、ついには無断",
-        "vi": "で欠勤する始末 だ。 → Anh ta đi muộn hằng ngày, rốt cuộc còn nghỉ làm không phép."
+        "jp": "① 彼は毎日遅刻し、ついには無断で欠勤する始末だ。",
+        "vi": "Anh ta đi muộn hằng ngày, rốt cuộc còn nghỉ làm không phép."
       },
       {
-        "jp": "② 弟は親の言うことを聞かず、とうとう家出",
-        "vi": "する始末 だ。 → Thằng em không nghe lời bố mẹ, cuối cùng còn bỏ nhà đi."
+        "jp": "② 弟は親の言うことを聞かず、とうとう家出する始末だ。",
+        "vi": "Thằng em không nghe lời bố mẹ, cuối cùng còn bỏ nhà đi."
       },
       {
-        "jp": "③ あれだけ注意したのに、この始末",
-        "vi": "だ。 → Đã nhắc nhở bao nhiêu lần rồi mà ra nông nỗi này."
+        "jp": "③ あれだけ注意したのに、この始末だ。",
+        "vi": "Đã nhắc nhở bao nhiêu lần rồi mà ra nông nỗi này."
       }
     ],
     "comparison": "⇄  ～結果になった    N3\nKết quả trung tính. 「始末\nだ」 luôn tiêu cực, kèm bất mãn.\n⇄  ～羽目\nになる    N1\nRơi vào tình cảnh khó xử (bản thân phải làm điều không muốn); 「始末\nだ」 thường chê người khác.",
@@ -2636,22 +2636,22 @@
     "group_id": 11,
     "group_name": "Cảm xúc mạnh – Mức độ cực điểm – Tất yếu",
     "pattern": "～極",
-    "meaning": "Vô cùng …, hết sức …\n★",
+    "meaning": "Vô cùng …, hết sức …",
     "core": "Mức độ lên đến cực điểm; hai dạng nghĩa như nhau, thường dùng để phê phán.",
-    "structure": "A な(語幹) ＋ 極\nまる\nA な(語幹) ＋ 極\nまりない",
-    "explanation": "Diễn tả mức độ cao nhất của một tính chất, thường là tiêu cực (失礼・危険・不愉快). Dù có 「な\nい」, 「極\nまりない」 vẫn mang nghĩa khẳng định 'vô cùng'.",
+    "structure": "A な(語幹) ＋ 極まる\nA な(語幹) ＋ 極まりない",
+    "explanation": "Diễn tả mức độ cao nhất của một tính chất, thường là tiêu cực (失礼・危険・不愉快). Dù có 「な い」, 「極 まりない」 vẫn mang nghĩa khẳng định 'vô cùng'.",
     "examples": [
       {
-        "jp": "① 彼の態度は失礼極",
-        "vi": "まりない。 → Thái độ của anh ta vô cùng thất lễ."
+        "jp": "① 彼の態度は失礼極まりない。",
+        "vi": "Thái độ của anh ta vô cùng thất lễ."
       },
       {
-        "jp": "② 雨の日に自転車でスマホを見ながら走るのは、危険極",
-        "vi": "まる行為 だ。 → Vừa đạp xe dưới mưa vừa xem điện thoại là hành vi cực kỳ nguy hiểm."
+        "jp": "② 雨の日に自転車でスマホを見ながら走るのは、危険極まる行為だ。",
+        "vi": "Vừa đạp xe dưới mưa vừa xem điện thoại là hành vi cực kỳ nguy hiểm."
       },
       {
-        "jp": "③ この映画は退屈極",
-        "vi": "まりなかった。 → Bộ phim này cực kỳ nhàm chán."
+        "jp": "③ この映画は退屈極まりなかった。",
+        "vi": "Bộ phim này cực kỳ nhàm chán."
       }
     ],
     "comparison": "⇄  とても／非常に    N4\nTrung tính. 「極\nまりない」 văn viết, cảm xúc mạnh.\n⇄  ～の極\nみ    N1\nĐi với danh từ, thường tích cực hoặc trang trọng (光栄\nの極\nみ).",
@@ -2662,22 +2662,22 @@
     "group_id": 11,
     "group_name": "Cảm xúc mạnh – Mức độ cực điểm – Tất yếu",
     "pattern": "～の至",
-    "meaning": "Vô cùng …, hết sức …\n★",
+    "meaning": "Vô cùng …, hết sức …",
     "core": "Cảm xúc ở mức cao nhất; dùng trong lời chào, phát biểu trang trọng.",
-    "structure": "N ＋ の至\nり(だ)",
-    "explanation": "Diễn tả cảm xúc ở mức cao nhất, hay dùng trong phát biểu, lời cảm ơn trang trọng. 「若気\nの至\nり」\nlà thành ngữ: 'do bồng bột tuổi trẻ'.",
+    "structure": "N ＋ の至り(だ)",
+    "explanation": "Diễn tả cảm xúc ở mức cao nhất, hay dùng trong phát biểu, lời cảm ơn trang trọng. 「若気 の至 り」 là thành ngữ: 'do bồng bột tuổi trẻ'.",
     "examples": [
       {
-        "jp": "① このような賞をいただき、光栄",
-        "vi": "の至 りです。 → Được nhận giải thưởng như thế này, tôi vô cùng vinh dự."
+        "jp": "① このような賞をいただき、光栄の至りです。",
+        "vi": "Được nhận giải thưởng như thế này, tôi vô cùng vinh dự."
       },
       {
-        "jp": "② 皆様にご迷惑をおかけし、恐縮",
-        "vi": "の至 りです。 → Đã gây phiền phức cho quý vị, tôi hết sức áy náy."
+        "jp": "② 皆様にご迷惑をおかけし、恐縮の至りです。",
+        "vi": "Đã gây phiền phức cho quý vị, tôi hết sức áy náy."
       },
       {
-        "jp": "③ あれは若気",
-        "vi": "の至 りだった。 → Đó là do bồng bột thời trẻ."
+        "jp": "③ あれは若気の至りだった。",
+        "vi": "Đó là do bồng bột thời trẻ."
       }
     ],
     "comparison": "⇄  とても    N5\nTrung tính.\n⇄  ～の極\nみ    N1\nGần nghĩa; 「の至\nり」 thường đi với cảm xúc khiêm nhường (光栄\n・恐縮\n・感激).",
@@ -2688,22 +2688,22 @@
     "group_id": 11,
     "group_name": "Cảm xúc mạnh – Mức độ cực điểm – Tất yếu",
     "pattern": "～の極",
-    "meaning": "Đỉnh điểm của …, cực kỳ …\n★",
+    "meaning": "Đỉnh điểm của …, cực kỳ …",
     "core": "Trạng thái ở mức tột cùng, có thể tích cực hoặc tiêu cực.",
-    "structure": "N ＋ の極\nみ(だ)",
-    "explanation": "Diễn tả trạng thái đạt đến cực điểm. Có thể dùng với nghĩa tích cực (贅沢の極\nみ) hoặc tiêu cực (疲労\nの極\nみ・無責任の極\nみ).",
+    "structure": "N ＋ の極み(だ)",
+    "explanation": "Diễn tả trạng thái đạt đến cực điểm. Có thể dùng với nghĩa tích cực (贅沢の極 み) hoặc tiêu cực (疲労 の極 み・無責任の極 み).",
     "examples": [
       {
-        "jp": "① 一流ホテルのスイートに泊まるなんて、贅沢の極",
-        "vi": "みだ。 → Ở phòng suite của khách sạn hạng nhất, đúng là xa xỉ tột bậc."
+        "jp": "① 一流ホテルのスイートに泊まるなんて、贅沢の極みだ。",
+        "vi": "Ở phòng suite của khách sạn hạng nhất, đúng là xa xỉ tột bậc."
       },
       {
-        "jp": "② 徹夜続きで、疲労",
-        "vi": "の極 みに達していた。 → Thức trắng liên tục, tôi đã mệt mỏi đến cực độ."
+        "jp": "② 徹夜続きで、疲労の極みに達していた。",
+        "vi": "Thức trắng liên tục, tôi đã mệt mỏi đến cực độ."
       },
       {
-        "jp": "③ 事故の責任を部下",
-        "vi": "に押しつけるとは、無責任の極 みだ。 → Đổ trách nhiệm tai nạn cho cấp dưới, đúng là vô trách nhiệm hết mức."
+        "jp": "③ 事故の責任を部下に押しつけるとは、無責任の極みだ。",
+        "vi": "Đổ trách nhiệm tai nạn cho cấp dưới, đúng là vô trách nhiệm hết mức."
       }
     ],
     "comparison": "⇄  ～極\nまりない    N1\nĐi với tính từ đuôi な; 「の極\nみ」 đi với danh từ.\n⇄  ～の至\nり    N1\nThường dùng trong lời khiêm nhường; 「の極\nみ」 dùng rộng hơn.",
@@ -2714,10 +2714,10 @@
     "group_id": 11,
     "group_name": "Cảm xúc mạnh – Mức độ cực điểm – Tất yếu",
     "pattern": "～てやまない",
-    "meaning": "Luôn luôn …, không ngừng (mong, yêu …)\n★",
+    "meaning": "Luôn luôn …, không ngừng (mong, yêu …)",
     "core": "Cảm xúc mạnh mẽ kéo dài mãi; văn viết, dùng trong diễn văn, thư từ.",
     "structure": "V て ＋ やまない",
-    "explanation": "Một cảm xúc (mong muốn, yêu thương, kính trọng) tồn tại mạnh mẽ và liên tục. Thường đi với động\ntừ chỉ cảm xúc.",
+    "explanation": "Một cảm xúc (mong muốn, yêu thương, kính trọng) tồn tại mạnh mẽ và liên tục. Thường đi với động từ chỉ cảm xúc.",
     "examples": [
       {
         "jp": "① 皆様のご健康を願ってやみません。",
@@ -2740,22 +2740,22 @@
     "group_id": 11,
     "group_name": "Cảm xúc mạnh – Mức độ cực điểm – Tất yếu",
     "pattern": "～を禁",
-    "meaning": "Không thể kìm nén …\n★",
+    "meaning": "Không thể kìm nén …",
     "core": "Cảm xúc tự nhiên trào dâng, không kìm được (văn viết).",
-    "structure": "N ＋ を禁\nじ得\nない",
-    "explanation": "Khi chứng kiến một sự việc, cảm xúc tự nhiên nảy sinh và không thể kiềm chế. Danh từ là cảm xúc:\n涙・怒り・同情\n・驚き.",
+    "structure": "N ＋ を禁じ得ない",
+    "explanation": "Khi chứng kiến một sự việc, cảm xúc tự nhiên nảy sinh và không thể kiềm chế. Danh từ là cảm xúc: 涙・怒り・同情 ・驚き.",
     "examples": [
       {
-        "jp": "① 被災者の話を聞いて、涙を禁",
-        "vi": "じ得 なかった。 → Nghe câu chuyện của người bị thiên tai, tôi không cầm được nước mắt."
+        "jp": "① 被災者の話を聞いて、涙を禁じ得なかった。",
+        "vi": "Nghe câu chuyện của người bị thiên tai, tôi không cầm được nước mắt."
       },
       {
-        "jp": "② 不公平な判決",
-        "vi": "に、怒りを禁 じ得 ない。 → Trước bản án bất công, tôi không kìm được cơn giận."
+        "jp": "② 不公平な判決に、怒りを禁じ得ない。",
+        "vi": "Trước bản án bất công, tôi không kìm được cơn giận."
       },
       {
-        "jp": "③ 彼の境遇",
-        "vi": "には同情 を禁 じ得 ない。 → Tôi không khỏi thương cảm trước hoàn cảnh của anh ấy."
+        "jp": "③ 彼の境遇には同情を禁じ得ない。",
+        "vi": "Tôi không khỏi thương cảm trước hoàn cảnh của anh ấy."
       }
     ],
     "comparison": "⇄  ～ずにはいられない    N2\nĐi với động từ, văn nói hơn (泣かずにはいられない). 「を禁\nじ得\nない」 đi với danh từ, văn viết.\n⇄  ～てならない    N2\nCảm xúc tự phát; 「を禁\nじ得\nない」 trang trọng hơn.",
@@ -2766,7 +2766,7 @@
     "group_id": 11,
     "group_name": "Cảm xúc mạnh – Mức độ cực điểm – Tất yếu",
     "pattern": "～といったらない",
-    "meaning": "… không gì bằng, hết chỗ nói\n★",
+    "meaning": "… không gì bằng, hết chỗ nói",
     "core": "Mức độ đặc biệt cao, không thể diễn tả bằng lời.",
     "structure": "N／A い ＋ といったらない\n～といったらありはしない／ったらない (văn nói)",
     "explanation": "Nhấn mạnh rằng mức độ cao đến mức không lời nào tả xiết. Dùng cho cả tích cực và tiêu cực.",
@@ -2792,14 +2792,14 @@
     "group_id": 11,
     "group_name": "Cảm xúc mạnh – Mức độ cực điểm – Tất yếu",
     "pattern": "～てはばからない",
-    "meaning": "Không ngần ngại …, thẳng thừng …\n★",
+    "meaning": "Không ngần ngại …, thẳng thừng …",
     "core": "Nói hoặc làm điều táo bạo một cách công khai, không e dè.",
     "structure": "V て ＋ はばからない",
-    "explanation": "Người đó thẳng thắn tuyên bố hoặc làm điều mà người khác có thể e ngại. Thường đi với động từ\nnói: 公言\nする・断言\nする・言う.",
+    "explanation": "Người đó thẳng thắn tuyên bố hoặc làm điều mà người khác có thể e ngại. Thường đi với động từ nói: 公言 する・断言 する・言う.",
     "examples": [
       {
-        "jp": "① 彼は自分が天才",
-        "vi": "だと公言 してはばからない。 → Anh ta không ngần ngại tuyên bố công khai rằng mình là thiên tài."
+        "jp": "① 彼は自分が天才だと公言してはばからない。",
+        "vi": "Anh ta không ngần ngại tuyên bố công khai rằng mình là thiên tài."
       },
       {
         "jp": "② その政治家は、増税は必要だと言ってはばからなかった。",
@@ -2818,10 +2818,10 @@
     "group_id": 11,
     "group_name": "Cảm xúc mạnh – Mức độ cực điểm – Tất yếu",
     "pattern": "～ずにはおかない",
-    "meaning": "Chắc chắn sẽ …, nhất định …\n★",
+    "meaning": "Chắc chắn sẽ …, nhất định …",
     "core": "(1) Tự nhiên gây ra cảm xúc (2) Ý chí quyết tâm làm cho bằng được.",
-    "structure": "V ない形 ＋ ずにはおかない\nする → せずにはおかない",
-    "explanation": "Nghĩa (1): sự việc chắc chắn khiến người ta có cảm xúc (感動させずにはおかない). Nghĩa (2): ý chí\nmạnh của người nói (謝らせずにはおかない).",
+    "structure": "V ない形 ＋ ずにはおかないする → せずにはおかない",
+    "explanation": "Nghĩa (1): sự việc chắc chắn khiến người ta có cảm xúc (感動させずにはおかない). Nghĩa (2): ý chí mạnh của người nói (謝らせずにはおかない).",
     "examples": [
       {
         "jp": "① 彼の演奏は、聴く人を感動させずにはおかない。",
@@ -2832,8 +2832,8 @@
         "vi": "Bộ phim này chắc chắn sẽ để lại ấn tượng sâu sắc cho người xem."
       },
       {
-        "jp": "③ 今度こそ、真相",
-        "vi": "を突き止めずにはおかない。 → Lần này nhất định tôi sẽ làm rõ sự thật."
+        "jp": "③ 今度こそ、真相を突き止めずにはおかない。",
+        "vi": "Lần này nhất định tôi sẽ làm rõ sự thật."
       }
     ],
     "comparison": "⇄  必ず～する    N4\nTrung tính.\n⇄  ～ずにはいられない    N2\nCảm xúc của bản thân không kìm được; 「ずにはおかない」 là tác động lên người khác hoặc ý chí\nmạnh.\n⇄  ～ずにはすまない    N1\nNghĩa vụ (không thể không làm); 「ずにはおかない」 là ý chí hoặc tác động tự nhiên.",
@@ -2844,14 +2844,14 @@
     "group_id": 11,
     "group_name": "Cảm xúc mạnh – Mức độ cực điểm – Tất yếu",
     "pattern": "～ずにはすまない",
-    "meaning": "Không thể không …, buộc phải …\n★",
+    "meaning": "Không thể không …, buộc phải …",
     "core": "Xét về lẽ thường, hoàn cảnh hay đạo lý thì bắt buộc phải làm.",
     "structure": "V ない形 ＋ ずにはすまない\nV ない ＋ ないではすまない",
     "explanation": "Dựa vào tình huống, quy tắc xã hội, không thể không làm A, nếu không sẽ không êm chuyện.",
     "examples": [
       {
-        "jp": "① 人のものを壊したのだから、弁償",
-        "vi": "せずにはすまない。 → Đã làm hỏng đồ của người ta thì không thể không bồi thường."
+        "jp": "① 人のものを壊したのだから、弁償せずにはすまない。",
+        "vi": "Đã làm hỏng đồ của người ta thì không thể không bồi thường."
       },
       {
         "jp": "② これだけ迷惑をかけたのだから、謝らずにはすまないだろう。",
@@ -2870,22 +2870,22 @@
     "group_id": 11,
     "group_name": "Cảm xúc mạnh – Mức độ cực điểm – Tất yếu",
     "pattern": "～を余儀",
-    "meaning": "Buộc phải …, đành phải …\n★",
+    "meaning": "Buộc phải …, đành phải …",
     "core": "Hoàn cảnh bất khả kháng buộc phải làm điều không mong muốn.",
-    "structure": "N ＋ を余儀\nなくされる (bị buộc)\nN ＋ を余儀\nなくさせる (khiến ai buộc phải)",
-    "explanation": "「される」: chủ ngữ bị hoàn cảnh ép phải làm A. 「させる」: một sự việc khiến ai đó phải làm A.\nVăn viết, hay gặp trong tin tức.",
+    "structure": "N ＋ を余儀なくされる (bị buộc)\nN ＋ を余儀なくさせる (khiến ai buộc phải)",
+    "explanation": "「される」: chủ ngữ bị hoàn cảnh ép phải làm A. 「させる」: một sự việc khiến ai đó phải làm A. Văn viết, hay gặp trong tin tức.",
     "examples": [
       {
-        "jp": "① 台風の影響で、試合は中止を余儀",
-        "vi": "なくされた。 → Do ảnh hưởng của bão, trận đấu buộc phải hủy."
+        "jp": "① 台風の影響で、試合は中止を余儀なくされた。",
+        "vi": "Do ảnh hưởng của bão, trận đấu buộc phải hủy."
       },
       {
-        "jp": "② 業績",
-        "vi": "悪化 により、会社は工場の閉鎖 を余儀 なくされた。 → Do kết quả kinh doanh xấu đi, công ty buộc phải đóng cửa nhà máy."
+        "jp": "② 業績悪化により、会社は工場の閉鎖を余儀なくされた。",
+        "vi": "Do kết quả kinh doanh xấu đi, công ty buộc phải đóng cửa nhà máy."
       },
       {
-        "jp": "③ 大雪が住民に避難",
-        "vi": "を余儀 なくさせた。 → Trận tuyết lớn đã khiến người dân buộc phải đi sơ tán."
+        "jp": "③ 大雪が住民に避難を余儀なくさせた。",
+        "vi": "Trận tuyết lớn đã khiến người dân buộc phải đi sơ tán."
       }
     ],
     "comparison": "⇄  ～ざるを得ない    N2\n'Không thể không' với động từ, chủ thể tự quyết; 「を余儀\nなくされる」 đi với danh từ, do hoàn cảnh\nbên ngoài ép.\n⇄  ～しかない    N4\nVăn nói.",
@@ -2896,10 +2896,10 @@
     "group_id": 12,
     "group_name": "Đánh giá – Phán đoán – Không cần thiết",
     "pattern": "～までもない",
-    "meaning": "Không cần phải …, chẳng cần …\n★",
+    "meaning": "Không cần phải …, chẳng cần …",
     "core": "Việc quá rõ ràng hoặc đơn giản nên không cần làm đến mức đó.",
-    "structure": "V 辞書形 ＋ までもない\n言うまでもなく",
-    "explanation": "Vì việc đã rõ ràng hoặc đơn giản nên không cần làm A. 「言うまでもない」 là cụm cực kỳ phổ biến:\n'khỏi phải nói'.",
+    "structure": "V 辞書形 ＋ までもない言うまでもなく",
+    "explanation": "Vì việc đã rõ ràng hoặc đơn giản nên không cần làm A. 「言うまでもない」 là cụm cực kỳ phổ biến: 'khỏi phải nói'.",
     "examples": [
       {
         "jp": "① そんな簡単なことは、わざわざ先生に聞くまでもない。",
@@ -2910,8 +2910,8 @@
         "vi": "Sức khỏe quan trọng thì khỏi phải nói."
       },
       {
-        "jp": "③ 電話で済む用件",
-        "vi": "だから、会いに行くまでもない。 → Việc có thể giải quyết qua điện thoại nên không cần đến gặp."
+        "jp": "③ 電話で済む用件だから、会いに行くまでもない。",
+        "vi": "Việc có thể giải quyết qua điện thoại nên không cần đến gặp."
       }
     ],
     "comparison": "⇄  ～なくてもいい    N4\n'Không cần cũng được' trung tính. 「までもない」 nhấn mạnh việc quá hiển nhiên.\n⇄  ～には及\nばない    N1\n'Không cần' thường dùng khi đáp lại người khác một cách lịch sự.",
@@ -2922,22 +2922,22 @@
     "group_id": 12,
     "group_name": "Đánh giá – Phán đoán – Không cần thiết",
     "pattern": "～には及",
-    "meaning": "(1) Không cần phải … (2) Không bằng …\n★",
+    "meaning": "(1) Không cần phải … (2) Không bằng …",
     "core": "(1) Từ chối lịch sự sự lo lắng của người khác (2) Không sánh bằng.",
     "structure": "V 辞書形／N ＋ には及ばない\nN ＋ に(は)及ばない (không bằng)",
-    "explanation": "Nghĩa (1): 'không đến mức phải làm', thường dùng để trấn an, đáp lại người khác. Nghĩa (2): 'không\nbằng, không sánh được với'.",
+    "explanation": "Nghĩa (1): 'không đến mức phải làm', thường dùng để trấn an, đáp lại người khác. Nghĩa (2): 'không bằng, không sánh được với'.",
     "examples": [
       {
-        "jp": "① わざわざ来ていただくには及",
-        "vi": "びません。メールで結構です。 → Không cần anh phải mất công đến tận nơi. Gửi email là được rồi."
+        "jp": "① わざわざ来ていただくには及びません。メールで結構です。",
+        "vi": "Không cần anh phải mất công đến tận nơi. Gửi email là được rồi."
       },
       {
-        "jp": "② 軽い風邪ですから、心配には及",
-        "vi": "びません。 → Chỉ là cảm nhẹ thôi, không cần lo lắng."
+        "jp": "② 軽い風邪ですから、心配には及びません。",
+        "vi": "Chỉ là cảm nhẹ thôi, không cần lo lắng."
       },
       {
-        "jp": "③ 料理の腕では、私は母には及",
-        "vi": "ばない。 → Về tay nghề nấu ăn, tôi không bằng mẹ."
+        "jp": "③ 料理の腕では、私は母には及ばない。",
+        "vi": "Về tay nghề nấu ăn, tôi không bằng mẹ."
       }
     ],
     "comparison": "⇄  ～なくてもいい    N4\nTrung tính. 「には及\nばない」 lịch sự, trang trọng.\n⇄  ～までもない    N1\nNhấn mạnh việc quá hiển nhiên; 「には及\nばない」 thường dùng khi đáp lời người khác.",
@@ -2948,10 +2948,10 @@
     "group_id": 12,
     "group_name": "Đánh giá – Phán đoán – Không cần thiết",
     "pattern": "～にはあたらない",
-    "meaning": "Không đáng để …, chẳng có gì đáng …\n★",
+    "meaning": "Không đáng để …, chẳng có gì đáng …",
     "core": "Sự việc không đến mức phải phản ứng (ngạc nhiên, khen, chê) như vậy.",
     "structure": "V 辞書形／N ＋ にはあたらない",
-    "explanation": "Người nói đánh giá rằng sự việc không đáng để ngạc nhiên, khen ngợi hay trách móc. Động từ\nthường là 驚く・非難\nする・称賛する.",
+    "explanation": "Người nói đánh giá rằng sự việc không đáng để ngạc nhiên, khen ngợi hay trách móc. Động từ thường là 驚く・非難 する・称賛する.",
     "examples": [
       {
         "jp": "① 彼が合格したのは、驚くにはあたらない。毎日努力していたのだから。",
@@ -2962,8 +2962,8 @@
         "vi": "Trò nghịch của trẻ con thôi. Không đáng phải trách mắng đến thế."
       },
       {
-        "jp": "③ この程度の成果",
-        "vi": "は、称賛にはあたらない。 → Thành quả ở mức này thì không đáng để ca ngợi."
+        "jp": "③ この程度の成果は、称賛にはあたらない。",
+        "vi": "Thành quả ở mức này thì không đáng để ca ngợi."
       }
     ],
     "comparison": "⇄  ～必要はない    N3\n'Không cần thiết' trung tính. 「にはあたらない」 là đánh giá 'không đáng'.\n⇄  ～までもない    N1\nKhông cần làm vì quá rõ; 「にはあたらない」 không đáng phản ứng.",
@@ -2974,22 +2974,22 @@
     "group_id": 12,
     "group_name": "Đánh giá – Phán đoán – Không cần thiết",
     "pattern": "～に足",
-    "meaning": "Đáng để … / Không đáng để …\n★",
+    "meaning": "Đáng để … / Không đáng để …",
     "core": "Có đủ giá trị (hoặc không đủ giá trị) để làm A.",
-    "structure": "V 辞書形／N ＋ に足\nる ＋ N\nV 辞書形／N ＋ に足\nりない／に足\nらない",
-    "explanation": "「に足\nる」: xứng đáng, đủ giá trị để làm A (信頼するに足\nる). 「に足\nりない」: không đáng để làm A\n(取るに足\nりない = vặt vãnh, không đáng kể).",
+    "structure": "V 辞書形／N ＋ に足る ＋ N\nV 辞書形／N ＋ に足りない／に足らない",
+    "explanation": "「に足 る」: xứng đáng, đủ giá trị để làm A (信頼するに足 る). 「に足 りない」: không đáng để làm A (取るに足 りない = vặt vãnh, không đáng kể).",
     "examples": [
       {
-        "jp": "① 彼は信頼するに足",
-        "vi": "る人物だ。 → Anh ấy là người đáng tin cậy."
+        "jp": "① 彼は信頼するに足る人物だ。",
+        "vi": "Anh ấy là người đáng tin cậy."
       },
       {
-        "jp": "② それは取るに足",
-        "vi": "りない問題だ。 → Đó là vấn đề vặt vãnh, không đáng kể."
+        "jp": "② それは取るに足りない問題だ。",
+        "vi": "Đó là vấn đề vặt vãnh, không đáng kể."
       },
       {
-        "jp": "③ 満足するに足",
-        "vi": "る結果は得られなかった。 → Đã không đạt được kết quả đủ để hài lòng."
+        "jp": "③ 満足するに足る結果は得られなかった。",
+        "vi": "Đã không đạt được kết quả đủ để hài lòng."
       }
     ],
     "comparison": "⇄  ～に値\nする    N1\nGần nghĩa với 「に足\nる」 (一読に値\nする). 「に足\nる」 hay đi với 信頼する・尊敬する・満足する.\n⇄  ～てもいい    N4\nCho phép; không mang tính đánh giá giá trị.",
@@ -3000,22 +3000,22 @@
     "group_id": 12,
     "group_name": "Đánh giá – Phán đoán – Không cần thiết",
     "pattern": "～に堪",
-    "meaning": "(1) Đáng để … (2) Không thể chịu nổi … (3) Vô cùng (cảm xúc)\n★",
-    "core": "(1) Đủ giá trị (2) Quá tệ đến mức không chịu nổi (3) 感謝・同情\nに堪\nえない: vô cùng.",
-    "structure": "V 辞書形 ＋ に堪\nえる／に堪\nえない\nN ＋ に堪\nえない (cảm xúc)",
-    "explanation": "「に堪\nえる」: xứng đáng để làm (鑑賞に堪\nえる). 「に堪\nえない」 với động từ 見る・聞く: tệ đến\nmức không xem, nghe nổi. 「に堪\nえない」 với danh từ cảm xúc: vô cùng (感謝に堪\nえない).",
+    "meaning": "(1) Đáng để … (2) Không thể chịu nổi … (3) Vô cùng (cảm xúc)",
+    "core": "(1) Đủ giá trị (2) Quá tệ đến mức không chịu nổi (3) 感謝・同情 に堪 えない: vô cùng.",
+    "structure": "V 辞書形 ＋ に堪える／に堪えない\nN ＋ に堪えない (cảm xúc)",
+    "explanation": "「に堪 える」: xứng đáng để làm (鑑賞に堪 える). 「に堪 えない」 với động từ 見る・聞く: tệ đến mức không xem, nghe nổi. 「に堪 えない」 với danh từ cảm xúc: vô cùng (感謝に堪 えない).",
     "examples": [
       {
-        "jp": "① この作品は、大人の鑑賞にも十分堪",
-        "vi": "える。 → Tác phẩm này hoàn toàn đáng để người lớn thưởng thức."
+        "jp": "① この作品は、大人の鑑賞にも十分堪える。",
+        "vi": "Tác phẩm này hoàn toàn đáng để người lớn thưởng thức."
       },
       {
-        "jp": "② 彼らの言い争いは聞くに堪",
-        "vi": "えない。 → Cuộc cãi vã của họ nghe không lọt tai."
+        "jp": "② 彼らの言い争いは聞くに堪えない。",
+        "vi": "Cuộc cãi vã của họ nghe không lọt tai."
       },
       {
-        "jp": "③ 皆様の温かいご支援に、感謝に堪",
-        "vi": "えません。 → Tôi vô cùng biết ơn sự ủng hộ nồng hậu của quý vị."
+        "jp": "③ 皆様の温かいご支援に、感謝に堪えません。",
+        "vi": "Tôi vô cùng biết ơn sự ủng hộ nồng hậu của quý vị."
       }
     ],
     "comparison": "⇄  ～に足\nる    N1\nGần nghĩa (1); 「に堪\nえる」 hay đi với 鑑賞・批判・使用.\n⇄  ～てたまらない    N2\nCảm xúc không chịu được (văn nói); 「に堪\nえない」 trang trọng.",
@@ -3026,10 +3026,10 @@
     "group_id": 12,
     "group_name": "Đánh giá – Phán đoán – Không cần thiết",
     "pattern": "～てしかるべきだ",
-    "meaning": "Lẽ ra phải …, đáng lẽ đương nhiên …\n★",
-    "core": "Theo lẽ thường, việc A là đương nhiên và hợp lý (thường hàm ý thực tế không như\nvậy).",
-    "structure": "V て ＋ しかるべきだ\nA くて ＋ しかるべきだ\nしかるべき ＋ N",
-    "explanation": "Người nói cho rằng làm A là hợp lẽ, đương nhiên. Thường dùng để phê phán việc thực tế không\nđúng như vậy. 「しかるべき＋N」 nghĩa là 'thích đáng'.",
+    "meaning": "Lẽ ra phải …, đáng lẽ đương nhiên …",
+    "core": "Theo lẽ thường, việc A là đương nhiên và hợp lý (thường hàm ý thực tế không như vậy).",
+    "structure": "V て ＋ しかるべきだ\nA くて ＋ しかるべきだしかるべき ＋ N",
+    "explanation": "Người nói cho rằng làm A là hợp lẽ, đương nhiên. Thường dùng để phê phán việc thực tế không đúng như vậy. 「しかるべき＋N」 nghĩa là 'thích đáng'.",
     "examples": [
       {
         "jp": "① これだけの被害が出たのだから、会社は謝罪してしかるべきだ。",
@@ -3052,10 +3052,10 @@
     "group_id": 12,
     "group_name": "Đánh giá – Phán đoán – Không cần thiết",
     "pattern": "～べくもない",
-    "meaning": "Hoàn toàn không thể …\n★",
+    "meaning": "Hoàn toàn không thể …",
     "core": "Phủ định tuyệt đối khả năng; thường đi với một số động từ cố định.",
-    "structure": "V 辞書形 ＋ べくもない\nする → すべくもない",
-    "explanation": "Diễn tả việc A là không thể, nằm ngoài khả năng hoặc không có cách nào. Văn viết, kết hợp cố định\nvới 知る・望む・比べる.",
+    "structure": "V 辞書形 ＋ べくもないする → すべくもない",
+    "explanation": "Diễn tả việc A là không thể, nằm ngoài khả năng hoặc không có cách nào. Văn viết, kết hợp cố định với 知る・望む・比べる.",
     "examples": [
       {
         "jp": "① 当時の私には、彼の苦しみなど知るべくもなかった。",
@@ -3078,10 +3078,10 @@
     "group_id": 12,
     "group_name": "Đánh giá – Phán đoán – Không cần thiết",
     "pattern": "～ないものでもない",
-    "meaning": "Cũng không phải là không …\n★",
+    "meaning": "Cũng không phải là không …",
     "core": "Khẳng định yếu: có khả năng, tùy điều kiện thì có thể làm.",
     "structure": "V ない形 ＋ ないものでもない\nV ない ＋ ないでもない",
-    "explanation": "Phủ định của phủ định, mang nghĩa khẳng định ở mức yếu, dè dặt: 'nếu điều kiện cho phép thì cũng\ncó thể …'.",
+    "explanation": "Phủ định của phủ định, mang nghĩa khẳng định ở mức yếu, dè dặt: 'nếu điều kiện cho phép thì cũng có thể …'.",
     "examples": [
       {
         "jp": "① 条件次第では、引き受けないものでもない。",
@@ -3104,10 +3104,10 @@
     "group_id": 12,
     "group_name": "Đánh giá – Phán đoán – Không cần thiết",
     "pattern": "～までだ／～までのことだ",
-    "meaning": "(1) Chỉ còn cách … (2) Chỉ là … mà thôi\n★",
-    "core": "(1) Nếu không được thì làm cách khác, thái độ quyết đoán (2) Chỉ đơn giản là, không có\ný gì sâu xa.",
+    "meaning": "(1) Chỉ còn cách … (2) Chỉ là … mà thôi",
+    "core": "(1) Nếu không được thì làm cách khác, thái độ quyết đoán (2) Chỉ đơn giản là, không có ý gì sâu xa.",
     "structure": "V 辞書形 ＋ までだ (chỉ còn cách)\nV た形 ＋ までだ／までのことだ (chỉ là)",
-    "explanation": "Nghĩa (1) (V 辞書形): nếu phương án này không được thì chỉ cần làm cách khác, không sao cả.\nNghĩa (2) (V た形): tôi chỉ làm việc đó thôi, không có ý gì khác.",
+    "explanation": "Nghĩa (1) (V 辞書形): nếu phương án này không được thì chỉ cần làm cách khác, không sao cả. Nghĩa (2) (V た形): tôi chỉ làm việc đó thôi, không có ý gì khác.",
     "examples": [
       {
         "jp": "① 電車がなければ、歩いて帰るまでだ。",
@@ -3118,8 +3118,8 @@
         "vi": "Năm nay không được thì sang năm thử thách lại thôi."
       },
       {
-        "jp": "③ 当然のことをしたまでです。お礼には及",
-        "vi": "びません。 → Tôi chỉ làm điều đương nhiên thôi. Không cần cảm ơn đâu."
+        "jp": "③ 当然のことをしたまでです。お礼には及びません。",
+        "vi": "Tôi chỉ làm điều đương nhiên thôi. Không cần cảm ơn đâu."
       }
     ],
     "comparison": "⇄  ～しかない    N4\n'Chỉ còn cách' có sắc thái bất đắc dĩ; 「までだ」 thể hiện thái độ quyết đoán, không bận tâm.\n⇄  ～だけだ    N5\n'Chỉ là' trung tính; 「たまでだ」 khiêm tốn, lịch sự.",
@@ -3130,22 +3130,22 @@
     "group_id": 12,
     "group_name": "Đánh giá – Phán đoán – Không cần thiết",
     "pattern": "～でなくてなんだろう",
-    "meaning": "Nếu không phải … thì là gì? (chính là …)\n★",
+    "meaning": "Nếu không phải … thì là gì? (chính là …)",
     "core": "Câu hỏi tu từ khẳng định mạnh: đây chính là A, không gì khác.",
     "structure": "N ＋ でなくてなんだろう(か)",
-    "explanation": "Người nói khẳng định một cách cảm xúc rằng sự việc chính là A. Văn viết, hay gặp trong tiểu luận,\nvăn học.",
+    "explanation": "Người nói khẳng định một cách cảm xúc rằng sự việc chính là A. Văn viết, hay gặp trong tiểu luận, văn học.",
     "examples": [
       {
         "jp": "① 命をかけて子どもを守る。これが愛でなくてなんだろう。",
         "vi": "Đánh đổi mạng sống để bảo vệ con. Đây không phải là tình yêu thì là gì?"
       },
       {
-        "jp": "② 偶然二人が同じ日に生まれたなんて、運命",
-        "vi": "でなくてなんだろうか。 → Hai người tình cờ sinh cùng ngày, đó không phải là định mệnh thì là gì?"
+        "jp": "② 偶然二人が同じ日に生まれたなんて、運命でなくてなんだろうか。",
+        "vi": "Hai người tình cờ sinh cùng ngày, đó không phải là định mệnh thì là gì?"
       },
       {
-        "jp": "③ 国民の声を無視するのは、政治の怠慢",
-        "vi": "でなくてなんだろう。 → Phớt lờ tiếng nói của người dân, đó chẳng phải là sự tắc trách của chính trị sao?"
+        "jp": "③ 国民の声を無視するのは、政治の怠慢でなくてなんだろう。",
+        "vi": "Phớt lờ tiếng nói của người dân, đó chẳng phải là sự tắc trách của chính trị sao?"
       }
     ],
     "comparison": "⇄  ～にほかならない    N2\n'Chính là …' khẳng định trực tiếp. 「でなくてなんだろう」 dùng câu hỏi tu từ, cảm xúc mạnh hơn.\n⇄  ～ではないだろうか    N3\nĐưa ý kiến một cách dè dặt; 「でなくてなんだろう」 khẳng định mạnh.",
@@ -3156,22 +3156,22 @@
     "group_id": 13,
     "group_name": "Cấm đoán – Kết cục – Biểu hiện văn viết đặc biệt",
     "pattern": "～まじき",
-    "meaning": "Không được phép …, không thể chấp nhận được\n★",
+    "meaning": "Không được phép …, không thể chấp nhận được",
     "core": "Hành vi trái với đạo lý của người ở cương vị đó; thường đi kèm 「N にあるまじき」.",
     "structure": "V 辞書形 ＋ まじき ＋ N\nする → すまじき／するまじき",
-    "explanation": "Phê phán gay gắt hành vi không thể chấp nhận đối với người có địa vị, nghề nghiệp nhất định. Cấu\ntrúc hay gặp: 「N として／N にあるまじき行為\n」.",
+    "explanation": "Phê phán gay gắt hành vi không thể chấp nhận đối với người có địa vị, nghề nghiệp nhất định. Cấu trúc hay gặp: 「N として／N にあるまじき行為 」.",
     "examples": [
       {
-        "jp": "① 生徒に暴力",
-        "vi": "をふるうなど、教師にあるまじき行為 だ。 → Dùng bạo lực với học sinh là hành vi không thể chấp nhận ở một giáo viên."
+        "jp": "① 生徒に暴力をふるうなど、教師にあるまじき行為だ。",
+        "vi": "Dùng bạo lực với học sinh là hành vi không thể chấp nhận ở một giáo viên."
       },
       {
         "jp": "② 賄賂を受け取るとは、政治家としてあるまじきことだ。",
         "vi": "Nhận hối lộ là điều không được phép với tư cách một chính trị gia."
       },
       {
-        "jp": "③ それは医師として許すまじき過",
-        "vi": "ちだ。 → Đó là sai lầm không thể tha thứ đối với một bác sĩ."
+        "jp": "③ それは医師として許すまじき過ちだ。",
+        "vi": "Đó là sai lầm không thể tha thứ đối với một bác sĩ."
       }
     ],
     "comparison": "⇄  ～べきではない    N3\n'Không nên' trung tính. 「まじき」 văn viết, phê phán gay gắt hơn.\n⇄  ～てはならない    N4\nCấm đoán trực tiếp.",
@@ -3182,26 +3182,26 @@
     "group_id": 13,
     "group_name": "Cấm đoán – Kết cục – Biểu hiện văn viết đặc biệt",
     "pattern": "～べからず／～べからざる",
-    "meaning": "Cấm …, không được …\n★",
+    "meaning": "Cấm …, không được …",
     "core": "Cấm đoán mạnh kiểu biển báo; 「べからざる」 đứng trước danh từ.",
     "structure": "V 辞書形 ＋ べからず (cuối câu)\nV 辞書形 ＋ べからざる ＋ N\nする → すべからず",
-    "explanation": "「べからず」 dùng ở cuối câu như biển cấm. 「べからざる＋N」 nghĩa là 'không được phép' hoặc\n'không thể thiếu' (欠\nくべからざる = không thể thiếu).",
+    "explanation": "「べからず」 dùng ở cuối câu như biển cấm. 「べからざる＋N」 nghĩa là 'không được phép' hoặc 'không thể thiếu' (欠 くべからざる = không thể thiếu).",
     "examples": [
       {
         "jp": "① 芝生に入るべからず。",
         "vi": "Cấm đi vào bãi cỏ."
       },
       {
-        "jp": "② 初心",
-        "vi": "忘 るべからず。 → Chớ quên tâm niệm ban đầu."
+        "jp": "② 初心忘るべからず。",
+        "vi": "Chớ quên tâm niệm ban đầu."
       },
       {
-        "jp": "③ 水は人間の生活に欠",
-        "vi": "くべからざるものだ。 → Nước là thứ không thể thiếu trong cuộc sống con người."
+        "jp": "③ 水は人間の生活に欠くべからざるものだ。",
+        "vi": "Nước là thứ không thể thiếu trong cuộc sống con người."
       },
       {
-        "jp": "④ それは許すべからざる行為",
-        "vi": "だ。 → Đó là hành vi không thể tha thứ."
+        "jp": "④ それは許すべからざる行為だ。",
+        "vi": "Đó là hành vi không thể tha thứ."
       }
     ],
     "comparison": "⇄  ～な    N4\nMệnh lệnh cấm trong văn nói.\n⇄  ～てはいけない    N5\nCấm đoán thông thường.\n⇄  ～まじき    N1\nPhê phán hành vi theo cương vị; 「べからず」 là lệnh cấm chung.",
@@ -3212,7 +3212,7 @@
     "group_id": 13,
     "group_name": "Cấm đoán – Kết cục – Biểu hiện văn viết đặc biệt",
     "pattern": "～ずじまい",
-    "meaning": "Rốt cuộc đã không …\n★",
+    "meaning": "Rốt cuộc đã không …",
     "core": "Định làm nhưng cuối cùng không làm được, kèm tiếc nuối.",
     "structure": "V ない形 ＋ ずじまい(だ／に終わる)\nする → せずじまい",
     "explanation": "Một việc đã có ý định làm, nhưng vì lý do nào đó mà cuối cùng không làm được. Người nói tiếc nuối.",
@@ -3238,22 +3238,22 @@
     "group_id": 13,
     "group_name": "Cấm đoán – Kết cục – Biểu hiện văn viết đặc biệt",
     "pattern": "～が関",
-    "meaning": "Nhiều lắm cũng chỉ … là cùng\n★",
+    "meaning": "Nhiều lắm cũng chỉ … là cùng",
     "core": "Giới hạn tối đa có thể làm được, và giới hạn đó cũng không cao.",
-    "structure": "V 辞書形 ＋ のが関\nの山\nだ\nN ＋ が関\nの山\nだ",
-    "explanation": "Người nói đánh giá rằng dù cố gắng thì cũng chỉ đạt được mức thấp đó mà thôi. Sắc thái coi nhẹ, bi\nquan.",
+    "structure": "V 辞書形 ＋ のが関の山だ\nN ＋ が関の山だ",
+    "explanation": "Người nói đánh giá rằng dù cố gắng thì cũng chỉ đạt được mức thấp đó mà thôi. Sắc thái coi nhẹ, bi quan.",
     "examples": [
       {
-        "jp": "① 今の私の実力では、予選を通過するのが関",
-        "vi": "の山 だ。 → Với thực lực hiện tại, tôi nhiều lắm cũng chỉ qua được vòng loại."
+        "jp": "① 今の私の実力では、予選を通過するのが関の山だ。",
+        "vi": "Với thực lực hiện tại, tôi nhiều lắm cũng chỉ qua được vòng loại."
       },
       {
-        "jp": "② この給料では、月に一回外食するのが関",
-        "vi": "の山 だ。 → Với mức lương này, nhiều lắm mỗi tháng đi ăn ngoài được một lần."
+        "jp": "② この給料では、月に一回外食するのが関の山だ。",
+        "vi": "Với mức lương này, nhiều lắm mỗi tháng đi ăn ngoài được một lần."
       },
       {
-        "jp": "③ 急いでも、10 時に着くのが関",
-        "vi": "の山 だろう。 → Dù có vội thì sớm nhất cũng phải 10 giờ mới đến."
+        "jp": "③ 急いでも、10 時に着くのが関の山だろう。",
+        "vi": "Dù có vội thì sớm nhất cũng phải 10 giờ mới đến."
       }
     ],
     "comparison": "⇄  せいぜい    N2\n'Cùng lắm' phó từ, thường đi kèm 「が関\nの山\n」.\n⇄  ～にすぎない    N2\n'Chỉ là' hạ thấp; 「が関\nの山\n」 nhấn mạnh giới hạn tối đa có thể.",
@@ -3264,10 +3264,10 @@
     "group_id": 13,
     "group_name": "Cấm đoán – Kết cục – Biểu hiện văn viết đặc biệt",
     "pattern": "～とは",
-    "meaning": "… mà lại … (thật bất ngờ)\n★",
+    "meaning": "… mà lại … (thật bất ngờ)",
     "core": "Biểu lộ ngạc nhiên, cảm thán trước sự việc ngoài dự đoán.",
     "structure": "普通形 ＋ とは\n～とは驚いた／思わなかった",
-    "explanation": "Đặt ở cuối câu hoặc trước 「驚いた・思わなかった」 để thể hiện sự ngạc nhiên, phẫn nộ hoặc cảm\nthán. Phần sau thường được lược bỏ.",
+    "explanation": "Đặt ở cuối câu hoặc trước 「驚いた・思わなかった」 để thể hiện sự ngạc nhiên, phẫn nộ hoặc cảm thán. Phần sau thường được lược bỏ.",
     "examples": [
       {
         "jp": "① あの真面目な彼が嘘をつくとは。",
@@ -3290,22 +3290,22 @@
     "group_id": 13,
     "group_name": "Cấm đoán – Kết cục – Biểu hiện văn viết đặc biệt",
     "pattern": "～ごとき／～ごとく",
-    "meaning": "Như là …, giống như …\n★",
+    "meaning": "Như là …, giống như …",
     "core": "Cách so sánh văn viết; 「N ごとき」 còn dùng để hạ thấp.",
     "structure": "N の／V た(が) ＋ ごとく (= ように)\nN の ＋ ごとき ＋ N (= ような)\nN ＋ ごとき (khinh miệt)",
-    "explanation": "「ごとく」 = 「ように」, 「ごとき」 = 「ような」 trong văn viết. Ngoài ra 「私ごとき」 là khiêm\ntốn, 「お前ごとき」 là coi thường.",
+    "explanation": "「ごとく」 = 「ように」, 「ごとき」 = 「ような」 trong văn viết. Ngoài ra 「私ごとき」 là khiêm tốn, 「お前ごとき」 là coi thường.",
     "examples": [
       {
-        "jp": "① 時間は矢",
-        "vi": "のごとく過ぎていく。 → Thời gian trôi đi như tên bắn."
+        "jp": "① 時間は矢のごとく過ぎていく。",
+        "vi": "Thời gian trôi đi như tên bắn."
       },
       {
         "jp": "② 前述のごとく、計画は来月から始まる。",
         "vi": "Như đã nói ở trên, kế hoạch sẽ bắt đầu từ tháng sau."
       },
       {
-        "jp": "③ 私ごときにこのような大役が務",
-        "vi": "まるでしょうか。 → Người như tôi liệu có đảm đương nổi trọng trách thế này không?"
+        "jp": "③ 私ごときにこのような大役が務まるでしょうか。",
+        "vi": "Người như tôi liệu có đảm đương nổi trọng trách thế này không?"
       }
     ],
     "comparison": "⇄  ～ように／～ような    N4\nVăn nói; 「ごとく／ごとき」 là phiên bản văn viết cổ.\n⇄  ～みたいに    N4\nVăn nói thân mật.",
@@ -3316,7 +3316,7 @@
     "group_id": 13,
     "group_name": "Cấm đoán – Kết cục – Biểu hiện văn viết đặc biệt",
     "pattern": "～たるや",
-    "meaning": "Nói đến … thì (thật đáng kinh ngạc)\n★",
+    "meaning": "Nói đến … thì (thật đáng kinh ngạc)",
     "core": "Nêu chủ đề để nhấn mạnh mức độ đặc biệt của nó.",
     "structure": "N ＋ たるや",
     "explanation": "Đưa N lên làm chủ đề rồi miêu tả mức độ đáng kinh ngạc. Văn viết, hơi cường điệu.",
@@ -3342,10 +3342,10 @@
     "group_id": 13,
     "group_name": "Cấm đoán – Kết cục – Biểu hiện văn viết đặc biệt",
     "pattern": "～ずとも",
-    "meaning": "Dù không … cũng (được)\n★",
+    "meaning": "Dù không … cũng (được)",
     "core": "Không cần làm A thì vẫn đạt được B (văn viết của 「なくても」).",
-    "structure": "V ない形 ＋ ずとも\nする → せずとも",
-    "explanation": "Tương đương 「～なくても」 trong văn viết, cổ điển. Thường đi với 「～わかる・～いい・～でき\nる」.",
+    "structure": "V ない形 ＋ ずともする → せずとも",
+    "explanation": "Tương đương 「～なくても」 trong văn viết, cổ điển. Thường đi với 「～わかる・～いい・～でき る」.",
     "examples": [
       {
         "jp": "① 言わずとも、君の気持ちは分かっている。",
@@ -3368,10 +3368,10 @@
     "group_id": 13,
     "group_name": "Cấm đoán – Kết cục – Biểu hiện văn viết đặc biệt",
     "pattern": "～ことなしに",
-    "meaning": "(1) Mà không … (2) Nếu không … thì không thể …\n★",
+    "meaning": "(1) Mà không … (2) Nếu không … thì không thể …",
     "core": "Phiên bản động từ của 「なしに」: không làm A thì không thể B.",
     "structure": "V 辞書形 ＋ ことなしに(は)",
-    "explanation": "Nghĩa (1): làm B mà không làm A. Nghĩa (2): 「～ことなしには～ない」, nếu không làm A thì không\nthể B. Văn viết.",
+    "explanation": "Nghĩa (1): làm B mà không làm A. Nghĩa (2): 「～ことなしには～ない」, nếu không làm A thì không thể B. Văn viết.",
     "examples": [
       {
         "jp": "① 努力することなしに、成功は得られない。",
@@ -3394,10 +3394,10 @@
     "group_id": 13,
     "group_name": "Cấm đoán – Kết cục – Biểu hiện văn viết đặc biệt",
     "pattern": "～ではすまされない",
-    "meaning": "Không thể cho qua chỉ bằng …\n★",
+    "meaning": "Không thể cho qua chỉ bằng …",
     "core": "Sự việc nghiêm trọng, không thể giải quyết qua loa bằng cách đó.",
     "structure": "N／普通形 ＋ ではすまされない\n～では済まされない",
-    "explanation": "Khẳng định sự việc nghiêm trọng đến mức không thể kết thúc bằng một lời xin lỗi hay lý do nhẹ\nnhàng như A. Hay gặp: 知らなかったではすまされない.",
+    "explanation": "Khẳng định sự việc nghiêm trọng đến mức không thể kết thúc bằng một lời xin lỗi hay lý do nhẹ nhàng như A. Hay gặp: 知らなかったではすまされない.",
     "examples": [
       {
         "jp": "① 社会人なら、知らなかったではすまされない。",
@@ -3408,8 +3408,8 @@
         "vi": "Gây ra thiệt hại đến mức này thì không thể chỉ xin lỗi là xong."
       },
       {
-        "jp": "③ 冗談ではすまされない発言",
-        "vi": "だ。 → Đó là phát ngôn không thể coi là chuyện đùa."
+        "jp": "③ 冗談ではすまされない発言だ。",
+        "vi": "Đó là phát ngôn không thể coi là chuyện đùa."
       }
     ],
     "comparison": "⇄  ～ずにはすまない    N1\nPhải làm A thì mới xong (nghĩa vụ); 「ではすまされない」 là A chưa đủ để kết thúc.\n⇄  ～てはいけない    N5\nCấm đoán; không mang nghĩa 'chưa đủ'.",
