@@ -35,6 +35,7 @@ import GrammarFlashcardSRS, { type SrsCardState } from "./GrammarFlashcardSRS";
 import TapReadingView from "./TapReadingView";
 import DokkaiPracticeView from "./DokkaiPracticeView";
 import AiTranslateButton from "./AiTranslateButton";
+import RubyText from "./RubyText";
 
 type PillarKey = "learn" | "practice" | "review";
 type LearnSubKey = "flashcard" | "browse";
@@ -1346,7 +1347,8 @@ export default function N1MasterApp() {
                                 </div>
                                 {currentStar.full_sentence && (
                                   <div className="font-jp text-slate-800 dark:text-slate-200">
-                                    <strong>Câu hoàn chỉnh:</strong> {currentStar.full_sentence}
+                                    <strong>Câu hoàn chỉnh:</strong>{" "}
+                                    <RubyText key={currentStar.id} text={currentStar.full_sentence} />
                                   </div>
                                 )}
                                 {currentStar.meaning ? (
@@ -1479,7 +1481,10 @@ export default function N1MasterApp() {
                             </div>
 
                             <div className="font-jp text-lg sm:text-xl font-bold leading-relaxed">
-                              {currentGrammarQuiz.question}
+                              <RubyText
+                                key={currentGrammarQuiz.id}
+                                text={currentGrammarQuiz.question}
+                              />
                             </div>
 
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -1631,7 +1636,7 @@ export default function N1MasterApp() {
                             {currentReading.title}
                           </h3>
                           <div className="font-jp whitespace-pre-line leading-8 text-base p-4 rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800">
-                            {currentReading.passage}
+                            <RubyText key={currentReading.id} text={currentReading.passage} />
                           </div>
 
                           <div className="space-y-4">
@@ -1800,7 +1805,11 @@ export default function N1MasterApp() {
                             </div>
 
                             <div className="font-jp text-lg sm:text-xl font-bold leading-relaxed">
-                              {currentVocabQuiz.question}
+                              <RubyText
+                                key={currentVocabQuiz.id}
+                                text={currentVocabQuiz.question}
+                                disabled={currentVocabQuiz.mondai === 1 && vSelected === null}
+                              />
                             </div>
 
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">

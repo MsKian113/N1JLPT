@@ -15,7 +15,9 @@ import {
   XCircle,
 } from "lucide-react";
 import type { DokkaiHighlight, DokkaiPassage } from "@/lib/types";
+import { autoTokenizeKanji, useKanjiDict } from "@/lib/kanji-dict";
 import AiTranslateButton from "./AiTranslateButton";
+import RubyText from "./RubyText";
 
 const CATEGORY_LABELS: Record<DokkaiPassage["category"], string> = {
   short: "Đoản văn (短文)",
@@ -55,6 +57,7 @@ function buildHighlightedSegments(
 }
 
 export default function DokkaiPracticeView() {
+  const kanjiDict = useKanjiDict();
   const [passages, setPassages] = useState<DokkaiPassage[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -312,10 +315,50 @@ export default function DokkaiPracticeView() {
               )}
             </div>
 
-            {/* Interactive Passage Text with Color-Coded Underlines */}
+            {/* Interactive Passage Text with Color-Coded Underlines + Universal Kanji Tap */}
             <div className="p-4 sm:p-5 rounded-xl bg-[#f7f4ed] dark:bg-[#0b1215] border border-[#e3dec9] dark:border-slate-800 font-jp text-[16px] sm:text-[17px] leading-[2.1] whitespace-pre-line text-slate-900 dark:text-slate-100">
               {highlightedSegments.map((seg, si) => {
-                if (!seg.highlight) return <React.Fragment key={si}>{seg.text}</React.Fragment>;
+                if (!seg.highlight) {
+                  const kToks = autoTokenizeKanji(seg.text, kanjiDict);
+                  return (
+                    <React.Fragment key={si}>
+                      {kToks.map((kt, ki) => {
+                        if (!kt.r && !kt.hv) {
+                          return <React.Fragment key={ki}>{kt.t}</React.Fragment>;
+                        }
+                        const isSel = activeHighlight?.term === kt.t;
+                        return (
+                          <span
+                            key={ki}
+                            role="button"
+                            tabIndex={0}
+                            onClick={() =>
+                              setActiveHighlight(
+                                isSel
+                                  ? null
+                                  : {
+                                      term: kt.t,
+                                      reading: kt.r || "",
+                                      meaning: kt.hv
+                                        ? `Âm Hán Việt: ${kt.hv}`
+                                        : `Cách đọc: ${kt.r}`,
+                                      kind: "vocab",
+                                    }
+                              )
+                            }
+                            className={`cursor-pointer rounded-xs px-[0.5px] transition ${
+                              isSel
+                                ? "bg-[#004646] text-[#27c4b5] border-b-2 border-[#27c4b5]"
+                                : "border-b border-dotted border-[#27c4b5]/70 hover:bg-[#27c4b5]/15"
+                            }`}
+                          >
+                            {kt.t}
+                          </span>
+                        );
+                      })}
+                    </React.Fragment>
+                  );
+                }
                 const h = seg.highlight;
                 const isSelected = activeHighlight?.term === h.term;
                 const underlineStyle =
@@ -398,7 +441,7 @@ export default function DokkaiPracticeView() {
                     className="p-4 rounded-xl border border-[#d9e3e4] dark:border-slate-800 bg-[#f8fbfa] dark:bg-[#0b1215] space-y-3"
                   >
                     <div className="font-jp text-sm sm:text-base font-bold text-slate-900 dark:text-slate-100">
-                      {q.question}
+                      <RubyText key={`${currentPassage.id}-${qi}`} text={q.question} />
                     </div>
                     <div className="grid grid-cols-1 gap-2">
                       {q.options.map((opt, oi) => {
