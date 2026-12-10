@@ -4,26 +4,73 @@ import React, { useMemo, useState } from "react";
 import { X } from "lucide-react";
 import type { RubyToken } from "@/lib/types";
 import { autoTokenizeKanji, useKanjiDict } from "@/lib/kanji-dict";
+import { findGrammarHighlightRanges } from "@/lib/highlight-grammar";
 
 interface RubyTextProps {
   text: string;
   ruby?: RubyToken[];
   disabled?: boolean;
   className?: string;
+  highlightPattern?: string;
+}
+
+const HIGHLIGHT_CLS =
+  "font-extrabold text-[#004646] dark:text-[#27c4b5] bg-[#ccfbf1]/80 dark:bg-teal-500/25 px-0.5 rounded-xs";
+
+function renderPlainWithHighlights(
+  segment: string,
+  segStart: number,
+  ranges: Array<[number, number]>,
+  keyPrefix: string
+): React.ReactNode {
+  if (ranges.length === 0) return segment;
+  const segEnd = segStart + segment.length;
+  const nodes: React.ReactNode[] = [];
+  let cursor = segStart;
+
+  for (const [hs, he] of ranges) {
+    if (he <= cursor || hs >= segEnd) continue;
+    const overlapStart = Math.max(cursor, hs);
+    const overlapEnd = Math.min(segEnd, he);
+    if (overlapStart > cursor) {
+      nodes.push(
+        <React.Fragment key={`${keyPrefix}-p-${cursor}`}>
+          {segment.slice(cursor - segStart, overlapStart - segStart)}
+        </React.Fragment>
+      );
+    }
+    nodes.push(
+      <strong key={`${keyPrefix}-h-${overlapStart}`} className={HIGHLIGHT_CLS}>
+        {segment.slice(overlapStart - segStart, overlapEnd - segStart)}
+      </strong>
+    );
+    cursor = overlapEnd;
+  }
+
+  if (cursor < segEnd) {
+    nodes.push(
+      <React.Fragment key={`${keyPrefix}-e-${cursor}`}>
+        {segment.slice(cursor - segStart)}
+      </React.Fragment>
+    );
+  }
+  return nodes.length > 0 ? nodes : segment;
 }
 
 /**
  * Universal tap-to-reveal Kanji helper across the entire app:
  * - Uses pre-computed `ruby` tokens when provided, or auto-tokenizes ANY Japanese text
- *   using the global 11,085-word Furigana + Hán Việt dictionary.
+ *   using the global Kanji Furigana + Hán Việt dictionary.
  * - Kanji words have a subtle dotted underline; tapping any Kanji word reveals its
  *   Furigana reading and Hán Việt.
+ * - Optionally bolds/highlights `highlightPattern` inside the sentence.
  */
 export default function RubyText({
   text,
   ruby,
   disabled = false,
   className = "",
+  highlightPattern,
 }: RubyTextProps) {
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
   const dict = useKanjiDict();
@@ -35,21 +82,49 @@ export default function RubyText({
     return autoTokenizeKanji(text, dict);
   }, [text, ruby, dict, disabled]);
 
+  const fullText = useMemo(
+    () => (tokens && tokens.length > 0 ? tokens.map((t) => t.t).join("") : text),
+    [tokens, text]
+  );
+
+  const highlightRanges = useMemo(
+    () => findGrammarHighlightRanges(fullText, highlightPattern),
+    [fullText, highlightPattern]
+  );
+
   if (!tokens || tokens.length === 0) {
-    return <span className={className}>{text}</span>;
+    return (
+      <span className={`${className} leading-relaxed`}>
+        {renderPlainWithHighlights(text, 0, highlightRanges, "raw")}
+      </span>
+    );
   }
 
   const activeTok = selectedIdx !== null ? tokens[selectedIdx] : null;
+  let offset = 0;
 
   return (
     <span className="inline-block w-full">
       <span className={`${className} leading-relaxed`}>
         {tokens.map((tok, i) => {
+          const tokStart = offset;
+          const tokEnd = offset + tok.t.length;
+          offset = tokEnd;
+
           const hasInfo = Boolean(tok.r || tok.hv);
           if (!hasInfo) {
-            return <React.Fragment key={i}>{tok.t}</React.Fragment>;
+            return (
+              <React.Fragment key={i}>
+                {renderPlainWithHighlights(tok.t, tokStart, highlightRanges, `t${i}`)}
+              </React.Fragment>
+            );
           }
+
           const isSelected = selectedIdx === i;
+          const isHighlighted = highlightRanges.some(
+            ([hs, he]) => Math.max(tokStart, hs) < Math.min(tokEnd, he)
+          );
+
           return (
             <span
               key={i}
@@ -68,7 +143,9 @@ export default function RubyText({
               }}
               className={`cursor-pointer rounded-xs px-[1px] transition ${
                 isSelected
-                  ? "bg-[#004646] text-[#27c4b5] border-b-2 border-[#27c4b5]"
+                  ? "bg-[#004646] text-[#27c4b5] border-b-2 border-[#27c4b5] font-extrabold"
+                  : isHighlighted
+                  ? `${HIGHLIGHT_CLS} border-b border-dotted border-[#0f766e] dark:border-[#27c4b5]`
                   : "border-b border-dotted border-[#27c4b5] hover:bg-[#27c4b5]/15"
               }`}
               title="Chạm để xem Furigana & Hán Việt"
@@ -96,7 +173,10 @@ export default function RubyText({
             </span>
           )}
           <button
-            onClick={() => setSelectedIdx(null)}
+            onClick={(e) => {
+              e.stopPropagation();
+              setSelectedIdx(null);
+            }}
             className="p-0.5 rounded-full hover:bg-white/15 cursor-pointer"
             title="Đóng"
           >

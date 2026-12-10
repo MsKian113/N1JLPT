@@ -5,6 +5,7 @@ import {
   Bell,
   BellOff,
   CalendarPlus,
+  CheckCircle2,
   ChevronDown,
   ChevronUp,
   Droplets,
@@ -12,6 +13,7 @@ import {
   Play,
   ShieldCheck,
   Sparkles,
+  Sun,
   Target,
 } from "lucide-react";
 import type { GrammarPoint } from "@/lib/types";
@@ -22,6 +24,8 @@ export interface StudyActivity {
   todayDate: string;
   todayCount: number;
   waterUsed: number;
+  lastWateredDate?: string;
+  todayWaterCount?: number;
 }
 
 interface Props {
@@ -60,7 +64,6 @@ function calcStreak(dates: string[]): number {
     if (set.has(key)) {
       streak++;
     } else if (i === 0) {
-      // Nếu hôm nay chưa học nhưng hôm qua có học thì vẫn tính chuỗi đến hôm qua
       continue;
     } else {
       break;
@@ -117,98 +120,322 @@ function downloadDailyIcs(timeStr: string) {
   URL.revokeObjectURL(url);
 }
 
-function StudyTreeSvg({ stageIdx, watering }: { stageIdx: number; watering: boolean }) {
+/** Biểu tượng bình tưới nước SVG có thể hiển thị đầy hoặc mức nước đang tích */
+function WateringCanIcon({
+  fillPercent = 100,
+  className = "w-8 h-8",
+  clipId,
+}: {
+  fillPercent?: number;
+  className?: string;
+  clipId: string;
+}) {
+  const clamped = Math.max(0, Math.min(100, fillPercent));
+  const bodyTop = 18;
+  const bodyBottom = 40;
+  const fillHeight = ((bodyBottom - bodyTop) * clamped) / 100;
+  const fillY = bodyBottom - fillHeight;
+  const isFull = clamped >= 100;
+
   return (
-    <div className="relative w-36 h-36 sm:w-44 sm:h-44 mx-auto flex items-center justify-center select-none">
-      <svg viewBox="0 0 200 200" className="w-full h-full">
-        {/* Ground & Pot */}
-        <ellipse cx="100" cy="172" rx="64" ry="12" fill="#ccfbf1" className="dark:fill-teal-950/70" />
-        <path d="M68 152 L132 152 L124 176 L76 176 Z" fill="#b45309" />
-        <rect x="64" y="145" width="72" height="9" rx="4" fill="#d97706" />
-        <ellipse cx="100" cy="152" rx="30" ry="4" fill="#78350f" />
+    <svg viewBox="0 0 56 48" className={className} aria-hidden="true">
+      <defs>
+        <clipPath id={clipId}>
+          <rect x="17" y="18" width="24" height="22" rx="4" />
+        </clipPath>
+      </defs>
+      {/* Spout (vòi tưới) */}
+      <path
+        d="M17 29 L6 20 L8 17 L18 24 Z"
+        fill={isFull ? "#0284c7" : "#94a3b8"}
+      />
+      {/* Rose head (đầu vòi sen) */}
+      <ellipse
+        cx="6.5"
+        cy="18"
+        rx="3.2"
+        ry="4.8"
+        transform="rotate(-38 6.5 18)"
+        fill={isFull ? "#0369a1" : "#64748b"}
+      />
+      {/* Top & side handle (quai cầm) */}
+      <path
+        d="M23 18 C23 10, 36 10, 36 18 M41 22 C49 22, 49 36, 41 36"
+        fill="none"
+        stroke={isFull ? "#0284c7" : "#94a3b8"}
+        strokeWidth="3.2"
+        strokeLinecap="round"
+      />
+      {/* Can body background */}
+      <rect
+        x="17"
+        y="18"
+        width="24"
+        height="22"
+        rx="4"
+        fill={isFull ? "#38bdf8" : "#e2e8f0"}
+        stroke={isFull ? "#0284c7" : "#94a3b8"}
+        strokeWidth="2"
+      />
+      {/* Water fill inside body */}
+      {clamped > 0 && (
+        <rect
+          x="17"
+          y={fillY}
+          width="24"
+          height={fillHeight + 2}
+          fill={isFull ? "#0ea5e9" : "#38bdf8"}
+          clipPath={`url(#${clipId})`}
+        />
+      )}
+      {/* Shine highlight */}
+      <path
+        d="M22 23 L22 33"
+        stroke="#ffffff"
+        strokeWidth="2"
+        strokeLinecap="round"
+        opacity={isFull ? 0.65 : 0.45}
+      />
+      {/* Tiny droplet on full can */}
+      {isFull && (
+        <path
+          d="M30 24 Q33 29 30 32 Q27 29 30 24 Z"
+          fill="#e0f2fe"
+        />
+      )}
+    </svg>
+  );
+}
 
-        {/* Stage 0: Hạt giống */}
-        {stageIdx === 0 && (
+function StudyTreeSvg({
+  stageIdx,
+  watering,
+  wateredToday,
+  hasWater,
+  onClickWater,
+}: {
+  stageIdx: number;
+  watering: boolean;
+  wateredToday: boolean;
+  hasWater: boolean;
+  onClickWater: () => void;
+}) {
+  return (
+    <div
+      onClick={() => {
+        if (hasWater) onClickWater();
+      }}
+      className={`relative w-44 h-44 sm:w-48 sm:h-48 mx-auto flex items-center justify-center select-none ${
+        hasWater ? "cursor-pointer group" : ""
+      }`}
+      title={hasWater ? "Chạm bình nước để tưới cây" : "Học thêm để tích bình nước"}
+    >
+      {/* Floating +1 💧 feedback when watering */}
+      {watering && (
+        <div className="absolute top-1 left-1/2 -translate-x-1/2 z-20 px-2.5 py-0.5 rounded-full bg-sky-500 text-white text-[11px] font-extrabold shadow-md animate-bounce whitespace-nowrap">
+          +1 💧 Đã tưới!
+        </div>
+      )}
+
+      <svg viewBox="0 0 220 200" className="w-full h-full overflow-visible">
+        {/* Ground shadow */}
+        <ellipse
+          cx="96"
+          cy="174"
+          rx="66"
+          ry="12"
+          fill={wateredToday ? "#bae6fd" : "#ccfbf1"}
+          className="dark:fill-teal-950/70 transition-colors duration-500"
+        />
+
+        {/* Pot */}
+        <path d="M64 152 L128 152 L120 176 L72 176 Z" fill="#b45309" />
+        <rect x="60" y="145" width="72" height="9" rx="4" fill="#d97706" />
+        {/* Soil: dark rich moist earth when watered today, dry sandy when not */}
+        <ellipse
+          cx="96"
+          cy="152"
+          rx="30"
+          ry="4.5"
+          fill={wateredToday || watering ? "#451a03" : "#a16207"}
+          className="transition-colors duration-500"
+        />
+        {/* Moist water sheen on soil when watered today */}
+        {(wateredToday || watering) && (
+          <ellipse cx="96" cy="152" rx="18" ry="2" fill="#38bdf8" opacity="0.55" />
+        )}
+
+        {/* Tree body (bounces slightly when watered) */}
+        <g className={watering ? "origin-bottom animate-pulse" : ""}>
+          {/* Stage 0: Hạt giống */}
+          {stageIdx === 0 && (
+            <g>
+              <ellipse cx="96" cy="144" rx="10" ry="7" fill="#92400e" />
+              <path
+                d="M96 139 Q100 128 108 126"
+                stroke="#16a34a"
+                strokeWidth="3.5"
+                fill="none"
+                strokeLinecap="round"
+              />
+            </g>
+          )}
+
+          {/* Stage 1: Chồi non */}
+          {stageIdx === 1 && (
+            <g>
+              <path
+                d="M96 150 Q96 128 96 112"
+                stroke="#15803d"
+                strokeWidth="5"
+                fill="none"
+                strokeLinecap="round"
+              />
+              <ellipse cx="82" cy="118" rx="14" ry="8" transform="rotate(-25 82 118)" fill="#22c55e" />
+              <ellipse cx="110" cy="114" rx="14" ry="8" transform="rotate(25 110 114)" fill="#4ade80" />
+            </g>
+          )}
+
+          {/* Stage 2: Cây non xanh tốt */}
+          {stageIdx === 2 && (
+            <g>
+              <path d="M96 150 L96 94" stroke="#78350f" strokeWidth="8" strokeLinecap="round" />
+              <circle cx="96" cy="86" r="28" fill="#16a34a" />
+              <circle cx="76" cy="96" r="20" fill="#22c55e" />
+              <circle cx="116" cy="96" r="20" fill="#22c55e" />
+              <circle cx="96" cy="70" r="18" fill="#4ade80" />
+            </g>
+          )}
+
+          {/* Stage 3: Tán xanh N2 */}
+          {stageIdx === 3 && (
+            <g>
+              <path d="M96 150 L96 84" stroke="#78350f" strokeWidth="12" strokeLinecap="round" />
+              <path d="M96 112 L74 96 M96 105 L118 92" stroke="#78350f" strokeWidth="5" strokeLinecap="round" />
+              <circle cx="96" cy="74" r="36" fill="#0f766e" />
+              <circle cx="66" cy="90" r="26" fill="#15803d" />
+              <circle cx="126" cy="90" r="26" fill="#15803d" />
+              <circle cx="96" cy="54" r="24" fill="#22c55e" />
+              <circle cx="78" cy="72" r="14" fill="#4ade80" opacity="0.85" />
+            </g>
+          )}
+
+          {/* Stage 4: Anh Đào chớm nở */}
+          {stageIdx === 4 && (
+            <g>
+              <path d="M96 150 L96 80" stroke="#713f12" strokeWidth="13" strokeLinecap="round" />
+              <path d="M96 112 L70 92 M96 106 L122 88" stroke="#713f12" strokeWidth="6" strokeLinecap="round" />
+              <circle cx="96" cy="70" r="38" fill="#f472b6" />
+              <circle cx="64" cy="88" r="28" fill="#f9a8d4" />
+              <circle cx="128" cy="88" r="28" fill="#f9a8d4" />
+              <circle cx="96" cy="48" r="26" fill="#fbcfe8" />
+              <circle cx="80" cy="66" r="5" fill="#fff" opacity="0.8" />
+              <circle cx="114" cy="72" r="5" fill="#fff" opacity="0.8" />
+            </g>
+          )}
+
+          {/* Stage 5: Đại thụ Sakura N1 */}
+          {stageIdx >= 5 && (
+            <g>
+              <path d="M96 150 L96 76" stroke="#713f12" strokeWidth="14" strokeLinecap="round" />
+              <path
+                d="M96 112 L64 88 M96 104 L128 86 M96 94 L78 68"
+                stroke="#713f12"
+                strokeWidth="6"
+                strokeLinecap="round"
+              />
+              <circle cx="96" cy="64" r="42" fill="#ec4899" />
+              <circle cx="58" cy="84" r="30" fill="#f472b6" />
+              <circle cx="134" cy="84" r="30" fill="#f472b6" />
+              <circle cx="96" cy="42" r="28" fill="#f9a8d4" />
+              <circle cx="72" cy="56" r="20" fill="#fbcfe8" />
+              <circle cx="120" cy="56" r="20" fill="#fbcfe8" />
+              <text x="96" y="47" textAnchor="middle" fontSize="18">
+                ⭐
+              </text>
+            </g>
+          )}
+        </g>
+
+        {/* Dew sparkles when watered today */}
+        {wateredToday && !watering && (
           <g>
-            <ellipse cx="100" cy="144" rx="10" ry="7" fill="#92400e" />
-            <path d="M100 139 Q104 128 112 126" stroke="#16a34a" strokeWidth="3" fill="none" strokeLinecap="round" />
+            <path d="M46 66 Q49 72 46 75 Q43 72 46 66 Z" fill="#38bdf8" opacity="0.85" />
+            <circle cx="54" cy="54" r="2.5" fill="#0ea5e9" opacity="0.7" />
+            <path d="M138 118 Q141 124 138 127 Q135 124 138 118 Z" fill="#38bdf8" opacity="0.85" />
           </g>
         )}
 
-        {/* Stage 1: Chồi non */}
-        {stageIdx === 1 && (
-          <g>
-            <path d="M100 150 Q100 128 100 112" stroke="#15803d" strokeWidth="5" fill="none" strokeLinecap="round" />
-            <ellipse cx="86" cy="118" rx="14" ry="8" transform="rotate(-25 86 118)" fill="#22c55e" />
-            <ellipse cx="114" cy="114" rx="14" ry="8" transform="rotate(25 114 114)" fill="#4ade80" />
-          </g>
-        )}
+        {/* Watering Can right inside the Garden Scene! */}
+        <g
+          transform={
+            watering
+              ? "translate(126, 22) rotate(-32 32 28)"
+              : "translate(142, 40) rotate(-6 32 28)"
+          }
+          style={{ transition: "transform 350ms ease" }}
+        >
+          {/* Glow ring when ready to water */}
+          {hasWater && !watering && (
+            <circle
+              cx="30"
+              cy="28"
+              r="28"
+              fill="#38bdf8"
+              opacity="0.16"
+              className="animate-pulse"
+            />
+          )}
+          {/* Spout */}
+          <path
+            d="M20 30 L5 20 L8 16 L22 25 Z"
+            fill={hasWater || watering ? "#0284c7" : "#94a3b8"}
+          />
+          {/* Sprinkler rose */}
+          <ellipse
+            cx="6"
+            cy="18"
+            rx="3.8"
+            ry="5.5"
+            transform="rotate(-38 6 18)"
+            fill={hasWater || watering ? "#0369a1" : "#64748b"}
+          />
+          {/* Handle */}
+          <path
+            d="M26 18 C26 9, 41 9, 41 18 M46 22 C56 22, 56 38, 46 38"
+            fill="none"
+            stroke={hasWater || watering ? "#0284c7" : "#94a3b8"}
+            strokeWidth="3.5"
+            strokeLinecap="round"
+          />
+          {/* Body */}
+          <rect
+            x="20"
+            y="18"
+            width="27"
+            height="24"
+            rx="5"
+            fill={hasWater || watering ? "#0ea5e9" : "#cbd5e1"}
+            stroke={hasWater || watering ? "#0369a1" : "#94a3b8"}
+            strokeWidth="2"
+          />
+          {/* Droplet emblem on can */}
+          <path
+            d="M33.5 24 Q37 30 33.5 34 Q30 30 33.5 24 Z"
+            fill="#e0f2fe"
+            opacity={hasWater || watering ? 0.95 : 0.6}
+          />
+        </g>
 
-        {/* Stage 2: Cây non xanh tốt */}
-        {stageIdx === 2 && (
-          <g>
-            <path d="M100 150 L100 94" stroke="#78350f" strokeWidth="8" strokeLinecap="round" />
-            <circle cx="100" cy="86" r="28" fill="#16a34a" />
-            <circle cx="80" cy="96" r="20" fill="#22c55e" />
-            <circle cx="120" cy="96" r="20" fill="#22c55e" />
-            <circle cx="100" cy="70" r="18" fill="#4ade80" />
-          </g>
-        )}
-
-        {/* Stage 3: Tán xanh N2 */}
-        {stageIdx === 3 && (
-          <g>
-            <path d="M100 150 L100 84" stroke="#78350f" strokeWidth="12" strokeLinecap="round" />
-            <path d="M100 112 L78 96 M100 105 L122 92" stroke="#78350f" strokeWidth="5" strokeLinecap="round" />
-            <circle cx="100" cy="74" r="36" fill="#0f766e" />
-            <circle cx="70" cy="90" r="26" fill="#15803d" />
-            <circle cx="130" cy="90" r="26" fill="#15803d" />
-            <circle cx="100" cy="54" r="24" fill="#22c55e" />
-            <circle cx="82" cy="72" r="14" fill="#4ade80" opacity="0.85" />
-          </g>
-        )}
-
-        {/* Stage 4: Anh Đào chớm nở */}
-        {stageIdx === 4 && (
-          <g>
-            <path d="M100 150 L100 80" stroke="#713f12" strokeWidth="13" strokeLinecap="round" />
-            <path d="M100 112 L74 92 M100 106 L126 88" stroke="#713f12" strokeWidth="6" strokeLinecap="round" />
-            <circle cx="100" cy="70" r="38" fill="#f472b6" />
-            <circle cx="68" cy="88" r="28" fill="#f9a8d4" />
-            <circle cx="132" cy="88" r="28" fill="#f9a8d4" />
-            <circle cx="100" cy="48" r="26" fill="#fbcfe8" />
-            <circle cx="84" cy="66" r="5" fill="#fff" opacity="0.8" />
-            <circle cx="118" cy="72" r="5" fill="#fff" opacity="0.8" />
-            <circle cx="102" cy="52" r="4" fill="#fff" opacity="0.9" />
-          </g>
-        )}
-
-        {/* Stage 5: Đại thụ Sakura N1 */}
-        {stageIdx >= 5 && (
-          <g>
-            <path d="M100 150 L100 76" stroke="#581c87" strokeWidth="15" strokeLinecap="round" opacity="0.2" />
-            <path d="M100 150 L100 76" stroke="#713f12" strokeWidth="14" strokeLinecap="round" />
-            <path d="M100 112 L68 88 M100 104 L132 86 M100 94 L82 68" stroke="#713f12" strokeWidth="6" strokeLinecap="round" />
-            <circle cx="100" cy="64" r="42" fill="#ec4899" />
-            <circle cx="62" cy="84" r="30" fill="#f472b6" />
-            <circle cx="138" cy="84" r="30" fill="#f472b6" />
-            <circle cx="100" cy="42" r="28" fill="#f9a8d4" />
-            <circle cx="76" cy="56" r="20" fill="#fbcfe8" />
-            <circle cx="124" cy="56" r="20" fill="#fbcfe8" />
-            {/* Falling petals + Golden star */}
-            <circle cx="48" cy="126" r="3.5" fill="#f9a8d4" />
-            <circle cx="154" cy="118" r="3" fill="#fbcfe8" />
-            <circle cx="144" cy="138" r="3.5" fill="#f472b6" />
-            <text x="100" y="47" textAnchor="middle" fontSize="18">⭐</text>
-          </g>
-        )}
-
-        {/* Animated Water Droplets when watering */}
+        {/* Animated Pouring Water Streams & Droplets when watering */}
         {watering && (
           <g className="animate-bounce">
-            <path d="M72 34 Q76 44 72 48 Q68 44 72 34 Z" fill="#0ea5e9" />
-            <path d="M100 22 Q104 32 100 36 Q96 32 100 22 Z" fill="#38bdf8" />
-            <path d="M128 36 Q132 46 128 50 Q124 46 128 36 Z" fill="#0284c7" />
+            <path d="M122 52 Q112 72 104 94" stroke="#38bdf8" strokeWidth="2.5" strokeDasharray="4 4" fill="none" strokeLinecap="round" />
+            <path d="M116 56 Q102 78 92 104" stroke="#0ea5e9" strokeWidth="2.5" strokeDasharray="4 4" fill="none" strokeLinecap="round" />
+            <path d="M112 62 Q94 86 82 110" stroke="#7dd3fc" strokeWidth="2.2" strokeDasharray="4 4" fill="none" strokeLinecap="round" />
+            <path d="M100 100 Q104 109 100 113 Q96 109 100 100 Z" fill="#0ea5e9" />
+            <path d="M84 114 Q88 123 84 127 Q80 123 84 114 Z" fill="#38bdf8" />
+            <path d="M114 106 Q118 115 114 119 Q110 115 114 106 Z" fill="#0284c7" />
           </g>
         )}
       </svg>
@@ -229,6 +456,7 @@ export default function OverviewDashboard({
   onStopFocus,
 }: Props) {
   const [wateringAnim, setWateringAnim] = useState(false);
+  const [justWatered, setJustWatered] = useState(false);
   const [focusMins, setFocusMins] = useState<number>(25);
   const [showDndGuide, setShowDndGuide] = useState(false);
 
@@ -282,7 +510,11 @@ export default function OverviewDashboard({
   const totalWaterEarned = Math.floor(totalProgressUnits / ACTIONS_PER_WATER);
   const waterAvailable = Math.max(0, totalWaterEarned - activity.waterUsed);
   const unitsTowardNextWater = totalProgressUnits % ACTIONS_PER_WATER;
-  const remainingForNextWater = ACTIONS_PER_WATER - unitsTowardNextWater;
+  const nextCanPercent = Math.round((unitsTowardNextWater / ACTIONS_PER_WATER) * 100);
+
+  const todayKey = new Date().toISOString().slice(0, 10);
+  const wateredToday =
+    activity.lastWateredDate === todayKey && (activity.todayWaterCount || 0) > 0;
 
   const stageIdx = useMemo(() => {
     let idx = 0;
@@ -294,6 +526,13 @@ export default function OverviewDashboard({
 
   const currentStage = TREE_STAGES[stageIdx];
   const nextStage = TREE_STAGES[stageIdx + 1];
+  const stageProgressPct = useMemo(() => {
+    if (!nextStage) return 100;
+    const span = nextStage.minWater - currentStage.minWater;
+    const done = activity.waterUsed - currentStage.minWater;
+    return Math.min(100, Math.max(0, Math.round((done / Math.max(1, span)) * 100)));
+  }, [activity.waterUsed, currentStage, nextStage]);
+
   const streak = useMemo(() => calcStreak(activity.dates), [activity.dates]);
 
   const levelSummaries = useMemo(() => {
@@ -320,28 +559,53 @@ export default function OverviewDashboard({
   }, [grammarPoints, srsMap, masteredGrammar]);
 
   const handleWaterClick = () => {
-    if (waterAvailable <= 0) return;
+    if (waterAvailable <= 0 || wateringAnim) return;
     setWateringAnim(true);
+    setJustWatered(true);
     onWaterTree();
-    setTimeout(() => setWateringAnim(false), 1200);
+    setTimeout(() => setWateringAnim(false), 1400);
+    setTimeout(() => setJustWatered(false), 2600);
   };
+
+  const visibleFullCans = Math.min(waterAvailable, 6);
+  const extraCans = Math.max(0, waterAvailable - visibleFullCans);
 
   return (
     <div className="max-w-[900px] mx-auto space-y-4">
-      {/* 1. KHU VƯỜN JLPT — CÂY HỌC TẬP & TƯỚI NƯỚC */}
+      {/* 1. KHU VƯỜN JLPT — CÂY HỌC TẬP & BÌNH TƯỚI NƯỚC */}
       <div className="rounded-2xl bg-gradient-to-br from-[#f0fdfa] via-white to-[#fffbeb] dark:from-[#0f2626] dark:via-[#111c20] dark:to-[#1e1b18] border border-[#99f6e4] dark:border-teal-900 p-4 sm:p-5 shadow-xs">
         <div className="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
-          {/* Tree Illustration */}
-          <div className="sm:col-span-5 text-center space-y-1">
-            <StudyTreeSvg stageIdx={stageIdx} watering={wateringAnim} />
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#004646] text-[#27c4b5] text-xs font-extrabold">
-              <Sparkles className="w-3.5 h-3.5" />
-              Lv.{stageIdx + 1} · {currentStage.name}
+          {/* Tree + Interactive Watering Can Illustration */}
+          <div className="sm:col-span-5 text-center space-y-2">
+            <StudyTreeSvg
+              stageIdx={stageIdx}
+              watering={wateringAnim}
+              wateredToday={wateredToday}
+              hasWater={waterAvailable > 0}
+              onClickWater={handleWaterClick}
+            />
+
+            {/* Trạng thái đã tưới / chưa tưới rõ ràng ngay dưới cây */}
+            <div className="flex flex-wrap items-center justify-center gap-1.5">
+              <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#004646] text-[#27c4b5] text-[11px] font-extrabold">
+                <Sparkles className="w-3 h-3" />
+                Lv.{stageIdx + 1} · {currentStage.name}
+              </span>
+              {wateredToday ? (
+                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-500/30 text-[11px] font-extrabold">
+                  <CheckCircle2 className="w-3 h-3" />
+                  Đã tưới hôm nay{(activity.todayWaterCount || 0) > 1 ? ` ×${activity.todayWaterCount}` : ""}
+                </span>
+              ) : (
+                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-50 dark:bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-500/30 text-[11px] font-extrabold">
+                  <Sun className="w-3 h-3" />
+                  Chưa tưới hôm nay
+                </span>
+              )}
             </div>
-            <p className="text-[11px] text-[#64748b] dark:text-slate-400">{currentStage.subtitle}</p>
           </div>
 
-          {/* Watering & Daily Stats */}
+          {/* Watering Shelf & Daily Stats */}
           <div className="sm:col-span-7 space-y-3">
             {/* Streak & Today mini pills */}
             <div className="grid grid-cols-3 gap-2">
@@ -369,46 +633,84 @@ export default function OverviewDashboard({
                   {activity.waterUsed}
                 </div>
                 <div className="text-[10.5px] font-semibold text-[#64748b] dark:text-slate-400">
-                  Lần tưới cây
+                  Tổng lần tưới
                 </div>
               </div>
             </div>
 
-            {/* Water progress bar */}
-            <div className="rounded-xl bg-white dark:bg-[#0b1215] border border-[#e2e8f0] dark:border-slate-800 p-3 space-y-2">
-              <div className="flex items-center justify-between text-xs font-bold">
-                <span className="text-slate-700 dark:text-slate-200">
-                  💧 Tích nước (mỗi {ACTIONS_PER_WATER} lượt học = 1 bình)
-                </span>
-                <span className="text-sky-600 dark:text-sky-400">
-                  {unitsTowardNextWater}/{ACTIONS_PER_WATER}
-                </span>
-              </div>
-              <div className="h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
-                <div
-                  className="h-full bg-gradient-to-r from-sky-400 to-teal-500 transition-all duration-300"
-                  style={{ width: `${(unitsTowardNextWater / ACTIONS_PER_WATER) * 100}%` }}
-                />
-              </div>
-              <div className="flex flex-wrap items-center justify-between gap-2 pt-0.5">
-                <span className="text-[11px] text-[#64748b] dark:text-slate-400">
-                  {waterAvailable > 0
-                    ? `Bạn đang có ${waterAvailable} bình nước sẵn sàng!`
-                    : `Học thêm ${remainingForNextWater} lượt nữa để nhận 1 bình nước.`}
-                  {nextStage ? ` (Cần ${Math.max(0, nextStage.minWater - activity.waterUsed)} lần tưới nữa lên ${nextStage.name})` : ""}
-                </span>
+            {/* Khay bình nước trực quan (không chữ chú thích dài dòng) */}
+            <div className="rounded-xl bg-white dark:bg-[#0b1215] border border-[#e2e8f0] dark:border-slate-800 p-3 space-y-2.5">
+              {/* Thanh trưởng thành cây lên cấp kế tiếp */}
+              {nextStage && (
+                <div className="space-y-1">
+                  <div className="flex items-center justify-between text-[11px] font-bold text-[#64748b] dark:text-slate-400">
+                    <span>🌱 {currentStage.name} → {nextStage.name}</span>
+                    <span className="text-[#0f766e] dark:text-[#27c4b5]">
+                      {activity.waterUsed}/{nextStage.minWater} 💧
+                    </span>
+                  </div>
+                  <div className="h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                    <div
+                      className="h-full bg-gradient-to-r from-emerald-400 to-teal-500 transition-all duration-500"
+                      style={{ width: `${stageProgressPct}%` }}
+                    />
+                  </div>
+                </div>
+              )}
+
+              {/* Hàng biểu tượng bình nước + nút Tưới cây */}
+              <div className="flex items-center justify-between gap-2 pt-0.5">
+                <div className="flex items-center gap-1 flex-wrap">
+                  {Array.from({ length: visibleFullCans }).map((_, idx) => (
+                    <button
+                      key={`full-${idx}`}
+                      type="button"
+                      onClick={handleWaterClick}
+                      className="p-0.5 rounded-lg hover:bg-sky-50 dark:hover:bg-sky-950/50 active:scale-90 transition cursor-pointer"
+                      title="Chạm bình nước để tưới cây"
+                    >
+                      <WateringCanIcon
+                        fillPercent={100}
+                        className="w-8 h-7"
+                        clipId={`can-full-${idx}`}
+                      />
+                    </button>
+                  ))}
+                  {extraCans > 0 && (
+                    <span className="px-1.5 py-0.5 rounded-full bg-sky-100 dark:bg-sky-900/50 text-sky-700 dark:text-sky-300 text-[11px] font-extrabold">
+                      +{extraCans}
+                    </span>
+                  )}
+
+                  {/* Bình nước đang tích (mực nước dâng dần 0/5 -> 4/5) */}
+                  <div
+                    className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-lg bg-slate-50 dark:bg-slate-900 border border-dashed border-slate-200 dark:border-slate-700"
+                    title={`Đang tích bình mới: ${unitsTowardNextWater}/${ACTIONS_PER_WATER}`}
+                  >
+                    <WateringCanIcon
+                      fillPercent={nextCanPercent}
+                      className="w-7 h-6"
+                      clipId="can-charging"
+                    />
+                    <span className="text-[10.5px] font-bold text-[#64748b] dark:text-slate-400">
+                      {unitsTowardNextWater}/{ACTIONS_PER_WATER}
+                    </span>
+                  </div>
+                </div>
 
                 <button
                   onClick={handleWaterClick}
-                  disabled={waterAvailable <= 0}
-                  className={`inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-extrabold transition cursor-pointer whitespace-nowrap ${
-                    waterAvailable > 0
+                  disabled={waterAvailable <= 0 || wateringAnim}
+                  className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-extrabold transition cursor-pointer whitespace-nowrap shrink-0 ${
+                    justWatered
+                      ? "bg-emerald-500 text-white shadow-sm"
+                      : waterAvailable > 0
                       ? "bg-sky-500 hover:bg-sky-600 text-white shadow-sm"
                       : "bg-slate-100 dark:bg-slate-800 text-slate-400 cursor-not-allowed"
                   }`}
                 >
                   <Droplets className="w-3.5 h-3.5" />
-                  Tưới cây ({waterAvailable})
+                  {justWatered ? "✓ Đã tưới!" : "Tưới cây"}
                 </button>
               </div>
             </div>

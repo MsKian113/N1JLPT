@@ -374,13 +374,13 @@ export default function GrammarFlashcardSRS({
                 </div>
               </div>
 
-              {/* FRONT (Tap to flip front <-> back) */}
+              {/* FRONT (Pattern + Typical Japanese Example with bolded grammar; Tap to flip) */}
               <div
                 onClick={() => setRevealed((r) => !r)}
                 className={
                   revealed
-                    ? "px-5 sm:px-7 pt-4 pb-1 text-center cursor-pointer select-none"
-                    : "flex-1 flex flex-col items-center justify-center px-6 py-10 text-center cursor-pointer select-none"
+                    ? "px-5 sm:px-7 pt-3.5 pb-1 text-center cursor-pointer select-none"
+                    : "flex-1 flex flex-col items-center justify-center px-4 sm:px-7 py-6 sm:py-8 text-center cursor-pointer select-none"
                 }
               >
                 <div
@@ -391,20 +391,34 @@ export default function GrammarFlashcardSRS({
                   {currentCard.pattern}
                 </div>
 
+                {!revealed && firstExample && (
+                  <div className="mt-4 w-full max-w-[600px] rounded-xl bg-[#f8fafc] dark:bg-[#0b1120] border border-[#e2e8f0] dark:border-slate-700 px-4 py-3 text-left sm:text-center">
+                    <RubyText
+                      key={`front-${currentCard.id}`}
+                      text={firstExample.jp.replace(/^[①②③④⑤]\s*/, "")}
+                      ruby={
+                        /^[①②③④⑤]\s*/.test(firstExample.jp) ? undefined : firstExample.ruby
+                      }
+                      highlightPattern={currentCard.pattern}
+                      className="font-jp text-[15px] sm:text-[17px] font-medium text-[#1e293b] dark:text-slate-100"
+                    />
+                  </div>
+                )}
+
                 {!revealed && showHint && currentCard.structure && (
-                  <div className="mt-4 inline-block px-4 py-2 rounded-xl bg-[#fefce8] dark:bg-yellow-500/15 border border-[#fef08a] dark:border-yellow-500/35 text-[#854d0e] dark:text-yellow-200 text-xs sm:text-sm font-semibold font-jp-sans whitespace-pre-line">
+                  <div className="mt-3 inline-block px-4 py-2 rounded-xl bg-[#fefce8] dark:bg-yellow-500/15 border border-[#fef08a] dark:border-yellow-500/35 text-[#854d0e] dark:text-yellow-200 text-xs sm:text-sm font-semibold font-jp-sans whitespace-pre-line">
                     Công thức: {currentCard.structure.split("\n").filter(Boolean).join(" ／ ")}
                   </div>
                 )}
 
                 {!revealed && (
-                  <div className="mt-8 text-xs font-medium text-[#94a3b8] dark:text-slate-500">
+                  <div className="mt-5 text-xs font-medium text-[#94a3b8] dark:text-slate-500">
                     Chạm thẻ để lật · hoặc chấm điểm luôn bên dưới
                   </div>
                 )}
               </div>
 
-              {/* BACK (3-Tier Anki Layout after Flip) */}
+              {/* BACK (3-Tier Anki Layout after Flip — giữ nguyên cấu trúc) */}
               {revealed && (
                 <div className="px-4 sm:px-7 pt-1.5 pb-4 flex-1 flex flex-col gap-2.5">
                   {/* Tier 1: Core Meaning + Formula Chip */}
@@ -429,10 +443,13 @@ export default function GrammarFlashcardSRS({
                       </div>
                       <div className="bg-[#f8fafc] dark:bg-[#0b1120] border border-[#e2e8f0] dark:border-slate-700 rounded-xl px-3.5 py-2.5 space-y-1">
                         <RubyText
-                          key={currentCard.id}
-                          text={firstExample.jp}
-                          ruby={firstExample.ruby}
-                          className="font-jp text-[14.5px] sm:text-base font-semibold text-[#1e293b] dark:text-slate-100"
+                          key={`back-${currentCard.id}`}
+                          text={firstExample.jp.replace(/^[①②③④⑤]\s*/, "")}
+                          ruby={
+                            /^[①②③④⑤]\s*/.test(firstExample.jp) ? undefined : firstExample.ruby
+                          }
+                          highlightPattern={currentCard.pattern}
+                          className="font-jp text-[14.5px] sm:text-base font-medium text-[#1e293b] dark:text-slate-100"
                         />
                         <div className="text-xs sm:text-sm text-[#475569] dark:text-slate-400 leading-relaxed">
                           {firstExample.vi}

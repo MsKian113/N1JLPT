@@ -209,9 +209,19 @@ export default function N1MasterApp() {
           todayDate: todayKey,
           todayCount: savedAct.todayDate === todayKey ? Number(savedAct.todayCount || 0) : 0,
           waterUsed: Number(savedAct.waterUsed || 0),
+          lastWateredDate: savedAct.lastWateredDate || "",
+          todayWaterCount:
+            savedAct.lastWateredDate === todayKey ? Number(savedAct.todayWaterCount || 0) : 0,
         });
       } else {
-        setActivity({ dates: [], todayDate: todayKey, todayCount: 0, waterUsed: 0 });
+        setActivity({
+          dates: [],
+          todayDate: todayKey,
+          todayCount: 0,
+          waterUsed: 0,
+          lastWateredDate: "",
+          todayWaterCount: 0,
+        });
       }
     } catch {
       // ignore malformed localStorage
@@ -284,10 +294,10 @@ export default function N1MasterApp() {
       const dates = prev.dates.includes(todayKey) ? prev.dates : [...prev.dates, todayKey];
       const todayCount = prev.todayDate === todayKey ? prev.todayCount + 1 : 1;
       const next: StudyActivity = {
+        ...prev,
         dates,
         todayDate: todayKey,
         todayCount,
-        waterUsed: prev.waterUsed,
       };
       localStorage.setItem("n1_study_activity", JSON.stringify(next));
       return next;
@@ -295,8 +305,16 @@ export default function N1MasterApp() {
   };
 
   const handleWaterTree = () => {
+    const todayKey = new Date().toISOString().slice(0, 10);
     setActivity((prev) => {
-      const next: StudyActivity = { ...prev, waterUsed: prev.waterUsed + 1 };
+      const todayWaterCount =
+        prev.lastWateredDate === todayKey ? (prev.todayWaterCount || 0) + 1 : 1;
+      const next: StudyActivity = {
+        ...prev,
+        waterUsed: prev.waterUsed + 1,
+        lastWateredDate: todayKey,
+        todayWaterCount,
+      };
       localStorage.setItem("n1_study_activity", JSON.stringify(next));
       return next;
     });
