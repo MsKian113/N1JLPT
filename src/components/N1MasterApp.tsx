@@ -76,7 +76,7 @@ export default function N1MasterApp() {
   const [stats, setStats] = useState({ answered: 0, correct: 0 });
 
   // Grammar browse filters
-  const [gLevel, setGLevel] = useState<"N1" | "N2">("N1");
+  const [gLevel, setGLevel] = useState<"N1" | "N2" | "N3">("N1");
   const [gGroup, setGGroup] = useState<number>(0);
   const [gSearch, setGSearch] = useState("");
   const [gOnlyUnmastered, setGOnlyUnmastered] = useState(false);
@@ -579,7 +579,7 @@ export default function N1MasterApp() {
                           Kho Ngữ Pháp {gLevel} ({levelGrammarPoints.length} mẫu)
                         </h2>
                         <div className="inline-flex rounded-lg p-0.5 bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800">
-                          {(["N1", "N2"] as const).map((lv) => {
+                          {(["N1", "N2", "N3"] as const).map((lv) => {
                             const cnt = data.grammarPoints.filter(
                               (g) => (g.level || "N1") === lv
                             ).length;
@@ -729,7 +729,7 @@ export default function N1MasterApp() {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
                       {filteredGrammar.map((g: GrammarPoint) => {
                         const isMastered = masteredGrammar.has(g.id);
-                        const displayNum = g.id > 1000 ? g.id - 1000 : g.id;
+                        const displayNum = g.id % 1000 || g.id;
                         return (
                           <div
                             key={g.id}

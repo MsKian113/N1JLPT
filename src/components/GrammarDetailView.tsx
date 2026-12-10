@@ -89,7 +89,7 @@ export default function GrammarDetailView({
                 {grammar.level || "N1"}
               </span>
               <span className="text-[11px] font-semibold text-white/70 mt-1">
-                #{String(grammar.id > 1000 ? grammar.id - 1000 : grammar.id).padStart(3, "0")}
+                #{String(grammar.id % 1000 || grammar.id).padStart(3, "0")}
               </span>
             </div>
 
@@ -134,7 +134,7 @@ export default function GrammarDetailView({
               Nhóm {grammar.group_id}: {grammar.group_name}
             </span>
             <span className="px-3 py-1 rounded-full bg-[#f7f4ed] dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-[#d9e3e4] dark:border-slate-700">
-              Mẫu #{grammar.id > 1000 ? grammar.id - 1000 : grammar.id}
+              Mẫu #{grammar.id % 1000 || grammar.id}
             </span>
           </div>
 
