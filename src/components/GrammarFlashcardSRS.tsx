@@ -403,33 +403,33 @@ export default function GrammarFlashcardSRS({
 
               {/* BACK (3-Tier Anki Layout after Flip) */}
               {revealed && (
-                <div className="px-5 sm:px-7 pt-2 pb-6 flex-1 flex flex-col gap-3.5">
+                <div className="px-4 sm:px-7 pt-1.5 pb-4 flex-1 flex flex-col gap-2.5">
                   {/* Tier 1: Core Meaning + Formula Chip */}
-                  <div className="bg-[#f0fdfa] dark:bg-teal-500/12 border-l-4 border-[#0f766e] dark:border-teal-400 px-4 py-3.5 rounded-xl space-y-1.5">
+                  <div className="bg-[#f0fdfa] dark:bg-teal-500/12 border-l-4 border-[#0f766e] dark:border-teal-400 px-3.5 py-2.5 rounded-xl space-y-1">
                     {currentCard.structure && (
                       <div className="flex flex-wrap items-center gap-1.5">
-                        <span className="inline-block px-2.5 py-1 rounded-lg bg-white dark:bg-[#0b1120] border border-[#5eead4] dark:border-teal-500/40 text-[#0f766e] dark:text-teal-300 text-xs font-bold font-jp-sans">
+                        <span className="inline-block px-2 py-0.5 rounded-lg bg-white dark:bg-[#0b1120] border border-[#5eead4] dark:border-teal-500/40 text-[#0f766e] dark:text-teal-300 text-[11px] sm:text-xs font-bold font-jp-sans">
                           {currentCard.structure.split("\n").filter(Boolean).join(" ／ ")}
                         </span>
                       </div>
                     )}
-                    <div className="text-base sm:text-lg font-extrabold text-[#0f172a] dark:text-slate-100 leading-snug">
+                    <div className="text-[15px] sm:text-lg font-extrabold text-[#0f172a] dark:text-slate-100 leading-snug">
                       {currentCard.meaning}
                     </div>
                   </div>
 
-                  {/* Tier 2: Example Card with Tap-on-Kanji Furigana + Hán Việt */}
+                  {/* Tier 2: Example Card */}
                   {firstExample && (
                     <div>
-                      <div className="text-[11px] font-extrabold uppercase tracking-wider text-[#64748b] dark:text-slate-400 mb-1.5">
+                      <div className="text-[10.5px] font-extrabold uppercase tracking-wider text-[#64748b] dark:text-slate-400 mb-1">
                         Ví dụ
                       </div>
-                      <div className="bg-[#f8fafc] dark:bg-[#0b1120] border border-[#e2e8f0] dark:border-slate-700 rounded-xl px-4 py-3 space-y-1">
+                      <div className="bg-[#f8fafc] dark:bg-[#0b1120] border border-[#e2e8f0] dark:border-slate-700 rounded-xl px-3.5 py-2.5 space-y-1">
                         <RubyText
                           key={currentCard.id}
                           text={firstExample.jp}
                           ruby={firstExample.ruby}
-                          className="font-jp text-[15px] sm:text-base font-semibold text-[#1e293b] dark:text-slate-100"
+                          className="font-jp text-[14.5px] sm:text-base font-semibold text-[#1e293b] dark:text-slate-100"
                         />
                         <div className="text-xs sm:text-sm text-[#475569] dark:text-slate-400 leading-relaxed">
                           {firstExample.vi}
@@ -440,7 +440,7 @@ export default function GrammarFlashcardSRS({
 
                   {/* Tier 3: Nuance / Comparison / Core Note */}
                   {nuanceText && (
-                    <div className="bg-[#fffbeb] dark:bg-amber-500/12 border border-[#fde68a] dark:border-amber-500/35 rounded-xl px-4 py-2.5 text-xs sm:text-[13px] text-[#78350f] dark:text-amber-200 leading-relaxed whitespace-pre-line">
+                    <div className="bg-[#fffbeb] dark:bg-amber-500/12 border border-[#fde68a] dark:border-amber-500/35 rounded-xl px-3.5 py-2 text-xs sm:text-[13px] text-[#78350f] dark:text-amber-200 leading-relaxed whitespace-pre-line max-h-36 overflow-y-auto">
                       <strong>💡 Sắc thái / Lưu ý:</strong> {nuanceText}
                     </div>
                   )}
@@ -449,49 +449,51 @@ export default function GrammarFlashcardSRS({
             </section>
           </div>
 
-          {/* 4 Dynamic Anki SRS Rating Buttons (shown after flipping the card) */}
+          {/* 4 Dynamic Anki SRS Rating Buttons (ghim cố định đáy màn hình mobile, 1 hàng 4 nút) */}
           {revealed && (
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-              <button
-                onClick={() => handleRate("again")}
-                className="relative bg-white dark:bg-[#1e293b] border-[1.5px] border-[#fda4af] hover:-translate-y-0.5 rounded-[14px] py-3 px-2 text-center cursor-pointer transition shadow-xs"
-              >
-                <div className="text-[15px] font-extrabold text-[#e11d48]">Lại</div>
-                <div className="text-[11px] font-semibold text-[#64748b] dark:text-slate-400">
-                  {nextIntervals.again}
-                </div>
-              </button>
-              <button
-                onClick={() => handleRate("hard")}
-                className="relative bg-white dark:bg-[#1e293b] border-[1.5px] border-[#fdba74] hover:-translate-y-0.5 rounded-[14px] py-3 px-2 text-center cursor-pointer transition shadow-xs"
-              >
-                <div className="text-[15px] font-extrabold text-[#ea580c]">Khó</div>
-                <div className="text-[11px] font-semibold text-[#64748b] dark:text-slate-400">
-                  {nextIntervals.hard}
-                </div>
-              </button>
-              <button
-                onClick={() => handleRate("good")}
-                className="relative bg-white dark:bg-[#1e293b] border-[1.5px] border-[#5eead4] hover:-translate-y-0.5 rounded-[14px] py-3 px-2 text-center cursor-pointer transition shadow-xs"
-              >
-                <div className="text-[15px] font-extrabold text-[#0f766e] dark:text-teal-300">
-                  Tốt
-                </div>
-                <div className="text-[11px] font-semibold text-[#64748b] dark:text-slate-400">
-                  {nextIntervals.good}
-                </div>
-              </button>
-              <button
-                onClick={() => handleRate("easy")}
-                className="relative bg-white dark:bg-[#1e293b] border-[1.5px] border-[#93c5fd] hover:-translate-y-0.5 rounded-[14px] py-3 px-2 text-center cursor-pointer transition shadow-xs"
-              >
-                <div className="text-[15px] font-extrabold text-[#2563eb] dark:text-blue-400">
-                  Dễ
-                </div>
-                <div className="text-[11px] font-semibold text-[#64748b] dark:text-slate-400">
-                  {nextIntervals.easy}
-                </div>
-              </button>
+            <div className="sticky bottom-2 z-30 bg-white/95 dark:bg-[#0f172a]/95 backdrop-blur-md p-2 rounded-2xl border border-[#e2e8f0] dark:border-slate-700 shadow-lg sm:static sm:bg-transparent sm:backdrop-blur-none sm:p-0 sm:border-0 sm:shadow-none">
+              <div className="grid grid-cols-4 gap-1.5 sm:gap-2.5">
+                <button
+                  onClick={() => handleRate("again")}
+                  className="bg-white dark:bg-[#1e293b] border-[1.5px] border-[#fda4af] hover:-translate-y-0.5 rounded-xl sm:rounded-[14px] py-2 sm:py-3 px-1 sm:px-2 text-center cursor-pointer transition shadow-xs"
+                >
+                  <div className="text-xs sm:text-[15px] font-extrabold text-[#e11d48]">Lại</div>
+                  <div className="text-[10px] sm:text-[11px] font-semibold text-[#64748b] dark:text-slate-400 whitespace-nowrap">
+                    {nextIntervals.again}
+                  </div>
+                </button>
+                <button
+                  onClick={() => handleRate("hard")}
+                  className="bg-white dark:bg-[#1e293b] border-[1.5px] border-[#fdba74] hover:-translate-y-0.5 rounded-xl sm:rounded-[14px] py-2 sm:py-3 px-1 sm:px-2 text-center cursor-pointer transition shadow-xs"
+                >
+                  <div className="text-xs sm:text-[15px] font-extrabold text-[#ea580c]">Khó</div>
+                  <div className="text-[10px] sm:text-[11px] font-semibold text-[#64748b] dark:text-slate-400 whitespace-nowrap">
+                    {nextIntervals.hard}
+                  </div>
+                </button>
+                <button
+                  onClick={() => handleRate("good")}
+                  className="bg-white dark:bg-[#1e293b] border-[1.5px] border-[#5eead4] hover:-translate-y-0.5 rounded-xl sm:rounded-[14px] py-2 sm:py-3 px-1 sm:px-2 text-center cursor-pointer transition shadow-xs"
+                >
+                  <div className="text-xs sm:text-[15px] font-extrabold text-[#0f766e] dark:text-teal-300">
+                    Tốt
+                  </div>
+                  <div className="text-[10px] sm:text-[11px] font-semibold text-[#64748b] dark:text-slate-400 whitespace-nowrap">
+                    {nextIntervals.good}
+                  </div>
+                </button>
+                <button
+                  onClick={() => handleRate("easy")}
+                  className="bg-white dark:bg-[#1e293b] border-[1.5px] border-[#93c5fd] hover:-translate-y-0.5 rounded-xl sm:rounded-[14px] py-2 sm:py-3 px-1 sm:px-2 text-center cursor-pointer transition shadow-xs"
+                >
+                  <div className="text-xs sm:text-[15px] font-extrabold text-[#2563eb] dark:text-blue-400">
+                    Dễ
+                  </div>
+                  <div className="text-[10px] sm:text-[11px] font-semibold text-[#64748b] dark:text-slate-400 whitespace-nowrap">
+                    {nextIntervals.easy}
+                  </div>
+                </button>
+              </div>
             </div>
           )}
 

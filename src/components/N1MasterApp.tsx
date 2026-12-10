@@ -644,9 +644,6 @@ export default function N1MasterApp() {
                           })}
                         </div>
                       </div>
-                      <p className="text-xs text-[#667279] dark:text-slate-400">
-                        Học bằng Flashcard SRS lặp lại ngắt quãng kiểu Quizlet hoặc tra cứu chi tiết từng mẫu.
-                      </p>
                     </div>
                     <div className="inline-flex rounded-xl p-1 bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800">
                       <button
