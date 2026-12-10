@@ -1,45 +1,5011 @@
 [
   {
+    "id": 1,
+    "level": "N4",
+    "title": "Bài 1 (N4) — 忍者 (Ninja)",
+    "paragraphs": [
+      [
+        {
+          "text": "忍者は",
+          "meaning": "Ninja là",
+          "reading": "にんじゃは"
+        },
+        {
+          "text": "昔の"
+        },
+        {
+          "text": "スパイだ",
+          "meaning": "điệp viên thời xưa",
+          "reading": "すぱいだ"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "忍者",
+          "meaning": "Ninja",
+          "reading": "にんじゃ"
+        },
+        {
+          "text": "は厳しい"
+        },
+        {
+          "text": "訓練をしたから",
+          "meaning": "vì đã trải qua huấn luyện nghiêm khắc nên",
+          "reading": "くんれんをしたから"
+        },
+        {
+          "text": "、いろいろな"
+        },
+        {
+          "text": "ことができた",
+          "meaning": "đã có thể làm được (nhiều việc)",
+          "reading": "ことができた"
+        },
+        {
+          "text": "。スポーツの"
+        },
+        {
+          "text": "選手と同じだ",
+          "meaning": "giống như một vận động viên thể thao",
+          "reading": "せんしゅとおなじだ"
+        },
+        {
+          "text": "。とても速く歩いたり、走ったりする"
+        },
+        {
+          "text": "ことができた",
+          "meaning": "đã có thể (đi bộ, chạy rất nhanh)"
+        },
+        {
+          "text": "。高い壁を登る"
+        },
+        {
+          "text": "こと",
+          "meaning": "việc (leo bức tường cao)"
+        },
+        {
+          "text": "や長い時間水の中にいる"
+        },
+        {
+          "text": "こともできた",
+          "meaning": "cũng có thể làm được"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "目や耳が良かったから",
+          "meaning": "Vì mắt và tai rất tốt nên",
+          "reading": "めやみみがよかったから"
+        },
+        {
+          "text": "、遠い"
+        },
+        {
+          "text": "所がよく見えた",
+          "meaning": "có thể nhìn rõ tận nơi xa",
+          "reading": "ところがよくみえた"
+        },
+        {
+          "text": "。小さい"
+        },
+        {
+          "text": "音でもよく聞こえた",
+          "meaning": "ngay cả âm thanh nhỏ cũng nghe rất rõ",
+          "reading": "おとでもよくきこえた"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "映画やマンガ",
+          "meaning": "Phim ảnh và truyện tranh",
+          "reading": "えいがやまんが"
+        },
+        {
+          "text": "では"
+        },
+        {
+          "text": "ときどき",
+          "meaning": "thỉnh thoảng"
+        },
+        {
+          "text": "面白い"
+        },
+        {
+          "text": "間違いがある",
+          "meaning": "có những lỗi sai thú vị",
+          "reading": "まちがいがある"
+        },
+        {
+          "text": "。映画やマンガの"
+        },
+        {
+          "text": "忍者",
+          "meaning": "Ninja",
+          "reading": "にんじゃ"
+        },
+        {
+          "text": "は水の"
+        },
+        {
+          "text": "上を歩いたり",
+          "meaning": "đi trên mặt nước",
+          "reading": "うえをあるいたり"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "空を飛んだりしている",
+          "meaning": "hay bay trên bầu trời",
+          "reading": "そらをとんだりしている"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "でも",
+          "meaning": "Nhưng mà"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "実際は",
+          "meaning": "thực tế thì",
+          "reading": "じっさいは"
+        },
+        {
+          "text": "無理だ",
+          "meaning": "là điều không thể",
+          "reading": "むりだ"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "忍者",
+          "meaning": "Ninja"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "とても速く動いたり",
+          "meaning": "di chuyển rất nhanh",
+          "reading": "とてもはやくうごいたり"
+        },
+        {
+          "text": "、いろいろな"
+        },
+        {
+          "text": "道具を使ったりした",
+          "meaning": "hay sử dụng nhiều loại công cụ khác nhau",
+          "reading": "どうぐをつかったりした"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "それで",
+          "meaning": "Vì thế, đó là lý do"
+        },
+        {
+          "text": "、普通の人ができない"
+        },
+        {
+          "text": "ことができたのだ",
+          "meaning": "đã có thể làm được những điều đó",
+          "reading": "ことができたのだ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "滋賀県や三重県には昔",
+          "meaning": "Ở tỉnh Shiga và Mie ngày xưa",
+          "reading": "しがけんやみえけんにはむかし"
+        },
+        {
+          "text": "、忍者が住んでいた"
+        },
+        {
+          "text": "うちがある",
+          "meaning": "có ngôi nhà (nơi ninja từng sống)"
+        },
+        {
+          "text": "。うちの"
+        },
+        {
+          "text": "中には",
+          "meaning": "bên trong ngôi nhà thì",
+          "reading": "なかには"
+        },
+        {
+          "text": "いろいろおもしろい"
+        },
+        {
+          "text": "物がある",
+          "meaning": "có nhiều đồ vật thú vị",
+          "reading": "ものがある"
+        },
+        {
+          "text": "。部屋の壁の"
+        },
+        {
+          "text": "前に立つと",
+          "meaning": "Khi đứng trước bức tường trong phòng",
+          "reading": "まえにたつと"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "壁が回転して",
+          "meaning": "bức tường xoay lại và",
+          "reading": "かべがかいてんして"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "人が消える",
+          "meaning": "người biến mất",
+          "reading": "ひとがきえる"
+        },
+        {
+          "text": "。小さい秘密の"
+        },
+        {
+          "text": "部屋から",
+          "meaning": "từ căn phòng bí mật nhỏ",
+          "reading": "へやから"
+        },
+        {
+          "text": "隣や下の部屋の"
+        },
+        {
+          "text": "中が見られる",
+          "meaning": "có thể nhìn thấy bên trong (phòng bên cạnh và bên dưới)",
+          "reading": "なかがみられる"
+        },
+        {
+          "text": "。忍者が使ったいろいろな"
+        },
+        {
+          "text": "道具もある",
+          "meaning": "cũng có nhiều loại công cụ",
+          "reading": "どうぐもある"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "でも",
+          "meaning": "Nhưng mà"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "今",
+          "meaning": "bây giờ",
+          "reading": "いま"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "忍者には会えない",
+          "meaning": "không thể gặp được ninja nữa",
+          "reading": "にんじゃにはあえない"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "残念だ",
+          "meaning": "Thật đáng tiếc.",
+          "reading": "ざんねんだ"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "fullTranslation": "Ninja là điệp viên ngày xưa. Vì ninja đã trải qua quá trình huấn luyện nghiêm ngặt nên họ có thể làm được nhiều việc. Họ cũng giống như một vận động viên. Họ có thể đi bộ và chạy rất nhanh, leo lên tường cao và ở dưới nước trong thời gian dài. Vì có thị lực và thính giác tốt nên có thể nhìn xa và nghe rõ cả âm thanh nhỏ.\n\nTrong phim ảnh và manga đôi khi có những lỗi sai thú vị. Ninja trong phim và truyện tranh có thể đi trên mặt nước hay bay trên không trung, nhưng thực tế là không thể. Ninja di chuyển rất nhanh và sử dụng nhiều công cụ khác nhau, vì vậy họ làm được những điều người thường không làm được.\n\nỞ tỉnh Shiga và Mie có ngôi nhà ninja từng sống ngày xưa. Bên trong có nhiều đồ vật thú vị: đứng trước bức tường thì tường xoay và người biến mất; từ căn phòng bí mật nhỏ có thể nhìn vào phòng bên cạnh và bên dưới; còn có nhiều công cụ ninja đã dùng. Nhưng bây giờ không thể gặp Ninja nữa, thật đáng tiếc.",
+    "takeaway": "Khi đọc dịch nếu thấy động từ thì phải xác định người thực hiện hành động, nếu câu tiếng Nhật lược chủ ngữ thì tự bổ sung theo đối tượng xuất hiện trước đó trong bài."
+  },
+  {
+    "id": 2,
+    "level": "N4",
+    "title": "Bài 2 (N4) — Tiếng đàn Guitar trong công viên",
+    "paragraphs": [
+      [
+        {
+          "text": "半年前",
+          "meaning": "Nửa năm trước",
+          "reading": "はんとしまえ"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "私",
+          "meaning": "tôi",
+          "reading": "わたし"
+        },
+        {
+          "text": "は家族と一緒に住んでいた"
+        },
+        {
+          "text": "家を出て",
+          "meaning": "rời khỏi ngôi nhà (đã sống cùng gia đình)",
+          "reading": "いえをでて"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "アパートに引っ越しました",
+          "meaning": "chuyển đến một căn hộ chung cư",
+          "reading": "あぱーとにひっこしました"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "大学を卒業して会社に入ったのですが",
+          "meaning": "Tôi đã tốt nghiệp đại học và vào làm công ty, nhưng mà",
+          "reading": "だいがくをそつぎょうしてかいしゃにはいったのですが"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "家から遠かったです",
+          "meaning": "xa nhà quá",
+          "reading": "いえからとおかったです"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "引っ越ししてから",
+          "meaning": "Từ sau khi chuyển nhà",
+          "reading": "ひっこししてから"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "週末",
+          "meaning": "cuối tuần",
+          "reading": "しゅうまつ"
+        },
+        {
+          "text": "、近所にある広い"
+        },
+        {
+          "text": "公園へ散歩に行くようになりました",
+          "meaning": "tôi bắt đầu có thói quen đi dạo ở công viên rộng gần nhà",
+          "reading": "こうえんへさんぽにいくようになりました"
+        },
+        {
+          "text": "。季節の"
+        },
+        {
+          "text": "花を見たり",
+          "meaning": "ngắm hoa theo mùa",
+          "reading": "はなをみたり"
+        },
+        {
+          "text": "、公園の中の"
+        },
+        {
+          "text": "喫茶店でお茶を飲んだりして",
+          "meaning": "uống trà tại quán cà phê trong công viên",
+          "reading": "きっさてんでおちゃをのんだりして"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "一人で楽しみます",
+          "meaning": "tận hưởng một mình",
+          "reading": "ひとりでたのしみます"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "先週",
+          "meaning": "Tuần trước",
+          "reading": "せんしゅう"
+        },
+        {
+          "text": "、散歩をしている"
+        },
+        {
+          "text": "とき",
+          "meaning": "lúc (đang đi dạo)"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "音楽が聞こえてきました",
+          "meaning": "có tiếng nhạc vọng lại",
+          "reading": "おんがくがきこえてきました"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "最初は",
+          "meaning": "Lúc đầu thì",
+          "reading": "さいしょは"
+        },
+        {
+          "text": "、公園の放送だ"
+        },
+        {
+          "text": "と思いましたが",
+          "meaning": "tôi đã nghĩ là (tiếng loa phát thanh của công viên) nhưng",
+          "reading": "とおもいましたが"
+        },
+        {
+          "text": "、木の下で男の人がギターの練習をしている"
+        },
+        {
+          "text": "音でした",
+          "meaning": "hóa ra là âm thanh (một người đàn ông đang tập guitar)",
+          "reading": "おとでした"
+        },
+        {
+          "text": "。男の人の"
+        },
+        {
+          "text": "ギター",
+          "meaning": "tiếng đàn guitar"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "とても上手でした",
+          "meaning": "rất giỏi / rất hay",
+          "reading": "とてもじょうずでした"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "私",
+          "meaning": "Tôi"
+        },
+        {
+          "text": "は男の人の"
+        },
+        {
+          "text": "ギターを聞いて",
+          "meaning": "nghe tiếng guitar",
+          "reading": "ぎたーをきいて"
+        },
+        {
+          "text": "、自分のバイオリンの"
+        },
+        {
+          "text": "ことを思い出しました",
+          "meaning": "đã nhớ đến (cây đàn violin của mình)",
+          "reading": "ことをおもいだしました"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "私",
+          "meaning": "Tôi"
+        },
+        {
+          "text": "は子どもの"
+        },
+        {
+          "text": "ころから大学を卒業するまで",
+          "meaning": "từ hồi còn nhỏ cho đến khi tốt nghiệp đại học",
+          "reading": "ころからだいがくをそつぎょうするまで"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "家でよくバイオリンを弾いていました",
+          "meaning": "thường hay chơi violin ở nhà",
+          "reading": "いえでよくばいおりんをひいていました"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "でも",
+          "meaning": "Nhưng mà"
+        },
+        {
+          "text": "、今の"
+        },
+        {
+          "text": "アパートでは弾けません",
+          "meaning": "ở căn hộ hiện tại thì không thể chơi được",
+          "reading": "あぱーとではひけません"
+        },
+        {
+          "text": "。大きい"
+        },
+        {
+          "text": "音を出したら",
+          "meaning": "Nếu phát ra âm thanh lớn",
+          "reading": "おとをだしたら"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "近所の人に",
+          "meaning": "bởi hàng xóm",
+          "reading": "きんじょのひとに"
+        },
+        {
+          "text": "うるさいと"
+        },
+        {
+          "text": "思われたからです",
+          "meaning": "vì bị nghĩ là ồn ào.",
+          "reading": "おもわれたからです"
+        }
+      ]
+    ],
+    "fullTranslation": "Sáu tháng trước, tôi rời khỏi ngôi nhà sống cùng gia đình để chuyển đến một căn hộ. Sau khi tốt nghiệp đại học, tôi vào làm một công ty nhưng ở xa nhà. Từ sau khi chuyển nhà, cuối tuần tôi bắt đầu đi dạo ở công viên rộng gần khu phố, ngắm hoa theo mùa, uống trà ở quán cà phê trong công viên và tận hưởng một mình. Tuần trước khi đang đi dạo, tôi nghe thấy tiếng nhạc. Lúc đầu tôi tưởng là loa phát thanh của công viên, nhưng hóa ra là tiếng một người đàn ông đang tập guitar dưới gốc cây. Anh ấy chơi guitar rất giỏi.\n\nNghe tiếng guitar đó, tôi nhớ đến cây violin của mình. Từ nhỏ cho đến khi tốt nghiệp đại học, tôi thường chơi violin ở nhà. Nhưng ở căn hộ hiện tại thì không chơi được, vì nếu gây ra âm thanh lớn sẽ bị hàng xóm nghĩ là ồn ào."
+  },
+  {
+    "id": 3,
+    "level": "N4",
+    "title": "Bài 3 (N4) — Phong bì tranh",
+    "paragraphs": [
+      [
+        {
+          "text": "3歳になる私の"
+        },
+        {
+          "text": "娘",
+          "meaning": "con gái",
+          "reading": "むすめ"
+        },
+        {
+          "text": "は絵をかく"
+        },
+        {
+          "text": "のが大好きです",
+          "meaning": "rất thích việc ~",
+          "reading": "のがだいすきです"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "でも",
+          "meaning": "nhưng mà / tuy nhiên"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "私",
+          "meaning": "tôi",
+          "reading": "わたし"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "絵が上手ではないので",
+          "meaning": "vì không giỏi vẽ nên",
+          "reading": "えがじょうずではないので"
+        },
+        {
+          "text": "娘と一緒に絵をかいた"
+        },
+        {
+          "text": "ことはありません",
+          "meaning": "chưa từng làm ~"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "ですから",
+          "meaning": "chính vì vậy / do đó"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "娘",
+          "meaning": "con gái",
+          "reading": "むすめ"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "いつも一人で絵をかいています",
+          "meaning": "luôn vẽ tranh một mình",
+          "reading": "いつもひとりでえをかいています"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "先週",
+          "meaning": "tuần trước",
+          "reading": "せんしゅう"
+        },
+        {
+          "text": "、母がうちに来た"
+        },
+        {
+          "text": "とき",
+          "meaning": "khi / lúc"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "娘と絵をかいて遊んでくれました",
+          "meaning": "đã chơi và vẽ tranh cùng con gái tôi",
+          "reading": "むすめとえをかいてあそんでくれました"
+        },
+        {
+          "text": "。母と二人で絵をかいている"
+        },
+        {
+          "text": "娘",
+          "meaning": "con gái",
+          "reading": "むすめ"
+        },
+        {
+          "text": "は、"
+        },
+        {
+          "text": "いつもよりずっと楽しそうでした",
+          "meaning": "trông có vẻ vui hơn mọi khi rất nhiều",
+          "reading": "いつもよりずっとたのしそうでした"
+        },
+        {
+          "text": "。私も娘と一緒に絵をかいてあげたほうがいいかもしれないと考えていた"
+        },
+        {
+          "text": "とき",
+          "meaning": "khi / lúc"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "テレビで面白いものを見ました",
+          "meaning": "tôi đã nhìn thấy một thứ thú vị trên TV",
+          "reading": "テレビでおもしろいものをみました"
+        },
+        {
+          "text": "。「"
+        },
+        {
+          "text": "絵封筒",
+          "meaning": "phong bì tranh",
+          "reading": "えふうとう"
+        },
+        {
+          "text": "」"
+        },
+        {
+          "text": "です",
+          "meaning": "là ~"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "「絵封筒」",
+          "meaning": "phong bì tranh",
+          "reading": "えふうとう"
+        },
+        {
+          "text": "は、封筒にはった切手の"
+        },
+        {
+          "text": "周りに自分で絵をかいて作ります",
+          "meaning": "tự mình vẽ tranh xung quanh (con tem) để tạo thành",
+          "reading": "まわりにじぶんでえをかいてつくります"
+        },
+        {
+          "text": "。テレビで見た絵封筒の"
+        },
+        {
+          "text": "中には",
+          "meaning": "trong số đó / ở bên trong",
+          "reading": "なかには"
+        },
+        {
+          "text": "、とてもいいものがありました。鳥の絵の切手の"
+        },
+        {
+          "text": "周りに",
+          "meaning": "ở xung quanh",
+          "reading": "まわりに"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "木をかいたものです",
+          "meaning": "là bức vẽ cái cây",
+          "reading": "きをかいたものです"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "簡単にかいたものでしたが",
+          "meaning": "tuy chỉ là bức vẽ đơn giản nhưng",
+          "reading": "かんたんにかいたものでしたが"
+        },
+        {
+          "text": "、かわいい"
+        },
+        {
+          "text": "と思いました",
+          "meaning": "tôi đã nghĩ là / thấy là",
+          "reading": "とおもいました"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "絵封筒なら",
+          "meaning": "nếu là phong bì tranh thì",
+          "reading": "えふうとうなら"
+        },
+        {
+          "text": "、私にもできるかもしれない"
+        },
+        {
+          "text": "と思いました",
+          "meaning": "tôi đã nghĩ là",
+          "reading": "とおもいました"
+        },
+        {
+          "text": "。ちょうど、母に娘の写真を送ろう"
+        },
+        {
+          "text": "と思っていたので",
+          "meaning": "vì tôi đang định ~ nên",
+          "reading": "とおもっていたので"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "私もやってみました",
+          "meaning": "tôi cũng đã thử làm",
+          "reading": "わたしもやってみました"
+        },
+        {
+          "text": "。犬の絵の"
+        },
+        {
+          "text": "切手をはって",
+          "meaning": "dán con tem rồi",
+          "reading": "きってをはって"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "周りに草や太陽をかきました",
+          "meaning": "vẽ cỏ và mặt trời xung quanh",
+          "reading": "まわりにくさやたいようをかきました"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "けっこううまくできました",
+          "meaning": "đã làm được khá là tốt"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "娘",
+          "meaning": "con gái",
+          "reading": "むすめ"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "きっと喜んでくれるでしょう",
+          "meaning": "chắc chắn sẽ vui lắm đây",
+          "reading": "きっとよろこんでくれるでしょう"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "fullTranslation": "Con gái tôi 3 tuổi rất thích vẽ. Tuy nhiên, tôi không giỏi vẽ nên chưa bao giờ vẽ cùng con gái. Đó là lý do tại sao con gái tôi luôn tự vẽ một mình. Tuần trước, khi mẹ tôi đến nhà chúng tôi, mẹ và con gái tôi đã cùng nhau chơi và vẽ tranh. Con gái tôi vẽ tranh với mẹ tôi và có vẻ vui hơn bình thường. Khi tôi đang nghĩ có lẽ nên vẽ một bức tranh với con gái mình thì tôi nhìn thấy một điều thú vị trên TV. Đó là \"phong bì tranh\".\n\nPhong bì tranh được làm bằng cách tự mình vẽ hình xung quanh tem trên phong bì. Ở một số phong bì tranh tôi thấy trên TV có những cái rất đẹp. Xung quanh con tem hình một con chim thì có vẽ một cái cây. Đó là một bức vẽ đơn giản nhưng tôi thấy nó rất dễ thương. Nếu là phong bì tranh tôi nghĩ tôi có thể làm được. Vừa đúng lúc tôi định gửi ảnh của con gái tôi cho mẹ nên tôi quyết định thử làm. Tôi dán một con tem có hình một con chó trên đó và vẽ cỏ và mặt trời xung quanh nó. Tôi đã có thể làm khá tốt. Con gái tôi chắc chắn sẽ rất vui!."
+  },
+  {
+    "id": 4,
+    "level": "N3",
+    "title": "Bài 4 (N3) — Thể văn trong tiếng Nhật",
+    "paragraphs": [
+      [
+        {
+          "text": "私たち",
+          "meaning": "chúng ta",
+          "reading": "わたしたち"
+        },
+        {
+          "text": "は、いろいろな"
+        },
+        {
+          "text": "場面に合わせて服を着替える",
+          "meaning": "thay quần áo cho phù hợp với từng hoàn cảnh",
+          "reading": "ばめんにあわせてふくをきがえる"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "たとえば",
+          "meaning": "ví dụ như"
+        },
+        {
+          "text": "ふだんはＴシャツにジーンズの"
+        },
+        {
+          "text": "人も",
+          "meaning": "ngay cả những người ~ cũng",
+          "reading": "ひとも"
+        },
+        {
+          "text": "、パーティーの"
+        },
+        {
+          "text": "ときはスーツやきれいな服を着るのではないだろうか",
+          "meaning": "khi (có bữa tiệc) chẳng phải cũng mặc vest hay quần áo đẹp sao",
+          "reading": "ときはスーツやきれいなふくをきるのではないだろうか"
+        },
+        {
+          "text": "。言葉も同じで、それぞれの"
+        },
+        {
+          "text": "場面などによって使いわける",
+          "meaning": "phân biệt cách dùng tùy theo từng hoàn cảnh",
+          "reading": "ばめんなどによってつかいわける"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "たとえば",
+          "meaning": "ví dụ"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "日本語は",
+          "meaning": "tiếng Nhật thì",
+          "reading": "にほんごは"
+        },
+        {
+          "text": "、話す"
+        },
+        {
+          "text": "時と",
+          "meaning": "lúc (nói) và",
+          "reading": "ときと"
+        },
+        {
+          "text": "書く"
+        },
+        {
+          "text": "時で文体が違う",
+          "meaning": "lúc (viết) thì thể văn khác nhau",
+          "reading": "ときでぶんたいがちがう"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "また",
+          "meaning": "hơn nữa / ngoài ra"
+        },
+        {
+          "text": "、書き言葉の"
+        },
+        {
+          "text": "中には",
+          "meaning": "trong đó có",
+          "reading": "なかには"
+        },
+        {
+          "text": "「です・ます体」「だ体」「である体」などの"
+        },
+        {
+          "text": "文体がある",
+          "meaning": "có các thể văn (như ~)",
+          "reading": "ぶんたいがある"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "初級では",
+          "meaning": "ở trình độ sơ cấp thì",
+          "reading": "しょきゅうでは"
+        },
+        {
+          "text": "、話し言葉の"
+        },
+        {
+          "text": "日本語を中心に勉強してきた",
+          "meaning": "đã tập trung học tiếng Nhật (văn nói)",
+          "reading": "にほんごをちゅうしんにべんきょうしてきた"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "中級では",
+          "meaning": "ở trình độ trung cấp thì",
+          "reading": "ちゅうきゅうでは"
+        },
+        {
+          "text": "書き言葉を学ぶ"
+        },
+        {
+          "text": "ことも増えてくる。",
+          "meaning": "việc (học văn viết) cũng sẽ tăng lên",
+          "reading": "こともふえてくる"
+        },
+        {
+          "text": "「だ体」「である体」という"
+        },
+        {
+          "text": "文体も知っておけば",
+          "meaning": "nếu biết trước cả thể văn ~ thì",
+          "reading": "ぶんたいもしっておけば"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "文章が読みやすくなるだろう",
+          "meaning": "câu văn có lẽ sẽ trở nên dễ đọc hơn",
+          "reading": "ぶんしょうがよみやすくなるだろう"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "fullTranslation": "Chúng ta thay quần áo để phù hợp với nhiều hoàn cảnh. Ví dụ, thông thường thì người hay mặc áo phông với quần jeans, khi có bữa tiệc thì cũng mặc vest hay quần áo đẹp đúng không? Từ vựng cũng tương tự vậy, tùy vào từng trường hợp mà thay đổi cách dùng.\n\nVí dụ, trong tiếng Nhật, khi nói và khi viết thì thể văn sẽ khác nhau. Hơn nữa, văn viết có dùng các thể văn như thể-desu/masu, thể-da, thể-dearu. Ở mức sơ cấp thì chúng ta tập trung học theo văn nói của tiếng Nhật. Ở trung cấp việc học văn viết cũng sẽ tăng lên. Nếu hiểu về các thể văn như thể-da, thể-dearu thì sẽ dễ đọc hơn"
+  },
+  {
+    "id": 5,
+    "level": "N3",
+    "title": "Bài 5 (N3) — Một buổi sáng Chủ Nhật nhớ đời",
+    "paragraphs": [
+      [
+        {
+          "text": "今朝は最悪だった",
+          "meaning": "Sáng nay thật là tồi tệ",
+          "reading": "けさはさいあくだった"
+        },
+        {
+          "text": "。かけておいたはずの目覚まし"
+        },
+        {
+          "text": "時計が鳴らず",
+          "meaning": "đồng hồ không kêu",
+          "reading": "とけいがならず"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "1時間も寝坊をしてしまったのだ",
+          "meaning": "đã lỡ ngủ quên tận 1 tiếng đồng hồ",
+          "reading": "いちじかんもねぼうをしてしまったのだ"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "いつもは駅までウォーキングのつもりで30分歩いているのだが",
+          "meaning": "mọi khi tôi vẫn đi bộ 30 phút đến nhà ga coi như đi dạo nhưng mà",
+          "reading": "いつもはえきまでウォーキングのつもりでさんじゅっぷんあるいているのだが"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "もうそんな時間はない",
+          "meaning": "không còn thời gian như vậy nữa",
+          "reading": "もうそんなじかんはない"
+        },
+        {
+          "text": "。バスを使う"
+        },
+        {
+          "text": "ことにして",
+          "meaning": "quyết định (dùng xe buýt) rồi"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "バス停に並んだ",
+          "meaning": "xếp hàng ở trạm xe buýt",
+          "reading": "バスていにならんだ"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "しかし",
+          "meaning": "tuy nhiên / nhưng mà"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "今度はバスがなかなか来ない",
+          "meaning": "lần này xe buýt mãi không chịu đến",
+          "reading": "こんどはバスがなかなかこない"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "時刻表には",
+          "meaning": "trên bảng giờ tàu xe thì",
+          "reading": "じこくひょうには"
+        },
+        {
+          "text": "5分間隔"
+        },
+        {
+          "text": "と書いてあるのに",
+          "meaning": "rõ ràng ghi là ~ vậy mà",
+          "reading": "とかいてあるのに"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "なんと20分も待たされてしまった",
+          "meaning": "vậy mà tôi bị bắt chờ tận 20 phút",
+          "reading": "なんとにじゅっぷんもまたされてしまった"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "このままでは2時間近く遅刻してしまいそうだ",
+          "meaning": "cứ thế này thì có vẻ tôi sẽ đi muộn gần 2 tiếng mất",
+          "reading": "このままではにじかんちかくちこくしてしまいそうだ"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "この前上司から",
+          "meaning": "lần trước từ cấp trên",
+          "reading": "このまえじょうしから"
+        },
+        {
+          "text": "「余裕を持って来るように。」"
+        },
+        {
+          "text": "と言われたばかりなのに",
+          "meaning": "vừa mới bị nhắc là ~ vậy mà",
+          "reading": "といわれたばかりなのに"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "ちっとも進歩しない",
+          "meaning": "chẳng tiến bộ chút nào cả",
+          "reading": "ちっともしんぽしない"
+        },
+        {
+          "text": "。ああ、自分が怒られている"
+        },
+        {
+          "text": "様子が目に浮かぶ",
+          "meaning": "cảnh tượng (bị mắng) hiện lên rõ mồn một trong đầu",
+          "reading": "ようすがめにうかぶ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "駅で",
+          "meaning": "ở nhà ga",
+          "reading": "えきで"
+        },
+        {
+          "text": "大事な"
+        },
+        {
+          "text": "ことに気がついた",
+          "meaning": "nhận ra một điều (quan trọng)",
+          "reading": "ことにきがついた"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "今日は日曜日だったのだ",
+          "meaning": "hôm nay hóa ra là Chủ nhật",
+          "reading": "きょうはにちようびだったのだ"
+        },
+        {
+          "text": "。目覚まし時計が鳴らなかった"
+        },
+        {
+          "text": "のも",
+          "meaning": "việc ~ cũng"
+        },
+        {
+          "text": "、バスが平日の時刻表通りに来なかった"
+        },
+        {
+          "text": "のも",
+          "meaning": "việc ~ cũng"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "今日が日曜日だからだったのだ",
+          "meaning": "đều là bởi vì hôm nay là Chủ nhật",
+          "reading": "きょうがにちようびだからだったのだ"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "よかった",
+          "meaning": "may quá / mừng quá"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "怒られないで済む",
+          "meaning": "thoát khỏi việc bị mắng",
+          "reading": "おこられないですむ"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "しかし",
+          "meaning": "tuy nhiên / nhưng mà"
+        },
+        {
+          "text": "、ずいぶん無駄な"
+        },
+        {
+          "text": "心配をしてしまった",
+          "meaning": "đã lo lắng (vô ích) mất rồi",
+          "reading": "しんぱいをしてしまった"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "私",
+          "meaning": "tôi",
+          "reading": "わたし"
+        },
+        {
+          "text": "は得をしたような、損をしたような複雑な"
+        },
+        {
+          "text": "気持ちで家までの道を30分歩いて帰った",
+          "meaning": "với tâm trạng (phức tạp), đi bộ 30 phút trên con đường về nhà",
+          "reading": "きもちでいえまでのみちをさんじゅっぷんあるいてかえった"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "fullTranslation": "Sáng nay thật là tồi tệ. Đồng hồ báo thức mà tôi chắc chắn đã bật nó lại không kêu, thế là tôi ngủ quên tận 1 tiếng. Mọi khi tôi đi bộ 30 phút đến nhà ga như để đi dạo, nhưng hôm nay không còn thời gian như vậy nữa. Tôi quyết định đi xe buýt, và đứng xếp hàng tại điểm dừng xe. Nhưng mà lần này xe buýt mãi không đến. Thời khóa biểu ghi là cứ 5 phút có 1 chuyến, vậy mà tôi đã bị bắt chờ những 20 phút. Cứ thế này thì tôi sẽ muộn giờ gần 2 tiếng. Lúc trước cấp trên vừa mới nói: “Hãy đến trước giờ làm”, thế mà tôi chẳng tiến bộ gì cả. Ôi, tôi có thể dễ dàng tưởng tượng ra bộ dạng mình khi bị sếp mắng giận sẽ như thế nào.\n\nĐến nhà ga thì tôi nhận ra một điều quan trọng. Hôm nay là chủ nhật. Việc chuông đồng hồ báo thức không kêu hay xe buýt không đến theo thời khóa biểu thường ngày đều bởi vì hôm nay là chủ nhật. Mừng quá. Mọi chuyện kết thúc và tôi sẽ không bị sếp mắng. Nhưng đúng là tôi đã lo lắng vô ích. Tôi đi bộ 30 phút về nhà với tâm trạng rằng không hiểu là mình đã được lợi hay như là bị thiệt."
+  },
+  {
+    "id": 6,
+    "level": "N3",
+    "title": "Bài 6 (N3) — Tài nguyên và trình độ kỹ thuật của Nhật Bản",
+    "paragraphs": [
+      [
+        {
+          "text": "日本人はまじめでよく働く"
+        },
+        {
+          "text": "と言われる",
+          "meaning": "được nói là / người ta nói rằng",
+          "reading": "といわれる"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "そして日本の技術力",
+          "meaning": "Và trình độ kỹ thuật của Nhật Bản",
+          "reading": "そしてにほんのぎじゅつりょく"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "世界的にも高く評価されている",
+          "meaning": "cũng được đánh giá cao trên toàn thế giới",
+          "reading": "せかいてきにもたかくひょうかされている"
+        },
+        {
+          "text": "。まじめで高い技術力を持つようになった"
+        },
+        {
+          "text": "のはなぜだろう",
+          "meaning": "là tại sao nhỉ"
+        },
+        {
+          "text": "。それは日本の資源の"
+        },
+        {
+          "text": "少なさに関係がある",
+          "meaning": "có liên quan đến sự khan hiếm (tài nguyên)",
+          "reading": "すくなさにかんけいがある"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "日本は石油や鉄鉱石など製品の原材料となる"
+        },
+        {
+          "text": "資源が少ない",
+          "meaning": "ít tài nguyên",
+          "reading": "しげんがすくない"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "そのために",
+          "meaning": "vì thế / do đó"
+        },
+        {
+          "text": "原材料を輸出して利益を得る"
+        },
+        {
+          "text": "ことができないのだ",
+          "meaning": "không thể làm được việc ~"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "その代わりに海外からそれらを輸入し",
+          "meaning": "thay vào đó, nhập khẩu chúng từ nước ngoài",
+          "reading": "そのかわりにかいがいからそれらをゆにゅうし"
+        },
+        {
+          "text": "、自転車や電気製品などの"
+        },
+        {
+          "text": "製品を作り",
+          "meaning": "sản xuất ra các sản phẩm",
+          "reading": "せいひんをつくり"
+        },
+        {
+          "text": "、それを輸出する"
+        },
+        {
+          "text": "ことによって",
+          "meaning": "bằng cách ~ / thông qua việc ~"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "利益を得ている",
+          "meaning": "đang thu về lợi nhuận",
+          "reading": "りえきをえている"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "つまり",
+          "meaning": "tóm lại / nói cách khác"
+        },
+        {
+          "text": "、まじめに働き、技術力を高め、よい製品を作る"
+        },
+        {
+          "text": "こと",
+          "meaning": "việc ~"
+        },
+        {
+          "text": "が、日本が利益を得る"
+        },
+        {
+          "text": "ためには必要なのである。",
+          "meaning": "là điều cần thiết để (Nhật Bản thu lợi nhuận)",
+          "reading": "ためにはひつようなのである"
+        }
+      ],
+      [
+        {
+          "text": "資源が少ない"
+        },
+        {
+          "text": "こと",
+          "meaning": "việc ~"
+        },
+        {
+          "text": "は、"
+        },
+        {
+          "text": "国にとってはマイナスであるように見えるが",
+          "meaning": "tuy có vẻ là điểm bất lợi đối với một quốc gia nhưng",
+          "reading": "くににとってはマイナスであるようにみえるが"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "必ずしもそうとは言えない",
+          "meaning": "không nhất thiết có thể nói là như vậy",
+          "reading": "かならずしもそうとはいえない"
+        },
+        {
+          "text": "。日本においては、少ない資源のおかげでまじめな国民性が生まれ、高い技術力が育った"
+        },
+        {
+          "text": "とも言えるからだ",
+          "meaning": "vì cũng có thể nói rằng ~",
+          "reading": "ともいえるからだ"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "fullTranslation": "Người ta nói rằng người Nhật làm việc rất chăm chỉ. Hơn nữa, trình độ kỹ thuật của Nhật Bản cũng được đánh giá cao trên toàn thế giới. Tại sao họ lại vừa chăm chỉ vừa có được trình độ kỹ thuật cao như vậy? Điều đó có liên quan đến sự khan hiếm tài nguyên của Nhật Bản.\n\nNhật Bản thiếu tài nguyên làm nguyên liệu cho các sản phẩm như dầu mỏ hay quặng sắt. Vì thế không thể thu lợi nhuận từ việc xuất khẩu nguyên liệu. Thay vào đó họ thu lợi nhuận bằng việc nhập khẩu nguyên liệu từ nước ngoài, sản xuất các hàng hóa như ô tô hay đồ điện tử, sau đó xuất khẩu. Tóm lại, việc lao động chăm chỉ, nâng cao trình độ kỹ thuật, sản xuất các sản phẩm tốt là điều quan trọng để thu lợi nhuận về cho Nhật Bản.\n\nCó thể nhìn thấy việc thiếu hụt tài nguyên là điều khó khăn đối với mỗi quốc gia, nhưng không thể nói rằng điều này hoàn toàn là đúng. Vì có thể nói trong trường hợp của Nhật Bản, nhờ sự thiếu tài nguyên mà tính dân tộc chăm chỉ được sản sinh và trình độ kỹ thuật cao được phát triển."
+  },
+  {
+    "id": 7,
+    "level": "N3",
+    "title": "Bài 7 (N3) — Thú cưng như thành viên gia đình",
+    "paragraphs": [
+      [
+        {
+          "text": "犬、猫、小鳥など、"
+        },
+        {
+          "text": "ペットには",
+          "meaning": "thú cưng thì"
+        },
+        {
+          "text": "さまざまな"
+        },
+        {
+          "text": "種類があるが",
+          "meaning": "có nhiều chủng loại nhưng",
+          "reading": "しゅるいがあるが"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "今では",
+          "meaning": "ngày nay / bây giờ thì",
+          "reading": "いまでは"
+        },
+        {
+          "text": "家族の一員として扱われる"
+        },
+        {
+          "text": "ことが多い",
+          "meaning": "thường hay (được đối xử ~)",
+          "reading": "ことがおおい"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "たとえば",
+          "meaning": "ví dụ"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "以前、犬は家の外で飼われていたが",
+          "meaning": "trước đây, chó được nuôi ở bên ngoài nhà nhưng",
+          "reading": "いぜん、いぬはいえのそとでかわれていたが"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "今では",
+          "meaning": "bây giờ thì",
+          "reading": "いまでは"
+        },
+        {
+          "text": "家の中で飼われる"
+        },
+        {
+          "text": "ことが多くなった",
+          "meaning": "ngày càng trở nên nhiều hơn",
+          "reading": "ことがおおくなった"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "また",
+          "meaning": "hơn nữa / ngoài ra"
+        },
+        {
+          "text": "、寒いときは服を着せたり、おもちゃを買ってやったり、病気になれば病院に連れて行ったりと、"
+        },
+        {
+          "text": "子どものように大切にされるようになっている",
+          "meaning": "đã trở nên được yêu thương, trân trọng như trẻ con",
+          "reading": "こどものようにたいせつにされるようになっている"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "マンソンでも",
+          "meaning": "ngay cả ở chung cư cao cấp cũng"
+        },
+        {
+          "text": "ペットが飼える"
+        },
+        {
+          "text": "ところが人気だ",
+          "meaning": "những nơi (có thể nuôi thú cưng) rất được ưa chuộng",
+          "reading": "ところがにんきだ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "これが人間の子どもなら",
+          "meaning": "nếu đây là con cái của con người thì",
+          "reading": "これがにんげんのこどもなら"
+        },
+        {
+          "text": "、大きくなるにつれてだんだん親に反抗する"
+        },
+        {
+          "text": "こともあり",
+          "meaning": "cũng có lúc ~ và"
+        },
+        {
+          "text": "、親が思うように育たない"
+        },
+        {
+          "text": "こともある",
+          "meaning": "cũng có lúc ~"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "しかし",
+          "meaning": "tuy nhiên / thế nhưng"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "ペットはいつもでも",
+          "meaning": "thú cưng thì lúc nào cũng"
+        },
+        {
+          "text": "小さな子どものような"
+        },
+        {
+          "text": "純粋な心のままで",
+          "meaning": "vẫn giữ nguyên trái tim ngây thơ thuần khiết",
+          "reading": "じゅんすいなこころのままで"
+        },
+        {
+          "text": "、飼う"
+        },
+        {
+          "text": "人をしたってくる",
+          "meaning": "quấn quýt / yêu mến người (nuôi mình)",
+          "reading": "ひとをしたってくる"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "それ",
+          "meaning": "điều đó"
+        },
+        {
+          "text": "がかわいくてしかたがない"
+        },
+        {
+          "text": "存在になっているのではないだろうか",
+          "meaning": "chẳng phải đã trở thành một sự tồn tại (vô cùng đáng yêu) hay sao",
+          "reading": "そんざいになっているのではないだろうか"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "fullTranslation": "Các vật nuôi như chó, mèo, chim có nhiều chủng loại khác nhau nhưng ngày nay nhiều người đối xử với chúng như một thành viên trong gia đình. Ví dụ, trước đây chó được nuôi bên ngoài nhà, nhưng bây giờ chúng ngày càng được nuôi nhiều trong nhà. Hơn thế, ngày càng coi trọng chúng như trẻ con trong nhà, chúng được mặc quần áo khi lạnh, mua đồ chơi cho, nếu bị bệnh thì mang đến bệnh viện. Những khu chung cư cao cấp có thể nuôi vật nuôi cũng đang rất nổi tiếng.\n\nĐó là bởi nếu là một đứa trẻ thì khi lớn lên sẽ dần dần phản kháng lại cha mẹ, và không lớn lên theo suy nghĩ của bố mẹ. Thế nhưng, vật nuôi lại mãi luôn giữ một trái tim ngây thơ như của một đứa trẻ và luôn quấn quýt người chủ nuôi. Đó chẳng phải là một sự tồn tại rất dễ thương hay sao."
+  },
+  {
+    "id": 8,
+    "level": "N3",
+    "title": "Bài 8 (N3) — Nhường ghế trên tàu điện và xe buýt",
+    "paragraphs": [
+      [
+        {
+          "text": "電車やバスに乗っていると",
+          "meaning": "Khi đi tàu điện hay xe buýt thì",
+          "reading": "でんしゃやバスにのっていると"
+        },
+        {
+          "text": "、お年寄りや体の不自由な人に席を譲らない"
+        },
+        {
+          "text": "若者を見かけます",
+          "meaning": "bắt gặp những người trẻ tuổi",
+          "reading": "わかものをみかけます"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "しかし",
+          "meaning": "tuy nhiên"
+        },
+        {
+          "text": "、席を譲らない"
+        },
+        {
+          "text": "若者に聞いてみると",
+          "meaning": "khi thử hỏi những người trẻ tuổi",
+          "reading": "わかものにきいてみると"
+        },
+        {
+          "text": "、以前は譲ろうとしたことがあるが、断られてしまって、その後はもう譲ろうという気持ちをなくしてしまった"
+        },
+        {
+          "text": "という人も多いのです",
+          "meaning": "cũng có rất nhiều người nói rằng ~",
+          "reading": "というひともおおいのです"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "若い人にとって",
+          "meaning": "đối với những người trẻ tuổi",
+          "reading": "わかいひとにとって"
+        },
+        {
+          "text": "、知らない人に声をかける"
+        },
+        {
+          "text": "のは少し緊張します",
+          "meaning": "việc (bắt chuyện) sẽ có chút hồi hộp, căng thẳng",
+          "reading": "のはすこしきんちょうします"
+        },
+        {
+          "text": "。人に席を譲る"
+        },
+        {
+          "text": "の",
+          "meaning": "việc ~"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "少し勇気がいります",
+          "meaning": "cần có một chút can đảm",
+          "reading": "すこしゆうきがいります"
+        },
+        {
+          "text": "。「どうぞ」と声をかけた"
+        },
+        {
+          "text": "ときに",
+          "meaning": "khi / lúc"
+        },
+        {
+          "text": "、感謝の"
+        },
+        {
+          "text": "ことばと笑顔を返ってくれば",
+          "meaning": "nếu nhận lại được lời (cảm ơn) và nụ cười tươi",
+          "reading": "ことばとえがおをかえってくれば"
+        },
+        {
+          "text": "、次もまた譲ろう"
+        },
+        {
+          "text": "という気持ちになります。だから",
+          "meaning": "sẽ nảy sinh tâm trạng muốn (nhường ghế lần sau). Vì thế",
+          "reading": "というきもちになります。だから"
+        },
+        {
+          "text": "、もし席を譲られたら、「その必要はない」と思っても、素直に座り、笑って「ありがとう」と答えてあげてほしい"
+        },
+        {
+          "text": "と思います",
+          "meaning": "tôi nghĩ rằng / tôi mong rằng",
+          "reading": "とおもいます"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "fullTranslation": "Khi lên tàu điện hay xe buýt, có thể bắt gặp những người trẻ không nhường ghế ngồi cho người già hay người khuyết tật. Tuy nhiên, khi thử hỏi những người trẻ không nhường ghế, nhiều người nói rằng lúc đầu có ý định nhường ghế, song bị từ chối nên về sau không còn muốn nhường ghế nữa.\n\nĐối với những người trẻ tuổi, họ có chút hồi hộp khi bắt chuyện với người không quen biết. Việc nhường ghế cho người khác cần có 1 chút can đảm. Khi cất tiếng nói “xin mời”, nếu họ nhận được lời cảm ơn cùng vẻ mặt tươi cười, những lần sau họ sẽ tiếp tục có suy nghĩ nhường ghế cho người khác. Thế nên tôi mong rằng, nếu được nhường ghế, cho dù có nghĩ rằng “không cần thiết” thì bạn vẫn hãy thản nhiên ngồi xuống và mỉm cười đáp lại “cảm ơn”."
+  },
+  {
+    "id": 9,
+    "level": "N3",
+    "title": "Bài 9 (N3) — Hán tự thông dụng",
+    "paragraphs": [
+      [
+        {
+          "text": "漢字は5万字ほどもある"
+        },
+        {
+          "text": "と言われているが",
+          "meaning": "người ta nói rằng ~ nhưng",
+          "reading": "といわれているが"
+        },
+        {
+          "text": "、これを全部使う"
+        },
+        {
+          "text": "の",
+          "meaning": "việc ~"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "大変だ",
+          "meaning": "rất vất vả / khó khăn",
+          "reading": "たいへんだ"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "そこで",
+          "meaning": "chính vì thế / do đó"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "日本では1981年に",
+          "meaning": "ở Nhật Bản vào năm 1981",
+          "reading": "にほんではせんきゅうひゃくはちじゅういちねんに"
+        },
+        {
+          "text": "ふだん使う"
+        },
+        {
+          "text": "漢字を1945字に決め",
+          "meaning": "quy định chữ Hán là 1945 chữ",
+          "reading": "かんじをせんきゅうひゃくよんじゅうごじにきめ"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "これを常用漢字と呼んでいた",
+          "meaning": "gọi đây là Hán tự thông dụng (Joyo Kanji)",
+          "reading": "これをじょうようかんじとよんでいた"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "そして",
+          "meaning": "sau đó / và rồi"
+        },
+        {
+          "text": "、なるべくこの"
+        },
+        {
+          "text": "範囲で漢字を使うようにした",
+          "meaning": "cố gắng sử dụng chữ Hán trong phạm vi này",
+          "reading": "はんいでかんじをつかうようにした"
+        },
+        {
+          "text": "。この常用漢字の"
+        },
+        {
+          "text": "数",
+          "meaning": "số lượng",
+          "reading": "かず"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "2010年に1945字から2136字に増えた",
+          "meaning": "vào năm 2010 đã tăng từ 1945 chữ lên 2136 chữ",
+          "reading": "にせんじゅうねんにせんきゅうひゃくよんじゅうごじからにせんひゃくさんじゅうろくじにふえた"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "どうしてだろうか",
+          "meaning": "tại sao lại như vậy nhỉ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "それ",
+          "meaning": "điều đó"
+        },
+        {
+          "text": "は、パソコンや携帯電話などの情報機器の発達により、手で書くのが難しかった漢字が簡単に表記できるようになり、漢字の使用が増えた"
+        },
+        {
+          "text": "ためである",
+          "meaning": "là bởi vì ~"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "たとえば",
+          "meaning": "ví dụ"
+        },
+        {
+          "text": "、気分が沈んだ状態である「ゆううつ」ということばをメールで使う"
+        },
+        {
+          "text": "場合",
+          "meaning": "trường hợp",
+          "reading": "ばあい"
+        },
+        {
+          "text": "、「憂鬱」と漢字で表記する"
+        },
+        {
+          "text": "人が増えている",
+          "meaning": "số người (biểu thị bằng chữ Hán) đang tăng lên",
+          "reading": "ひとがふえている"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "この「憂鬱」",
+          "meaning": "chữ \"Ưu uất\" (buồn rầu) này",
+          "reading": "この「ゆううつ」"
+        },
+        {
+          "text": "は新しく常用漢字になった"
+        },
+        {
+          "text": "漢字である。",
+          "meaning": "là chữ Hán (mới trở thành Hán tự thông dụng)",
+          "reading": "かんじである"
+        }
+      ],
+      [
+        {
+          "text": "しかし、"
+        },
+        {
+          "text": "日本に外国人が増加して",
+          "meaning": "người nước ngoài ở Nhật Bản tăng lên và",
+          "reading": "にほんにがいこくじんがぞうかして"
+        },
+        {
+          "text": "、漢字が苦手な"
+        },
+        {
+          "text": "人もいるため",
+          "meaning": "vì cũng có những người (kém chữ Hán) nên",
+          "reading": "ひともいるため"
+        },
+        {
+          "text": "、常用漢字を減らすべきだという"
+        },
+        {
+          "text": "意見もある",
+          "meaning": "cũng có ý kiến cho rằng ~",
+          "reading": "いけんもある"
+        },
+        {
+          "text": "。どのような漢字表記がよいのか、いつどこでどんな表記を使うのがいいか、さまざまな"
+        },
+        {
+          "text": "点から考えていかなければならないだろう",
+          "meaning": "có lẽ cần phải xem xét, suy nghĩ từ nhiều góc độ khác nhau",
+          "reading": "てんからかんがえていかなければならないだろう"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "fullTranslation": "Người ta nói rằng Hán tự có khoảng 50000 chữ nhưng việc sử dụng hết số đó quả là vất vả. Chính vì thế, Năm 1981 ở Nhật Bản đã quy định 1945 chữ Hán thường dùng, và nó được gọi là những Hán tự thông dụng. Sau đó, cố gắng sử dụng Hán tự trong phạm vi này hết mức có thể. Đến năm 2010 số lượng Hán tự thông dụng tăng từ 1945 lên 2136 chữ. Tại sao vậy?\n\nĐó là do các loại máy móc thông tin như máy tính cá nhân hay điện thoại di động phát triển, những chữ Hán khó được viết bằng tay đã có thể biểu thị một cách dễ dàng, dẫn đến việc sử dụng Hán tự đã tăng lên. Ví dụ, trường hợp khi sử dụng trên email từ “ゆううつ- buồn rầu” là từ chỉ tâm trạng sụp đổ về tinh thần, số người biểu thị từ đó bằng chữ Hán 憂鬱 đang gia tăng. Và 憂鬱 đã trở thành một Hán tự thông dụng mới.\n\nTuy nhiên, vì số lượng người nước ngoài ở Nhật Bản đang tăng lên, số người kém về Hán tự cũng có, nên có ý kiến cho rằng nên giảm lượng Hán tự thông dụng. Cần phải xem xét từ nhiều điểm khác nhau như hiển thị những chữ Hán nào thì tốt, hay sử dụng những chữ đó khi nào, ở đâu và như thế nào?."
+  },
+  {
+    "id": 10,
+    "level": "N3",
+    "title": "Bài 10 (N3) — Dạy cho người khác là cách học tốt nhất",
+    "paragraphs": [
+      [
+        {
+          "text": "他人にわかるように教える"
+        },
+        {
+          "text": "ことは",
+          "meaning": "việc (dạy cho người khác hiểu)"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "実は大変むずかしい",
+          "meaning": "thực tế là vô cùng khó khăn",
+          "reading": "じつはたいへんむずかしい"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "自分がよくわかっていない",
+          "meaning": "bản thân mình không hiểu rõ",
+          "reading": "じぶんがよくわかっていない"
+        },
+        {
+          "text": "と相手にわからせる"
+        },
+        {
+          "text": "ことはできないからだ",
+          "meaning": "vì không thể làm được việc đó"
+        },
+        {
+          "text": "。「何かを学ぶもっともよい方法は、それを教えてみることだ」。"
+        },
+        {
+          "text": "こういった人がいるが",
+          "meaning": "có những người đã nói như thế này, nhưng/và",
+          "reading": "こういったひとがいるが"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "まさに至言（注）だろう",
+          "meaning": "quả đúng là lời chí lý (danh ngôn)",
+          "reading": "まさにしげんだろう"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "とすれば",
+          "meaning": "nếu như vậy thì"
+        },
+        {
+          "text": "、一見理解したようでいて実はまだあいまいさがのこっている―"
+        },
+        {
+          "text": "こんなときには",
+          "meaning": "vào những lúc như thế này thì"
+        },
+        {
+          "text": "、他人に教えようとする"
+        },
+        {
+          "text": "ことにより",
+          "meaning": "thông qua việc, nhờ vào việc"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "逆に",
+          "meaning": "ngược lại",
+          "reading": "ぎゃくに"
+        },
+        {
+          "text": "、自分の知識の"
+        },
+        {
+          "text": "不完全さに気づかせ",
+          "meaning": "khiến nhận ra sự chưa hoàn thiện, thiếu sót",
+          "reading": "ふかんぜんさにきづかせ"
+        },
+        {
+          "text": "、よく自分で考えなおしてみることを動機づける"
+        },
+        {
+          "text": "ことができるのだ",
+          "meaning": "có thể làm được"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "これ",
+          "meaning": "điều này"
+        },
+        {
+          "text": "は、知識を安定したものにする"
+        },
+        {
+          "text": "のに役立つ",
+          "meaning": "giúp ích cho việc",
+          "reading": "のにやくだつ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "（波多野誼余夫稲垣佳世子『知的好奇心』による）"
+        }
+      ]
+    ],
+    "glossary": [],
+    "fullTranslation": "Để dạy cho người khác hiểu được, thực tế là chuyện rất khó. Vì nếu bản thân không hiểu rõ vấn đề thì sẽ không thể khiến cho người khác hiểu được. Có những người đã nói như thế này \"Phương pháp để học một cái gì đó tốt, hãy thử dạy nó\", và họ đã làm theo như vậy. Thông qua việc dạy, vào những lúc ta vẫn còn những chỗ chỉ mới hiểu loáng thoáng mơ hồ thì nhờ vào việc cố gắng dạy cho người khác, ngược lại nó sẽ khiến bạn nhận ra được lỗi thiếu sót, lỗ hổng kiến thức của bản thân, và là động cơ khiến cho bạn thử suy nghĩ lại kĩ hơn. Cái này cũng sẽ giúp ích cho chúng ta trong việc củng cố kiến thức."
+  },
+  {
+    "id": 11,
+    "level": "N2",
+    "title": "Bài 11 (N2) — Có phải cái gì trong tầm mắt mình cũng có thể nhìn thấy?",
+    "paragraphs": [
+      [
+        {
+          "text": "私たち",
+          "meaning": "chúng ta",
+          "reading": "わたしたち"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "ふつう",
+          "meaning": "bình thường, thông thường"
+        },
+        {
+          "text": "、視野に入っているものはみんな見ている、"
+        },
+        {
+          "text": "と思いやすいのですが",
+          "meaning": "thường dễ nghĩ rằng... nhưng",
+          "reading": "とおもいやすいのですが"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "視野に入っていても注意していなければ見えないものです",
+          "meaning": "cho dù có lọt vào tầm mắt, nếu không chú ý thì cũng không thể nhìn thấy được",
+          "reading": "しやにはいっていても ちゅういしていなければ みえないものです"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "普通でもそうです",
+          "meaning": "thông thường cũng vậy",
+          "reading": "ふつうでもそうです"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "自分が足を怪我すると",
+          "meaning": "khi bản thân bị thương ở chân thì",
+          "reading": "じぶんがあしをけがすると"
+        },
+        {
+          "text": "、町の中には、足を怪我した人が思いの外に多い"
+        },
+        {
+          "text": "ことに気がつきます",
+          "meaning": "sẽ nhận ra rằng",
+          "reading": "ことにきがつきます"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "よく",
+          "meaning": "thường hay"
+        },
+        {
+          "text": "若者が電車に乗って老人に席を譲らない"
+        },
+        {
+          "text": "といいますが",
+          "meaning": "người ta thường nói rằng... nhưng"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "あれは",
+          "meaning": "cái đó là"
+        },
+        {
+          "text": "老人は網膜の上には貼っていても、意識のアンテナが働いていないのだ"
+        },
+        {
+          "text": "と思います",
+          "meaning": "tôi nghĩ rằng",
+          "reading": "とおもいます"
+        },
+        {
+          "text": "。若者には同世代の若者がよく目についた"
+        },
+        {
+          "text": "の",
+          "meaning": "việc (danh từ hóa)"
+        },
+        {
+          "text": "は、"
+        },
+        {
+          "text": "自分の経験からもわかります",
+          "meaning": "từ kinh nghiệm của bản thân tôi cũng hiểu được",
+          "reading": "じぶんのけいけんからもわかります"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "glossary": [],
+    "fullTranslation": "CÓ PHẢI CÁI GÌ TRONG TẦM MẮT MÌNH CŨNG CÓ THỂ NHÌN THẤY?\nChúng ta bình thường nghĩ rằng chúng ta sẽ nhìn thấy tất cả những gì đập vào mắt mình, Nhưng cho dù có lọt vào tầm mắt, mà không để ý thì cũng không thể thấy được. Thông thường cũng vậy, khi chân bị thương, thì ta sẽ nhận ra rằng trong thành phố có nhiều người bị thương hơn mình nghĩ. Chúng ta cũng hay nói rằng người trẻ khi đi xe điện thường không nhường ghế cho người già, nhưng tôi nghĩ rằng cái đó là vì cho dù người già có đập vào mắt đi chăng nữa thì ăng ten ý thức của người trẻ cũng không hoạt động. Từ kinh nghiệm của bản thân tôi hiểu được rằng đối với người trẻ, những thứ đập vào mắt họ thường sẽ là những người cùng trang lứa."
+  },
+  {
+    "id": 12,
+    "level": "N2",
+    "title": "Bài 12 (N2) — Nỗi sợ hãi và bất an là chiếc phanh xe của con người",
+    "paragraphs": [
+      [
+        {
+          "text": "恐れてはいけないとか、不安を持ってはいけないとか"
+        },
+        {
+          "text": "言われることがあるかもしれない",
+          "meaning": "có lẽ đôi khi chúng ta được/bị nói rằng",
+          "reading": "いわれることがあるかもしれない"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "しかし",
+          "meaning": "tuy nhiên, nhưng"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "恐怖や不安は",
+          "meaning": "nỗi sợ hãi và sự bất an thì",
+          "reading": "きょうふやふあんは"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "車にたとえればブレーキである",
+          "meaning": "nếu ví với một chiếc xe thì chính là phanh xe",
+          "reading": "くるまにたとえればブレーキである"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "車の安全にとって",
+          "meaning": "đối với sự an toàn của chiếc xe",
+          "reading": "くるまのあんぜんにとって"
+        },
+        {
+          "text": "重要な"
+        },
+        {
+          "text": "の",
+          "meaning": "điều, cái (danh từ hóa)"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "アクセルではなく",
+          "meaning": "không phải là chân ga mà"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "ブレーキなのだ",
+          "meaning": "chính là phanh xe"
+        },
+        {
+          "text": "。アクセルをふかしてスピードを出す"
+        },
+        {
+          "text": "ことより",
+          "meaning": "hơn là việc"
+        },
+        {
+          "text": "、危険を察知してブレーキをかけて止まったり、スピードを落としたりする"
+        },
+        {
+          "text": "ことで事故は防げる",
+          "meaning": "bằng việc đó có thể phòng ngừa được tai nạn",
+          "reading": "ことでじこはふせげる"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "その意味で",
+          "meaning": "với ý nghĩa đó",
+          "reading": "そのいみで"
+        },
+        {
+          "text": "、ブレーキのない車を走らせる"
+        },
+        {
+          "text": "ことはできないのだ",
+          "meaning": "không thể làm được việc đó"
+        },
+        {
+          "text": "。われわれ人間も恐怖や不安という名のブレーキを使って、自分たちの安全に役立てる"
+        },
+        {
+          "text": "ことが大切だ",
+          "meaning": "việc... là rất quan trọng",
+          "reading": "ことがたいせつだ"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "glossary": [],
+    "fullTranslation": "Có lẽ chúng ta thường được nói rằng \"Ko được sợ hãi, không được mang trong mình sự bất an\", nhưng ví dụ như là một chiếc xe, thì sự sợ hãi và bất an đó lại chính là phanh xe. Đối với sự an toàn của xe, điều quan trọng nhất không phải chân ga mà chính là cái phanh xe. Nhờ vào việc nhận thức được sự nguy hiểm mà giảm tốc độ, phanh xe dừng lại sẽ phòng ngừa được những tai nạn hơn việc đạp chân ga tăng tốc. Với ý nghĩa đó, chúng ta không thể chạy một cái xe mà không có phanh. Việc chúng ta sử dụng cái phanh - thứ được coi như bất an và sự sợ hãi cũng rất quan trọng, có ích trong việc an toàn cho bản thân."
+  },
+  {
+    "id": 13,
+    "level": "N2",
+    "title": "Bài 13 (N2) — Khi yêu có nên đọc sách?",
+    "paragraphs": [
+      [
+        {
+          "text": "もしただいま大恋愛の"
+        },
+        {
+          "text": "最中だったら",
+          "meaning": "nếu đang ở giữa lúc (yêu nồng cháy)",
+          "reading": "さいちゅうだったら"
+        },
+        {
+          "text": "、本など読む"
+        },
+        {
+          "text": "ことをおすすめしない",
+          "meaning": "tôi không khuyến khích việc"
+        },
+        {
+          "text": "。とくに恋愛小説など、"
+        },
+        {
+          "text": "間違っても読んじゃいけない",
+          "meaning": "dù có nhầm lẫn thế nào cũng tuyệt đối không được đọc",
+          "reading": "まちがってもよんじゃいけない"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "たとえ",
+          "meaning": "cho dù, giả sử"
+        },
+        {
+          "text": "バルザックの『谷間のゆり』のような純愛小説の"
+        },
+        {
+          "text": "傑作をもってきても",
+          "meaning": "cho dù có mang đến kiệt tác",
+          "reading": "けっさくをもってきても"
+        },
+        {
+          "text": "、トルストイの『アンナ・カレーニナ』のような不倫小説の"
+        },
+        {
+          "text": "傑作をもってきても",
+          "meaning": "cho dù có mang đến kiệt tác",
+          "reading": "けっさくをもってきても"
+        },
+        {
+          "text": "、あなたが現に夢中でうちこんでいる恋愛の生々しい"
+        },
+        {
+          "text": "体験に比べたら",
+          "meaning": "nếu so sánh với trải nghiệm",
+          "reading": "たいけんにくらべたら"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "色あせてしまうにちがいないからだ",
+          "meaning": "bởi vì chắc chắn sẽ trở nên mờ nhạt đi",
+          "reading": "いろあせてしまうにちがいないからだ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "また",
+          "meaning": "hơn nữa, ngoài ra"
+        },
+        {
+          "text": "恋愛中の相手の"
+        },
+        {
+          "text": "恋人に",
+          "meaning": "với người yêu",
+          "reading": "こいびとに"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "本の話など仕掛けてはいけない",
+          "meaning": "không nên khơi mào những chuyện sách vở",
+          "reading": "ほんのはなしなどしかけてはいけない"
+        },
+        {
+          "text": "。たとえば遊園地に行って黙って恋人とジェット・コースターに乗って遊ぶ"
+        },
+        {
+          "text": "ことに比べたら",
+          "meaning": "nếu so với việc",
+          "reading": "ことにくらべたら"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "ずっと不毛なお喋りにすぎないからだ",
+          "meaning": "bởi vì chỉ là cuộc tán gẫu vô bổ, khô khan hơn nhiều mà thôi",
+          "reading": "ずっとふもうなおしゃべりにすぎないからだ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "だが",
+          "meaning": "tuy nhiên, nhưng mà"
+        },
+        {
+          "text": "、おなじ本を読む"
+        },
+        {
+          "text": "ことでも",
+          "meaning": "cho dù là việc"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "おなじ本の話でもいいからやってみたほうがいい",
+          "meaning": "chuyện về cùng một cuốn sách cũng được, nên thử làm xem",
+          "reading": "おなじほんのはなしでもいいからやってみたほうがいい"
+        },
+        {
+          "text": "。もしも恋愛が峠をこえたと思えたり、これは失敗だったと思えたりした"
+        },
+        {
+          "text": "ときには",
+          "meaning": "vào những lúc"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "本には",
+          "meaning": "trong sách thì",
+          "reading": "ほんには"
+        },
+        {
+          "text": "恋愛の終わりや失恋の辛さを、もとに返す"
+        },
+        {
+          "text": "力はないが",
+          "meaning": "không có năng lực/sức mạnh... nhưng",
+          "reading": "ちからはないが"
+        },
+        {
+          "text": "、あなたの恋愛の終わりや失恋をもう一度、あなたが体験したよりもっとおおきく、もっと深く体験させてくれる"
+        },
+        {
+          "text": "力があるからだ",
+          "meaning": "bởi vì có năng lực/sức mạnh",
+          "reading": "ちからがあるからだ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "（吉本隆明 『読書の方法 なにを、どう読むか』 光文社）"
+        }
+      ]
+    ],
+    "glossary": [],
+    "fullTranslation": "KHI YÊU CÓ NÊN ĐỌC SÁCH\nNếu như bây giờ bạn đang yêu nồng cháy tôi không khuyến khích bạn đọc sách. Đặc biệt là tiểu thuyết tình yêu, cho dù có sai đi chăng nữa cũng không được đọc. Ví dụ, cho dù bạn có sở hữu kiệt tác tiểu thuyết tình yêu thuần khiết giống như là Tanima Yuri của Balzac hay dù có kiệt tác tiểu thuyết về tình yêu bất luân giống như là Anna Karenina của Tolstoy thì so với trải nghiệm của của bạn đang trong lúc say đắm thì chắc chắn mấy cái trong sách đó sẽ mờ nhạt.\nHơn nữa, bạn không nên áp những thứ trong sách vào người mình đang yêu. Ví dụ khi so với việc bạn có im lặng đi chơi cùng người yêu hay lên tàu lượn cao tốc đi chăng nữa thì trong sách đó chỉ điều hão huyền, khô khan mà thôi.\nTuy nhiên, cho dù là việc bạn sách hay áp những câu chuyện giống nhau cũng nên thử làm nếu như khi bạn đang suy nghĩ tình yêu bị phai nhạt hay là thất bại trong tình yêu.\nTrong sách không có năng lực trả lại đau khổ hay thất bại trong tình yêu nhưng có năng lực làm cho bạn trải nghiệm sâu sắc hơn một lần nữa cái thất bại mà bạn đã trải qua."
+  },
+  {
+    "id": 14,
+    "level": "N2",
+    "title": "Bài 14 (N2) — Đối diện với cảm xúc của chính mình khi quyết định",
+    "paragraphs": [
+      [
+        {
+          "text": "人生には",
+          "meaning": "trong cuộc đời thì",
+          "reading": "じんせいには"
+        },
+        {
+          "text": "重大な決断をしなければならない"
+        },
+        {
+          "text": "時がある",
+          "meaning": "có những lúc",
+          "reading": "ときがある"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "そんな時に",
+          "meaning": "vào những lúc như thế",
+          "reading": "そんなときに"
+        },
+        {
+          "text": "一番やってはならない"
+        },
+        {
+          "text": "の",
+          "meaning": "điều, việc (danh từ hóa)"
+        },
+        {
+          "text": "は、周りの意見に流されてしまう"
+        },
+        {
+          "text": "ことだ",
+          "meaning": "là việc"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "もちろん",
+          "meaning": "đương nhiên, tất nhiên"
+        },
+        {
+          "text": "信頼できる人たちにアドバイスを求める"
+        },
+        {
+          "text": "の",
+          "meaning": "việc (danh từ hóa)"
+        },
+        {
+          "text": "は、悪い"
+        },
+        {
+          "text": "ことではない",
+          "meaning": "không phải là việc (xấu)"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "しかし",
+          "meaning": "tuy nhiên"
+        },
+        {
+          "text": "何よりも大切にしなければいけない"
+        },
+        {
+          "text": "の",
+          "meaning": "điều, cái (danh từ hóa)"
+        },
+        {
+          "text": "は、まずはしっかりと自分の気持ちと向き合う"
+        },
+        {
+          "text": "ことだ",
+          "meaning": "là việc"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "自分が何をしたいのか",
+          "meaning": "bản thân mình muốn làm gì",
+          "reading": "じぶんがなにをしたいのか"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "どうなりたいのか",
+          "meaning": "muốn trở nên như thế nào"
+        },
+        {
+          "text": "。新しい"
+        },
+        {
+          "text": "アクションを出すには",
+          "meaning": "để đưa ra hành động mới thì",
+          "reading": "アクションをだすには"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "まずしっかりと自分の気持ちを確認しなければならない",
+          "meaning": "trước tiên phải xác nhận thật chắc chắn cảm xúc/tâm trạng của chính mình",
+          "reading": "まずしっかりとじぶんのきもちをかくにんしなければならない"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "glossary": [],
+    "fullTranslation": "Trong cuộc đời con người sẽ có những lúc phải đưa ra những quyết định quan trọng. Những lúc như thế cái đầu tiên không được làm là bị cuốn đi bởi những ý kiến xung quanh. Đương nhiên, việc yêu cầu những lời khuyên từ những người đáng tin tưởng không phải là việc xấu. Tuy nhiên, cái phải trân trọng hơn cả trước hết là việc đối diện với chính cảm xúc của mình. Bản thân mình muốn làm gì, muốn trở nên như thế nào? Để đưa ra được những hành động mới thì trước tiên phải chắc chắn, xác định lại tâm trạng của chính mình."
+  },
+  {
+    "id": 15,
+    "level": "N2",
+    "title": "Bài 15 (N2) — Điều mà chú mèo con dạy cho tôi",
+    "paragraphs": [
+      [
+        {
+          "text": "以前",
+          "meaning": "trước đây",
+          "reading": "いぜん"
+        },
+        {
+          "text": "、猫の雑誌で読者の人の"
+        },
+        {
+          "text": "投稿を読んではっとさせられたことがある",
+          "meaning": "đã từng đọc bài đăng và bị làm cho giật mình / sực tỉnh",
+          "reading": "とうこうをよんではっとさせられたことがある"
+        },
+        {
+          "text": "。子育てが一段落したという投稿者の"
+        },
+        {
+          "text": "女性",
+          "meaning": "người phụ nữ",
+          "reading": "じょせい"
+        },
+        {
+          "text": "は、"
+        },
+        {
+          "text": "日々猫に癒されているそうなのだが",
+          "meaning": "nghe nói mỗi ngày đều được chú mèo chữa lành, nhưng",
+          "reading": "ひびねこにいやされているそうなのだが"
+        },
+        {
+          "text": "、猫がご飯を食べたりした"
+        },
+        {
+          "text": "だけで",
+          "meaning": "chỉ bằng việc, chỉ cần"
+        },
+        {
+          "text": "「たくさん食べて偉いね」など"
+        },
+        {
+          "text": "と褒めちぎっているのだという",
+          "meaning": "nghe nói là khen lấy khen để rằng",
+          "reading": "とほめちぎっているのだという"
+        },
+        {
+          "text": "。そんな自分の"
+        },
+        {
+          "text": "行動から",
+          "meaning": "từ hành động (của bản thân)",
+          "reading": "こうどうから"
+        },
+        {
+          "text": "、「自分の子供にも口うるさいことばかり言わずに、もっと優しく接して褒めてやればよかった」"
+        },
+        {
+          "text": "と①振り返っていたのだが",
+          "meaning": "bà ấy đã tự nhìn nhận lại như thế, nhưng",
+          "reading": "とふりかえっていたのだが"
+        },
+        {
+          "text": "、子供のいない"
+        },
+        {
+          "text": "私にもその言葉",
+          "meaning": "đối với người không có con như tôi thì lời nói ấy cũng",
+          "reading": "わたしにもそのことば"
+        },
+        {
+          "text": "は心に染み入る"
+        },
+        {
+          "text": "ものだった",
+          "meaning": "là thứ (như ngấm vào tim)"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "子供に限らず",
+          "meaning": "không chỉ riêng trẻ con",
+          "reading": "こどもにかぎらず"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "家族や友人や恋人に私たちは様々な期待をし",
+          "meaning": "chúng ta đặt rất nhiều kỳ vọng vào gia đình, bạn bè hay người yêu, và",
+          "reading": "かぞくやゆうじんやこいびとにわたしたちはさまざまなきたいをし"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "時に",
+          "meaning": "đôi khi",
+          "reading": "ときに"
+        },
+        {
+          "text": "「本人のため」という理由から厳しい態度を取る"
+        },
+        {
+          "text": "ことがある",
+          "meaning": "có khi, đôi khi"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "特に「親」という立場であれば",
+          "meaning": "đặc biệt là nếu đứng ở lập trường làm \"bố mẹ\" thì",
+          "reading": "とくに「おや」というたちばであれば"
+        },
+        {
+          "text": "、子供を自立した大人にしなければ、という"
+        },
+        {
+          "text": "プレッシャーからどうしても厳しくなってしまうだろう",
+          "meaning": "từ áp lực đó thì dẫu thế nào cũng sẽ trở nên nghiêm khắc thôi",
+          "reading": "プレッシャーからどうしてもきびしくなってしまうだろう"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "しかし",
+          "meaning": "tuy nhiên"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "それ",
+          "meaning": "điều đó"
+        },
+        {
+          "text": "は時に"
+        },
+        {
+          "text": "本人を必要以上に追い詰め",
+          "meaning": "dồn ép đối phương quá mức cần thiết",
+          "reading": "ほんにんをひつよういじょうにおいつめ"
+        },
+        {
+          "text": "、最低限の"
+        },
+        {
+          "text": "「自信」すら奪ってしまうこともある",
+          "meaning": "đôi khi cướp đi cả \"sự tự tin\" (tối thiểu)",
+          "reading": "「じしん」すらうばってしまうこともある"
+        },
+        {
+          "text": "。（中略）"
+        }
+      ],
+      [
+        {
+          "text": "だからといって",
+          "meaning": "mặc dù nói vậy nhưng / không phải vì thế mà"
+        },
+        {
+          "text": "②毎日本当に食べて寝て遊んでばかり"
+        },
+        {
+          "text": "いられても困るといえば困る",
+          "meaning": "nếu cứ như vậy mãi thì nói là lo lắng/phiền lòng cũng đúng là đáng lo thật",
+          "reading": "いられてもこまるといえばこまる"
+        },
+        {
+          "text": "が、"
+        },
+        {
+          "text": "基本的には元気でいてくれたらそれでokな気がする",
+          "meaning": "về cơ bản chỉ cần họ sống khỏe mạnh thì cảm thấy thế là ổn rồi",
+          "reading": "きほんてきにはげんきでいてくれたらそれでokなきがする"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "（雨宮処凛「子猫が教えてくれたこと」『ビッグイシュー日本版156』ビッグイシュー）"
+        }
+      ]
+    ],
+    "glossary": [],
+    "fullTranslation": "Trước đây, tôi đã từng đọc bài đăng của độc giả trên tạp chí Mèo và bị làm cho giật mình. Người phụ nữ đăng bài là người đã kết thúc việc nuôi dạy con cái, nghe nói mỗi ngày đều được chữa lành nhờ con mèo và chỉ bằng việc con mèo ăn thôi mà bà ấy cũng khen nấy khen để là \"ăn nhiều vậy, giỏi quá\". Từ những hành động như thế của bản thân, bà ấy đã tự nhìn nhận lại \"đối với những đứa con của, nếu không chỉ toàn nói mấy câu ồn ào mà dịu dàng hơn khi tiếp xúc với chúng và khen chúng thì thật tốt”, đối với người không có con như tôi thì lời nói ấy như ngấm vào tim.\nKhông chỉ trẻ con mà chúng ta còn kỳ vọng rất nhiều vào gia đình, bè bạn, người yêu . Đôi khi từ cái lí do \"vì bản thân người đó\" mà có thái độ nghiêm khắc. Đặc biệt là nếu đứng trên cái lập trường gọi là \"bố mẹ\", từ cái áp lực tâm lý là phải khiến con mình phải người lớn tự lập thì dẫu thế nào cũng trở nên nghiêm khắc . Tuy nhiên, điều đó đôi khi sẽ dồn ép con trẻ quá mức cần thiết và cướp đi sự tự tin tối thiểu con trẻ.\nMặc dù vậy, Nếu mỗi ngày bọn trẻ chỉ toàn có ăn rồi ngủ, chơi thôi thì nếu nói là lo lắng thì những người làm bố mẹ cũng đáng lo thật đấy, nhưng mà về cơ bản thì chỉ cần chúng sống khỏe mạnh thì tôi cũng thấy an tâm rồi."
+  },
+  {
+    "id": 16,
+    "level": "N2",
+    "title": "Bài 16 (N2) — Sự khác biệt về học lực và sự tự tin",
+    "paragraphs": [
+      [
+        {
+          "text": "私がやっている企業研修の"
+        },
+        {
+          "text": "現場で",
+          "meaning": "tại hiện trường / nơi làm việc",
+          "reading": "げんばで"
+        },
+        {
+          "text": "、学歴で差が出る瞬間に出くわす"
+        },
+        {
+          "text": "ことがある",
+          "meaning": "có khi, thường hay (bắt gặp)"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "それ",
+          "meaning": "nó, điều đó"
+        },
+        {
+          "text": "は、能力の"
+        },
+        {
+          "text": "差ではない",
+          "meaning": "không phải là sự khác biệt",
+          "reading": "さではない"
+        },
+        {
+          "text": "。どの時点で「あっ、オレにはできない」とあきらめるか"
+        },
+        {
+          "text": "の差だ",
+          "meaning": "là sự khác biệt về",
+          "reading": "のさだ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "高学歴の者がえてして優秀な成績を収める"
+        },
+        {
+          "text": "の",
+          "meaning": "việc (danh từ hóa)"
+        },
+        {
+          "text": "は、その人の能力が高い"
+        },
+        {
+          "text": "と言うよりも",
+          "meaning": "hơn là nói rằng",
+          "reading": "というよりも"
+        },
+        {
+          "text": "、その成長過程の中で「やればできる」「私にわからないはずはない」という"
+        },
+        {
+          "text": "自信が身についているからだ",
+          "meaning": "bởi vì đã hình thành / có được sự tự tin",
+          "reading": "じしんがみについているからだ"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "この自信",
+          "meaning": "sự tự tin này",
+          "reading": "このじしん"
+        },
+        {
+          "text": "は、過去の"
+        },
+        {
+          "text": "成功体験に裏打ちされている",
+          "meaning": "được hậu thuẫn / chứng minh bởi những trải nghiệm thành công",
+          "reading": "せいこうたいけんにうらうちされている"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "（辛淑玉『怒りの方法』による）"
+        }
+      ]
+    ],
+    "glossary": [],
+    "fullTranslation": "Ở công ty tôi đang thực tập, tôi thường bắt gặp những khoảnh khắc cách biệt về học lực. Nó không phải là cách biệt về năng lực, mà cách biệt trong ý chí ở lúc như thế nào thì sẽ bỏ cuộc \"ui, cái này thì tôi không thể đâu\".\nViệc mà những người có thành tích học tập cao thu lại được những thành tích ưu tú thì không phải năng lực của người đó cao, mà là vì họ có sự tự tin trong cái quá trình trưởng thành đó rằng \"Nếu làm, thì sẽ được thôi\" hoặc \"Nếu là mình thì không thể không biết được\". Sự tự tin này, đã được chứng minh trong những trải nghiệm thành công trong quá khứ."
+  },
+  {
+    "id": 17,
+    "level": "N2",
+    "title": "Bài 17 (N2) — Vai trò của bố và mẹ trong việc nuôi dạy con",
+    "paragraphs": [
+      [
+        {
+          "text": "子供たち",
+          "meaning": "bọn trẻ / con cái",
+          "reading": "こどもたち"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "よく",
+          "meaning": "thường hay"
+        },
+        {
+          "text": "「お父さんよりお母さんのほうがこわい」と"
+        },
+        {
+          "text": "言いますね",
+          "meaning": "nói vậy nhỉ",
+          "reading": "いいますね"
+        },
+        {
+          "text": "。「お母さんは叱る人」という"
+        },
+        {
+          "text": "イメージ",
+          "meaning": "hình tượng / hình ảnh"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "一般的になっているんじゃないでしょうか",
+          "meaning": "chẳng phải đã trở nên phổ biến hay sao",
+          "reading": "いっぱんてきになっているんじゃないでしょうか"
+        },
+        {
+          "text": "。父親が外に出て働いている"
+        },
+        {
+          "text": "場合",
+          "meaning": "trường hợp",
+          "reading": "ばあい"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "どうしても",
+          "meaning": "dù thế nào cũng / kiểu gì cũng"
+        },
+        {
+          "text": "母親のほうが子供と接する"
+        },
+        {
+          "text": "時間が長くなります",
+          "meaning": "thời gian trở nên dài hơn",
+          "reading": "じかんがながくなります"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "だから",
+          "meaning": "vì vậy / do đó"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "母親に",
+          "meaning": "về phía người mẹ",
+          "reading": "ははおやに"
+        },
+        {
+          "text": "叱る"
+        },
+        {
+          "text": "役割がまわってきやすいのです",
+          "meaning": "vai trò dễ rơi vào / xoay quanh",
+          "reading": "やくわりがまわってきやすいのです"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "それに",
+          "meaning": "thêm vào đó"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "父親はあまり子供と一緒にいられない",
+          "meaning": "người bố ít khi có thể ở cùng con cái",
+          "reading": "ちちおやはあまりこどもといっしょにいられない"
+        },
+        {
+          "text": "ので、「子供に嫌われたくない」という"
+        },
+        {
+          "text": "気持ちが強くなります",
+          "meaning": "cảm xúc trở nên mạnh mẽ hơn",
+          "reading": "きもちがつよくなります"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "それで、あまり叱ろうとしないのです",
+          "meaning": "vì thế mà chẳng có ý định la mắng",
+          "reading": "それで、あまりしかろうとしないのです"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "いつも叱ってばかりでは、母親は子育てが嫌になってしまいます",
+          "meaning": "nếu lúc nào cũng chỉ la mắng thì người mẹ sẽ trở nên chán ghét việc nuôi dạy con",
+          "reading": "いつもしかってばかりでは、ははおやはこそだてがいやになってしまいます"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "ある専門家",
+          "meaning": "một chuyên gia nào đó",
+          "reading": "あるせんもんか"
+        },
+        {
+          "text": "は、母親は「包む」役割、つまり優しく子供を受け入れる役目を持つのに対して、父親は「切る」役割、つまり厳しくルールを教える役割を持つべきだ"
+        },
+        {
+          "text": "と言っています",
+          "meaning": "đã nói rằng",
+          "reading": "といっています"
+        },
+        {
+          "text": "。父親が厳しく叱った"
+        },
+        {
+          "text": "後に",
+          "meaning": "sau khi",
+          "reading": "あとに"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "母親が子供をフォローしてあげるようにすると",
+          "meaning": "nếu người mẹ theo sát / xoa dịu con",
+          "reading": "ははおやがこどもをふぉろーしてあげるようにすると"
+        },
+        {
+          "text": "、親子の"
+        },
+        {
+          "text": "関係",
+          "meaning": "mối quan hệ",
+          "reading": "かんけい"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "よくなるそうです",
+          "meaning": "nghe nói sẽ trở nên tốt hơn"
+        },
+        {
+          "text": "。子供を叱る必要がある"
+        },
+        {
+          "text": "ときには",
+          "meaning": "vào những lúc / khi"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "父親がその役割を引き受けてこそ子育てはうまくいくのです",
+          "meaning": "chính nhờ người bố đảm nhận vai trò đó thì việc nuôi dạy con mới suôn sẻ được",
+          "reading": "ちちおやがそのやくわりをひきうけてこそこそだてはうまくいくのです"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "たしかに今は昔と違って",
+          "meaning": "đúng thật là hiện nay khác với ngày xưa",
+          "reading": "たしかにいまはむかしとちがって"
+        },
+        {
+          "text": "、父親と母親の"
+        },
+        {
+          "text": "役割は固定的ではなくなってきました",
+          "meaning": "vai trò đã dần không còn mang tính cố định nữa",
+          "reading": "やくわりはこていてきではなくなってきました"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "現在",
+          "meaning": "hiện tại",
+          "reading": "げんざい"
+        },
+        {
+          "text": "、家庭における男女の"
+        },
+        {
+          "text": "役割分担は境界がなくなりつつあります。しかし",
+          "meaning": "sự phân chia vai trò đang dần mất đi ranh giới. Tuy nhiên",
+          "reading": "やくわりぶんたんはきょうかいがなくなりつつあります。しかし"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "子育てに関しては",
+          "meaning": "về việc nuôi dạy con cái thì",
+          "reading": "こそだてにかんしては"
+        },
+        {
+          "text": "こうした"
+        },
+        {
+          "text": "意見に耳を傾けたほうがいいのではないでしょうか",
+          "meaning": "chẳng phải nên lắng nghe ý kiến như vậy thì tốt hơn sao",
+          "reading": "いけんにみみをかたむけたほうがいいのではないでしょうか"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "glossary": [],
+    "fullTranslation": "Bọn nhỏ hay nói rằng \"mẹ thì đáng sợ hơn bố\". Chẳng phải là hình tượng người mẹ là người hay la mắng nay đã trở nên phổ biến hay sao? Trong trường hợp người Bố là người ra ngoài làm việc thì cho dù thế nào thời gian người Mẹ tiếp xúc với con cái sẽ trở nên dài hơn. Vì vậy mà, vai trò la mắng dễ xoay quanh người mẹ. Thêm vào đó, vì Bố ít khi có thể ở cùng con cái nên cái cảm xúc không muốn bị con cái ghét trở nên mạnh mẽ hơn. Vì vậy mà chả có ý định mắng bọn nhỏ. Nếu lúc nào cũng chỉ mắng mỏ thì người Mẹ dần cũng không thích việc nuôi dạy con cái.\nCó một chuyên gia nói rằng, người Mẹ có vai trò \"bao bọc\", cũng có nghĩa là có trách nhiệm đón nhận con cái một cách dịu dàng, còn người Bố nên giữ vai trò phân chia có nghĩa là họ nên có vai trò dạy dỗ nghiêm khắc con cái về quy củ. Có lẽ nếu sau khi bị bố mắng mà người mẹ theo sát con thì mối quan hệ giữa bố mẹ và con cái sẽ trở nên tốt hơn. Ở cái thời điểm mà việc mắng con là cần thiết mà chính người Bố làm nhiệm vụ đó thì việc nuôi dạy con cái sẽ trở nên suôn sẻ hơn.\nNhưng đúng thật hiện tại khác với ngày xưa, vai trò của Bố và Mẹ nó đã không còn mang tính cố định nữa. Hiện tại, việc phân chia nghĩa vụ giữa nam và nữ trong gia đình đang dần mất đi ranh giới. Tuy nhiên, trong việc nuôi dưỡng con cái thì nên lắng nghe ý kiến của chuyên gia thì chẳng phải tốt hơn sao."
+  },
+  {
+    "id": 18,
+    "level": "N2",
+    "title": "Bài 18 (N2) — Niềm vui công việc đến từ sự tích lũy kinh nghiệm",
+    "paragraphs": [
+      [
+        {
+          "text": "ある新聞記事によると",
+          "meaning": "theo một bài báo",
+          "reading": "あるしんぶんきじによると"
+        },
+        {
+          "text": "、この４月から新入社員として働きだした"
+        },
+        {
+          "text": "若者のうち",
+          "meaning": "trong số những người trẻ",
+          "reading": "わかもののうち"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "かなりの人数が",
+          "meaning": "một số lượng kha khá người",
+          "reading": "かなりのにんずうが"
+        },
+        {
+          "text": "「そろそろ今の会社を辞めよう」"
+        },
+        {
+          "text": "と考えているという",
+          "meaning": "nghe nói đang có suy nghĩ rằng",
+          "reading": "とかんがえているという"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "その中の一人の主張は次のようなものだ",
+          "meaning": "ý kiến của một người trong số đó là như sau",
+          "reading": "そのなかのひとりのしゅちょうはつぎのようなものだ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "大学時代の専門を生かした"
+        },
+        {
+          "text": "仕事につくつもりで今の会社を選び",
+          "meaning": "chọn công ty hiện tại với dự định làm công việc...",
+          "reading": "しごとにつくつもりでいまのかいしゃをえらび"
+        },
+        {
+          "text": "、新しい技術の研究に関する"
+        },
+        {
+          "text": "仕事を希望していた",
+          "meaning": "đã nguyện vọng công việc",
+          "reading": "しごとをきぼうしていた"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "ところが",
+          "meaning": "tuy nhiên / thế nhưng"
+        },
+        {
+          "text": "、実際に与えられた"
+        },
+        {
+          "text": "の",
+          "meaning": "cái (việc mà được giao)"
+        },
+        {
+          "text": "は、修理用の部品を管理する"
+        },
+        {
+          "text": "仕事だった",
+          "meaning": "lại là công việc",
+          "reading": "しごとだった"
+        },
+        {
+          "text": "。必要な部品の種類や量を確認し、パソコンで資料を作り、工場に連絡する"
+        },
+        {
+          "text": "といったことをしている",
+          "meaning": "đang làm những việc như là"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "同じことをくり返すだけでつまらない",
+          "meaning": "chỉ toàn lặp đi lặp lại cùng một việc thật nhàm chán",
+          "reading": "おなじことをくりかえすだけでつまらない"
+        },
+        {
+          "text": "。もっと自分が生かせる"
+        },
+        {
+          "text": "他の会社に移りたい",
+          "meaning": "muốn chuyển sang công ty khác",
+          "reading": "ほかのかいしゃにうつりたい"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "彼が「やりたいのにやらせてもらえない」という"
+        },
+        {
+          "text": "仕事",
+          "meaning": "công việc",
+          "reading": "しごと"
+        },
+        {
+          "text": "は、本当に彼が満足できる"
+        },
+        {
+          "text": "仕事なのだろうか",
+          "meaning": "liệu có phải là công việc (thỏa mãn được anh ấy) không",
+          "reading": "しごとなのだろうか"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "仕事がおもしろいかどうかは、実際にやってみなければわからない",
+          "meaning": "công việc có thú vị hay không, trên thực tế không làm thử thì không biết được",
+          "reading": "しごとがおもしろいかどうかは、じっさいにやってみなければわからない"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "実際にその仕事についたとしても",
+          "meaning": "ngay cả khi thực tế đã làm công việc đó đi chăng nữa",
+          "reading": "じっさいにそのしごとについたとしても"
+        },
+        {
+          "text": "、「こんなはずじゃなかった」"
+        },
+        {
+          "text": "と思う可能性もある",
+          "meaning": "cũng có khả năng sẽ nghĩ rằng",
+          "reading": "とおもうかのうせいもある"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "会社という"
+        },
+        {
+          "text": "組織では",
+          "meaning": "ở trong tổ chức",
+          "reading": "そしきでは"
+        },
+        {
+          "text": "、希望するかしないかに関わらずさまざまな"
+        },
+        {
+          "text": "仕事が経験でき",
+          "meaning": "có thể trải nghiệm được nhiều công việc",
+          "reading": "しごとがけいけんでき"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "多くの仕事と出会える",
+          "meaning": "có thể gặp gỡ nhiều công việc khác nhau",
+          "reading": "おおくのしごととであえる"
+        },
+        {
+          "text": "。仕事にどう取り組むか"
+        },
+        {
+          "text": "次第で",
+          "meaning": "tùy thuộc vào",
+          "reading": "しだいで"
+        },
+        {
+          "text": "、働く前に想像した「やりたいこと」以上におもしろい"
+        },
+        {
+          "text": "仕事が見つけられるかもしれない",
+          "meaning": "có thể sẽ tìm ra được công việc thú vị hơn",
+          "reading": "しごとがみつけられるかもしれない"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "仕事とは",
+          "meaning": "công việc là thứ...",
+          "reading": "しごととは"
+        },
+        {
+          "text": "、経験を重ねる中で「こういう仕事ではこういう工夫ができる」と自らが発見していく"
+        },
+        {
+          "text": "ものだ",
+          "meaning": "vốn là thứ / là điều mà"
+        },
+        {
+          "text": "。仕事の"
+        },
+        {
+          "text": "おもしろさ",
+          "meaning": "sự thú vị / độ thú vị"
+        },
+        {
+          "text": "は、積み重ねがあってこそわかる"
+        },
+        {
+          "text": "ものだといえるだろう",
+          "meaning": "có thể nói là thứ (chỉ hiểu ra từ sự tích lũy)"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "glossary": [],
+    "fullTranslation": "Theo một bài ký sự thì trong những người trẻ tuổi từ tháng tư này làm việc với tư cách là một nhân viên mới, có kha khá người có suy nghĩ là “ có lẽ đến lúc nghỉ việc công ty hiện tại thôi”. Dưới đây là ý kiến của một người trong số đó.\nVới dự định làm công việc mà tận dụng được chuyên môn thời đại học mà tôi lựa chọn công ty hiện tại, và nguyện vọng công việc liên quan đến việc nghiên cứu những kỹ thuật mới. Tuy nhiên, cái mà được nhận từ thực tiễn lại là công việc quản lý những linh kiện sửa chữa. Đó là làm những việc như là kiểm tra về số lượng, chủng loại của những linh kiện cần thiết, tạo dữ liệu trên máy tính, và liên hệ với công trường. Chỉ toàn lặp lại những việc giống thật nhàm chán. Và tôi muốn chuyển sang công ty khác mà có thể phát huy bản thân hơn nữa.\nCái công việc mà anh ấy nói là \"muốn làm mà chẳng cho làm\" ấy liệu có phải là cái công việc thực sự có thể thỏa mãn anh ấy được không? . Công việc có thú vị hay không, trên thực tế mà không làm thử thì chẳng biết được. Thực tế thì có làm cái công việc ấy đi chăng nữa thì vẫn có khả khả năng mình nghĩa là \"chưa chắc nó đã thế\".\nỞ trong cái tổ chức được gọi là công ty, vừa có thể trải nghiệm được công việc đa dạng mà ko liên quan đến nguyện vọng hay ko, và có thể gặp gỡ được những công việc khác nhau. Tuỳ vào mức độ chuyên tâm, nỗ lực vào công việc mà có thể chúng ta sẽ tìm ra công việc thú vị hơn cả việt mình muốn làm mà mình đã tưởng tượng trước khi làm.\nCông việc là thứ trong khi tích lũy kinh nghiệm và mình tự phát hiện ra \" cái việc này thì phải kỳ công như thế này\". Độ thú vị của công việc, bạn sẽ hiểu ra nó từ việc tích lũy kinh nghiệm."
+  },
+  {
+    "id": 19,
+    "level": "N2",
+    "title": "Bài 19 (N2) — Vai trò của tóc",
+    "paragraphs": [
+      [
+        {
+          "text": "髪が私たちの頭を守っている"
+        },
+        {
+          "text": "こと",
+          "meaning": "việc (tóc bảo vệ đầu)"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "よく知られている",
+          "meaning": "được biết đến rộng rãi",
+          "reading": "よくしられている"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "しかし",
+          "meaning": "tuy nhiên"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "髪の役割（注1）はほかにもある",
+          "meaning": "vai trò của tóc vẫn còn có cái khác nữa",
+          "reading": "かみのやくわりはほかにもある"
+        },
+        {
+          "text": "。私たちの"
+        },
+        {
+          "text": "体には",
+          "meaning": "vào cơ thể (chúng ta)",
+          "reading": "からだには"
+        },
+        {
+          "text": "、食べ物などから毒になるものが入ってきてしまう"
+        },
+        {
+          "text": "ことがある",
+          "meaning": "có khi / có trường hợp"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "それら",
+          "meaning": "chúng / những chất đó"
+        },
+        {
+          "text": "は、"
+        },
+        {
+          "text": "血液の流れに乗って髪に運ばれ、髪の毛一本一本にたまっていく",
+          "meaning": "đi theo dòng máu vận chuyển đến tóc và tích tụ lại trên từng sợi tóc",
+          "reading": "けつえきのながれにのってかみにはこばれ、かみのけいっぽんいっぽんにたまっていく"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "そして",
+          "meaning": "sau đó"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "時間がたって",
+          "meaning": "qua thời gian / thời gian trôi qua",
+          "reading": "じかんがたって"
+        },
+        {
+          "text": "髪が自然に抜ける（注2）"
+        },
+        {
+          "text": "とき",
+          "meaning": "khi"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "一緒に体から出ていくのだ",
+          "meaning": "cùng lúc được đào thải ra khỏi cơ thể",
+          "reading": "いっしょにからだからでていくのだ"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "髪",
+          "meaning": "tóc",
+          "reading": "かみ"
+        },
+        {
+          "text": "は、何かにぶつかった"
+        },
+        {
+          "text": "ときなどに頭を守っているだけではないのである",
+          "meaning": "không chỉ bảo vệ đầu vào những lúc bị va chạm",
+          "reading": "ときなどにあたまをまもっているだけではないのである"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "glossary": [
+      "(注1) 役割：ここでは、仕事",
+      "(注2) 抜ける：取れる"
+    ],
+    "fullTranslation": "VAI TRÒ CỦA TÓC\nChúng ta đều biết là tóc giúp bảo vệ đầu. Tuy nhiên, nó còn có vai trò khác. Có những chất trở nên độc hại khi vào cơ thể chúng ta từ thức ăn. Chúng đi vào mạch máu, rồi đi vào tóc và tích tụ lại trên từng sợi tóc. Sau đó, qua thời gian, tóc rụng theo tự nhiên và chất độc cũng đồng thời được đào thải ra khỏi cơ thể. Tóc không chỉ bảo vệ đầu khi bị va chạm vào vật gì đó."
+  },
+  {
+    "id": 20,
+    "level": "N2",
+    "title": "Bài 20 (N2) — Sự chuẩn bị",
+    "paragraphs": [
+      [
+        {
+          "text": "雨が降れば傘をさす",
+          "meaning": "nếu trời mưa thì che ô",
+          "reading": "あめがふればかさをさす"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "傘がなければ風呂敷でもかぶる",
+          "meaning": "nếu không có ô thì dùng khăn gói đồ để đội",
+          "reading": "かさがなければふろしきでもかぶる"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "それもなければぬれるしか仕方がない",
+          "meaning": "đến khăn cũng không có thì đành phải chịu ướt",
+          "reading": "それもなければぬれるしかしかたがない"
+        },
+        {
+          "text": "。雨の日に傘がない"
+        },
+        {
+          "text": "の",
+          "meaning": "việc (không có ô)"
+        },
+        {
+          "text": "は、天気の"
+        },
+        {
+          "text": "ときに油断して",
+          "meaning": "chủ quan khi trời đẹp",
+          "reading": "ときにゆだんして"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "その用意をしなかったからだ",
+          "meaning": "là vì đã không chuẩn bị trước",
+          "reading": "そのよういをしなかったからだ"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "雨にぬれて",
+          "meaning": "bị ướt mưa",
+          "reading": "あめにぬれて"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "はじめて",
+          "meaning": "mới bắt đầu / lần đầu tiên"
+        },
+        {
+          "text": "傘の"
+        },
+        {
+          "text": "必要を知る",
+          "meaning": "biết đến sự cần thiết",
+          "reading": "ひつようをしる"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "そして次の雨にはぬれないように考える",
+          "meaning": "hơn thế nữa, suy nghĩ làm thế nào để không bị ướt vào trận mưa tiếp theo",
+          "reading": "そしてつぎのあめにはぬれないようにかんがえる"
+        },
+        {
+          "text": "。雨があがれば、何をおいても傘けついの用意をしよう"
+        },
+        {
+          "text": "と決意する",
+          "meaning": "quyết tâm rằng",
+          "reading": "とけついする"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "これもやはり、人生の一つの教えである",
+          "meaning": "điều này suy cho cùng cũng là một bài học của cuộc đời",
+          "reading": "これもやはり、じんせいのひとつのおしえである"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "わかりきった"
+        },
+        {
+          "text": "ことながら",
+          "meaning": "tuy là điều đã hiểu rõ nhưng"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "世の中にはそして人生には",
+          "meaning": "ở thế giới này và cả ở cuộc đời mình nữa",
+          "reading": "よのなかにはそしてじんせいには"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "晴れの日もあれば雨の日もある",
+          "meaning": "có ngày nắng thì cũng có ngày mưa",
+          "reading": "はれのひもあればあめのひもある"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "好調の時もあれば、不調の時もある",
+          "meaning": "có lúc thuận lợi thì cũng có những lúc khó khăn",
+          "reading": "こうちょうのときもあれば、ふちょうのときもある"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "にもかかわらず",
+          "meaning": "tuy nhiên / mặc dù vậy"
+        },
+        {
+          "text": "、晴れの日が少しつづくと、"
+        },
+        {
+          "text": "つい雨の日を忘れがちになる",
+          "meaning": "dễ lỡ quên đi những ngày mưa",
+          "reading": "ついあめのひをわすれがちになる"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "好調の波がつづくと",
+          "meaning": "khi làn sóng thuận lợi cứ liên tiếp",
+          "reading": "こうちょうのなみがつづくと"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "ついゆきすぎる。油断する",
+          "meaning": "lỡ đi quá đà, trở nên chủ quan/xao nhãng",
+          "reading": "ついゆきすぎる。ゆだんする"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "これも、人間の一つの姿であろうか",
+          "meaning": "cái đó cũng là một tâm thế / dáng vẻ của con người chăng",
+          "reading": "これも、にんげんのひとつのすがたであろうか"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "glossary": [],
+    "fullTranslation": "SỰ CHUẨN BỊ\nNếu mưa thì che ô. Nếu không có ô thì dùng chiếc khăn để đội. Đến khăn cũng không có thì đành phải chịu ướt. Việc mà không mang ô những ngày mưa là vì chủ quan về thời tiết nên không chuẩn bị trước. Sau khi ướt mưa ta mới bắt đầu biết đến sự cần thiết của chiếc ô. Hơn thế nữa, vào những ngày mưa tiếp theo ta sẽ nghĩ làm thế nào để không bị ướt. Nếu tạnh mưa, thì cho dù thế nào cũng nhất định phải chuẩn bị cho mình cái ô. Đó là một bài học của cuộc đời.\nĐây là việc chúng ta hiểu rất rõ, ở thế giới này và cả ở cuộc đời mình nữa, nếu có ngày nắng thì cũng sẽ có ngày mưa. Có lúc thuận lợi thì cũng có những lúc khó khăn. Tuy nhiên, nếu những ngày nắng cứ liên tục thì sẽ khiến ta quên đi những ngày mưa. Khi sự thuận lợi liên tiếp chúng ta lại lỡ đi quá, xao nhãng. Cái đó cũng là một tâm thế của con người."
+  },
+  {
+    "id": 21,
+    "level": "N1",
+    "title": "Bài 21 (N2, N1) — Đề xuất thay đổi lộ trình học đại học",
+    "paragraphs": [
+      [
+        {
+          "text": "今までは",
+          "meaning": "cho đến bây giờ",
+          "reading": "いままでは"
+        },
+        {
+          "text": "、どちらか"
+        },
+        {
+          "text": "というと",
+          "meaning": "nếu nói là cái nào thì / nói đúng hơn là"
+        },
+        {
+          "text": "、どんな心持ちで勉強や仕事をしていったほうが幸せだろうかという"
+        },
+        {
+          "text": "視点で考えてきましたけれど",
+          "meaning": "tôi đã suy nghĩ theo quan điểm đó nhưng",
+          "reading": "してんでかんがえてきましたけれど"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "そうではなくて",
+          "meaning": "không phải như vậy mà là"
+        },
+        {
+          "text": "、社会の制度のあり方として、どんなものがよいろうかという"
+        },
+        {
+          "text": "点を考えてみます",
+          "meaning": "tôi sẽ thử suy nghĩ về điểm đó",
+          "reading": "てんをかんがえてみます"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "ひとつの提案",
+          "meaning": "một đề án / đề xuất",
+          "reading": "ひとつのていあん"
+        },
+        {
+          "text": "は、もう少し進学のプロセスを変えてはどうか、少し大胆にいうと高校からダイレクトに大学へ進学するのを原則禁止して、いったん社会に出て働くことにしてはどうか、"
+        },
+        {
+          "text": "ということを考えています",
+          "meaning": "tôi đang suy nghĩ về việc như vậy",
+          "reading": "ということをかんがえています"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "よく言われている"
+        },
+        {
+          "text": "ことですが",
+          "meaning": "là việc (được nói đến rất nhiều) nhưng"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "日本の大学",
+          "meaning": "trường đại học Nhật Bản",
+          "reading": "にほんのだいがく"
+        },
+        {
+          "text": "は、大学入試"
+        },
+        {
+          "text": "のゴール地点になってしまっていて",
+          "meaning": "đã trở thành đích đến của kỳ thi đại học",
+          "reading": "のごーるちてんになってしまっていて"
+        },
+        {
+          "text": "、そこで何を学ぶのか、そこでどんなことを身につけるのかという"
+        },
+        {
+          "text": "意識がかなり希薄です",
+          "meaning": "ý thức khá là mờ nhạt, mơ hồ",
+          "reading": "いしきがかなりきはくです"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "いっぽうでは",
+          "meaning": "mặt khác"
+        },
+        {
+          "text": "、大学を出てから働き始めた多くの人が、大学時代にもっと勉強をしておけばよかったと後悔したり残念がったりしている"
+        },
+        {
+          "text": "姿をよく見かけます",
+          "meaning": "tôi thường hay bắt gặp bóng dáng đó",
+          "reading": "すがたをよくみかけます"
+        },
+        {
+          "text": "。これはとてももったいないことだ"
+        },
+        {
+          "text": "と思います",
+          "meaning": "tôi nghĩ rằng",
+          "reading": "とおもいます"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "このようなことを言うとならば",
+          "meaning": "nếu nói những điều như thế này thì",
+          "reading": "このようなことをいうとならば"
+        },
+        {
+          "text": "、大学でもっと勉強をさせるようにすればいいじゃないか、それは大学でちゃんと教えていない君たち教師の責任じゃないか、"
+        },
+        {
+          "text": "というお叱りを受けそうですし",
+          "meaning": "có vẻ sẽ nhận được lời chỉ trích/quở trách rằng... và",
+          "reading": "というおしかりをうけそうですし"
+        },
+        {
+          "text": "、たしかに反省すべき点は多々ある"
+        },
+        {
+          "text": "と思います",
+          "meaning": "tôi nghĩ là",
+          "reading": "とおもいます"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "けれども",
+          "meaning": "nhưng / tuy nhiên"
+        },
+        {
+          "text": "、現状では大学生がなかなかやる気を持てないという面もある"
+        },
+        {
+          "text": "ように感じています",
+          "meaning": "tôi cũng có cảm giác rằng",
+          "reading": "ようにかんじています"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "それ",
+          "meaning": "điều này / điều đó"
+        },
+        {
+          "text": "は、実社会で実際の仕事などを経験してみないと、その学問の重要性や必要性を実感できないと"
+        },
+        {
+          "text": "いう面があるからです",
+          "meaning": "là bởi vì cũng có mặt/khía cạnh đó",
+          "reading": "いうめんがあるからです"
+        },
+        {
+          "text": "。とくに経済学のような"
+        },
+        {
+          "text": "学問",
+          "meaning": "học vấn / ngành học",
+          "reading": "がくもん"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "そういう傾向が強いように思います",
+          "meaning": "tôi nghĩ cũng có khuynh hướng mạnh mẽ như vậy",
+          "reading": "そういうけいこうがつよいようにおもいます"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "glossary": [],
+    "fullTranslation": "Cho đến bây giờ, nếu mà nói là cái nào thì Tôi đã suy nghĩ với quan điểm nên học và làm việc với tâm thế như thế thì sẽ hạnh phúc, nhưng bây giờ không phải như vậy, tôi đang thử suy nghĩ cái trên quan điểm với thể chế xã hội hiện thời thì những cái gì là tốt?\nTôi đang suy nghĩ về 1 đề án là : sẽ như thế nào nếu thay đổi quá trình học lên một chút, nói mạnh bạo hơn là cấm học lên đại học trực tiếp từ trung học mà tạm thời ra ngoài xã hội làm việc đã thì sao?\nĐây là việc được nói đến rất nhiều, Trường đại học Nhật Bản là đích đến, điểm vàng của các kỳ thi nhập học nhưng còn cái ý thức ở đó học gì, và sẽ trau dồi được gì ở đó thì khá là mờ nhạt, mơ hồ. Mặt khác, tôi thường hay bắt gặp bóng dáng nhiều người sau khi học xong đại học, bắt đầu đi làm thì lại hối hận và đáng tiếc phải chi mình đã học thật chăm chỉ hơn lúc còn học đại học. Tôi nghĩ đây thật sự rất đáng tiếc.\nNếu nói những điều giống như thế này, có lẽ những thầy cô giáo sẽ nhận được những lời chỉ trích rằng \"Chẳng phải nếu bắt chúng tôi học thêm một chút ở đại học thì tốt hơn sao? Cái đó chẳng phải là trách nhiệm của các giảng viên đại học đã không dạy thật nghiêm chỉnh hay sao? “. Quả thật là tôi nghĩ giáo viên cũng có nhiều điểm cần xem lại. Nhưng hiện trạng, tôi cũng có cảm giác rằng những sinh viên đại học họ không có động lực học.\nĐiều này là bởi vì cũng có mặt là nếu không thử trải nghiệm những thứ như công việc thực tế ngoài xã hội thì sẽ không cảm giác được tính cần thiết và tính quan trọng của học vấn. Đặc biệt tôi nghĩ học vấn giống như ngành kinh tế cũng có khuynh hướng mạnh mẽ giống vậy."
+  },
+  {
+    "id": 22,
+    "level": "N1",
+    "title": "Bài 22 (N2, N1) — Bài học về trải nghiệm mua sách",
+    "paragraphs": [
+      [
+        {
+          "text": "私は本が好きで",
+          "meaning": "vì tôi thích sách nên",
+          "reading": "わたしはほんがすきで"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "よく本を買うのですが",
+          "meaning": "tôi hay mua sách nhưng",
+          "reading": "よくほんをかうのですが"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "先日①失敗をしてしまいました",
+          "meaning": "hôm trước tôi đã lỡ phạm phải sai lầm",
+          "reading": "せんじつしっぱいをしてしまいました"
+        },
+        {
+          "text": "。家で買ったばかりの"
+        },
+        {
+          "text": "本を読んでいたら",
+          "meaning": "khi đang đọc quyển sách (vừa mới mua)",
+          "reading": "ほんをよんでいたら"
+        },
+        {
+          "text": "、前に読んだことがあるような"
+        },
+        {
+          "text": "気がしてきたのです",
+          "meaning": "tôi bỗng có linh cảm / cảm giác như là",
+          "reading": "きがしてきたのです"
+        },
+        {
+          "text": "。もしかしたら持っている本かもしれない"
+        },
+        {
+          "text": "と思って本棚を探してみたら",
+          "meaning": "nghĩ vậy rồi thử tìm trên giá sách thì",
+          "reading": "とおもってほんだなをさがしてみたら"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "やっぱりありました",
+          "meaning": "quả nhiên là có"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "そして",
+          "meaning": "và / sau đó"
+        },
+        {
+          "text": "、その本を読んだ"
+        },
+        {
+          "text": "ことも思い出したのです",
+          "meaning": "tôi cũng nhớ ra là (đã đọc quyển sách đó)",
+          "reading": "こともおもいだしたのです"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "私はたまにこんな失敗をします",
+          "meaning": "tôi thỉnh thoảng phạm phải sai lầm như thế này",
+          "reading": "わたしはたまにこんなしっぱいをします"
+        },
+        {
+          "text": "。読んだことがある"
+        },
+        {
+          "text": "本なのに",
+          "meaning": "mặc dù là quyển sách (đã từng đọc)",
+          "reading": "ほんなのに"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "買ったことも内容も忘れているのです",
+          "meaning": "vậy mà tôi quên cả việc đã mua lẫn nội dung",
+          "reading": "かったこともないようもわすれているのです"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "それが面白くない本だった"
+        },
+        {
+          "text": "とき",
+          "meaning": "khi / lúc"
+        },
+        {
+          "text": "は、つまらない本のために二度もお金を払った"
+        },
+        {
+          "text": "ことが悔しくなります",
+          "meaning": "trở nên ân hận / tiếc nuối vì việc...",
+          "reading": "ことがくやしくなります"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "でも",
+          "meaning": "nhưng"
+        },
+        {
+          "text": "、面白くて感動した本だった"
+        },
+        {
+          "text": "ときには",
+          "meaning": "vào lúc / khi mà"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "悔しいだけではなく②自分が嫌になります",
+          "meaning": "không chỉ tiếc nuối mà còn trở nên chán ghét chính mình",
+          "reading": "くやしいだけではなくじぶんがいやになります"
+        },
+        {
+          "text": "。いいと思った本のことを忘れてしまった"
+        },
+        {
+          "text": "自分が情けないのです",
+          "meaning": "tôi cảm thấy thất vọng về bản thân",
+          "reading": "じぶんがなさけないのです"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "これからも同じようなことをしてしまうかもしれません",
+          "meaning": "có lẽ từ giờ trở đi tôi vẫn sẽ lỡ làm chuyện giống như thế",
+          "reading": "これからもおなじようなことをしてしまうかもしれません"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "でも",
+          "meaning": "nhưng"
+        },
+        {
+          "text": "、本を読む"
+        },
+        {
+          "text": "の",
+          "meaning": "việc (đọc sách)"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "楽しいので",
+          "meaning": "vì rất vui nên",
+          "reading": "たのしいので"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "本屋通い",
+          "meaning": "việc lui tới hiệu sách",
+          "reading": "ほんやがよい"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "やめられそうもありません",
+          "meaning": "có vẻ sẽ không thể từ bỏ được"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "glossary": [],
+    "fullTranslation": "BÀI HỌC VỀ TRẢI NGHIỆM MUA SÁCH\nTôi hay mua sách vì tôi thích sách nhưng hôm trước tôi đã thất bại mất rồi. Khi tôi đang ở nhà đọc quyển sách vừa mới mua, tôi có linh cảm là đã từng đọc trước đây rồi. Tôi nghĩ có lẽ tôi đang có quyển sách đó và sau khi tìm thử trên giá sách thì quả nhiên là có. Và tôi nhớ là đã đọc quyển sách này rồi.\nTôi thỉnh thoảng thất bại như thế này. Mặc dù cuốn sách đã đọc hết rồi vậy mà tôi quên cả việc đã mua và nội dung luôn. Khi mà đó là quyển sách không thú vị thì tôi trở nên ân hận vì đã trả tiền 2 lần vì một quyển sách nhàm chán. Nhưng khi mà đó là quyển sách thú vị và cảm động thì tôi không chỉ tiếc nuối mà còn trở nên ghét chính mình. Tôi cảm thấy thất vọng về bản thân đã quên mất từng đọc quyển sách mà mình nghĩ là hay như vậy.\nCó lẽ từ giờ trở đi tôi sẽ tiếp tục giống như thế. Nhưng vì đọc sách rất vui nên có vẻ vẫn sẽ lui tới hiệu sách."
+  },
+  {
+    "id": 23,
+    "level": "N2",
+    "title": "Bài 23 (N2) — Tại sao người lớn học lại nhanh quên",
+    "paragraphs": [
+      [
+        {
+          "text": "大人になってからの勉強でなかなか理解が進まないことの大きな"
+        },
+        {
+          "text": "原因の一つ",
+          "meaning": "một trong những nguyên nhân",
+          "reading": "げんいんのひとつ"
+        },
+        {
+          "text": "が、実は、復習をちゃんとしない"
+        },
+        {
+          "text": "ことにある。",
+          "meaning": "nằm ở việc / là do"
+        },
+        {
+          "text": "学生時代の"
+        },
+        {
+          "text": "勉強は",
+          "meaning": "việc học",
+          "reading": "べんきょうは"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "いやでも復習",
+          "meaning": "dù không muốn cũng phải ôn tập",
+          "reading": "いやでもふくしゅう"
+        },
+        {
+          "text": "がカリキュラムの"
+        },
+        {
+          "text": "中に織り込まれている(注1)ので",
+          "meaning": "vì đã được lồng ghép vào trong",
+          "reading": "なかにおりこまれているので"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "知識が定着しやすくなっている。",
+          "meaning": "kiến thức trở nên dễ lắng đọng / dễ ghi nhớ hơn",
+          "reading": "ちしきがていちゃくしやすくなっている"
+        },
+        {
+          "text": "これに対して",
+          "meaning": "ngược lại với điều này / trái lại",
+          "reading": "これにたいして"
+        },
+        {
+          "text": "、大人になって自分で勉強する"
+        },
+        {
+          "text": "ときには",
+          "meaning": "khi"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "意識して復習の機会をつくらないと",
+          "meaning": "nếu không có ý thức tạo cơ hội ôn tập",
+          "reading": "いしきしてふくしゅうのきかいをつくらないと"
+        },
+        {
+          "text": "、一回本を読んだだけで「もうわかった。大丈夫」"
+        },
+        {
+          "text": "と思い込んでしまいがちになるのだ。",
+          "meaning": "rất dễ đinh ninh / nghĩ chắc rằng",
+          "reading": "とおもいこんでしまいがちになるのだ"
+        }
+      ],
+      [
+        {
+          "text": "脳の特性(注2)として",
+          "meaning": "với đặc tính của não bộ",
+          "reading": "のうのとくせいとして"
+        },
+        {
+          "text": "、目や耳から入った"
+        },
+        {
+          "text": "情報をいったん溜めておいて",
+          "meaning": "tạm thời lưu giữ thông tin",
+          "reading": "じょうほうをいったんためておいて"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "その中から",
+          "meaning": "từ trong số đó",
+          "reading": "そのなかから"
+        },
+        {
+          "text": "必要のないと思われる"
+        },
+        {
+          "text": "情報を自動的に脳の奥底にしまい込んでしまう",
+          "meaning": "tự động cất thông tin vào vùng đáy của não",
+          "reading": "じょうほうをじどうてきにのうのおくそこにしまいこんでしまう"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "では",
+          "meaning": "vậy thì"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "どこで",
+          "meaning": "ở đâu / dựa vào đâu"
+        },
+        {
+          "text": "、「必要な情報」と「無用な情報」をより分けている(注3)のか"
+        },
+        {
+          "text": "というと",
+          "meaning": "nếu nói là / đó là"
+        },
+        {
+          "text": "、同じ情報が繰り返し入ってくるかどうか"
+        },
+        {
+          "text": "ということである",
+          "meaning": "chính là việc"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "この間隔",
+          "meaning": "khoảng thời gian này",
+          "reading": "このかんかく"
+        },
+        {
+          "text": "は一カ月と"
+        },
+        {
+          "text": "言われており",
+          "meaning": "được cho là",
+          "reading": "いわれており"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "すなわち",
+          "meaning": "tức là / nói cách khác"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "一カ月の間で",
+          "meaning": "trong vòng một tháng",
+          "reading": "いっかげつのあいだで"
+        },
+        {
+          "text": "最低二回繰り返して頭に入れる"
+        },
+        {
+          "text": "ことで",
+          "meaning": "bằng việc"
+        },
+        {
+          "text": "、「必要な情報」だ"
+        },
+        {
+          "text": "と脳が認識し",
+          "meaning": "não sẽ nhận thức / phán đoán là",
+          "reading": "とのうがにんしきし"
+        },
+        {
+          "text": "(注4)、"
+        },
+        {
+          "text": "知識が定着していくのである",
+          "meaning": "kiến thức sẽ dần lắng đọng lại",
+          "reading": "ちしきがていちゃくしていくのである"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "逆に言えば",
+          "meaning": "nói ngược lại",
+          "reading": "ぎゃくにいえば"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "一度頭に入れて覚えたつもりでも",
+          "meaning": "dù đã đưa vào đầu một lần và tưởng rằng đã nhớ",
+          "reading": "いちどあたまにいれておぼえたつもりでも"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "一カ月の間に繰り返し情報が入ってこなければ",
+          "meaning": "nếu trong vòng một tháng thông tin không được nhắc đi nhắc lại",
+          "reading": "いっかげつのあいだにくりかえしじょうほうがはいってこなければ"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "いずれは「無用な情報」として脳がどこかに片付けてしまうのだ",
+          "meaning": "sớm muộn gì não cũng sẽ coi là \"thông tin không cần thiết\" và dọn cất đi đâu đó",
+          "reading": "いずれはむようなじょうほうとしてのうがどこかにかたづけてしまうのだ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "この結果",
+          "meaning": "kết quả là",
+          "reading": "このけっか"
+        },
+        {
+          "text": "、いったん覚えたはず"
+        },
+        {
+          "text": "の知識が",
+          "meaning": "kiến thức mà",
+          "reading": "のちしきが"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "しばらくすると",
+          "meaning": "chỉ một lúc sau"
+        },
+        {
+          "text": "記憶の"
+        },
+        {
+          "text": "中から掻き消えて(注5)しまったようになり",
+          "meaning": "trở nên như thể đã bị xóa sạch khỏi",
+          "reading": "なかからかききえてしまったようになり"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "実際に",
+          "meaning": "thực tế là",
+          "reading": "じっさいに"
+        },
+        {
+          "text": "試験をしてみるとまったく思い出せない"
+        },
+        {
+          "text": "ということが起こる",
+          "meaning": "xảy ra chuyện",
+          "reading": "ということがおこる"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "そこで",
+          "meaning": "vì vậy / do đó"
+        },
+        {
+          "text": "、「年をとって記憶力が弱くなった」とか、「できていたはずなのに」と"
+        },
+        {
+          "text": "落ち込んでしまうけれど",
+          "meaning": "tuy bị suy sụp / thất vọng nhưng",
+          "reading": "おちこんでしまうけれど"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "実際には老化のせいでも何でもなく",
+          "meaning": "thực tế không phải do sự lão hóa hay bất cứ thứ gì",
+          "reading": "じっさいにはろうかのせいでもなんでもなく"
+        },
+        {
+          "text": "、単に復習をしていないだけだ"
+        },
+        {
+          "text": "ということが多いのだ",
+          "meaning": "thường phần lớn là như vậy",
+          "reading": "ということがおおいのだ"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "glossary": [
+      "(注1) 織(お)り込まれる：ここでは、入っている",
+      "(注2) 特性：ここでは、特徴的な働き",
+      "(注3) より分ける：ここでは、分類する",
+      "(注4) 認(にん)識(しき)する：ここでは、判断する",
+      "(注5) 掻(か)き消える：なくなる"
+    ],
+    "fullTranslation": "Một trong những nguyên nhân to của người lớn chúng ta trong việc học mà mãi chẳng thể lý giải nổi thực ra là do chúng ta không ôn lại bài cẩn thận. Học tập ở thời học sinh cho dù có không thích đến mấy thì ôn tập cũng được lồng ghép vào trong giáo án rồi nên kiến thức dễ lắng đọng hơn. Ngược lại với việc này, khi người lớn chúng ta tự học nếu không ý thức và tự tạo cơ hội để ôn tập lại thì chỉ đọc sách có một lần thôi cũng sẽ có khuynh hướng nghĩ là mình là \"hiểu rồi. không sao đâu\".\n\nVới đặc tính của não bộ, những thông tin thu được qua mắt và tai sẽ được lưu lại, trong số đó những thông tin bị coi như là không cần thiết sẽ tự động bị cất vào vùng đáy của não. Ở đâu đó trong não bộ dựa sẽ phân loại ra đâu là thông tin cần thiết và đâu là thông tin không cần thiết, dựa vào việc thông tin được nhắc đi nhắc lại. Khoảng thời gian lưu trữ này được cho là khoảng 1 tháng, tức là, bằng việc thông tin được tiếp nhận ít nhất 2 lần 1 tháng vào bộ não thì não sẽ phán đoán đó là thông tin cần thiết và kiến thức sẽ lắng đọng lại. Nếu nói ngược lại, cho dù ta định đưa thông tin ấy vào đầu một lần và nhớ nó, nhưng thông tin trong vòng một tháng không được nhắc lại thì sớm muộn gì cũng bị coi như là thông tin không cần thiết và não sẽ dọn dẹp nó vào đâu đó.\n\nKết quả là, những kiến thức chắc chắn đã nhớ tạm thời ấy trong chốc lát sẽ bị xoá bỏ trong kí ức, khi thử thí nghiệm thực tế đã xảy ra việc hoàn toàn không thể nhớ ra điều gì. Vì vậy, tuy ta thất vọng \"vì có tuổi rồi nên khả năng ghi nhớ giảm\", hay là \"chắc chắn là đã có thể làm được, mà...\", nhưng thực tế thì không phải nguyên nhân là do sự lão hoá hay do bất cứ thứ gì mà phần lớn đơn giản là do ta không ôn lại bài cũ mà thôi."
+  },
+  {
+    "id": 24,
+    "level": "N2",
+    "title": "Bài 24 (N2) — Trẻ em chơi điện tử và cách né tránh giao tiếp của người lớn",
+    "paragraphs": [
+      [
+        {
+          "text": "この前",
+          "meaning": "hồi trước",
+          "reading": "このまえ"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "教師と話していて",
+          "meaning": "khi đang nói chuyện với giáo viên",
+          "reading": "きょうしとはなしていて"
+        },
+        {
+          "text": "、子供がTVゲームばかりして、友達同士遊ばないから困っている"
+        },
+        {
+          "text": "とぼやいていました。",
+          "meaning": "đã phàn nàn rằng"
+        }
+      ],
+      [
+        {
+          "text": "TVゲームに対するもっとも一般的な批判です。僕はいつも",
+          "meaning": "Đây là lời phê bình phổ biến nhất đối với trò chơi điện tử. Tôi luôn luôn",
+          "reading": "テレビゲームにたいするもっともいっぱんてきなひはんです。ぼくはいつも"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "この批判を聞くと",
+          "meaning": "khi nghe lời phê bình này",
+          "reading": "このひはんをきくと"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "それは正しいのだけれど",
+          "meaning": "tuy điều đó cũng đúng nhưng",
+          "reading": "それはただしいのだけれど"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "だけど、",
+          "meaning": "thế nhưng,"
+        },
+        {
+          "text": "先生、あなた方だって、カラオケで盛り上がるでしょう、つまり、ゆっくり酒でも飲み始めたら、誰のどんな批判が飛び出すか分からないから、その空間を避けるでしょう、もちろん、僕もそうですよ、スタッフや役者同士が酔っぱらって何を言い出すか分からない時は、カラオケに走るのがもっとも安全な方法ですから、"
+        },
+        {
+          "text": "と心の中で思ってしまうのです",
+          "meaning": "tôi lại thầm nghĩ trong lòng như vậy",
+          "reading": "とこころのなかでおもってしまうのです"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "そして",
+          "meaning": "và"
+        },
+        {
+          "text": "、子供は、そういう大人の生活の知恵を敏感に知っていて、友達の家に遊びに行って、何を話しそうかと緊張する瞬間、ある者はTVゲームのスイッチを入れ、ある者は「スラムダンク」のコミックを手に取るのですよ、"
+        },
+        {
+          "text": "と思ってしまうのです",
+          "meaning": "tôi cứ nghĩ rằng như vậy",
+          "reading": "とおもってしまうのです"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "glossary": [],
+    "fullTranslation": "Hồi trước, tôi có 1 cuộc nói chuyện với 1 vị giáo viên, người đã phàn nàn là ông đang gặp khó khăn vì bọn trẻ con chỉ toàn chơi điện tử, mà không chơi với bạn đồng lứa.\n\nĐối với trò chơi điện tử thì đây là 1 lời phê bình rất phổ biến. Khi nghe những lời phê bình này, tôi thầm nghĩ nó cũng đúng, tuy nhiên chính những người làm giáo viên các vị cũng khuấy động không khí bằng Karaoke, nghĩa là, sau khi mọi người bắt đầu uống rượu, vì không biết những lời phê bình như thế nào bắt nguồn từ ai nên mọi người sẽ tránh bầu không khí đó, đương nhiên, bản thân tôi cũng vậy. Khi mà những người nhân viên, đồng nghiệp họ không biết bản thân mình sẽ nói gì khi mình say rượu, thì trong thâm tâm họ nghĩ chuyển sang hát karaoke là một phương pháp an toàn.\n\nVà, tôi cũng nghĩ rằng trẻ con rất nhạy cảm về những điều đó trong cuộc sống của người lớn, rồi lúc chúng tới nhà bạn chơi, khi chúng lo lắng không biết phải nói gì thì đứa thì bật công tắc tivi, đứa thì lấy cuốn truyện tranh Slam Dunk."
+  },
+  {
+    "id": 25,
+    "level": "N2",
+    "title": "Bài 25 (N2) — Trách nhiệm và sự an toàn trong câu lạc bộ thể thao",
+    "paragraphs": [
+      [
+        {
+          "text": "現在、"
+        },
+        {
+          "text": "学校の部活動や地域の少年スポーツチームクラブには",
+          "meaning": "đối với câu lạc bộ trường học hay đội thể thao thiếu niên khu vực",
+          "reading": "がっこうのぶかつどうやちいきのしょうねんスポーツチームクラブには"
+        },
+        {
+          "text": "、参加の"
+        },
+        {
+          "text": "意思さえあれば誰でも参加できるようになっています。",
+          "meaning": "chỉ cần có ý muốn thì bất kỳ ai cũng có thể tham gia.",
+          "reading": "いしさえあればだれでもさんかできるようになっています"
+        },
+        {
+          "text": "それでいて",
+          "meaning": "thế nhưng / ấy vậy mà"
+        },
+        {
+          "text": "、万が一事故が起こった"
+        },
+        {
+          "text": "場合",
+          "meaning": "trường hợp",
+          "reading": "ばあい"
+        },
+        {
+          "text": "は、現場にいる指導者や、施設管理者だけに責任があるかの"
+        },
+        {
+          "text": "ように思われています",
+          "meaning": "người ta thường nghĩ như thể là",
+          "reading": "ようにおもわれています"
+        },
+        {
+          "text": "。一般に、一つの部やクラブ、チームの部数員が30～40人くらいになることは、それほど珍しい"
+        },
+        {
+          "text": "ことではありません。",
+          "meaning": "không phải là chuyện hiếm."
+        },
+        {
+          "text": "しかし",
+          "meaning": "tuy nhiên"
+        },
+        {
+          "text": "、それだけの大人数の安全や健康状態を完璧に観察し、適切な批判をたったひとり、もしくは数人の指導者でおこなう"
+        },
+        {
+          "text": "ことは",
+          "meaning": "việc ... thì"
+        },
+        {
+          "text": "不可能に近い"
+        },
+        {
+          "text": "ことです",
+          "meaning": "là điều"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "glossary": [],
+    "fullTranslation": "Hiện nay, chỉ cần bạn có ý muốn tham gia thì bất kỳ ai cũng có thể tham gia đội thể thao thiếu niên, câu lạc bộ trường học hay khu vực. Ở đó, trường hợp không may có sự cố xảy ra người ta thường nghĩ trách nhiệm chỉ ở người quản lý và người hướng dẫn có mặt tại hiện trường lúc đấy. Nhìn chung, thành viên của nhóm hay đội có khoảng 30 ~ 40 người là chuyện không hiếm. Tuy nhiên, việc một hay một số người hướng dẫn quan sát một cách hoàn hảo tình trạng sức khỏe và an toàn của nhiều người và đưa ra được quyết định phù hợp thì gần như không thể."
+  },
+  {
+    "id": 26,
+    "level": "N1",
+    "title": "Bài 26 (N1) — Bí quyết của cuộc trò chuyện hằng ngày",
+    "paragraphs": [
+      [
+        {
+          "text": "日常会話の主要な"
+        },
+        {
+          "text": "目的",
+          "meaning": "mục đích",
+          "reading": "もくてき"
+        },
+        {
+          "text": "は「楽しむ」"
+        },
+        {
+          "text": "ことにある。",
+          "meaning": "nằm ở việc / là để."
+        },
+        {
+          "text": "そんな会話の"
+        },
+        {
+          "text": "秘訣(注1)",
+          "meaning": "bí quyết / chìa khóa",
+          "reading": "ひけつ"
+        },
+        {
+          "text": "は自分自身を喜ばせるよりも相手を喜ばせるようにする"
+        },
+        {
+          "text": "ことである。",
+          "meaning": "chính là việc."
+        },
+        {
+          "text": "そのためには",
+          "meaning": "vì lý do đó / để làm được điều đó"
+        },
+        {
+          "text": "自分でしゃべる"
+        },
+        {
+          "text": "ことより",
+          "meaning": "hơn là việc"
+        },
+        {
+          "text": "、相手にしゃべらせること"
+        },
+        {
+          "text": "のほうが重要である。",
+          "meaning": "là điều quan trọng hơn.",
+          "reading": "のほうがじゅうようである"
+        },
+        {
+          "text": "「話し上手は聞き上手」"
+        },
+        {
+          "text": "といわれる",
+          "meaning": "được người ta nói rằng"
+        },
+        {
+          "text": "。「耳は二つ、口は一つ、その割合で使え」"
+        },
+        {
+          "text": "とも",
+          "meaning": "cũng (nói rằng)"
+        },
+        {
+          "text": "、「敵(注2)をつくりたければ話せ。友達を得た(注3)けられば聞け」"
+        },
+        {
+          "text": "ともいわれるゆえん(注4)がここにある",
+          "meaning": "lý do người ta cũng nói như vậy nằm ở đây"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "glossary": [
+      "(注1) 秘訣：あまり知られていないが、効果がある方法。",
+      "(注2) 敵：ここでは、仲が悪い人。",
+      "(注3) 得る：ここでは、つくる。",
+      "(注4) ゆえん：理由"
+    ],
+    "fullTranslation": "Mục đích chính của cuộc trò chuyện hàng ngày là để vui vẻ. Chìa khóa của những cuộc trò chuyện như vậy là việc cố gắng làm hài lòng đối phương hơn là làm hài lòng bản thân. Vì lý do đó, hơn cả việc bản thân mình nói thì việc làm cho đối phương nói là điều quan trọng. Người ta nói rằng \"một người nói tốt là một người nghe tốt\". Đây là lý do tại sao người ta nói rằng “ bạn có hai tai và một miệng, hãy sử dụng chúng theo tỷ lệ đó “, hoặc ” nếu bạn muốn tạo ra kẻ thù, hãy nói. Nếu bạn muốn có bạn hãy lắng nghe”."
+  },
+  {
+    "id": 27,
+    "level": "N1",
+    "title": "Bài 27 (N1) — Nụ cười và sức khỏe tinh thần",
+    "paragraphs": [
+      [
+        {
+          "text": "笑顔がこころと体の健康に大事な役割を果たしている"
+        },
+        {
+          "text": "こと",
+          "meaning": "việc / điều"
+        },
+        {
+          "text": "が、"
+        },
+        {
+          "text": "多くの研究からわかってきている",
+          "meaning": "đã được chỉ ra qua nhiều nghiên cứu",
+          "reading": "おおくのけんきゅうからわかってきている"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "笑顔",
+          "meaning": "nụ cười",
+          "reading": "えがお"
+        },
+        {
+          "text": "はこころの"
+        },
+        {
+          "text": "健康指標(注)になる",
+          "meaning": "trở thành chỉ số sức khỏe",
+          "reading": "けんこうしひょうになる"
+        },
+        {
+          "text": "。笑顔が出る"
+        },
+        {
+          "text": "の",
+          "meaning": "việc"
+        },
+        {
+          "text": "は、それだけ幸せだ"
+        },
+        {
+          "text": "と感じているからだ",
+          "meaning": "là vì đang cảm thấy như vậy",
+          "reading": "とかんじているからだ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "一方",
+          "meaning": "mặt khác",
+          "reading": "いっぽう"
+        },
+        {
+          "text": "、笑顔になると幸せだという気持ちがわいてくるという"
+        },
+        {
+          "text": "こともわかっている",
+          "meaning": "điều ... cũng đã được biết rõ"
+        },
+        {
+          "text": "。同じ漫画を、意図的に笑顔を作って読んだ"
+        },
+        {
+          "text": "とき",
+          "meaning": "khi / lúc"
+        },
+        {
+          "text": "と、厳しい顔をして読んだ"
+        },
+        {
+          "text": "とき",
+          "meaning": "khi / lúc"
+        },
+        {
+          "text": "とでは、笑顔で読んだときの方が面白いという"
+        },
+        {
+          "text": "評価が高くなる",
+          "meaning": "được đánh giá cao hơn",
+          "reading": "ひょうかがたかくなる"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "つまり笑顔になると",
+          "meaning": "nói cách khác, khi bạn cười",
+          "reading": "つまりえがおになると"
+        },
+        {
+          "text": "、入ってくる"
+        },
+        {
+          "text": "情報",
+          "meaning": "thông tin",
+          "reading": "じょうほう"
+        },
+        {
+          "text": "がプラスの"
+        },
+        {
+          "text": "方面に偏るのだ",
+          "meaning": "sẽ thiên về mặt / hướng",
+          "reading": "ほうめんにかたよるのだ"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "glossary": [],
+    "fullTranslation": "Nhiều nghiên cứu đã chỉ ra rằng nụ cười đóng một vai trò quan trọng đối với sức khỏe tinh thần và thể chất. Nụ cười là một chỉ số của sức khỏe tinh thần . Việc cười là vì cảm thấy rất hạnh phúc.\n\nMặt khác, tôi cũng biết rằng: Khi mỉm cười sẽ cảm thấy hạnh phúc sôi sục hơn. Khi cùng một bộ manga được đọc với một nụ cười có chủ đích và khi nó được đọc với một khuôn mặt nghiêm nghị, thì khi đọc với một nụ cười được đánh giá cao là vui hơn. Nói cách khác, khi bạn cười, thông tin đến sẽ thiên về mặt tích cực."
+  },
+  {
+    "id": 28,
+    "level": "N1",
+    "title": "Bài 28 (N1) — Tình yêu trong thời đại hiện nay",
+    "paragraphs": [
+      [
+        {
+          "text": "現代",
+          "meaning": "hiện nay / thời hiện đại",
+          "reading": "げんだい"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "恋愛",
+          "meaning": "tình yêu",
+          "reading": "れんあい"
+        },
+        {
+          "text": "は、通常は部分が他者かわり合いをもたない個人にとって例外的に全人格と全人格とのぶつかりあいを経験する、"
+        },
+        {
+          "text": "特別な関係なのであろうか",
+          "meaning": "phải chăng là một mối quan hệ đặc biệt",
+          "reading": "とくべつなかんけいなのであろうか"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "それとも",
+          "meaning": "hay là"
+        },
+        {
+          "text": "、「全人格的」という"
+        },
+        {
+          "text": "の",
+          "meaning": "điều / sự"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "幻想で",
+          "meaning": "chỉ là sự ảo tưởng và",
+          "reading": "げんそうで"
+        },
+        {
+          "text": "、恋愛もまた互いに自己のある一面を見せあう、部分的関係の"
+        },
+        {
+          "text": "一例か",
+          "meaning": "chỉ là một ví dụ hay sao",
+          "reading": "いちれいか"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "これ",
+          "meaning": "điều này"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "もちろん",
+          "meaning": "đương nhiên"
+        },
+        {
+          "text": "、そのどちらなのか、という"
+        },
+        {
+          "text": "問題ではなく",
+          "meaning": "không phải là vấn đề ... mà",
+          "reading": "もんだいではなく"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "個々の恋愛",
+          "meaning": "từng mối tình riêng lẻ",
+          "reading": "ここのれんあい"
+        },
+        {
+          "text": "はこの振幅のどこかにある"
+        },
+        {
+          "text": "ということになるだろう",
+          "meaning": "có lẽ sẽ là như vậy"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "だが",
+          "meaning": "tuy nhiên / thế nhưng"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "趨勢(注)として",
+          "meaning": "xét về xu hướng",
+          "reading": "すうせいとして"
+        },
+        {
+          "text": "は後者の"
+        },
+        {
+          "text": "方へと振れてきているのではないだろうか",
+          "meaning": "chẳng phải đang kéo dần về phía ... hay sao",
+          "reading": "ほうへとふれてきているのではないだろうか"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "glossary": [
+      "(注) 趨勢：傾向"
+    ],
+    "fullTranslation": "Hiện nay, tình yêu phải chăng là một mối quan hệ đặc biệt mà thông thường đối với mỗi người chỉ mang một sự gắn kết một phần với người khác được trải nghiệm va chạm toàn bộ tính cách với nhau, hay sự kết nối toàn phần đó chỉ là sự ảo tưởng và tình yếu cũng chỉ là 1 ví dụ của mối quan hệ một phần họ cùng cho nhau xem một phần của bản thân. Điều này đương nhiên nó không phải là vấn đề hướng nào mà mà tình yêu có lẽ nó là cái có ở đâu trong cái biên độ đó mà thôi. Tuy nhiên, chẳng phải xu hướng nó kéo dần về ý số 2 hay sao( ý là sự kết nối một phần)."
+  },
+  {
     "id": 29,
     "level": "N1",
     "title": "Bài 29 (N1) — Hạ thấp tiêu chuẩn hạnh phúc",
     "paragraphs": [
       [
-        { "text": "私", "meaning": "Tôi", "reading": "わたし" },
-        { "text": "はどちらかと" },
-        { "text": "言えば根が楽天的だが", "meaning": "nếu nói ra thì bản chất là người lạc quan nhưng", "reading": "いえばねがらくてんてきだが", "note": "どちらかと言えば: nếu phải chọn 1 trong 2 thì nghiêng về..." },
-        { "text": "、" },
-        { "text": "昔", "meaning": "ngày xưa, trước đây", "reading": "むかし" },
-        { "text": "は営業の強烈な" },
-        { "text": "ノルマ（注1）に苦しんだこともある", "meaning": "cũng từng khổ sở với chỉ tiêu kinh doanh khắc nghiệt", "reading": "のるまにくるしんだこともある", "note": "注1: 強烈なノルマ = công việc bị áp đặt với điều kiện nghiêm khắc" },
-        { "text": "。そういう日々の" },
-        { "text": "中からいつしか身につけたことの一つ", "meaning": "một trong những điều tôi đã học được từ lúc nào không hay trong những ngày đó", "reading": "なかからいつしかみにつけたことのひとつ" },
-        { "text": "が、" },
-        { "text": "「幸せ感のハードル（注2）を低くする」だった。", "meaning": "chính là 'hạ thấp tiêu chuẩn về cảm giác hạnh phúc'.", "reading": "しあわせかんのはーどるをひくくするだった", "note": "注2: ハードル = ở đây mang nghĩa 基準 (tiêu chuẩn, ngưỡng)" }
+        {
+          "text": "私",
+          "meaning": "Tôi",
+          "reading": "わたし"
+        },
+        {
+          "text": "はどちらかと"
+        },
+        {
+          "text": "言えば根が楽天的だが",
+          "meaning": "nếu nói ra thì bản chất là người lạc quan nhưng",
+          "reading": "いえばねがらくてんてきだが",
+          "note": "どちらかと言えば: nếu phải chọn 1 trong 2 thì nghiêng về..."
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "昔",
+          "meaning": "ngày xưa, trước đây",
+          "reading": "むかし"
+        },
+        {
+          "text": "は営業の強烈な"
+        },
+        {
+          "text": "ノルマ（注1）に苦しんだこともある",
+          "meaning": "cũng từng khổ sở với chỉ tiêu kinh doanh khắc nghiệt",
+          "reading": "のるまにくるしんだこともある",
+          "note": "注1: 強烈なノルマ = công việc bị áp đặt với điều kiện nghiêm khắc"
+        },
+        {
+          "text": "。そういう日々の"
+        },
+        {
+          "text": "中からいつしか身につけたことの一つ",
+          "meaning": "một trong những điều tôi đã học được từ lúc nào không hay trong những ngày đó",
+          "reading": "なかからいつしかみにつけたことのひとつ"
+        },
+        {
+          "text": "が、"
+        },
+        {
+          "text": "「幸せ感のハードル（注2）を低くする」だった。",
+          "meaning": "chính là 'hạ thấp tiêu chuẩn về cảm giác hạnh phúc'.",
+          "reading": "しあわせかんのはーどるをひくくするだった",
+          "note": "注2: ハードル = ở đây mang nghĩa 基準 (tiêu chuẩn, ngưỡng)"
+        }
       ],
       [
-        { "text": "たとえば", "meaning": "Ví dụ như" },
-        { "text": "、あと一歩のところで契約が結べなかった" },
-        { "text": "日", "meaning": "ngày (mà chỉ thiếu một bước nữa là ký được hợp đồng)", "reading": "ひ" },
-        { "text": "、会社に戻ってしょげかえる（注3）代わりに「あの社長と一時間も話せるところまできた」と自分の" },
-        { "text": "成果を見つけて評価する", "meaning": "tìm ra thành quả của bản thân và tự đánh giá/ghi nhận nó", "reading": "せいかをみつけてひょうかする", "note": "注3: しょげかえる = thất vọng tràn trề (ひどくがっかりする)" },
-        { "text": "。" },
-        { "text": "そうやって一日を締めくくれば", "meaning": "Nếu kết thúc một ngày theo cách như vậy", "reading": "そうやっていちにちをしめくくれば", "note": "注4: 締めくくる = kết thúc, khép lại (終える)" },
-        { "text": "（注4）、" },
-        { "text": "明日へ活力も湧いてきた", "meaning": "thì năng lượng cho ngày mai cũng tràn đầy lên.", "reading": "あすへかつりょくもわいてきた" }
+        {
+          "text": "たとえば",
+          "meaning": "Ví dụ như"
+        },
+        {
+          "text": "、あと一歩のところで契約が結べなかった"
+        },
+        {
+          "text": "日",
+          "meaning": "ngày (mà chỉ thiếu một bước nữa là ký được hợp đồng)",
+          "reading": "ひ"
+        },
+        {
+          "text": "、会社に戻ってしょげかえる（注3）代わりに「あの社長と一時間も話せるところまできた」と自分の"
+        },
+        {
+          "text": "成果を見つけて評価する",
+          "meaning": "tìm ra thành quả của bản thân và tự đánh giá/ghi nhận nó",
+          "reading": "せいかをみつけてひょうかする",
+          "note": "注3: しょげかえる = thất vọng tràn trề (ひどくがっかりする)"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "そうやって一日を締めくくれば",
+          "meaning": "Nếu kết thúc một ngày theo cách như vậy",
+          "reading": "そうやっていちにちをしめくくれば",
+          "note": "注4: 締めくくる = kết thúc, khép lại (終える)"
+        },
+        {
+          "text": "（注4）、"
+        },
+        {
+          "text": "明日へ活力も湧いてきた",
+          "meaning": "thì năng lượng cho ngày mai cũng tràn đầy lên.",
+          "reading": "あすへかつりょくもわいてきた"
+        }
       ],
       [
-        { "text": "仕事そのもの", "meaning": "Bản thân công việc", "reading": "しごとそのもの" },
-        { "text": "も、「仕事は趣味や遊びとはちがう。仕事はお金をもらうのだから、楽しくないことがあっても当たり前」" },
-        { "text": "と思ってやってきた", "meaning": "tôi đã nghĩ như vậy mà làm việc từ trước đến nay.", "reading": "とおもってやってきた" },
-        { "text": "。" },
-        { "text": "そこを基準にすれば", "meaning": "Nếu lấy điều đó làm tiêu chuẩn", "reading": "そこをきじゅんにすれば" },
-        { "text": "、少々の" },
-        { "text": "ことは当然のこととして受け入れられるし", "meaning": "thì những chuyện nhỏ nhặt có thể đón nhận như điều đương nhiên, hơn nữa", "reading": "ことはとうぜんのこととしてうけいれられるし" },
-        { "text": "、何かいいことがあった" },
-        { "text": "ときは", "meaning": "vào những lúc (có chuyện gì đó tốt đẹp)", "reading": "ときは" },
-        { "text": "「お金をもらいながらこんな気持ちを味わえるなんて」と" },
-        { "text": "幸せ感も倍増する。", "meaning": "cảm giác hạnh phúc cũng tăng lên gấp bội.", "reading": "しあわせかんもばいぞうする" }
+        {
+          "text": "仕事そのもの",
+          "meaning": "Bản thân công việc",
+          "reading": "しごとそのもの"
+        },
+        {
+          "text": "も、「仕事は趣味や遊びとはちがう。仕事はお金をもらうのだから、楽しくないことがあっても当たり前」"
+        },
+        {
+          "text": "と思ってやってきた",
+          "meaning": "tôi đã nghĩ như vậy mà làm việc từ trước đến nay.",
+          "reading": "とおもってやってきた"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "そこを基準にすれば",
+          "meaning": "Nếu lấy điều đó làm tiêu chuẩn",
+          "reading": "そこをきじゅんにすれば"
+        },
+        {
+          "text": "、少々の"
+        },
+        {
+          "text": "ことは当然のこととして受け入れられるし",
+          "meaning": "thì những chuyện nhỏ nhặt có thể đón nhận như điều đương nhiên, hơn nữa",
+          "reading": "ことはとうぜんのこととしてうけいれられるし"
+        },
+        {
+          "text": "、何かいいことがあった"
+        },
+        {
+          "text": "ときは",
+          "meaning": "vào những lúc (có chuyện gì đó tốt đẹp)",
+          "reading": "ときは"
+        },
+        {
+          "text": "「お金をもらいながらこんな気持ちを味わえるなんて」と"
+        },
+        {
+          "text": "幸せ感も倍増する。",
+          "meaning": "cảm giác hạnh phúc cũng tăng lên gấp bội.",
+          "reading": "しあわせかんもばいぞうする"
+        }
       ]
     ],
     "glossary": [
@@ -52,172 +5018,287 @@
     "takeaway": "Với bài đọc N1, hãy chú ý các cặp tương phản (～代わりに, ～とはちがう) và điều kiện giả định (～すれば) để nắm mạch lập luận của tác giả."
   },
   {
-    "id": 1,
-    "level": "N4",
-    "title": "Bài 1 (N4) — 忍者 (Ninja)",
+    "id": 30,
+    "level": "N1",
+    "title": "Bài 30 (N1) — Sự dễ hiểu và tính chân thật của việc học",
     "paragraphs": [
       [
-        { "text": "忍者は", "meaning": "Ninja là", "reading": "にんじゃは" },
-        { "text": "昔の" },
-        { "text": "スパイだ", "meaning": "điệp viên thời xưa", "reading": "すぱいだ" },
-        { "text": "。" },
-        { "text": "忍者", "meaning": "Ninja", "reading": "にんじゃ" },
-        { "text": "は厳しい" },
-        { "text": "訓練をしたから", "meaning": "vì đã trải qua huấn luyện nghiêm khắc nên", "reading": "くんれんをしたから" },
-        { "text": "、いろいろな" },
-        { "text": "ことができた", "meaning": "đã có thể làm được (nhiều việc)", "reading": "ことができた" },
-        { "text": "。スポーツの" },
-        { "text": "選手と同じだ", "meaning": "giống như một vận động viên thể thao", "reading": "せんしゅとおなじだ" },
-        { "text": "。とても速く歩いたり、走ったりする" },
-        { "text": "ことができた", "meaning": "đã có thể (đi bộ, chạy rất nhanh)" },
-        { "text": "。高い壁を登る" },
-        { "text": "こと", "meaning": "việc (leo bức tường cao)" },
-        { "text": "や長い時間水の中にいる" },
-        { "text": "こともできた", "meaning": "cũng có thể làm được" },
-        { "text": "。" },
-        { "text": "目や耳が良かったから", "meaning": "Vì mắt và tai rất tốt nên", "reading": "めやみみがよかったから" },
-        { "text": "、遠い" },
-        { "text": "所がよく見えた", "meaning": "có thể nhìn rõ tận nơi xa", "reading": "ところがよくみえた" },
-        { "text": "。小さい" },
-        { "text": "音でもよく聞こえた", "meaning": "ngay cả âm thanh nhỏ cũng nghe rất rõ", "reading": "おとでもよくきこえた" },
-        { "text": "。" }
+        {
+          "text": "近年",
+          "meaning": "những năm gần đây",
+          "reading": "きんねん"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "わが国では",
+          "meaning": "ở đất nước tôi",
+          "reading": "わがくにでは"
+        },
+        {
+          "text": "、物事を解説したり、考え方や視点を明確に伝えたりする"
+        },
+        {
+          "text": "際に",
+          "meaning": "khi / trong lúc",
+          "reading": "さいに"
+        },
+        {
+          "text": "、難解な言葉や文章を使う"
+        },
+        {
+          "text": "ことは敬遠され",
+          "meaning": "việc ... bị né tránh",
+          "reading": "ことはけいえんされ"
+        },
+        {
+          "text": "、よりわかりやすい言葉や文章、語りが求められる"
+        },
+        {
+          "text": "傾向が顕著である",
+          "meaning": "xu hướng ... rất rõ rệt",
+          "reading": "けいこうがけんちょである"
+        },
+        {
+          "text": "。テレビの"
+        },
+        {
+          "text": "番組などで",
+          "meaning": "trên các chương trình (TV) v.v.",
+          "reading": "ばんぐみなどで"
+        },
+        {
+          "text": "ニュース解説を担当するキャスターの中には、そのわかりやすい解説で人気を博す"
+        },
+        {
+          "text": "者がある",
+          "meaning": "có những người",
+          "reading": "ものがある"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "わかりやすさ",
+          "meaning": "độ dễ hiểu / sự dễ hiểu"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "確かに重要であり",
+          "meaning": "quả thật rất quan trọng và",
+          "reading": "たしかにじゅうようであり"
+        },
+        {
+          "text": "、学校の"
+        },
+        {
+          "text": "授業でも",
+          "meaning": "ngay cả trong tiết học",
+          "reading": "じゅぎょうでも"
+        },
+        {
+          "text": "よい授業、子供たちの効果のよい学習生活が展開される授業における指導者の言葉や解説は、"
+        },
+        {
+          "text": "わかりやすく的確である",
+          "meaning": "dễ hiểu và đúng trọng tâm / chính xác",
+          "reading": "わかりやすくてきかくである"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "さらに",
+          "meaning": "hơn nữa"
+        },
+        {
+          "text": "各種の映像装置を駆使するなど、わかりやすさを実現するための"
+        },
+        {
+          "text": "技術も進歩している",
+          "meaning": "kỹ thuật cũng đang tiến bộ",
+          "reading": "ぎじゅつもしんぽしている"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "そこでは",
+          "meaning": "ở đây / tại đó"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "言葉",
+          "meaning": "ngôn từ",
+          "reading": "ことば"
+        },
+        {
+          "text": "が思考と伝達のための主たる役目を担うことになるが、"
+        },
+        {
+          "text": "そのわかりやすさ",
+          "meaning": "sự dễ hiểu này"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "ときとして",
+          "meaning": "đôi lúc / đôi khi"
+        },
+        {
+          "text": "、受け取る側の思考の"
+        },
+        {
+          "text": "多様性や広がり、深まりを妨害することがある",
+          "meaning": "có lúc cản trở tính đa dạng, sự mở rộng và sự sâu sắc",
+          "reading": "たようせいやひろがり、ふかまりをぼうがいすることがある"
+        },
+        {
+          "text": "。"
+        }
       ],
       [
-        { "text": "映画やマンガ", "meaning": "Phim ảnh và truyện tranh", "reading": "えいがやまんが" },
-        { "text": "では" },
-        { "text": "ときどき", "meaning": "thỉnh thoảng" },
-        { "text": "面白い" },
-        { "text": "間違いがある", "meaning": "có những lỗi sai thú vị", "reading": "まちがいがある" },
-        { "text": "。映画やマンガの" },
-        { "text": "忍者", "meaning": "Ninja", "reading": "にんじゃ" },
-        { "text": "は水の" },
-        { "text": "上を歩いたり", "meaning": "đi trên mặt nước", "reading": "うえをあるいたり" },
-        { "text": "、" },
-        { "text": "空を飛んだりしている", "meaning": "hay bay trên bầu trời", "reading": "そらをとんだりしている" },
-        { "text": "。" },
-        { "text": "でも", "meaning": "Nhưng mà" },
-        { "text": "、" },
-        { "text": "実際は", "meaning": "thực tế thì", "reading": "じっさいは" },
-        { "text": "無理だ", "meaning": "là điều không thể", "reading": "むりだ" },
-        { "text": "。" },
-        { "text": "忍者", "meaning": "Ninja" },
-        { "text": "は" },
-        { "text": "とても速く動いたり", "meaning": "di chuyển rất nhanh", "reading": "とてもはやくうごいたり" },
-        { "text": "、いろいろな" },
-        { "text": "道具を使ったりした", "meaning": "hay sử dụng nhiều loại công cụ khác nhau", "reading": "どうぐをつかったりした" },
-        { "text": "。" },
-        { "text": "それで", "meaning": "Vì thế, đó là lý do" },
-        { "text": "、普通の人ができない" },
-        { "text": "ことができたのだ", "meaning": "đã có thể làm được những điều đó", "reading": "ことができたのだ" },
-        { "text": "。" }
-      ],
-      [
-        { "text": "滋賀県や三重県には昔", "meaning": "Ở tỉnh Shiga và Mie ngày xưa", "reading": "しがけんやみえけんにはむかし" },
-        { "text": "、忍者が住んでいた" },
-        { "text": "うちがある", "meaning": "có ngôi nhà (nơi ninja từng sống)" },
-        { "text": "。うちの" },
-        { "text": "中には", "meaning": "bên trong ngôi nhà thì", "reading": "なかには" },
-        { "text": "いろいろおもしろい" },
-        { "text": "物がある", "meaning": "có nhiều đồ vật thú vị", "reading": "ものがある" },
-        { "text": "。部屋の壁の" },
-        { "text": "前に立つと", "meaning": "Khi đứng trước bức tường trong phòng", "reading": "まえにたつと" },
-        { "text": "、" },
-        { "text": "壁が回転して", "meaning": "bức tường xoay lại và", "reading": "かべがかいてんして" },
-        { "text": "、" },
-        { "text": "人が消える", "meaning": "người biến mất", "reading": "ひとがきえる" },
-        { "text": "。小さい秘密の" },
-        { "text": "部屋から", "meaning": "từ căn phòng bí mật nhỏ", "reading": "へやから" },
-        { "text": "隣や下の部屋の" },
-        { "text": "中が見られる", "meaning": "có thể nhìn thấy bên trong (phòng bên cạnh và bên dưới)", "reading": "なかがみられる" },
-        { "text": "。忍者が使ったいろいろな" },
-        { "text": "道具もある", "meaning": "cũng có nhiều loại công cụ", "reading": "どうぐもある" },
-        { "text": "。" }
-      ],
-      [
-        { "text": "でも", "meaning": "Nhưng mà" },
-        { "text": "、" },
-        { "text": "今", "meaning": "bây giờ", "reading": "いま" },
-        { "text": "、" },
-        { "text": "忍者には会えない", "meaning": "không thể gặp được ninja nữa", "reading": "にんじゃにはあえない" },
-        { "text": "。" },
-        { "text": "残念だ", "meaning": "Thật đáng tiếc.", "reading": "ざんねんだ" },
-        { "text": "。" }
+        {
+          "text": "わかりにくいものとわかりやすいものがあれば、"
+        },
+        {
+          "text": "人",
+          "meaning": "con người",
+          "reading": "ひと"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "当然わかりやすい方を選択する",
+          "meaning": "đương nhiên sẽ chọn phía dễ hiểu hơn",
+          "reading": "とうぜんわかりやすいほうをせんたくする"
+        },
+        {
+          "text": "。わかりやすく的確な"
+        },
+        {
+          "text": "言葉",
+          "meaning": "từ ngữ / ngôn từ",
+          "reading": "ことば"
+        },
+        {
+          "text": "は、"
+        },
+        {
+          "text": "そのまま",
+          "meaning": "nguyên vẹn như vậy"
+        },
+        {
+          "text": "学習者の"
+        },
+        {
+          "text": "中に蓄えられる",
+          "meaning": "được tích lũy bên trong",
+          "reading": "なかにたくわえられる"
+        },
+        {
+          "text": "。そして、"
+        },
+        {
+          "text": "多くの人",
+          "meaning": "nhiều người",
+          "reading": "おおくのひと"
+        },
+        {
+          "text": "は"
+        },
+        {
+          "text": "その時点で",
+          "meaning": "tại thời điểm đó",
+          "reading": "そのじてんで"
+        },
+        {
+          "text": "学習が終了した"
+        },
+        {
+          "text": "と考えるのである",
+          "meaning": "có suy nghĩ rằng",
+          "reading": "とかんがえるのである"
+        },
+        {
+          "text": "。わからなかったことがわかった、新しい知識を得た、これが学習の最終段階だ"
+        },
+        {
+          "text": "と思ってしまうのである",
+          "meaning": "lại lỡ nghĩ rằng",
+          "reading": "とおもってしまうのである"
+        },
+        {
+          "text": "。"
+        },
+        {
+          "text": "しかしそれは",
+          "meaning": "tuy nhiên điều đó"
+        },
+        {
+          "text": "、自身の"
+        },
+        {
+          "text": "中に",
+          "meaning": "vào trong",
+          "reading": "なかに"
+        },
+        {
+          "text": "その解説を発した人の"
+        },
+        {
+          "text": "言葉や考えを取り入れたにすぎない。",
+          "meaning": "chỉ là đã tiếp thu ngôn từ và suy nghĩ mà thôi.",
+          "reading": "ことばやかんがえをとりいれたにすぎない"
+        },
+        {
+          "text": "「"
+        },
+        {
+          "text": "学びの真正性",
+          "meaning": "tính chân thật của việc học",
+          "reading": "まなびのしんせいせい"
+        },
+        {
+          "text": "」とは、そこから自身の新たな思考を広げ、それらが表現される段階まで進むことである。"
+        },
+        {
+          "text": "そして",
+          "meaning": "và"
+        },
+        {
+          "text": "、"
+        },
+        {
+          "text": "その多く",
+          "meaning": "phần lớn trong số đó",
+          "reading": "そのおおく"
+        },
+        {
+          "text": "は自分一人で行われる"
+        },
+        {
+          "text": "ものではなく",
+          "meaning": "không phải là thứ ... mà"
+        },
+        {
+          "text": "、他者との関係性の中で成立する"
+        },
+        {
+          "text": "ことが多い。",
+          "meaning": "thường hay / phần lớn là.",
+          "reading": "ことがおおい"
+        }
       ]
     ],
-    "fullTranslation": "Ninja là điệp viên ngày xưa. Vì ninja đã trải qua quá trình huấn luyện nghiêm ngặt nên họ có thể làm được nhiều việc. Họ cũng giống như một vận động viên. Họ có thể đi bộ và chạy rất nhanh, leo lên tường cao và ở dưới nước trong thời gian dài. Vì có thị lực và thính giác tốt nên có thể nhìn xa và nghe rõ cả âm thanh nhỏ.\n\nTrong phim ảnh và manga đôi khi có những lỗi sai thú vị. Ninja trong phim và truyện tranh có thể đi trên mặt nước hay bay trên không trung, nhưng thực tế là không thể. Ninja di chuyển rất nhanh và sử dụng nhiều công cụ khác nhau, vì vậy họ làm được những điều người thường không làm được.\n\nỞ tỉnh Shiga và Mie có ngôi nhà ninja từng sống ngày xưa. Bên trong có nhiều đồ vật thú vị: đứng trước bức tường thì tường xoay và người biến mất; từ căn phòng bí mật nhỏ có thể nhìn vào phòng bên cạnh và bên dưới; còn có nhiều công cụ ninja đã dùng. Nhưng bây giờ không thể gặp Ninja nữa, thật đáng tiếc.",
-    "takeaway": "Khi đọc dịch nếu thấy động từ thì phải xác định người thực hiện hành động, nếu câu tiếng Nhật lược chủ ngữ thì tự bổ sung theo đối tượng xuất hiện trước đó trong bài."
-  },
-  {
-    "id": 2,
-    "level": "N4",
-    "title": "Bài 2 (N4) — Tiếng đàn Guitar trong công viên",
-    "paragraphs": [
-      [
-        { "text": "半年前", "meaning": "Nửa năm trước", "reading": "はんとしまえ" },
-        { "text": "、" },
-        { "text": "私", "meaning": "tôi", "reading": "わたし" },
-        { "text": "は家族と一緒に住んでいた" },
-        { "text": "家を出て", "meaning": "rời khỏi ngôi nhà (đã sống cùng gia đình)", "reading": "いえをでて" },
-        { "text": "、" },
-        { "text": "アパートに引っ越しました", "meaning": "chuyển đến một căn hộ chung cư", "reading": "あぱーとにひっこしました" },
-        { "text": "。" },
-        { "text": "大学を卒業して会社に入ったのですが", "meaning": "Tôi đã tốt nghiệp đại học và vào làm công ty, nhưng mà", "reading": "だいがくをそつぎょうしてかいしゃにはいったのですが" },
-        { "text": "、" },
-        { "text": "家から遠かったです", "meaning": "xa nhà quá", "reading": "いえからとおかったです" },
-        { "text": "。" },
-        { "text": "引っ越ししてから", "meaning": "Từ sau khi chuyển nhà", "reading": "ひっこししてから" },
-        { "text": "、" },
-        { "text": "週末", "meaning": "cuối tuần", "reading": "しゅうまつ" },
-        { "text": "、近所にある広い" },
-        { "text": "公園へ散歩に行くようになりました", "meaning": "tôi bắt đầu có thói quen đi dạo ở công viên rộng gần nhà", "reading": "こうえんへさんぽにいくようになりました" },
-        { "text": "。季節の" },
-        { "text": "花を見たり", "meaning": "ngắm hoa theo mùa", "reading": "はなをみたり" },
-        { "text": "、公園の中の" },
-        { "text": "喫茶店でお茶を飲んだりして", "meaning": "uống trà tại quán cà phê trong công viên", "reading": "きっさてんでおちゃをのんだりして" },
-        { "text": "、" },
-        { "text": "一人で楽しみます", "meaning": "tận hưởng một mình", "reading": "ひとりでたのしみます" },
-        { "text": "。" },
-        { "text": "先週", "meaning": "Tuần trước", "reading": "せんしゅう" },
-        { "text": "、散歩をしている" },
-        { "text": "とき", "meaning": "lúc (đang đi dạo)" },
-        { "text": "、" },
-        { "text": "音楽が聞こえてきました", "meaning": "có tiếng nhạc vọng lại", "reading": "おんがくがきこえてきました" },
-        { "text": "。" },
-        { "text": "最初は", "meaning": "Lúc đầu thì", "reading": "さいしょは" },
-        { "text": "、公園の放送だ" },
-        { "text": "と思いましたが", "meaning": "tôi đã nghĩ là (tiếng loa phát thanh của công viên) nhưng", "reading": "とおもいましたが" },
-        { "text": "、木の下で男の人がギターの練習をしている" },
-        { "text": "音でした", "meaning": "hóa ra là âm thanh (một người đàn ông đang tập guitar)", "reading": "おとでした" },
-        { "text": "。男の人の" },
-        { "text": "ギター", "meaning": "tiếng đàn guitar" },
-        { "text": "は" },
-        { "text": "とても上手でした", "meaning": "rất giỏi / rất hay", "reading": "とてもじょうずでした" },
-        { "text": "。" }
-      ],
-      [
-        { "text": "私", "meaning": "Tôi" },
-        { "text": "は男の人の" },
-        { "text": "ギターを聞いて", "meaning": "nghe tiếng guitar", "reading": "ぎたーをきいて" },
-        { "text": "、自分のバイオリンの" },
-        { "text": "ことを思い出しました", "meaning": "đã nhớ đến (cây đàn violin của mình)", "reading": "ことをおもいだしました" },
-        { "text": "。" },
-        { "text": "私", "meaning": "Tôi" },
-        { "text": "は子どもの" },
-        { "text": "ころから大学を卒業するまで", "meaning": "từ hồi còn nhỏ cho đến khi tốt nghiệp đại học", "reading": "ころからだいがくをそつぎょうするまで" },
-        { "text": "、" },
-        { "text": "家でよくバイオリンを弾いていました", "meaning": "thường hay chơi violin ở nhà", "reading": "いえでよくばいおりんをひいていました" },
-        { "text": "。" },
-        { "text": "でも", "meaning": "Nhưng mà" },
-        { "text": "、今の" },
-        { "text": "アパートでは弾けません", "meaning": "ở căn hộ hiện tại thì không thể chơi được", "reading": "あぱーとではひけません" },
-        { "text": "。大きい" },
-        { "text": "音を出したら", "meaning": "Nếu phát ra âm thanh lớn", "reading": "おとをだしたら" },
-        { "text": "、" },
-        { "text": "近所の人に", "meaning": "bởi hàng xóm", "reading": "きんじょのひとに" },
-        { "text": "うるさいと" },
-        { "text": "思われたからです", "meaning": "vì bị nghĩ là ồn ào.", "reading": "おもわれたからです" }
-      ]
-    ],
-    "fullTranslation": "Sáu tháng trước, tôi rời khỏi ngôi nhà sống cùng gia đình để chuyển đến một căn hộ. Sau khi tốt nghiệp đại học, tôi vào làm một công ty nhưng ở xa nhà. Từ sau khi chuyển nhà, cuối tuần tôi bắt đầu đi dạo ở công viên rộng gần khu phố, ngắm hoa theo mùa, uống trà ở quán cà phê trong công viên và tận hưởng một mình. Tuần trước khi đang đi dạo, tôi nghe thấy tiếng nhạc. Lúc đầu tôi tưởng là loa phát thanh của công viên, nhưng hóa ra là tiếng một người đàn ông đang tập guitar dưới gốc cây. Anh ấy chơi guitar rất giỏi.\n\nNghe tiếng guitar đó, tôi nhớ đến cây violin của mình. Từ nhỏ cho đến khi tốt nghiệp đại học, tôi thường chơi violin ở nhà. Nhưng ở căn hộ hiện tại thì không chơi được, vì nếu gây ra âm thanh lớn sẽ bị hàng xóm nghĩ là ồn ào."
+    "glossary": [],
+    "fullTranslation": "Những năm gần đây, ở đất nước tôi, khi giải thích mọi việc hay truyền đạt rõ ràng suy nghĩ hoặc quan điểm thì việc sử dụng từ vựng và câu văn khó bị né tránh và có xu hướng những câu từ, đoạn văn, câu chuyện dễ hiểu được yêu cầu nhiều hơn. Trên chương trình tv trong những người dẫn chương trình phụ trách thời sự thì người giải thích dễ hiểu sẽ được yêu thích. Độ dễ hiểu thì quả thật rất quan trọng và việc giải thích và ngôn từ của người hướng dẫn trong tiết học được phát triển hoạt động học có kết quả tốt, tiết học tốt ở trường thì đúng trọng tâm và dễ hiểu. Hơn nữa, những kỹ thuật để thực hiện sự dễ hiểu, tận dụng thiết bị hình ảnh các loại đang tiến bộ hơn. Ở đây, ngôn từ gánh vác vai trò quan trọng để trong truyền đạt và suy nghĩ nhưng sự dễ hiểu này đôi lúc cản trở sự sâu sắc, mở rộng và tính đa dạng trong suy nghĩ của phía tiếp nhận.\n\nNếu có việc dễ hiểu và khó hiểu thì đương nhiên con người sẽ chọn việc dễ hiểu. Từ ngữ chính xác dễ hiểu được tích luỹ nguyên vẹn trong học sinh. Và nhiều người có suy nghĩ rằng họ đã kết thúc việc học tập bằng thời điểm đó. Và họ nghĩ rằng điều không hiểu đã được hiểu, đã tiếp nhận được kiến thức mới, đây là giai đoạn cuối của việc học tập. Tuy nhiên, điều này chỉ là bản thân họ đã tiếp thu suy nghĩ và ngôn từ của người phát biểu giải thích mà thôi. \"Tính chân thật của việc học\" là từ đó bạn mở rộng suy nghĩ mới của bản thân, bạn tiến đến giai đoạn điều đó được diễn đạt. Và nhiều người trong số họ không thực hiện điều này 1 mình mà được thành lập trong tính quan hệ với người khác."
   }
 ]

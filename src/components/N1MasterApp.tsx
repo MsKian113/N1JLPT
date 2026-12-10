@@ -918,7 +918,7 @@ export default function N1MasterApp() {
                             ✨ Mới · Đọc Dịch Gạch Chân
                           </span>
                           <span className="text-xs font-bold text-[#667279]">
-                            {data.tapReadings?.length ?? 0} bài (N1 · N4)
+                            {data.tapReadings?.length ?? 0} bài (N1 · N2 · N3 · N4)
                           </span>
                         </div>
                         <h3 className="text-base font-extrabold">

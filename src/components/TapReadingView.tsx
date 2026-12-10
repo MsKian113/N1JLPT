@@ -56,24 +56,31 @@ export default function TapReadingView({ passages }: Props) {
       {/* Level & Article Selector */}
       <div className="flex flex-wrap items-center justify-between gap-2 bg-white dark:bg-[#111c20] p-3 rounded-2xl border border-[#d9e3e4] dark:border-slate-800">
         <div className="flex flex-wrap items-center gap-1.5">
-          {levels.map((lv) => (
-            <button
-              key={lv}
-              onClick={() => {
-                setLevelFilter(lv);
-                setActiveSeg(null);
-                setActiveSegKey(null);
-                setShowFullTranslation(false);
-              }}
-              className={`px-2.5 py-1 rounded-lg text-xs font-bold cursor-pointer transition ${
-                levelFilter === lv
-                  ? "bg-[#004646] text-white"
-                  : "bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800 text-[#667279]"
-              }`}
-            >
-              {lv === "ALL" ? `Tất cả (${passages.length})` : lv}
-            </button>
-          ))}
+          {levels.map((lv) => {
+            const cnt =
+              lv === "ALL" ? passages.length : passages.filter((p) => p.level === lv).length;
+            return (
+              <button
+                key={lv}
+                onClick={() => {
+                  setLevelFilter(lv);
+                  const nextList =
+                    lv === "ALL" ? passages : passages.filter((p) => p.level === lv);
+                  if (nextList[0]) setSelectedId(nextList[0].id);
+                  setActiveSeg(null);
+                  setActiveSegKey(null);
+                  setShowFullTranslation(false);
+                }}
+                className={`px-2.5 py-1 rounded-lg text-xs font-bold cursor-pointer transition ${
+                  levelFilter === lv
+                    ? "bg-[#004646] text-white"
+                    : "bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800 text-[#667279]"
+                }`}
+              >
+                {lv === "ALL" ? `Tất cả (${cnt})` : `${lv} (${cnt})`}
+              </button>
+            );
+          })}
         </div>
 
         <select
