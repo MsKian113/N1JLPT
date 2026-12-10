@@ -38,8 +38,6 @@ export default function GrammarFlashcardSRS({
   const [queue, setQueue] = useState<number[]>([]);
   const [flipped, setFlipped] = useState(false);
   const [showHint, setShowHint] = useState(false);
-  const [showFurigana, setShowFurigana] = useState(true);
-  const [showHanViet, setShowHanViet] = useState(true);
   const [sessionDone, setSessionDone] = useState(0);
   const [sessionLearning, setSessionLearning] = useState<Set<number>>(new Set());
   const [toastMsg, setToastMsg] = useState("");
@@ -338,42 +336,10 @@ export default function GrammarFlashcardSRS({
                       </div>
                     )}
                     {firstExample && (
-                      <div className="space-y-1.5 pt-1.5 border-t border-dashed border-[#e3dec9] dark:border-slate-700">
-                        <div className="flex items-center justify-between gap-2">
-                          <span className="text-[10px] font-bold uppercase tracking-wider text-[#667279]">
-                            Ví dụ
-                          </span>
-                          <div
-                            className="flex items-center gap-1"
-                            onClick={(e) => e.stopPropagation()}
-                          >
-                            <button
-                              onClick={() => setShowFurigana((v) => !v)}
-                              className={`px-2 py-0.5 rounded-md text-[10px] font-bold border cursor-pointer transition ${
-                                showFurigana
-                                  ? "bg-[#004646] text-[#27c4b5] border-[#004646]"
-                                  : "bg-white dark:bg-[#0b1215] text-[#667279] border-[#d9e3e4] dark:border-slate-700"
-                              }`}
-                            >
-                              あ Furigana
-                            </button>
-                            <button
-                              onClick={() => setShowHanViet((v) => !v)}
-                              className={`px-2 py-0.5 rounded-md text-[10px] font-bold border cursor-pointer transition ${
-                                showHanViet
-                                  ? "bg-amber-600 text-white border-amber-600"
-                                  : "bg-white dark:bg-[#0b1215] text-[#667279] border-[#d9e3e4] dark:border-slate-700"
-                              }`}
-                            >
-                              越 Hán Việt
-                            </button>
-                          </div>
-                        </div>
+                      <div className="space-y-1 pt-1.5 border-t border-dashed border-[#e3dec9] dark:border-slate-700">
                         <RubyText
                           text={firstExample.jp}
                           ruby={firstExample.ruby}
-                          showFurigana={showFurigana}
-                          showHanViet={showHanViet}
                           className="font-jp text-sm sm:text-[15px] font-bold text-slate-900 dark:text-white"
                         />
                         <div className="text-xs text-[#667279] dark:text-slate-400">

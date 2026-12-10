@@ -47,8 +47,6 @@ export default function GrammarDetailView({
 }: Props) {
   const [copied, setCopied] = useState(false);
   const [microPicked, setMicroPicked] = useState<number | null>(null);
-  const [showFurigana, setShowFurigana] = useState(true);
-  const [showHanViet, setShowHanViet] = useState(true);
 
   const structureLines = (grammar.structure || "")
     .split("\n")
@@ -181,35 +179,16 @@ export default function GrammarDetailView({
             </section>
           )}
 
-          {/* Ví dụ (Numbered 3-col rows with dashed hairlines + Furigana/Hán Việt + Japanese Audio) */}
+          {/* Ví dụ (Numbered 3-col rows with dashed hairlines + tap-to-reveal Kanji + Audio) */}
           {grammar.examples && grammar.examples.length > 0 && (
             <section className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 p-5 space-y-3">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <h3 className="text-sm font-extrabold uppercase tracking-wide text-[#004646] dark:text-[#27c4b5]">
                   Ví dụ
                 </h3>
-                <div className="flex items-center gap-1.5">
-                  <button
-                    onClick={() => setShowFurigana((v) => !v)}
-                    className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border cursor-pointer transition ${
-                      showFurigana
-                        ? "bg-[#004646] text-[#27c4b5] border-[#004646]"
-                        : "bg-[#f8fbfa] dark:bg-[#0b1215] text-[#667279] border-[#d9e3e4] dark:border-slate-700"
-                    }`}
-                  >
-                    あ Furigana
-                  </button>
-                  <button
-                    onClick={() => setShowHanViet((v) => !v)}
-                    className={`px-2.5 py-1 rounded-lg text-[11px] font-bold border cursor-pointer transition ${
-                      showHanViet
-                        ? "bg-amber-600 text-white border-amber-600"
-                        : "bg-[#f8fbfa] dark:bg-[#0b1215] text-[#667279] border-[#d9e3e4] dark:border-slate-700"
-                    }`}
-                  >
-                    越 Hán Việt
-                  </button>
-                </div>
+                <span className="text-[11px] text-[#667279] dark:text-slate-400">
+                  Chạm chữ Kanji gạch chân để xem Furigana &amp; Hán Việt
+                </span>
               </div>
               <div className="divide-y divide-dashed divide-[#d9e3e4] dark:divide-slate-800">
                 {grammar.examples.map((ex, idx) => (
@@ -217,13 +196,11 @@ export default function GrammarDetailView({
                     key={idx}
                     className="py-3.5 first:pt-1 last:pb-1 grid grid-cols-[24px_1fr_38px] gap-3 items-start"
                   >
-                    <span className="text-xs font-bold text-[#667279] pt-2">{idx + 1}</span>
-                    <div className="space-y-1.5 min-w-0">
+                    <span className="text-xs font-bold text-[#667279] pt-1.5">{idx + 1}</span>
+                    <div className="space-y-1 min-w-0">
                       <RubyText
                         text={ex.jp}
                         ruby={ex.ruby}
-                        showFurigana={showFurigana}
-                        showHanViet={showHanViet}
                         className="font-jp text-lg sm:text-[19px] font-semibold text-slate-900 dark:text-white"
                       />
                       <p className="text-sm text-[#667279] dark:text-slate-400 leading-relaxed">
