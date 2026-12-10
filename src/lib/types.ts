@@ -110,11 +110,29 @@ export interface StarQuestionItem {
   meaning?: string;
 }
 
+export interface TapReadingSegment {
+  text: string;
+  meaning?: string;
+  reading?: string;
+  note?: string;
+}
+
+export interface TapReadingPassage {
+  id: number;
+  level: "N4" | "N3" | "N2" | "N1";
+  title: string;
+  paragraphs: TapReadingSegment[][];
+  fullTranslation: string;
+  takeaway?: string;
+  glossary?: string[];
+}
+
 export interface AppDataPayload {
   storageMode: "neon" | "json_fallback";
   starQuestions: StarQuestionItem[];
   grammarPoints: GrammarPoint[];
   grammarQuiz: GrammarQuizItem[];
   readingPassages: ReadingPassage[];
+  tapReadings: TapReadingPassage[];
   vocabQuiz: VocabQuizItem[];
 }

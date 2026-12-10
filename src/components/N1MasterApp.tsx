@@ -32,10 +32,11 @@ import type {
 } from "@/lib/types";
 import GrammarDetailView from "./GrammarDetailView";
 import GrammarFlashcardSRS, { type SrsCardState } from "./GrammarFlashcardSRS";
+import TapReadingView from "./TapReadingView";
 
 type PillarKey = "learn" | "practice" | "review";
 type LearnSubKey = "flashcard" | "browse";
-type PracticeMode = "hub" | "star" | "vocab" | "reading" | "quiz";
+type PracticeMode = "hub" | "star" | "vocab" | "reading" | "quiz" | "tap_reading";
 
 const MONDAI_LABELS: Record<number, string> = {
   1: "Mondai 1 — Cách đọc Kanji (138)",
@@ -909,17 +910,30 @@ export default function N1MasterApp() {
                       </div>
                     </div>
 
-                    {/* Future Dictation Teaser */}
-                    <div className="p-4 rounded-2xl border border-dashed border-[#d9e3e4] dark:border-slate-700 bg-white/70 dark:bg-[#111c20]/60 flex flex-wrap items-center justify-between gap-3">
-                      <div className="text-xs">
-                        <strong>🎬 Sắp mở rộng: Chép chính tả Video (YouTube Dictation)</strong>
-                        <p className="text-[#667279] dark:text-slate-400 mt-0.5">
-                          Dán link YouTube → gõ chính tả từng câu → chấm đúng/sai ngay trên trình duyệt.
+                    {/* Card 5: Đọc Dịch Chạm Hiện Nghĩa (Gạch chân) */}
+                    <div className="rounded-2xl bg-white dark:bg-[#111c20] border-2 border-[#27c4b5]/60 p-5 flex flex-wrap items-center justify-between gap-4 shadow-xs">
+                      <div className="space-y-1.5 max-w-xl">
+                        <div className="flex items-center gap-2">
+                          <span className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#004646] text-[#27c4b5]">
+                            ✨ Mới · Đọc Dịch Gạch Chân
+                          </span>
+                          <span className="text-xs font-bold text-[#667279]">
+                            {data.tapReadings?.length ?? 0} bài (N1 · N4)
+                          </span>
+                        </div>
+                        <h3 className="text-base font-extrabold">
+                          Đọc Hiểu Chạm Cụm Gạch Chân Hiện Nghĩa Tiếng Việt
+                        </h3>
+                        <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
+                          Bấm trực tiếp vào các cụm gạch chân đỏ trong bài đọc để xem ngay nghĩa tiếng Việt, cách đọc và nghe phát âm — kèm bản dịch toàn bài & bài học rút ra.
                         </p>
                       </div>
-                      <span className="px-2.5 py-1 rounded-full text-xs font-bold border border-[#d9e3e4] dark:border-slate-700 text-[#667279]">
-                        Giai đoạn tiếp theo
-                      </span>
+                      <button
+                        onClick={() => setPracticeMode("tap_reading")}
+                        className="px-5 py-2.5 rounded-xl text-xs font-bold bg-[#004646] hover:bg-[#003838] text-white cursor-pointer shrink-0 transition"
+                      >
+                        Mở bài đọc gạch chân →
+                      </button>
                     </div>
                   </>
                 ) : (
@@ -931,6 +945,11 @@ export default function N1MasterApp() {
                     >
                       <ArrowLeft className="w-4 h-4" /> Quay lại Trung Tâm Luyện Tập
                     </button>
+
+                    {/* PRACTICE MODE E: ĐỌC DỊCH CHẠM HIỆN NGHĨA */}
+                    {practiceMode === "tap_reading" && (
+                      <TapReadingView passages={data.tapReadings || []} />
+                    )}
 
                     {/* PRACTICE MODE A: ĐIỀN SAO (320) */}
                     {practiceMode === "star" && (

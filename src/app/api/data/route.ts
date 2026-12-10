@@ -21,6 +21,7 @@ export async function GET() {
     grammarPoints: base.grammarPoints,
     grammarQuiz: base.grammarQuiz,
     readingPassages: base.readingPassages,
+    tapReadings: base.tapReadings,
     vocabQuiz: base.vocabQuiz,
   };
   return NextResponse.json(payload, { headers: CACHE_HEADERS });
