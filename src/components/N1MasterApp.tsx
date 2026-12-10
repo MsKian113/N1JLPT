@@ -1148,8 +1148,8 @@ export default function N1MasterApp() {
                     {practiceMode === "star" && (
                       <div className="space-y-4">
                         <StarStrategyGuide level={starLevel} />
-                        <div className="flex flex-wrap gap-2 items-center justify-between bg-white dark:bg-[#111c20] p-3 rounded-2xl border border-[#d9e3e4] dark:border-slate-800">
-                          <div className="flex flex-wrap gap-2 items-center">
+                        <div className="bg-white dark:bg-[#111c20] p-3 rounded-2xl border border-[#d9e3e4] dark:border-slate-800 space-y-2 sm:space-y-0 sm:flex sm:flex-wrap sm:items-center sm:justify-between sm:gap-2">
+                          <div className="flex items-center justify-between gap-2">
                             <div className="inline-flex rounded-lg p-0.5 bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800">
                               {(["N3", "N2", "N1"] as const).map((lv) => {
                                 const cnt = data.starQuestions.filter(
@@ -1162,7 +1162,7 @@ export default function N1MasterApp() {
                                       setStarLevel(lv);
                                       setStarPart(0);
                                     }}
-                                    className={`px-2.5 py-1 rounded-md text-xs font-bold cursor-pointer ${
+                                    className={`px-2 sm:px-2.5 py-1 rounded-md text-[11px] sm:text-xs font-bold cursor-pointer whitespace-nowrap ${
                                       starLevel === lv
                                         ? "bg-[#004646] text-[#27c4b5]"
                                         : "text-[#667279]"
@@ -1173,10 +1173,24 @@ export default function N1MasterApp() {
                                 );
                               })}
                             </div>
+                            <button
+                              onClick={() => {
+                                setStarOrder((prev) => shuffleArray(prev));
+                                setStarIndex(0);
+                                setStarSlots([null, null, null, null]);
+                                setStarChecked(false);
+                              }}
+                              className="sm:hidden inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-semibold bg-[#f7f4ed] dark:bg-slate-800 cursor-pointer shrink-0 whitespace-nowrap"
+                            >
+                              <Shuffle className="w-3.5 h-3.5" /> Trộn
+                            </button>
+                          </div>
+
+                          <div className="flex items-center gap-2 sm:flex-1 sm:justify-end">
                             <select
                               value={starPart}
                               onChange={(e) => setStarPart(Number(e.target.value))}
-                              className="px-3 py-1.5 text-xs font-semibold rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800"
+                              className="flex-1 sm:flex-none min-w-0 px-2.5 py-1.5 text-xs font-semibold rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800"
                             >
                               {(() => {
                                 const lvItems = data.starQuestions.filter(
@@ -1202,26 +1216,26 @@ export default function N1MasterApp() {
                                 );
                               })()}
                             </select>
-                            <label className="flex items-center gap-1.5 text-xs font-semibold cursor-pointer">
+                            <label className="flex items-center gap-1.5 text-xs font-semibold cursor-pointer shrink-0 whitespace-nowrap">
                               <input
                                 type="checkbox"
                                 checked={starOnlyWrong}
                                 onChange={(e) => setStarOnlyWrong(e.target.checked)}
                               />
-                              Chỉ câu sai ({wrongStar.size})
+                              Sai ({wrongStar.size})
                             </label>
+                            <button
+                              onClick={() => {
+                                setStarOrder((prev) => shuffleArray(prev));
+                                setStarIndex(0);
+                                setStarSlots([null, null, null, null]);
+                                setStarChecked(false);
+                              }}
+                              className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#f7f4ed] dark:bg-slate-800 cursor-pointer shrink-0 whitespace-nowrap"
+                            >
+                              <Shuffle className="w-3.5 h-3.5" /> Trộn
+                            </button>
                           </div>
-                          <button
-                            onClick={() => {
-                              setStarOrder((prev) => shuffleArray(prev));
-                              setStarIndex(0);
-                              setStarSlots([null, null, null, null]);
-                              setStarChecked(false);
-                            }}
-                            className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#f7f4ed] dark:bg-slate-800 cursor-pointer"
-                          >
-                            <Shuffle className="w-3.5 h-3.5" /> Xáo trộn
-                          </button>
                         </div>
 
                         {!currentStar ? (
@@ -1301,7 +1315,7 @@ export default function N1MasterApp() {
                               })}
                             </div>
 
-                            <div className="flex flex-wrap gap-2">
+                            <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
                               <button
                                 disabled={starChecked || starSlots[currentStar.star - 1] === null}
                                 onClick={() => {
@@ -1309,37 +1323,34 @@ export default function N1MasterApp() {
                                   const ok = starSlots[currentStar.star - 1] === currentStar.answer - 1;
                                   recordAnswer("star_order", currentStar.id, ok);
                                 }}
-                                className="px-4 py-2 rounded-xl text-xs font-bold bg-[#004646] text-white hover:bg-[#003838] disabled:opacity-40 cursor-pointer"
+                                className="px-3 py-2 rounded-xl text-xs font-bold bg-[#004646] text-white hover:bg-[#003838] disabled:opacity-40 cursor-pointer whitespace-nowrap"
                               >
-                                Kiểm tra đáp án ★
+                                Kiểm tra ★
                               </button>
                               <button
                                 onClick={() => {
                                   setStarSlots([null, null, null, null]);
                                   setStarChecked(false);
                                 }}
-                                className="px-4 py-2 rounded-xl text-xs font-semibold border border-[#d9e3e4] dark:border-slate-700 cursor-pointer flex items-center gap-1"
+                                className="px-3 py-2 rounded-xl text-xs font-semibold border border-[#d9e3e4] dark:border-slate-700 cursor-pointer inline-flex items-center gap-1 whitespace-nowrap"
                               >
                                 <RotateCcw className="w-3.5 h-3.5" /> Xếp lại
                               </button>
                               {!starChecked && (
                                 <button
                                   onClick={() => setStarChecked(true)}
-                                  className="px-4 py-2 rounded-xl text-xs font-bold bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-800 cursor-pointer"
+                                  className="px-3 py-2 rounded-xl text-xs font-bold bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-800 cursor-pointer whitespace-nowrap"
                                 >
-                                  💡 Hướng dẫn giải
+                                  💡 Giải
                                 </button>
                               )}
-                            </div>
-
-                            <div>
                               <AiTranslateButton
                                 text={
                                   currentStar.full_sentence ||
                                   `${currentStar.prefix}${currentStar.choices.join(" ")}${currentStar.suffix}`
                                 }
                                 context={`Câu Điền Sao JLPT ${currentStar.level || "N1"}`}
-                                label="AI Dịch câu này"
+                                label="AI Dịch"
                                 compact
                               />
                             </div>

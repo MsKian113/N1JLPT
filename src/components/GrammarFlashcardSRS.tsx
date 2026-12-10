@@ -422,7 +422,7 @@ export default function GrammarFlashcardSRS({
                   {firstExample && (
                     <div>
                       <div className="text-[11px] font-extrabold uppercase tracking-wider text-[#64748b] dark:text-slate-400 mb-1.5">
-                        Ví dụ (chạm chữ Kanji gạch chân để xem Furigana &amp; Hán Việt)
+                        Ví dụ
                       </div>
                       <div className="bg-[#f8fafc] dark:bg-[#0b1120] border border-[#e2e8f0] dark:border-slate-700 rounded-xl px-4 py-3 space-y-1">
                         <RubyText

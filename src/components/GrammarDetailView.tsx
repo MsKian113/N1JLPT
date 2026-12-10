@@ -162,14 +162,9 @@ export default function GrammarDetailView({
           {/* Ví dụ (Numbered 2-col rows with dashed hairlines + tap-to-reveal Kanji) */}
           {grammar.examples && grammar.examples.length > 0 && (
             <section className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 p-5 space-y-3">
-              <div className="flex flex-wrap items-center justify-between gap-2">
-                <h3 className="text-sm font-extrabold uppercase tracking-wide text-[#004646] dark:text-[#27c4b5]">
-                  Ví dụ
-                </h3>
-                <span className="text-[11px] text-[#667279] dark:text-slate-400">
-                  Chạm chữ Kanji gạch chân để xem Furigana &amp; Hán Việt
-                </span>
-              </div>
+              <h3 className="text-sm font-extrabold uppercase tracking-wide text-[#004646] dark:text-[#27c4b5]">
+                Ví dụ
+              </h3>
               <div className="divide-y divide-dashed divide-[#d9e3e4] dark:divide-slate-800">
                 {grammar.examples.map((ex, idx) => (
                   <div
@@ -343,33 +338,33 @@ export default function GrammarDetailView({
         </article>
 
         {/* RIGHT STICKY ACTION RAIL */}
-        <aside className="lg:sticky lg:top-28 grid grid-cols-2 lg:grid-cols-1 gap-2.5">
+        <aside className="lg:sticky lg:top-28 grid grid-cols-3 lg:grid-cols-1 gap-2">
           <button
             onClick={() => onToggleMastered(grammar.id)}
-            className={`w-full px-4 py-3 rounded-xl text-xs font-bold flex items-center justify-center gap-2 transition cursor-pointer border ${
+            className={`w-full px-2 sm:px-4 py-2.5 rounded-xl text-[11px] sm:text-xs font-bold flex items-center justify-center gap-1.5 transition cursor-pointer border whitespace-nowrap ${
               isMastered
                 ? "bg-[#004646] text-white border-[#004646]"
                 : "bg-white dark:bg-[#111c20] text-[#004646] dark:text-[#27c4b5] border-[#d9e3e4] dark:border-slate-800 hover:bg-[#e6f0f2]"
             }`}
           >
-            <CheckCircle2 className="w-4 h-4" />
-            {isMastered ? "✓ Đã thuộc mẫu này" : "Đánh dấu đã học"}
+            <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />
+            <span>{isMastered ? "Đã thuộc" : "Đã học"}</span>
           </button>
 
           <button
             onClick={() => onPracticeGroup(grammar.group_id)}
-            className="w-full px-4 py-3 rounded-xl text-xs font-bold flex items-center justify-center gap-2 bg-[#004646] hover:bg-[#003838] text-white transition cursor-pointer shadow-xs"
+            className="w-full px-2 sm:px-4 py-2.5 rounded-xl text-[11px] sm:text-xs font-bold flex items-center justify-center gap-1.5 bg-[#004646] hover:bg-[#003838] text-white transition cursor-pointer shadow-xs whitespace-nowrap"
           >
-            <GraduationCap className="w-4 h-4" />
-            Luyện cả nhóm {grammar.group_id}
+            <GraduationCap className="w-3.5 h-3.5 shrink-0" />
+            <span>Luyện N{grammar.group_id}</span>
           </button>
 
           <button
             onClick={handleCopy}
-            className="w-full px-4 py-2.5 rounded-xl text-xs font-semibold flex items-center justify-center gap-2 bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:bg-[#e6f0f2] dark:hover:bg-slate-800 transition cursor-pointer"
+            className="w-full px-2 sm:px-4 py-2.5 rounded-xl text-[11px] sm:text-xs font-semibold flex items-center justify-center gap-1.5 bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:bg-[#e6f0f2] dark:hover:bg-slate-800 transition cursor-pointer whitespace-nowrap"
           >
-            <Copy className="w-4 h-4 text-[#004646] dark:text-[#27c4b5]" />
-            {copied ? "✓ Đã chép cấu trúc" : "Chép cấu trúc"}
+            <Copy className="w-3.5 h-3.5 shrink-0 text-[#004646] dark:text-[#27c4b5]" />
+            <span>{copied ? "Đã chép" : "Chép mẫu"}</span>
           </button>
         </aside>
       </div>
