@@ -1,0 +1,606 @@
+[
+  {
+    "id": 1,
+    "title": "「待つ」ということ  —  Chuyện 'chờ đợi'",
+    "passage": "「待つ」ということ\n最近、「待つ」ことが苦手になったと感じる人が増えているという。スマートフォンを開け\nば、知りたい情報は数秒で手に入り、注文した商品は翌日には届く。私たちの生活は、待ち時間\nを少しでも減らす方向へと進化\nしてきた 1 。\nしかし、待つことは本当に無駄な時間なのだろうか。かつて人々は、遠く離れた恋人からの\n手紙を何日も何週間も待ち続けた。電話が普及してからも、相手が家にいる時間を見計\nらってか\nけ、つながらなければ後でかけ直すしかなかった。返事が来るまでの間、相手は今何をしている\nのか、自分の言葉をどう受\nけ止\nめただろうかと、あれこれ思いを巡らせたに違いない。 2 時間が\nあったからこそ、届いた手紙の一文字一文字が、かけがえのないものに感じられたのだろう。\n待つ時間は、単なる空白ではなく、想像力を育てる時間 3 。ところが、今の私たちは、わず\nか数分の待ち時間に 4 耐\nえられず、すぐにスマートフォンに手を伸ばしてしまう。\nもちろん、便利さそのものを否定するつもりはない。待つことを通して、私たちは相手を思\nいやり、物事が熟すのを見守る力を身につけてきたのではないだろうか。何でもすぐに手に入る\n時代だからこそ、あえて待つ時間を楽しむ余裕を持ちたい 5 。",
+    "questions": [
+      {
+        "slot": 1,
+        "options": [
+          "といえる",
+          "にすぎない",
+          "とは限らない",
+          "わけがない"
+        ],
+        "correct_option": 1,
+        "answer_text": "といえる",
+        "explanation": "Câu trước nêu ví dụ cụ thể (thông tin vài giây, hàng hôm sau tới), câu này khái quát lại, nên dùng 「とい\nえる」 (có thể nói rằng). 「にすぎない」 mang nghĩa hạ thấp 'chỉ là'; 「とは限らない」 và 「わけがな\nい」 phủ nhận, mâu thuẫn với các ví dụ ở câu trước."
+      },
+      {
+        "slot": 2,
+        "options": [
+          "いかなる",
+          "そうした",
+          "あの",
+          "いずれの"
+        ],
+        "correct_option": 2,
+        "answer_text": "そうした",
+        "explanation": "Cần từ chỉ định thay cho nội dung vừa nói ở các câu trước (khoảng thời gian chờ thư, chờ điện thoại, suy\nnghĩ đủ điều). 「そうした」 dùng để chỉ lại nội dung vừa nêu trong văn viết. 「あの」 chỉ điều cả người\nviết lẫn người đọc cùng biết; 「いかなる」 và 「いずれの」 là từ để hỏi hoặc phiếm chỉ, không hợp."
+      },
+      {
+        "slot": 3,
+        "options": [
+          "にすぎなかった",
+          "であるはずがない",
+          "でもあったのだ",
+          "とは限らない"
+        ],
+        "correct_option": 3,
+        "answer_text": "でもあったのだ",
+        "explanation": "Câu có cấu trúc 「単なる空白ではなく、～」 (không đơn thuần là … mà còn …), nên cần một kết luận\nkhẳng định có 「も」: 「でもあったのだ」. 「にすぎなかった」 mâu thuẫn với 「単なる～ではなく」;\n「であるはずがない」 và 「とは限らない」 phủ định, trái với lập luận của đoạn văn."
+      },
+      {
+        "slot": 4,
+        "options": [
+          "こそ",
+          "すら",
+          "だけ",
+          "しか"
+        ],
+        "correct_option": 2,
+        "answer_text": "すら",
+        "explanation": "Nêu ví dụ cực đoan (chỉ vài phút) kèm vế sau phủ định 「耐\nえられず」, nên dùng 「すら」 (ngay cả).\n「こそ」 nhấn mạnh khẳng định; 「しか」 phải đi với phủ định nhưng nghĩa 'chỉ chịu được vài phút'\nkhông hợp; 「だけ」 không tạo được nghĩa 'ngay cả'."
+      },
+      {
+        "slot": 5,
+        "options": [
+          "ものだ",
+          "ことだ",
+          "わけだ",
+          "はずだ"
+        ],
+        "correct_option": 1,
+        "answer_text": "ものだ",
+        "explanation": "「～たいものだ」 thể hiện mong muốn tha thiết của người viết, rất hay gặp ở câu kết bài luận. 「ことだ」\nlà lời khuyên cho người khác (không đi với ～たい); 「わけだ」 là kết luận logic; 「はずだ」 là suy đoán."
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "Đoạn 1",
+        "vi": ""
+      },
+      {
+        "jp": "(1) 最近、「待つ」ことが苦手になったと感じる人が増えているという。",
+        "vi": "Nghe nói gần đây ngày càng nhiều người cảm thấy mình trở nên kém kiên nhẫn với việc 'chờ đợi'."
+      },
+      {
+        "jp": "(2) スマートフォンを開けば、知りたい情報は数秒で手に入り、注文した商品は翌日には届",
+        "vi": "く。 → Chỉ cần mở điện thoại là thông tin muốn biết có trong vài giây, hàng đặt mua thì hôm sau đã tới."
+      },
+      {
+        "jp": "(3) 私たちの生活は、待ち時間を少しでも減らす方向へと進化",
+        "vi": "してきたといえる［1］。 → Có thể nói cuộc sống của chúng ta đã tiến hóa theo hướng giảm thời gian chờ đợi dù chỉ một chút. Đoạn 2"
+      },
+      {
+        "jp": "(4) しかし、待つことは本当に無駄な時間なのだろうか。",
+        "vi": "Nhưng chờ đợi có thật sự là khoảng thời gian lãng phí không?"
+      },
+      {
+        "jp": "(5) かつて人々は、遠く離れた恋人からの手紙を何日も何週間も待ち続けた。",
+        "vi": "Ngày xưa, người ta chờ thư của người yêu ở phương xa hàng ngày, hàng tuần liền."
+      },
+      {
+        "jp": "(6) 電話が普及してからも、相手が家にいる時間を見計",
+        "vi": "らってかけ、つながらなければ後でか け直すしかなかった。 → Ngay cả khi điện thoại đã phổ biến, người ta vẫn phải canh giờ đối phương ở nhà để gọi, không được thì chỉ còn cách gọi lại sau."
+      },
+      {
+        "jp": "(7) 返事が来るまでの間、相手は今何をしているのか、自分の言葉をどう受",
+        "vi": "け止 めただろうか と、あれこれ思いを巡らせたに違いない。 → Trong lúc chờ hồi âm, hẳn họ đã suy nghĩ đủ điều: không biết người kia đang làm gì, đã đón nhận lời mình nói ra sao."
+      },
+      {
+        "jp": "(8) そうした［2］時間があったからこそ、届いた手紙の一文字一文字が、かけがえのないもの",
+        "vi": "に感じられたのだろう。 → Chính vì có khoảng thời gian như thế mà từng con chữ trong lá thư nhận được mới trở nên vô cùng quý giá. Đoạn 3"
+      },
+      {
+        "jp": "(9) 待つ時間は、単なる空白ではなく、想像力を育てる時間でもあったのだ［3］。",
+        "vi": "Thời gian chờ đợi không đơn thuần là khoảng trống, mà còn là thời gian nuôi dưỡng trí tưởng tượng."
+      },
+      {
+        "jp": "(10) ところが、今の私たちは、わずか数分の待ち時間にすら［4］耐",
+        "vi": "えられず、すぐにスマート フォンに手を伸ばしてしまう。 → Vậy mà chúng ta bây giờ ngay cả vài phút chờ đợi cũng không chịu nổi, lập tức với tay lấy điện thoại. Đoạn 4"
+      },
+      {
+        "jp": "(11) もちろん、便利さそのものを否定するつもりはない。",
+        "vi": "Tất nhiên tôi không có ý phủ nhận bản thân sự tiện lợi."
+      },
+      {
+        "jp": "(12) 待つことを通して、私たちは相手を思いやり、物事が熟すのを見守る力を身につけてきた",
+        "vi": "のではないだろうか。 → Phải chăng thông qua việc chờ đợi, chúng ta đã học được khả năng quan tâm đến người khác và kiên nhẫn dõi theo mọi việc chín muồi?"
+      },
+      {
+        "jp": "(13) 何でもすぐに手に入る時代だからこそ、あえて待つ時間を楽しむ余裕を持ちたいものだ",
+        "vi": "［5］。 → Chính vì sống trong thời đại cái gì cũng có ngay, tôi muốn có được sự thư thái để cố ý tận hưởng thời gian chờ đợi."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "失敗から学ぶ力  —  Năng lực học từ thất bại",
+    "passage": "失敗から学ぶ力\n日本の学校教育では、長い間、「正解\n」を早く正確に出すことが重視されてきた。テストで\n間違えれば点数が下がり、授業中に見当違いの発言\nをすれば、周りから笑われるかもしれない。\nそうした環境の中で、子どもたちは次第に失敗を恐\nれ、挑戦すること自体を避けるようになって\nいく。\nしかし、社会に出てから直面\nする問題の多くは、あらかじめ正解\nが用意されているものでは\nない。試行錯誤を繰り返し、失敗から学ぶ 1 、新しい答えにたどり着くことはできないのである。\nある研究者は、「失敗は成功の反対ではなく、成功の一部だ」と述べている。失敗を経験した人\n2 、なぜうまくいかなかったのかを考え、次の手を工夫することができるというのだ。\n最近では、こうした考え方を授業に取り入れる学校も増えてきた。ある小学校では、間違え\nた答えをあえて黒板に書き出し、どこで考え方がずれたのかをクラス全員で話し合う。間違えた\n子どもは恥ずかしい思いをする 3 、むしろ「みんなの学びに貢献した」と評価されるのだという。\n失敗を許さない社会は、一見\nすると効率\n的に見える 4 。しかし、そこからは新しいものは生\nまれにくい。子どもたちが安心して間違えられる場をつくること。それこそが、これからの教育\nに求められている 5 。",
+    "questions": [
+      {
+        "slot": 1,
+        "options": [
+          "ことには",
+          "ことから",
+          "ことなしに",
+          "ことだし"
+        ],
+        "correct_option": 3,
+        "answer_text": "ことなしに",
+        "explanation": "Vế sau là phủ định khả năng 「たどり着くことはできない」, nên cần 「ことなしに」 (không làm A thì\nkhông thể B). 「ことには」 phải là 「ないことには」 mới có nghĩa này; 「ことから」 chỉ căn cứ; 「こ\nとだし」 nêu lý do trong văn nói."
+      },
+      {
+        "slot": 2,
+        "options": [
+          "にしては",
+          "だからこそ",
+          "とあって",
+          "なのに"
+        ],
+        "correct_option": 2,
+        "answer_text": "だからこそ",
+        "explanation": "Nhấn mạnh lý do duy nhất 'chính vì đã từng thất bại nên mới …', nên chọn 「だからこそ」. 「にしては」\nlà 'so với … thì'; 「とあって」 cần hoàn cảnh đặc biệt và vế sau là tình trạng quan sát được; 「なのに」\nlà nghịch tiếp, trái với mạch văn."
+      },
+      {
+        "slot": 3,
+        "options": [
+          "ばかりか",
+          "ものの",
+          "くせに",
+          "どころか"
+        ],
+        "correct_option": 4,
+        "answer_text": "どころか",
+        "explanation": "Sau chỗ trống có 「むしろ」 (ngược lại), nên cần 「どころか」 (không những không … mà ngược lại …).\n「ばかりか」 là 'không chỉ … mà còn' (cùng chiều), mâu thuẫn với むしろ; 「ものの」 và 「くせに」 là\nnghịch tiếp thông thường."
+      },
+      {
+        "slot": 4,
+        "options": [
+          "かもしれない",
+          "はずがない",
+          "ものか",
+          "どころではない"
+        ],
+        "correct_option": 1,
+        "answer_text": "かもしれない",
+        "explanation": "Câu sau bắt đầu bằng 「しかし」, nên câu này là nhượng bộ: thừa nhận một phần 'thoạt nhìn có thể\ntrông hiệu quả'. 「かもしれない」 phù hợp với 「一見\nすると」. 「はずがない」 và 「ものか」 phủ định\nmạnh, không cần 「しかし」 phía sau."
+      },
+      {
+        "slot": 5,
+        "options": [
+          "わけにはいかない",
+          "ことはない",
+          "のではないだろうか",
+          "までもない"
+        ],
+        "correct_option": 3,
+        "answer_text": "のではないだろうか",
+        "explanation": "Câu kết đưa ra chủ trương của người viết một cách mềm mỏng, nên dùng 「のではないだろうか」 (phải\nchăng là …). 「わけにはいかない」 là 'không thể làm'; 「ことはない」 là 'không cần'; 「までもない」 là\n'không cần đến mức', không đi được với 「求められている」."
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "Đoạn 1",
+        "vi": ""
+      },
+      {
+        "jp": "(1) 日本の学校教育では、長い間、「正解",
+        "vi": "」を早く正確に出すことが重視されてきた。 → Trong giáo dục trường học ở Nhật, từ lâu việc đưa ra 'đáp án đúng' nhanh và chính xác đã được coi trọng."
+      },
+      {
+        "jp": "(2) テストで間違えれば点数が下がり、授業中に見当違いの発言",
+        "vi": "をすれば、周りから笑われる かもしれない。 → Làm sai trong bài kiểm tra thì bị trừ điểm, phát biểu lạc đề trong giờ học thì có thể bị xung quanh cười."
+      },
+      {
+        "jp": "(3) そうした環境の中で、子どもたちは次第に失敗を恐",
+        "vi": "れ、挑戦すること自体を避けるように なっていく。 → Trong môi trường như vậy, trẻ em dần sợ thất bại và tránh né ngay cả việc thử thách bản thân. Đoạn 2"
+      },
+      {
+        "jp": "(4) しかし、社会に出てから直面",
+        "vi": "する問題の多くは、あらかじめ正解 が用意されているもので はない。 → Tuy nhiên, phần lớn những vấn đề phải đối mặt sau khi ra xã hội không có sẵn đáp án đúng."
+      },
+      {
+        "jp": "(5) 試行錯誤を繰り返し、失敗から学ぶことなしに［1］、新しい答えにたどり着くことはでき",
+        "vi": "ないのである。 → Không lặp đi lặp lại thử và sai, không học từ thất bại thì không thể tìm ra câu trả lời mới."
+      },
+      {
+        "jp": "(6) ある研究者は、「失敗は成功の反対ではなく、成功の一部だ」と述べている。",
+        "vi": "Một nhà nghiên cứu đã nói: 'Thất bại không phải là mặt đối lập của thành công, mà là một phần của thành công'."
+      },
+      {
+        "jp": "(7) 失敗を経験した人だからこそ［2］、なぜうまくいかなかったのかを考え、次の手を工夫す",
+        "vi": "ることができるというのだ。 → Theo ông, chính những người đã trải qua thất bại mới có thể suy nghĩ vì sao không thành công và tìm cách cải tiến bước tiếp theo. Đoạn 3"
+      },
+      {
+        "jp": "(8) 最近では、こうした考え方を授業に取り入れる学校も増えてきた。",
+        "vi": "Gần đây, số trường học đưa cách nghĩ này vào giờ học cũng tăng lên."
+      },
+      {
+        "jp": "(9) ある小学校では、間違えた答えをあえて黒板に書き出し、どこで考え方がずれたのかをク",
+        "vi": "ラス全員で話し合う。 → Ở một trường tiểu học, giáo viên cố ý viết các câu trả lời sai lên bảng, rồi cả lớp cùng thảo luận xem cách nghĩ đã lệch ở đâu."
+      },
+      {
+        "jp": "(10) 間違えた子どもは恥ずかしい思いをするどころか［3］、むしろ「みんなの学びに貢献し",
+        "vi": "た」と評価されるのだという。 → Nghe nói đứa trẻ trả lời sai không những không phải xấu hổ mà ngược lại còn được đánh giá là 'đã đóng góp cho việc học của cả lớp'. Đoạn 4"
+      },
+      {
+        "jp": "(11) 失敗を許さない社会は、一見",
+        "vi": "すると効率 的に見えるかもしれない［4］。 → Một xã hội không chấp nhận thất bại thoạt nhìn có thể trông hiệu quả."
+      },
+      {
+        "jp": "(12) しかし、そこからは新しいものは生まれにくい。",
+        "vi": "Nhưng từ đó khó mà nảy sinh điều gì mới."
+      },
+      {
+        "jp": "(13) 子どもたちが安心して間違えられる場をつくること。それこそが、これからの教育に求め",
+        "vi": "られているのではないだろうか［5］。 → Tạo ra nơi mà trẻ em có thể yên tâm mắc lỗi. Phải chăng đó chính là điều giáo dục từ nay về sau đang cần?"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "方言の価値  —  Giá trị của phương ngữ",
+    "passage": "方言の価値\n方言は、かつて「標準語を話せない恥ずかしいもの」として、学校で使用を禁\nじられた時代\nもあった。地方から都会に出てきた若者の中には、言葉のなまりをからかわれ、故郷の言葉を封\n印した人も少なくない 1 。\nところが近年、方言を見直す動きが各地で広がっている。テレビドラマや漫画で方言を話す\n登場人物が人気を集め、若者の間では、あえて方言を使うことが「かわいい」「親\nしみやすい」\nと受\nけ止\nめられる 2 なった。地方自治体の中には、方言を観光の資源として積極的に活用してい\nるところもある。\n方言には、標準語では表しきれない微妙な感情や、その土地の暮らしの知恵が込\nめられてい\nる。例えば、雪国には雪の状態を細かく言い分ける言葉が数多く存在する。これは、雪とともに\n生きてきた人々にとって、その違いが生活に直結する重要な情報だった 3 。\n一つの方言が消えるということは、単に言葉が一つなくなる 4 。そこに住む人々が長い年月\nをかけて培ってきた、ものの見方や文化そのものが失われることを意味する。標準語が全国に広\nまった今 5 、方言の価値を改めて見つめ直す必要があるのではないだろうか。",
+    "questions": [
+      {
+        "slot": 1,
+        "options": [
+          "ものか",
+          "までだ",
+          "という",
+          "しまつだ"
+        ],
+        "correct_option": 3,
+        "answer_text": "という",
+        "explanation": "Người viết thuật lại thông tin nghe được về những người khác, nên dùng 「という」 (nghe nói là). 「も\nのか」 là phủ định mạnh 'làm gì có chuyện'; 「までだ」 là 'chỉ còn cách / chỉ là'; 「しまつだ」 chỉ kết cục\ntồi tệ, không đi sau 「少なくない」."
+      },
+      {
+        "slot": 2,
+        "options": [
+          "ために",
+          "ように",
+          "ほどに",
+          "までに"
+        ],
+        "correct_option": 2,
+        "answer_text": "ように",
+        "explanation": "Mẫu 「～ようになった」 diễn tả sự thay đổi trạng thái theo thời gian, phù hợp với 'những năm gần đây'.\n「ために」 là mục đích hoặc lý do; 「ほどに」 là mức độ; 「までに」 là thời hạn."
+      },
+      {
+        "slot": 3,
+        "options": [
+          "からといって",
+          "からにほかならない",
+          "からには",
+          "からして"
+        ],
+        "correct_option": 2,
+        "answer_text": "からにほかならない",
+        "explanation": "Câu bắt đầu bằng 「これは」 và giải thích lý do của hiện tượng ở câu trước, nên dùng 「からにほかな\nらない」 (không gì khác là vì). 「からといって」 cần vế sau phủ định 'không phải cứ … là'; 「からには」\ncần vế sau là ý chí hoặc nghĩa vụ; 「からして」 là 'ngay từ … đã'."
+      },
+      {
+        "slot": 4,
+        "options": [
+          "にほかならない",
+          "に越したことはない",
+          "だけのことではない",
+          "よりほかない"
+        ],
+        "correct_option": 3,
+        "answer_text": "だけのことではない",
+        "explanation": "Câu sau nói đến ý nghĩa lớn hơn ('mất đi cả văn hóa'), nên câu này phải là 'không chỉ đơn giản là mất một\nngôn ngữ': 「だけのことではない」. 「にほかならない」 khẳng định 'chính là', ngược ý; 「に越したこ\nとはない」 là 'tốt nhất là'; 「よりほかない」 là 'chỉ còn cách'."
+      },
+      {
+        "slot": 5,
+        "options": [
+          "ばかりに",
+          "ものの",
+          "だからこそ",
+          "くせに"
+        ],
+        "correct_option": 3,
+        "answer_text": "だからこそ",
+        "explanation": "Nhấn mạnh lý do 'chính vì hiện nay tiếng chuẩn đã phổ biến nên càng cần nhìn lại phương ngữ', nên dùng\n「だからこそ」. 「ばかりに」 dẫn đến kết quả xấu ngoài ý muốn; 「ものの」 và 「くせに」 là nghịch\ntiếp."
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "Đoạn 1",
+        "vi": ""
+      },
+      {
+        "jp": "(1) 方言は、かつて「標準語を話せない恥ずかしいもの」として、学校で使用を禁",
+        "vi": "じられた時 代もあった。 → Đã có thời phương ngữ bị coi là 'thứ đáng xấu hổ của người không nói được tiếng chuẩn' và bị cấm dùng ở trường học."
+      },
+      {
+        "jp": "(2) 地方から都会に出てきた若者の中には、言葉のなまりをからかわれ、故郷の言葉を封印し",
+        "vi": "た人も少なくないという［1］。 → Nghe nói không ít người trẻ từ địa phương lên thành phố bị trêu chọc vì giọng nói và đã niêm phong tiếng quê mình. Đoạn 2"
+      },
+      {
+        "jp": "(3) ところが近年、方言を見直す動きが各地で広がっている。",
+        "vi": "Thế nhưng những năm gần đây, phong trào nhìn nhận lại phương ngữ đang lan rộng khắp nơi."
+      },
+      {
+        "jp": "(4) テレビドラマや漫画で方言を話す登場人物が人気を集め、若者の間では、あえて方言を使",
+        "vi": "うことが「かわいい」「親 しみやすい」と受 け止 められるように［2］なった。 → Các nhân vật nói phương ngữ trong phim truyền hình và truyện tranh được yêu thích, và trong giới trẻ việc cố ý dùng phương ngữ đã trở nên được xem là 'dễ thương', 'gần gũi'."
+      },
+      {
+        "jp": "(5) 地方自治体の中には、方言を観光の資源として積極的に活用しているところもある。",
+        "vi": "Một số chính quyền địa phương còn tích cực tận dụng phương ngữ như một nguồn tài nguyên du lịch. Đoạn 3"
+      },
+      {
+        "jp": "(6) 方言には、標準語では表しきれない微妙な感情や、その土地の暮らしの知恵が込",
+        "vi": "められて いる。 → Trong phương ngữ chứa đựng những cảm xúc tinh tế mà tiếng chuẩn không diễn đạt hết, cùng trí tuệ sinh hoạt của vùng đất đó."
+      },
+      {
+        "jp": "(7) 例えば、雪国には雪の状態を細かく言い分ける言葉が数多く存在する。",
+        "vi": "Chẳng hạn, ở xứ tuyết có rất nhiều từ để phân biệt tỉ mỉ trạng thái của tuyết."
+      },
+      {
+        "jp": "(8) これは、雪とともに生きてきた人々にとって、その違いが生活に直結する重要な情報だっ",
+        "vi": "たからにほかならない［3］。 → Điều này không gì khác là vì đối với những người sống cùng tuyết, sự khác biệt đó là thông tin quan trọng gắn liền trực tiếp với cuộc sống. Đoạn 4"
+      },
+      {
+        "jp": "(9) 一つの方言が消えるということは、単に言葉が一つなくなるだけのことではない［4］。",
+        "vi": "Việc một phương ngữ biến mất không chỉ đơn giản là mất đi một ngôn ngữ."
+      },
+      {
+        "jp": "(10) そこに住む人々が長い年月をかけて培ってきた、ものの見方や文化そのものが失われるこ",
+        "vi": "とを意味する。 → Nó còn có nghĩa là mất đi chính cách nhìn sự vật và văn hóa mà người dân nơi đó đã vun đắp qua năm tháng dài."
+      },
+      {
+        "jp": "(11) 標準語が全国に広まった今だからこそ［5］、方言の価値を改めて見つめ直す必要があるの",
+        "vi": "ではないだろうか。 → Chính vì bây giờ tiếng chuẩn đã phổ biến khắp cả nước, phải chăng chúng ta cần nhìn nhận lại giá trị của phương ngữ?"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "手書きの手紙  —  Lá thư viết tay",
+    "passage": "手書きの手紙\n先日、引っ越しの準備をしていると、押し入れの奥から古い箱が出てきた。開けてみると、\n学生時代に友人たちからもらった手紙が、束になって入っていた。懐かしさのあまり、私は片付\nけの手を止め、一通ずつ読み返さず 1 いられなかった。\n丁寧な字もあれば、急いで書いたらしい乱\nれた字もある。便箋の端に描かれた小さなイラス\nトや、何度も書き直した跡を見る 2 、書いた友人の顔や、その頃の出来事が鮮\nやかによみがえっ\nてきた。\n今では、連絡を取るのにメールやSNS を使うのが当たり前になった。送ればすぐに相手に届\nき、返事も数分で返ってくる。便利なこと 3 、私自身、手紙を書くことはほとんどなくなってし\nまった。しかし、画面の上に並ぶ文字は、どれも同じ形をしている。そこには、書き手の迷いや、\n相手を思いながらペンを走らせた時間の痕跡は残らない。\n手書きの手紙が人の心を打つのは、文字そのもの 4 、そこに込\nめられた手間と時間が伝わる\nからだろう。今年の年末は、久しぶりに友人たちに手紙を書いてみよう 5 。",
+    "questions": [
+      {
+        "slot": 1,
+        "options": [
+          "とも",
+          "じまい",
+          "には",
+          "して"
+        ],
+        "correct_option": 3,
+        "answer_text": "には",
+        "explanation": "Mẫu 「～ずにはいられない」 (không thể không …) diễn tả cảm xúc không kìm được, hợp với 「懐かし\nさのあまり」. 「ずともいられない」 và 「ずじまいいられない」 sai ngữ pháp; 「ずしていられない」\nkhông phải mẫu đúng."
+      },
+      {
+        "slot": 2,
+        "options": [
+          "ばかりに",
+          "につけ",
+          "かたわら",
+          "ものの"
+        ],
+        "correct_option": 2,
+        "answer_text": "につけ",
+        "explanation": "Mỗi khi nhìn thấy A thì cảm xúc, kỷ niệm B tự nhiên trỗi dậy, nên dùng 「につけ」. 「ばかりに」 dẫn đến\nkết quả xấu; 「かたわら」 là làm song song hai việc kéo dài; 「ものの」 là nghịch tiếp."
+      },
+      {
+        "slot": 3,
+        "options": [
+          "はおろか",
+          "をよそに",
+          "にひきかえ",
+          "もさることながら"
+        ],
+        "correct_option": 2,
+        "answer_text": "この上ないが",
+        "explanation": "「～ことこの上ない」 nghĩa là 'không gì hơn, vô cùng' (便利なことこの上ない = tiện lợi vô cùng). 「に\nすぎない」 hạ thấp, mâu thuẫn với câu trước; 「を禁\nじ得\nない」 đi với danh từ cảm xúc; 「を余儀\nなく\nされる」 đi với danh từ hành động."
+      },
+      {
+        "slot": 4,
+        "options": [
+          "ものか",
+          "かと思う",
+          "までもない",
+          "ずにはすまない"
+        ],
+        "correct_option": 4,
+        "answer_text": "もさることながら",
+        "explanation": "Công nhận A (nét chữ) nhưng nhấn mạnh B (công sức và thời gian) còn quan trọng hơn, sắc thái tích cực,\nnên dùng 「もさることながら」. 「はおろか」 cần vế sau phủ định; 「をよそに」 là phớt lờ; 「にひき\nかえ」 là so sánh hai đối tượng đối lập."
+      },
+      {
+        "slot": 5,
+        "options": [],
+        "correct_option": 2,
+        "answer_text": "かと思う",
+        "explanation": "「V ようかと思う」 diễn tả dự định còn đang cân nhắc, hợp với câu kết nhẹ nhàng của bài tùy bút. 「も\nのか」 là phủ định mạnh; 「までもない」 và 「ずにはすまない」 không đi sau thể ý chí."
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "Đoạn 1",
+        "vi": ""
+      },
+      {
+        "jp": "(1) 先日、引っ越しの準備をしていると、押し入れの奥から古い箱が出てきた。",
+        "vi": "Hôm trước, khi đang chuẩn bị chuyển nhà, tôi tìm thấy một chiếc hộp cũ trong góc tủ âm tường."
+      },
+      {
+        "jp": "(2) 開けてみると、学生時代に友人たちからもらった手紙が、束になって入っていた。",
+        "vi": "Mở ra thì thấy những lá thư bạn bè gửi cho tôi thời sinh viên được buộc thành từng xấp."
+      },
+      {
+        "jp": "(3) 懐かしさのあまり、私は片付けの手を止め、一通ずつ読み返さずには［1］いられなかっ",
+        "vi": "た。 → Vì quá đỗi hoài niệm, tôi dừng tay dọn dẹp và không thể không đọc lại từng lá một. Đoạn 2"
+      },
+      {
+        "jp": "(4) 丁寧な字もあれば、急いで書いたらしい乱",
+        "vi": "れた字もある。 → Có lá viết chữ nắn nót, cũng có lá chữ nguệch ngoạc như được viết vội."
+      },
+      {
+        "jp": "(5) 便箋の端に描かれた小さなイラストや、何度も書き直した跡を見るにつけ［2］、書いた友",
+        "vi": "人の顔や、その頃の出来事が鮮 やかによみがえってきた。 → Mỗi lần nhìn những hình vẽ nhỏ ở góc giấy viết thư, hay những vết viết đi viết lại nhiều lần, gương mặt người bạn và những chuyện ngày ấy lại hiện về rõ nét. Đoạn 3"
+      },
+      {
+        "jp": "(6) 今では、連絡を取るのにメールやSNS を使うのが当たり前になった。",
+        "vi": "Ngày nay, dùng email hay mạng xã hội để liên lạc đã trở thành điều đương nhiên."
+      },
+      {
+        "jp": "(7) 送ればすぐに相手に届き、返事も数分で返ってくる。",
+        "vi": "Gửi đi là đến tay người nhận ngay, hồi âm cũng chỉ mất vài phút."
+      },
+      {
+        "jp": "(8) 便利なことこの上ないが［3］、私自身、手紙を書くことはほとんどなくなってしまった。",
+        "vi": "Tiện lợi thì không gì bằng, nhưng chính tôi cũng gần như không còn viết thư nữa."
+      },
+      {
+        "jp": "(9) しかし、画面の上に並ぶ文字は、どれも同じ形をしている。",
+        "vi": "Thế nhưng những con chữ xếp trên màn hình thì cái nào cũng cùng một hình dạng."
+      },
+      {
+        "jp": "(10) そこには、書き手の迷いや、相手を思いながらペンを走らせた時間の痕跡は残らない。",
+        "vi": "Ở đó không còn lưu lại dấu vết của sự ngập ngừng của người viết, hay khoảng thời gian họ vừa nghĩ về người nhận vừa đưa bút. Đoạn 4"
+      },
+      {
+        "jp": "(11) 手書きの手紙が人の心を打つのは、文字そのものもさることながら［4］、そこに込",
+        "vi": "められ た手間と時間が伝わるからだろう。 → Lá thư viết tay chạm đến lòng người, có lẽ là vì nét chữ thì đã đành, nhưng hơn thế là công sức và thời gian gửi gắm trong đó được truyền đến người nhận."
+      },
+      {
+        "jp": "(12) 今年の年末は、久しぶりに友人たちに手紙を書いてみようかと思う［5］。",
+        "vi": "Cuối năm nay, tôi đang nghĩ hay là thử viết thư cho bạn bè sau bao lâu không viết."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "雑談",
+    "passage": "雑談\nの効用\n「仕事中に雑談\nをするのは無駄だ」と考える人は少なくない。確かに、限られた時間の中で\n成果\nを上げなければならない以上、仕事に関係のない話は控\nえるべきだ 1 考え方にも一理ある。\nところが、ある企業が社員同士の会話を調査したところ、意外な結果が明らかになった。\n雑談\nの多いチーム 2 、仕事の生産性が高い傾向が見られたのだ。雑談\nを通して、メンバーはお互\nいの性格や得意なことを自然に知るようになる。その結果、困ったときに気軽\nに助けを求めたり、\n意見を言い合ったりしやすくなるというのである。\n最近は在宅勤務\nが広がり、同僚と顔を合わせる機会が減った。用件\nだけを伝えるメッセージ\nのやり取りは効率\n的である 3 、ちょっとした相談がしにくくなったと感じる人も多いという。そ\nこで、オンライン上にあえて雑談\nのための時間を設\nける会社も出てきている。\n雑談\nは、一見\nすると仕事の役に立たない無駄な時間に思える。しかし、人と人との間に信頼\n関係を築く上で、雑談\nほど大切なもの 4 。効率\nばかりを追い求める 5 、私たちは、こうした「無\n駄」の価値を見落\nとしてはいないだろうか。",
+    "questions": [
+      {
+        "slot": 1,
+        "options": [
+          "として",
+          "とはいえ",
+          "という",
+          "とあって"
+        ],
+        "correct_option": 3,
+        "answer_text": "という",
+        "explanation": "Cần từ nối nội dung suy nghĩ với danh từ 「考え方」: 「A というN」 (cách nghĩ rằng A). 「として」 là\n'với tư cách'; 「とはいえ」 là nghịch tiếp; 「とあって」 chỉ lý do trong hoàn cảnh đặc biệt."
+      },
+      {
+        "slot": 2,
+        "options": [
+          "さえ",
+          "ほど",
+          "なり",
+          "すら"
+        ],
+        "correct_option": 2,
+        "answer_text": "ほど",
+        "explanation": "Mẫu 「N ほど」 (càng … càng) diễn tả mối tương quan: nhóm càng nói chuyện phiếm nhiều thì năng suất\ncàng cao. 「さえ」 và 「すら」 nêu ví dụ cực đoan; 「なり」 dùng để liệt kê lựa chọn."
+      },
+      {
+        "slot": 3,
+        "options": [
+          "以上",
+          "あまり",
+          "上で",
+          "反面"
+        ],
+        "correct_option": 4,
+        "answer_text": "反面",
+        "explanation": "Nêu hai mặt đối lập của cùng một sự việc (hiệu quả và khó hỏi ý kiến), nên dùng 「反面」 (mặt khác).\n「以上」 là 'một khi đã'; 「あまり」 là 'vì quá …'; 「上で」 là 'sau khi / trong việc'."
+      },
+      {
+        "slot": 4,
+        "options": [
+          "はない",
+          "もある",
+          "にすぎない",
+          "とは限らない"
+        ],
+        "correct_option": 1,
+        "answer_text": "はない",
+        "explanation": "Mẫu 「N ほど～ものはない」 (không có gì … bằng N) nhấn mạnh tầm quan trọng của chuyện phiếm, hợp\nvới 「しかし」 đảo chiều lập luận. 「もある」 không đi với 「ほど」; 「にすぎない」 và 「とは限らな\nい」 ngược ý."
+      },
+      {
+        "slot": 5,
+        "options": [
+          "ばかりか",
+          "あまり",
+          "一方で",
+          "からには"
+        ],
+        "correct_option": 2,
+        "answer_text": "あまり",
+        "explanation": "「V あまり」 nghĩa là 'vì quá … nên (dẫn đến kết quả không tốt)'. Mải mê chạy theo hiệu quả dẫn đến bỏ\nqua giá trị của 'lãng phí', nên chọn 「あまり」. 「ばかりか」 là 'không chỉ'; 「一方で」 là đối lập; 「から\nには」 cần vế sau là ý chí hoặc nghĩa vụ.\nPHỤ LỤC. BẢNG TỔNG HỢP 130 MẪU NGỮ PHÁP N1\nSTT\nNgữ pháp\nNghĩa\nNhóm\nNhóm 1: Thời điểm – Liên tiếp – Bối cảnh  時間・時点\n～が早\nいか\nVừa mới … thì lập tức …\n～や否\nや／～や\nVừa … thì ngay lập tức …\n～なり\nVừa … xong là liền …\n～そばから\nVừa … xong thì lại …\n～てからというもの\nKể từ khi … thì (đã thay đổi hẳn)\n～を皮切\nりに(して)\nBắt đầu từ … rồi tiếp nối, lan rộng\n～を限\nりに\nKể từ … sẽ chấm dứt / Dốc hết (sức)\n～をもって\n(1) Lấy mốc … (2) Bằng, với (phương tiện)\n～にあって\nTrong (hoàn cảnh, thời đại, cương vị) …\n～につけ\n(1) Mỗi khi … là lại … (2) Dù … hay … đều\nNhóm 2: Không chỉ… mà còn – Song song – Kết hợp  付加・並行\n～もさることながら\nA thì đã đành, nhưng B còn hơn thế\n～はおろか\nĐừng nói A, ngay cả B cũng (không) …\n～にとどまらず\nKhông chỉ dừng lại ở … mà còn lan rộng\nただ～のみならず\nKhông chỉ đơn thuần … mà còn …\nひとり～だけでなく\nKhông chỉ riêng … (mà cả tập thể)\n～と相\nまって\nKết hợp với …, cộng hưởng với …\n～かたがた\nNhân tiện …, đồng thời để …\n～かたわら\nBên cạnh (công việc chính), còn làm …\n～がてら\nNhân tiện …, tranh thủ …\n～にもまして\nHơn cả …\nNhóm 3: Nêu ví dụ cực đoan – Nhấn mạnh – Liệt kê  極端な例・強調・例示\n～すら／～ですら\nNgay cả … (cũng)\n～だに\nChỉ cần … thôi cũng đã … / ngay cả … cũng không\n～たりとも\nDù chỉ một … cũng không …\n～にして\n(1) Phải là … mới (2) Ngay cả … (3) Vừa là … (4)\nChỉ trong …\n～からある／～からする／～\nからの\nĐến tận …, có tới …\n一～として～ない\nKhông một … nào\n～であれ～であれ\nDù là A hay B thì cũng … / Dù là … đi nữa\n～なり～なり\n… hay … gì đó (đưa ra lựa chọn)\nSTT\nNgữ pháp\nNghĩa\nNhóm\n～といい～といい\nCả A lẫn B (đều) …\n～といわず～といわず\nKhông kể A hay B, tất cả đều …\nNhóm 4: Giới hạn – Đặc trưng – Tư cách – Chủ đề  限定・特徴・立場・話題\n～をおいて(～ない)\nNgoài … ra thì không có (ai/cái gì) …\n～ならでは(の)\nChỉ có ở … mới có / đặc trưng của …\n～きっての\nNhất trong (phạm vi) …\n～に限\nったことではない\nKhông chỉ riêng … (mà nơi khác cũng vậy)\n～たる(もの)\nĐã là … (ở cương vị đó) thì phải …\n～ともなると／～ともなれば\nKhi đã đến (mức, vị trí, thời điểm) … thì đương\nnhiên …\n～なりに／～なりの\nTheo cách của …, tương xứng với …\n～あっての\nCó … thì mới có …\n～をもってすれば／～をもっ\nてしても\nNếu dùng … thì (làm được) / Dù dùng … cũng\n(không được)\n～ときたら\nNói đến … thì (thật là …)\nNhóm 5: Căn cứ – Tiêu chuẩn – Phạm vi – Liên quan  基準・根拠・範囲・関連\n～に即\nして／～に即\nした\nPhù hợp với …, bám sát …\n～にのっとって\nTuân theo, căn cứ vào (quy tắc, truyền thống)\n～を踏\nまえて\nDựa trên, trên cơ sở … (rồi tiến hành bước tiếp)\n～に照\nらして\nĐối chiếu với …, xét theo …\n～に準\nじて\nTheo, căn cứ, tương đương với …\n～いかんで(は)／～いかんだ\nTùy thuộc vào …, tùy theo …\n～いかんにかかわらず\nBất kể … như thế nào\n～に至\nるまで\nCho đến tận …\n～にかかわる\nẢnh hưởng đến, liên quan nghiêm trọng đến …\n～を機\nに\nNhân dịp …, lấy … làm bước ngoặt\nNhóm 6: Nguyên nhân – Lý do – Mục đích  原因・理由・目的\n～ばこそ\nChính vì … nên mới …\n～とあって\nVì là … (hoàn cảnh đặc biệt) nên …\n～ゆえ(に)／～ゆえの\nVì, do …\n～こととて\nVì là … nên (mong thông cảm)\n～手前\nVì (đã nói, đã làm) … nên (giữ thể diện) phải …\n～ではあるまいし\nCó phải là … đâu mà …\nSTT\nNgữ pháp\nNghĩa\nNhóm\n～だけのことはある\nQuả là xứng đáng, không hổ danh là …\n～べく\nĐể …, nhằm …\n～んがため(に)\nNhằm mục đích …, để mà …\n～にかこつけて\nLấy cớ …, viện cớ …\nNhóm 7: Điều kiện – Giả định  条件・仮定\n～とあれば\nNếu là (vì) … thì (sẵn sàng) …\n～ものなら\nNếu có thể … thì (muốn) …\n～(よ)うものなら\nNếu lỡ … thì (hậu quả tồi tệ)\n～なくして(は)\nNếu không có … thì không thể …\n～なしに(は)／～なしでは\n(1) Mà không … (2) Nếu không có … thì không …\n～が最後\n／～たら最後\nMột khi đã … thì (không thể cứu vãn)\n～ならいざ知\nらず\nNếu là … thì đã đành (không nói làm gì), chứ …\n～ばそれまでだ\nNếu … thì mọi thứ coi như vô ích / chấm hết\n～が～なら\nA như vậy thì B cũng như vậy (cha nào con nấy)\n～た日\nには\nNếu mà … thì (sẽ khốn đốn)\nNhóm 8: Nghịch tiếp – Nhượng bộ  逆接・譲歩\n～といえども\nDù là … đi nữa thì cũng …\n～とはいえ\nDù nói là …, nhưng thực tế …\n～たところで\nDù có … đi nữa thì cũng (vô ích)\n～とて\nDù là … / Ngay cả … cũng\n～ものを\nGiá mà … thì đã … vậy mà\n～と思\nいきや\nCứ tưởng là … ai ngờ …\n～(よ)うが／～(よ)うと\nDù có … thì cũng (không liên quan)\n～(よ)うが～まいが\nDù có … hay không … thì cũng\n～ないまでも\nDù không đến mức … thì ít nhất cũng …\n～にしたところで／～にした\nって\nNgay cả … (thì cũng vậy)\nNhóm 9: Bất chấp – Gác lại – Đối lập  無視・不問・対比\n～をものともせず(に)\nKhông hề nao núng trước …, bất chấp …\n～をよそに\nPhớt lờ …, mặc kệ …\n～をおして\nBất chấp (bệnh tật, phản đối), cố …\n～を顧\nみず\nKhông màng đến (nguy hiểm, bản thân) …\n～もそこそこに\nLàm … qua loa, vội vã rồi …\n～はさておき\nTạm gác … sang một bên\nSTT\nNgữ pháp\nNghĩa\nNhóm\n～ならまだしも\nNếu là … thì còn chấp nhận được, chứ …\n～にひきかえ\nTrái ngược với …, so với … thì\n～とは裏腹\nに\nTrái ngược với …\n～を差\nし置\nいて\nBỏ qua, vượt mặt (người/việc lẽ ra phải ưu tiên)\nNhóm 10: Dáng vẻ – Trạng thái – Khuynh hướng  様子・状態・傾向\n～んばかりに\nNhư thể sắp …, gần như …\n～とばかりに\nNhư muốn nói rằng …\n～ともなく／～ともなしに\nKhông có chủ ý …, vô tình …\n～ながらに(して)\nTrong khi vẫn …, ngay từ khi …\n～ずくめ\nToàn là …\n～まみれ\nLấm lem, dính đầy …\n～めく\nCó vẻ như …, mang dáng dấp …\n～じみる\nCó vẻ như …, nhuốm …\n～きらいがある\nCó khuynh hướng …, hay …\n～始末\nだ\nRốt cuộc đến mức …, kết cục là …\nNhóm 11: Cảm xúc mạnh – Mức độ cực điểm – Tất yếu  感情・極限・不可避\n～極\nまる／～極\nまりない\nVô cùng …, hết sức …\n～の至\nり\nVô cùng …, hết sức …\n～の極\nみ\nĐỉnh điểm của …, cực kỳ …\n～てやまない\nLuôn luôn …, không ngừng (mong, yêu …)\n～を禁\nじ得\nない\nKhông thể kìm nén …\n～といったらない\n… không gì bằng, hết chỗ nói\n～てはばからない\nKhông ngần ngại …, thẳng thừng …\n～ずにはおかない\nChắc chắn sẽ …, nhất định …\n～ずにはすまない\nKhông thể không …, buộc phải …\n～を余儀\nなくされる／～を\n余儀\nなくさせる\nBuộc phải …, đành phải …\nNhóm 12: Đánh giá – Phán đoán – Không cần thiết  評価・判断・不必要\n～までもない\nKhông cần phải …, chẳng cần …\n～には及\nばない\n(1) Không cần phải … (2) Không bằng …\n～にはあたらない\nKhông đáng để …, chẳng có gì đáng …\n～に足\nる／～に足\nりない\nĐáng để … / Không đáng để …\nSTT\nNgữ pháp\nNghĩa\nNhóm\n～に堪\nえる／～に堪\nえない\n(1) Đáng để … (2) Không thể chịu nổi … (3) Vô\ncùng (cảm xúc)\n～てしかるべきだ\nLẽ ra phải …, đáng lẽ đương nhiên …\n～べくもない\nHoàn toàn không thể …\n～ないものでもない\nCũng không phải là không …\n～までだ／～までのことだ\n(1) Chỉ còn cách … (2) Chỉ là … mà thôi\n～でなくてなんだろう\nNếu không phải … thì là gì? (chính là …)\nNhóm 13: Cấm đoán – Kết cục – Biểu hiện văn viết đặc biệt  禁止・結末・文語的表現\n～まじき\nKhông được phép …, không thể chấp nhận được\n～べからず／～べからざる\nCấm …, không được …\n～ずじまい\nRốt cuộc đã không …\n～が関\nの山\nNhiều lắm cũng chỉ … là cùng\n～とは\n… mà lại … (thật bất ngờ)\n～ごとき／～ごとく\nNhư là …, giống như …\n～たるや\nNói đến … thì (thật đáng kinh ngạc)\n～ずとも\nDù không … cũng (được)\n～ことなしに\n(1) Mà không … (2) Nếu không … thì không thể …\n～ではすまされない\nKhông thể cho qua chỉ bằng …\nTHÔNG TIN LIÊN HỆ\nFacebook: https://www.facebook.com/tiengnhathqm/\nChúc bạn ôn luyện hiệu quả và chinh phục N1!"
+      }
+    ],
+    "sentences": [
+      {
+        "jp": "Đoạn 1",
+        "vi": ""
+      },
+      {
+        "jp": "(1) 「仕事中に雑談",
+        "vi": "をするのは無駄だ」と考える人は少なくない。 → Không ít người cho rằng 'nói chuyện phiếm trong giờ làm là lãng phí'."
+      },
+      {
+        "jp": "(2) 確かに、限られた時間の中で成果",
+        "vi": "を上げなければならない以上、仕事に関係のない話は控 えるべきだという［1］考え方にも一理ある。 → Quả thật, một khi đã phải tạo ra kết quả trong thời gian có hạn thì cách nghĩ rằng nên hạn chế những câu chuyện không liên quan đến công việc cũng có phần đúng. Đoạn 2"
+      },
+      {
+        "jp": "(3) ところが、ある企業が社員同士の会話を調査したところ、意外な結果が明らかになった。",
+        "vi": "Thế nhưng, khi một doanh nghiệp khảo sát các cuộc trò chuyện giữa nhân viên với nhau, một kết quả bất ngờ đã được làm rõ."
+      },
+      {
+        "jp": "(4) 雑談",
+        "vi": "の多いチームほど［2］、仕事の生産性が高い傾向が見られたのだ。 → Đó là nhóm nào càng nói chuyện phiếm nhiều thì càng có xu hướng năng suất làm việc cao."
+      },
+      {
+        "jp": "(5) 雑談",
+        "vi": "を通して、メンバーはお互いの性格や得意なことを自然に知るようになる。 → Thông qua chuyện phiếm, các thành viên tự nhiên biết được tính cách và sở trường của nhau."
+      },
+      {
+        "jp": "(6) その結果、困ったときに気軽",
+        "vi": "に助けを求めたり、意見を言い合ったりしやすくなるという のである。 → Kết quả là khi gặp khó khăn, họ dễ dàng nhờ giúp đỡ và trao đổi ý kiến với nhau hơn. Đoạn 3"
+      },
+      {
+        "jp": "(7) 最近は在宅勤務",
+        "vi": "が広がり、同僚と顔を合わせる機会が減った。 → Gần đây làm việc tại nhà trở nên phổ biến, cơ hội gặp mặt đồng nghiệp đã giảm đi."
+      },
+      {
+        "jp": "(8) 用件",
+        "vi": "だけを伝えるメッセージのやり取りは効率 的である反面［3］、ちょっとした相談がし にくくなったと感じる人も多いという。 → Trao đổi tin nhắn chỉ truyền đạt công việc tuy hiệu quả, nhưng mặt khác nghe nói nhiều người cảm thấy khó hỏi ý kiến những chuyện nhỏ hơn."
+      },
+      {
+        "jp": "(9) そこで、オンライン上にあえて雑談",
+        "vi": "のための時間を設 ける会社も出てきている。 → Vì thế, đã xuất hiện những công ty cố ý dành ra thời gian để nói chuyện phiếm trên môi trường trực tuyến. Đoạn 4"
+      },
+      {
+        "jp": "(10) 雑談",
+        "vi": "は、一見 すると仕事の役に立たない無駄な時間に思える。 → Chuyện phiếm thoạt nhìn có vẻ là khoảng thời gian lãng phí, chẳng giúp ích gì cho công việc."
+      },
+      {
+        "jp": "(11) しかし、人と人との間に信頼関係を築く上で、雑談",
+        "vi": "ほど大切なものはない［4］。 → Nhưng trong việc xây dựng lòng tin giữa người với người, không có gì quan trọng bằng chuyện phiếm."
+      },
+      {
+        "jp": "(12) 効率",
+        "vi": "ばかりを追い求めるあまり［5］、私たちは、こうした「無駄」の価値を見落 としては いないだろうか。 → Phải chăng vì quá mải mê chạy theo hiệu quả mà chúng ta đã bỏ qua giá trị của những thứ 'lãng phí' như thế này?"
+      }
+    ]
+  }
+]
