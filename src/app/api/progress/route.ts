@@ -1,0 +1,103 @@
+import { NextRequest, NextResponse } from "next/server";
+import { getSql } from "@/lib/db";
+
+export const dynamic = "force-dynamic";
+
+export async function GET(req: NextRequest) {
+  const userKey = req.nextUrl.searchParams.get("userKey")?.trim() || "default";
+  const sql = getSql();
+  if (!sql) {
+    return NextResponse.json({ storageMode: "json_fallback", progress: [], logs: [] });
+  }
+
+  try {
+    const [progress, logs] = await Promise.all([
+      sql`
+        SELECT item_type, item_id, box, attempts, correct_count, wrong_count,
+               is_mastered, is_wrong, next_review_at
+        FROM user_progress
+        WHERE user_key = ${userKey}
+      `,
+      sql`
+        SELECT study_date::text AS study_date, total_answered, total_correct
+        FROM study_logs
+        WHERE user_key = ${userKey}
+        ORDER BY study_date DESC
+        LIMIT 30
+      `,
+    ]);
+    return NextResponse.json({ storageMode: "neon", progress, logs });
+  } catch (error) {
+    const message = error instanceof Error ? error.message : "DB error";
+    return NextResponse.json({ storageMode: "json_fallback", progress: [], logs: [], error: message });
+  }
+}
+
+export async function POST(req: NextRequest) {
+  const sql = getSql();
+  if (!sql) {
+    return NextResponse.json({ ok: true, storageMode: "json_fallback" });
+  }
+
+  try {
+    const body = await req.json();
+    const userKey = String(body.userKey || "default").slice(0, 120);
+    const itemType = String(body.item_type || "");
+    const itemId = String(body.item_id || "");
+    const isCorrect = typeof body.is_correct === "boolean" ? body.is_correct : null;
+    const isMastered = typeof body.is_mastered === "boolean" ? body.is_mastered : null;
+
+    if (!["grammar_point", "grammar_mcq", "vocab_mcq", "star_order"].includes(itemType) || !itemId) {
+      return NextResponse.json({ ok: false, error: "Invalid item_type or item_id" }, { status: 400 });
+    }
+
+    if (itemType === "grammar_point" && isMastered !== null) {
+      await sql`
+        INSERT INTO user_progress (user_key, item_type, item_id, is_mastered, updated_at)
+        VALUES (${userKey}, ${itemType}, ${itemId}, ${isMastered}, NOW())
+        ON CONFLICT (user_key, item_type, item_id)
+        DO UPDATE SET is_mastered = EXCLUDED.is_mastered, updated_at = NOW()
+      `;
+    } else if (isCorrect !== null) {
+      const boxDelta = isCorrect ? 1 : -1;
+      const nextDays = isCorrect ? 3 : 1;
+      await sql`
+        INSERT INTO user_progress (
+          user_key, item_type, item_id, box, attempts, correct_count, wrong_count,
+          is_wrong, next_review_at, updated_at
+        )
+        VALUES (
+          ${userKey}, ${itemType}, ${itemId},
+          ${isCorrect ? 1 : 0}, 1,
+          ${isCorrect ? 1 : 0}, ${isCorrect ? 0 : 1},
+          ${!isCorrect},
+          NOW() + (${nextDays} || ' days')::interval,
+          NOW()
+        )
+        ON CONFLICT (user_key, item_type, item_id)
+        DO UPDATE SET
+          box = GREATEST(0, LEAST(5, user_progress.box + ${boxDelta})),
+          attempts = user_progress.attempts + 1,
+          correct_count = user_progress.correct_count + ${isCorrect ? 1 : 0},
+          wrong_count = user_progress.wrong_count + ${isCorrect ? 0 : 1},
+          is_wrong = ${!isCorrect},
+          next_review_at = NOW() + (${nextDays} || ' days')::interval,
+          updated_at = NOW()
+      `;
+
+      await sql`
+        INSERT INTO study_logs (user_key, study_date, total_answered, total_correct)
+        VALUES (${userKey}, CURRENT_DATE, 1, ${isCorrect ? 1 : 0})
+        ON CONFLICT (user_key, study_date)
+        DO UPDATE SET
+          total_answered = study_logs.total_answered + 1,
+          total_correct = study_logs.total_correct + ${isCorrect ? 1 : 0}
+      `;
+    }
+
+    return NextResponse.json({ ok: true, storageMode: "neon" });
+  } catch (error) {
+    const message = error instanceof Error ? error.message : "DB error";
+    return NextResponse.json({ ok: false, error: message }, { status: 500 });
+  }
+}

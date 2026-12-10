@@ -1,0 +1,106 @@
+export interface GrammarExample {
+  jp: string;
+  vi: string;
+}
+
+export interface GrammarPoint {
+  id: number;
+  group_id: number;
+  group_name: string;
+  pattern: string;
+  meaning: string;
+  core?: string;
+  structure?: string;
+  explanation?: string;
+  examples: GrammarExample[];
+  comparison?: string;
+  notes?: string;
+}
+
+export interface QuestionExplanation {
+  translation_vi?: string;
+  why_correct_vi?: string;
+  why_others_wrong?: Record<string, string>;
+  grammar_breakdown_vi?: string;
+  note_vi?: string;
+  comparison_vi?: string;
+  ai_model?: string;
+  verified_by_human?: boolean;
+}
+
+export interface GrammarQuizItem {
+  id: number;
+  group_id: number;
+  question_number?: number;
+  question: string;
+  options: string[];
+  correct_option: number; // 1..4
+  completed_sentence?: string;
+  translation?: string;
+  explanation?: string;
+  detailed_explanation?: QuestionExplanation;
+  review_status?: string;
+  source_url?: string;
+}
+
+export interface ReadingQuestion {
+  slot: number;
+  options: string[];
+  correct_option: number; // 1..4
+  answer_text?: string;
+  explanation?: string;
+}
+
+export interface ReadingSentence {
+  jp?: string;
+  vi?: string;
+}
+
+export interface ReadingPassage {
+  id: number;
+  title: string;
+  passage: string;
+  questions: ReadingQuestion[];
+  sentences?: ReadingSentence[];
+}
+
+export interface VocabQuizItem {
+  id: number;
+  mondai: number;
+  exam_period?: string;
+  q_num?: number;
+  target_word?: string;
+  question: string;
+  options: string[];
+  correct_option: number; // 1..4
+  translation?: string;
+  explanation?: string;
+  note?: string;
+  grammar_analysis?: string;
+}
+
+export interface ProgressRecord {
+  item_type: "grammar_point" | "grammar_mcq" | "vocab_mcq" | "star_order";
+  item_id: string;
+  box: number;
+  attempts: number;
+  correct_count: number;
+  wrong_count: number;
+  is_mastered: boolean;
+  is_wrong: boolean;
+  next_review_at?: string | null;
+}
+
+export interface StudyLog {
+  study_date: string;
+  total_answered: number;
+  total_correct: number;
+}
+
+export interface AppDataPayload {
+  storageMode: "neon" | "json_fallback";
+  grammarPoints: GrammarPoint[];
+  grammarQuiz: GrammarQuizItem[];
+  readingPassages: ReadingPassage[];
+  vocabQuiz: VocabQuizItem[];
+}
