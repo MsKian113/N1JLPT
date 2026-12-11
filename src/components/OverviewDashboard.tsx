@@ -17,13 +17,16 @@ import {
   Target,
 } from "lucide-react";
 import type { GrammarPoint } from "@/lib/types";
-import type { SrsCardState } from "@/lib/srs";
+import { getLocalDateKey, type SrsCardState } from "@/lib/srs";
+
+export const ACTIONS_PER_WATER = 20;
 
 export interface StudyActivity {
-  dates: string[]; // YYYY-MM-DD
+  dates: string[]; // YYYY-MM-DD (giờ địa phương)
   todayDate: string;
   todayCount: number;
   waterUsed: number;
+  waterPoints?: number; // điểm tích nước chưa dùng (mỗi 20 lượt học = 1 bình)
   lastWateredDate?: string;
   todayWaterCount?: number;
 }
@@ -32,7 +35,6 @@ interface Props {
   grammarPoints: GrammarPoint[];
   srsMap: Record<number, SrsCardState>;
   masteredGrammar: Set<number>;
-  totalAnswered: number;
   activity: StudyActivity;
   onWaterTree: () => void;
   onJumpToLevel: (lv: "N3" | "N2" | "N1") => void;
@@ -50,17 +52,14 @@ const TREE_STAGES = [
   { minWater: 30, name: "Đại thụ Sakura N1", subtitle: "Bậc thầy ngữ pháp JLPT!" },
 ];
 
-const ACTIONS_PER_WATER = 5;
-
 function calcStreak(dates: string[]): number {
   if (!dates.length) return 0;
   const set = new Set(dates);
   const today = new Date();
   let streak = 0;
   for (let i = 0; i < 365; i++) {
-    const d = new Date(today);
-    d.setDate(today.getDate() - i);
-    const key = d.toISOString().slice(0, 10);
+    const d = new Date(today.getFullYear(), today.getMonth(), today.getDate() - i);
+    const key = getLocalDateKey(d);
     if (set.has(key)) {
       streak++;
     } else if (i === 0) {
@@ -447,7 +446,6 @@ export default function OverviewDashboard({
   grammarPoints,
   srsMap,
   masteredGrammar,
-  totalAnswered,
   activity,
   onWaterTree,
   onJumpToLevel,
@@ -501,18 +499,13 @@ export default function OverviewDashboard({
     }
   };
 
-  // Watering & tree growth math
-  const totalSrsReps = useMemo(
-    () => Object.values(srsMap).reduce((sum, s) => sum + (s.reps || 0), 0),
-    [srsMap]
-  );
-  const totalProgressUnits = totalSrsReps + masteredGrammar.size + Math.floor(totalAnswered / 2);
-  const totalWaterEarned = Math.floor(totalProgressUnits / ACTIONS_PER_WATER);
-  const waterAvailable = Math.max(0, totalWaterEarned - activity.waterUsed);
-  const unitsTowardNextWater = totalProgressUnits % ACTIONS_PER_WATER;
+  // Watering & tree growth math (20 từ/lượt học = 1 bình nước)
+  const waterPoints = Math.max(0, activity.waterPoints ?? 0);
+  const waterAvailable = Math.floor(waterPoints / ACTIONS_PER_WATER);
+  const unitsTowardNextWater = waterPoints % ACTIONS_PER_WATER;
   const nextCanPercent = Math.round((unitsTowardNextWater / ACTIONS_PER_WATER) * 100);
 
-  const todayKey = new Date().toISOString().slice(0, 10);
+  const todayKey = getLocalDateKey();
   const wateredToday =
     activity.lastWateredDate === todayKey && (activity.todayWaterCount || 0) > 0;
 
@@ -621,7 +614,7 @@ export default function OverviewDashboard({
               <div className="rounded-xl bg-white dark:bg-[#0b1215] border border-[#e2e8f0] dark:border-slate-800 p-2.5 text-center">
                 <div className="inline-flex items-center justify-center gap-1 text-[#0f766e] dark:text-[#27c4b5] font-extrabold text-base">
                   <Target className="w-4 h-4" />
-                  {activity.todayCount}/10
+                  {activity.todayCount}/{ACTIONS_PER_WATER}
                 </div>
                 <div className="text-[10.5px] font-semibold text-[#64748b] dark:text-slate-400">
                   Hôm nay

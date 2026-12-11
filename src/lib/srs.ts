@@ -77,3 +77,11 @@ export function getSrsBadge(
   }
   return { kind: "scheduled", label: `Thuộc · ${formatDurationVi(diff)}` };
 }
+
+/** Trả về ngày YYYY-MM-DD theo múi giờ địa phương (tránh lỗi reset streak do lệch UTC ở Nhật/VN) */
+export function getLocalDateKey(d = new Date()): string {
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, "0");
+  const day = String(d.getDate()).padStart(2, "0");
+  return `${y}-${m}-${day}`;
+}

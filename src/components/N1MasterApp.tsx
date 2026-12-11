@@ -34,11 +34,11 @@ import type {
 } from "@/lib/types";
 import GrammarDetailView from "./GrammarDetailView";
 import GrammarFlashcardSRS, { type SrsCardState } from "./GrammarFlashcardSRS";
-import { computeNextSrsState, getSrsBadge, type SrsRating } from "@/lib/srs";
+import { computeNextSrsState, getLocalDateKey, getSrsBadge, type SrsRating } from "@/lib/srs";
 import TapReadingView from "./TapReadingView";
 import DokkaiPracticeView from "./DokkaiPracticeView";
 import StarStrategyGuide from "./StarStrategyGuide";
-import OverviewDashboard, { type StudyActivity } from "./OverviewDashboard";
+import OverviewDashboard, { ACTIONS_PER_WATER, type StudyActivity } from "./OverviewDashboard";
 import AiTranslateButton from "./AiTranslateButton";
 import RubyText from "./RubyText";
 
@@ -201,24 +201,46 @@ export default function N1MasterApp() {
       setWrongVocab(new Set(JSON.parse(localStorage.getItem("n1_v_wrong") || "[]")));
       setWrongStar(new Set(JSON.parse(localStorage.getItem("n1_s_wrong") || "[]")));
       setStats(JSON.parse(localStorage.getItem("n1_stats") || '{"answered":0,"correct":0}'));
-      const todayKey = new Date().toISOString().slice(0, 10);
+      const todayKey = getLocalDateKey();
+      const utcTodayKey = new Date().toISOString().slice(0, 10);
       const savedAct = JSON.parse(localStorage.getItem("n1_study_activity") || "null");
       if (savedAct && Array.isArray(savedAct.dates)) {
-        setActivity({
-          dates: savedAct.dates,
+        const mergedDates = new Set<string>(savedAct.dates);
+        // Khôi phục ngày học nếu trước đó bị lưu lệch sang ngày UTC (người dùng ở VN/Nhật)
+        const wasSameSessionDay =
+          savedAct.todayDate === todayKey || savedAct.todayDate === utcTodayKey;
+        if (wasSameSessionDay && Number(savedAct.todayCount || 0) > 0) {
+          mergedDates.add(todayKey);
+        }
+        if (savedAct.lastWateredDate === utcTodayKey) {
+          mergedDates.add(todayKey);
+        }
+        const savedTodayCount = wasSameSessionDay ? Number(savedAct.todayCount || 0) : 0;
+        const savedWaterPoints =
+          typeof savedAct.waterPoints === "number"
+            ? savedAct.waterPoints
+            : Math.min(ACTIONS_PER_WATER - 1, savedTodayCount);
+        const migratedLastWatered =
+          savedAct.lastWateredDate === utcTodayKey ? todayKey : savedAct.lastWateredDate || "";
+        const hydrated: StudyActivity = {
+          dates: Array.from(mergedDates).sort(),
           todayDate: todayKey,
-          todayCount: savedAct.todayDate === todayKey ? Number(savedAct.todayCount || 0) : 0,
+          todayCount: savedTodayCount,
           waterUsed: Number(savedAct.waterUsed || 0),
-          lastWateredDate: savedAct.lastWateredDate || "",
+          waterPoints: savedWaterPoints,
+          lastWateredDate: migratedLastWatered,
           todayWaterCount:
-            savedAct.lastWateredDate === todayKey ? Number(savedAct.todayWaterCount || 0) : 0,
-        });
+            migratedLastWatered === todayKey ? Number(savedAct.todayWaterCount || 0) : 0,
+        };
+        setActivity(hydrated);
+        localStorage.setItem("n1_study_activity", JSON.stringify(hydrated));
       } else {
         setActivity({
           dates: [],
           todayDate: todayKey,
           todayCount: 0,
           waterUsed: 0,
+          waterPoints: 0,
           lastWateredDate: "",
           todayWaterCount: 0,
         });
@@ -271,12 +293,12 @@ export default function N1MasterApp() {
         if (!enabled || !time || Notification.permission !== "granted") return;
         const now = new Date();
         const curHHMM = `${String(now.getHours()).padStart(2, "0")}:${String(now.getMinutes()).padStart(2, "0")}`;
-        const todayKey = now.toISOString().slice(0, 10);
+        const todayKey = getLocalDateKey(now);
         const lastNotified = localStorage.getItem("n1_last_reminder_date");
         if (curHHMM >= time && lastNotified !== todayKey) {
           localStorage.setItem("n1_last_reminder_date", todayKey);
           new Notification("🌱 Đến giờ học JLPT & tưới cây!", {
-            body: "Ôn 10 mẫu ngữ pháp Flashcard SRS hôm nay để giữ chuỗi streak nhé!",
+            body: "Ôn 20 mẫu ngữ pháp Flashcard SRS hôm nay để nhận 1 bình nước tưới cây nhé!",
           });
         }
       } catch {
@@ -289,7 +311,7 @@ export default function N1MasterApp() {
   }, []);
 
   const recordStudyActivity = () => {
-    const todayKey = new Date().toISOString().slice(0, 10);
+    const todayKey = getLocalDateKey();
     setActivity((prev) => {
       const dates = prev.dates.includes(todayKey) ? prev.dates : [...prev.dates, todayKey];
       const todayCount = prev.todayDate === todayKey ? prev.todayCount + 1 : 1;
@@ -298,6 +320,7 @@ export default function N1MasterApp() {
         dates,
         todayDate: todayKey,
         todayCount,
+        waterPoints: (prev.waterPoints ?? 0) + 1,
       };
       localStorage.setItem("n1_study_activity", JSON.stringify(next));
       return next;
@@ -305,13 +328,18 @@ export default function N1MasterApp() {
   };
 
   const handleWaterTree = () => {
-    const todayKey = new Date().toISOString().slice(0, 10);
+    const todayKey = getLocalDateKey();
     setActivity((prev) => {
+      const currentPoints = prev.waterPoints ?? 0;
+      if (currentPoints < ACTIONS_PER_WATER) return prev;
+      const dates = prev.dates.includes(todayKey) ? prev.dates : [...prev.dates, todayKey];
       const todayWaterCount =
         prev.lastWateredDate === todayKey ? (prev.todayWaterCount || 0) + 1 : 1;
       const next: StudyActivity = {
         ...prev,
+        dates,
         waterUsed: prev.waterUsed + 1,
+        waterPoints: Math.max(0, currentPoints - ACTIONS_PER_WATER),
         lastWateredDate: todayKey,
         todayWaterCount,
       };
@@ -791,7 +819,6 @@ export default function N1MasterApp() {
                 grammarPoints={data.grammarPoints}
                 srsMap={srsMap}
                 masteredGrammar={masteredGrammar}
-                totalAnswered={stats.answered}
                 activity={activity}
                 onWaterTree={handleWaterTree}
                 onJumpToLevel={(lv) => {
