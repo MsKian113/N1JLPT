@@ -34,6 +34,14 @@ async function ensureProgressTables() {
       PRIMARY KEY (user_key, study_date)
     )
   `;
+  await sql`
+    CREATE TABLE IF NOT EXISTS user_app_state (
+      user_key TEXT PRIMARY KEY,
+      srs_json JSONB NOT NULL DEFAULT '{}'::jsonb,
+      activity_json JSONB NOT NULL DEFAULT '{}'::jsonb,
+      updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+    )
+  `;
   progressTablesReady = true;
 }
 
@@ -41,12 +49,17 @@ export async function GET(req: NextRequest) {
   const userKey = req.nextUrl.searchParams.get("userKey")?.trim() || "default";
   const sql = getSql();
   if (!sql) {
-    return NextResponse.json({ storageMode: "json_fallback", progress: [], logs: [] });
+    return NextResponse.json({
+      storageMode: "json_fallback",
+      progress: [],
+      logs: [],
+      appState: null,
+    });
   }
 
   try {
     await ensureProgressTables();
-    const [progress, logs] = await Promise.all([
+    const [progress, logs, stateRows] = await Promise.all([
       sql`
         SELECT item_type, item_id, box, attempts, correct_count, wrong_count,
                is_mastered, is_wrong, next_review_at
@@ -60,11 +73,36 @@ export async function GET(req: NextRequest) {
         ORDER BY study_date DESC
         LIMIT 30
       `,
+      sql`
+        SELECT srs_json, activity_json, updated_at
+        FROM user_app_state
+        WHERE user_key = ${userKey}
+        LIMIT 1
+      `,
     ]);
-    return NextResponse.json({ storageMode: "neon", progress, logs });
+    const stateRow = stateRows[0] as
+      | { srs_json?: Record<string, unknown>; activity_json?: Record<string, unknown> }
+      | undefined;
+    return NextResponse.json({
+      storageMode: "neon",
+      progress,
+      logs,
+      appState: stateRow
+        ? {
+            srsMap: stateRow.srs_json || {},
+            activity: stateRow.activity_json || null,
+          }
+        : null,
+    });
   } catch (error) {
     const message = error instanceof Error ? error.message : "DB error";
-    return NextResponse.json({ storageMode: "json_fallback", progress: [], logs: [], error: message });
+    return NextResponse.json({
+      storageMode: "json_fallback",
+      progress: [],
+      logs: [],
+      appState: null,
+      error: message,
+    });
   }
 }
 
@@ -78,6 +116,33 @@ export async function POST(req: NextRequest) {
     await ensureProgressTables();
     const body = await req.json();
     const userKey = String(body.userKey || "default").slice(0, 120);
+
+    // Đồng bộ toàn bộ trạng thái Flashcard SRS + Cây học tập giữa điện thoại và máy tính
+    if (body.action === "sync_state") {
+      const hasSrs = body.srsMap && typeof body.srsMap === "object";
+      const hasActivity = body.activity && typeof body.activity === "object";
+      if (!hasSrs && !hasActivity) {
+        return NextResponse.json({ ok: false, error: "Nothing to sync" }, { status: 400 });
+      }
+      const srsStr = hasSrs ? JSON.stringify(body.srsMap) : null;
+      const actStr = hasActivity ? JSON.stringify(body.activity) : null;
+      await sql`
+        INSERT INTO user_app_state (user_key, srs_json, activity_json, updated_at)
+        VALUES (
+          ${userKey},
+          COALESCE(${srsStr}::jsonb, '{}'::jsonb),
+          COALESCE(${actStr}::jsonb, '{}'::jsonb),
+          NOW()
+        )
+        ON CONFLICT (user_key)
+        DO UPDATE SET
+          srs_json = CASE WHEN ${srsStr}::text IS NOT NULL THEN ${srsStr}::jsonb ELSE user_app_state.srs_json END,
+          activity_json = CASE WHEN ${actStr}::text IS NOT NULL THEN ${actStr}::jsonb ELSE user_app_state.activity_json END,
+          updated_at = NOW()
+      `;
+      return NextResponse.json({ ok: true, storageMode: "neon" });
+    }
+
     const itemType = String(body.item_type || "");
     const itemId = String(body.item_id || "");
     const isCorrect = typeof body.is_correct === "boolean" ? body.is_correct : null;

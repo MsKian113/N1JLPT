@@ -316,6 +316,25 @@ export default function N1MasterApp() {
     return () => clearInterval(id);
   }, []);
 
+  const persistAppState = async (
+    payload: { srsMap?: Record<number, SrsCardState>; activity?: StudyActivity },
+    activeUserKey = userKey
+  ) => {
+    try {
+      await fetch("/api/progress", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          action: "sync_state",
+          userKey: activeUserKey,
+          ...payload,
+        }),
+      });
+    } catch {
+      // ignore offline
+    }
+  };
+
   const recordStudyActivity = () => {
     const todayKey = getLocalDateKey();
     setActivity((prev) => {
@@ -329,6 +348,7 @@ export default function N1MasterApp() {
         waterPoints: (prev.waterPoints ?? 0) + 1,
       };
       localStorage.setItem("n1_study_activity", JSON.stringify(next));
+      void persistAppState({ activity: next });
       return next;
     });
   };
@@ -355,6 +375,7 @@ export default function N1MasterApp() {
         todayWaterCount,
       };
       localStorage.setItem("n1_study_activity", JSON.stringify(next));
+      void persistAppState({ activity: next });
       return next;
     });
   };
@@ -387,7 +408,9 @@ export default function N1MasterApp() {
       );
       if (!progRes.ok) return;
       const progJson = await progRes.json();
-      if (progJson.storageMode === "neon" && Array.isArray(progJson.progress) && progJson.progress.length > 0) {
+      if (progJson.storageMode !== "neon") return;
+
+      if (Array.isArray(progJson.progress) && progJson.progress.length > 0) {
         const mg = new Set<number>();
         const wg = new Set<number>();
         const wv = new Set<number>();
@@ -408,6 +431,101 @@ export default function N1MasterApp() {
         setWrongVocab(wv);
         setWrongStar(ws);
         setStats({ answered, correct });
+      }
+
+      // Gộp thông minh Flashcard SRS & Cây học tập giữa Neon và localStorage (đồng bộ ĐT <-> Máy tính)
+      const localSrs: Record<number, SrsCardState> = JSON.parse(
+        localStorage.getItem("n1_srs_cards") || "{}"
+      );
+      const localAct: StudyActivity | null = JSON.parse(
+        localStorage.getItem("n1_study_activity") || "null"
+      );
+      const remoteSrs: Record<number, SrsCardState> =
+        (progJson.appState?.srsMap as Record<number, SrsCardState>) || {};
+      const remoteAct: StudyActivity | null =
+        (progJson.appState?.activity as StudyActivity | null) || null;
+
+      // 1. Gộp SRS map (giữ bản ghi có reps cao hơn hoặc dueAt mới hơn)
+      const mergedSrs: Record<number, SrsCardState> = { ...remoteSrs };
+      let shouldPushBack = false;
+      for (const [k, lv] of Object.entries(localSrs)) {
+        const id = Number(k);
+        const rv = mergedSrs[id];
+        if (!rv || lv.reps > rv.reps || (lv.reps === rv.reps && lv.dueAt > rv.dueAt)) {
+          mergedSrs[id] = lv;
+          if (!rv || lv.reps !== rv.reps || lv.dueAt !== rv.dueAt) {
+            shouldPushBack = true;
+          }
+        }
+      }
+      if (Object.keys(mergedSrs).length > 0) {
+        setSrsMap(mergedSrs);
+        localStorage.setItem("n1_srs_cards", JSON.stringify(mergedSrs));
+      }
+
+      // 2. Gộp Activity & Cây học tập
+      const todayKey = getLocalDateKey();
+      const lDates = Array.isArray(localAct?.dates) ? localAct.dates : [];
+      const rDates = Array.isArray(remoteAct?.dates) ? remoteAct.dates : [];
+      const lWatered = Array.isArray(localAct?.wateredDates) ? localAct.wateredDates : [];
+      const rWatered = Array.isArray(remoteAct?.wateredDates) ? remoteAct.wateredDates : [];
+
+      const mergedDates = Array.from(new Set([...lDates, ...rDates])).sort();
+      const mergedWatered = Array.from(new Set([...lWatered, ...rWatered])).sort();
+      const lWaterUsed = Number(localAct?.waterUsed || 0);
+      const rWaterUsed = Number(remoteAct?.waterUsed || 0);
+      const mergedWaterUsed = Math.max(lWaterUsed, rWaterUsed);
+
+      const lPoints = Number(localAct?.waterPoints || 0);
+      const rPoints = Number(remoteAct?.waterPoints || 0);
+      const mergedWaterPoints =
+        lWaterUsed > rWaterUsed
+          ? lPoints
+          : rWaterUsed > lWaterUsed
+          ? rPoints
+          : Math.max(lPoints, rPoints);
+
+      const lTodayCnt = localAct?.todayDate === todayKey ? Number(localAct.todayCount || 0) : 0;
+      const rTodayCnt = remoteAct?.todayDate === todayKey ? Number(remoteAct.todayCount || 0) : 0;
+      const mergedTodayCnt = Math.max(lTodayCnt, rTodayCnt);
+
+      const lLastW = localAct?.lastWateredDate || "";
+      const rLastW = remoteAct?.lastWateredDate || "";
+      const mergedLastW = lLastW >= rLastW ? lLastW : rLastW;
+
+      const lTodayW = lLastW === todayKey ? Number(localAct?.todayWaterCount || 0) : 0;
+      const rTodayW = rLastW === todayKey ? Number(remoteAct?.todayWaterCount || 0) : 0;
+      const mergedTodayW = mergedLastW === todayKey ? Math.max(lTodayW, rTodayW) : 0;
+
+      const mergedAct: StudyActivity = {
+        dates: mergedDates,
+        wateredDates: mergedWatered,
+        todayDate: todayKey,
+        todayCount: mergedTodayCnt,
+        waterUsed: mergedWaterUsed,
+        waterPoints: mergedWaterPoints,
+        lastWateredDate: mergedLastW,
+        todayWaterCount: mergedTodayW,
+      };
+
+      if (
+        !remoteAct ||
+        mergedWaterUsed > rWaterUsed ||
+        mergedWaterPoints > rPoints ||
+        mergedTodayCnt > rTodayCnt ||
+        mergedDates.length > rDates.length ||
+        mergedWatered.length > rWatered.length
+      ) {
+        shouldPushBack = true;
+      }
+
+      if (mergedDates.length > 0 || mergedWaterUsed > 0 || mergedWaterPoints > 0) {
+        setActivity(mergedAct);
+        localStorage.setItem("n1_study_activity", JSON.stringify(mergedAct));
+      }
+
+      if (shouldPushBack) {
+        void persistAppState({ srsMap: mergedSrs, activity: mergedAct }, activeUserKey);
       }
     } catch {
       // keep localStorage smoothly
@@ -474,6 +592,7 @@ export default function N1MasterApp() {
     };
     setSrsMap(updated);
     localStorage.setItem("n1_srs_cards", JSON.stringify(updated));
+    void persistAppState({ srsMap: updated });
     recordStudyActivity();
 
     const shouldMaster = nextState.box >= 3;
