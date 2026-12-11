@@ -797,45 +797,6 @@ export default function OverviewDashboard({
               </div>
             </div>
 
-            {/* Lịch 7 ngày gần nhất (T2..CN) */}
-            <div className="rounded-xl bg-white dark:bg-[#0b1215] border border-[#e2e8f0] dark:border-slate-800 px-3 py-2">
-              <div className="grid grid-cols-7 gap-1 text-center">
-                {last7Days.map((day) => (
-                  <div key={day.key} className="flex flex-col items-center gap-1">
-                    <span
-                      className={`text-[10px] font-bold ${
-                        day.isToday
-                          ? "text-[#0f766e] dark:text-[#27c4b5]"
-                          : "text-[#64748b] dark:text-slate-400"
-                      }`}
-                    >
-                      {day.label}
-                    </span>
-                    <div
-                      className={`w-7 h-7 rounded-full flex items-center justify-center text-[11px] font-extrabold border transition ${
-                        day.watered
-                          ? "bg-sky-500 text-white border-sky-500 shadow-xs"
-                          : day.studied
-                          ? "bg-emerald-100 dark:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border-emerald-300 dark:border-emerald-500/40"
-                          : day.isToday
-                          ? "bg-amber-50 dark:bg-amber-500/10 text-amber-500 border-dashed border-amber-300 dark:border-amber-600"
-                          : "bg-slate-50 dark:bg-slate-900 text-slate-300 dark:text-slate-600 border-dashed border-slate-200 dark:border-slate-800"
-                      }`}
-                      title={
-                        day.watered
-                          ? "Đã học & tưới cây"
-                          : day.studied
-                          ? "Đã học (chưa tưới)"
-                          : "Chưa học"
-                      }
-                    >
-                      {day.watered ? "💧" : day.studied ? "✓" : "·"}
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
             {/* Khay bình nước trực quan + tiến độ nở hoa cây hiện tại */}
             <div className="rounded-xl bg-white dark:bg-[#0b1215] border border-[#e2e8f0] dark:border-slate-800 p-3 space-y-2">
               <div className="space-y-1">
@@ -913,10 +874,51 @@ export default function OverviewDashboard({
           </div>
         </div>
 
-        {/* Bộ sưu tập Khu vườn 4 loài cây + Mốc thưởng Streak */}
-        <div className="pt-2.5 border-t border-dashed border-[#99f6e4] dark:border-teal-900/70 flex flex-wrap items-center justify-between gap-2 text-[11px]">
-          {/* 4 Species Collection */}
-          <div className="flex flex-wrap items-center gap-1.5">
+        {/* Lịch 7 ngày gần nhất — trải ngang đồng nhất trên cả máy tính & điện thoại */}
+        <div className="rounded-xl bg-white dark:bg-[#0b1215] border border-[#e2e8f0] dark:border-slate-800 px-3 py-2">
+          <div className="grid grid-cols-7 gap-1 sm:gap-2 text-center">
+            {last7Days.map((day) => (
+              <div
+                key={day.key}
+                className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-1.5"
+              >
+                <span
+                  className={`text-[10px] sm:text-xs font-bold ${
+                    day.isToday
+                      ? "text-[#0f766e] dark:text-[#27c4b5]"
+                      : "text-[#64748b] dark:text-slate-400"
+                  }`}
+                >
+                  {day.label}
+                </span>
+                <div
+                  className={`w-7 h-7 rounded-full flex items-center justify-center text-[11px] font-extrabold border transition shrink-0 ${
+                    day.watered
+                      ? "bg-sky-500 text-white border-sky-500 shadow-xs"
+                      : day.studied
+                      ? "bg-emerald-100 dark:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border-emerald-300 dark:border-emerald-500/40"
+                      : day.isToday
+                      ? "bg-amber-50 dark:bg-amber-500/10 text-amber-500 border-dashed border-amber-300 dark:border-amber-600"
+                      : "bg-slate-50 dark:bg-slate-900 text-slate-300 dark:text-slate-600 border-dashed border-slate-200 dark:border-slate-800"
+                  }`}
+                  title={
+                    day.watered
+                      ? "Đã học & tưới cây"
+                      : day.studied
+                      ? "Đã học (chưa tưới)"
+                      : "Chưa học"
+                  }
+                >
+                  {day.watered ? "💧" : day.studied ? "✓" : "·"}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Bộ sưu tập 4 loài cây + Mốc thưởng Streak (gom gọn 1 hàng duy nhất, không rớt dòng) */}
+        <div className="pt-2 border-t border-dashed border-[#99f6e4] dark:border-teal-900/70 flex items-center justify-between gap-1.5 overflow-x-auto flex-nowrap text-[10px] sm:text-[11px]">
+          <div className="flex items-center gap-1 shrink-0">
             {TREE_SPECIES.map((sp, idx) => {
               const count =
                 Math.floor(completedTrees / TREE_SPECIES.length) +
@@ -925,7 +927,7 @@ export default function OverviewDashboard({
               return (
                 <span
                   key={sp.id}
-                  className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-full font-bold border ${
+                  className={`inline-flex items-center gap-0.5 px-1.5 sm:px-2 py-0.5 rounded-full font-bold border whitespace-nowrap ${
                     count > 0
                       ? "bg-emerald-50 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-500/30"
                       : isCurrent
@@ -941,37 +943,36 @@ export default function OverviewDashboard({
             })}
           </div>
 
-          {/* Streak Visitor Milestones */}
-          <div className="flex items-center gap-1.5">
+          <div className="flex items-center gap-1 shrink-0">
             <span
-              className={`px-2 py-0.5 rounded-full font-bold border ${
+              className={`px-1.5 sm:px-2 py-0.5 rounded-full font-bold border whitespace-nowrap ${
                 streak >= 3
                   ? "bg-amber-50 dark:bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-200 dark:border-amber-500/30"
                   : "bg-white/60 dark:bg-slate-900/50 text-slate-400 border-slate-200 dark:border-slate-800"
               }`}
               title="Chuỗi 3 ngày mở khóa Bướm ghé vườn"
             >
-              3d 🦋
+              3d🦋
             </span>
             <span
-              className={`px-2 py-0.5 rounded-full font-bold border ${
+              className={`px-1.5 sm:px-2 py-0.5 rounded-full font-bold border whitespace-nowrap ${
                 streak >= 7
                   ? "bg-amber-50 dark:bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-200 dark:border-amber-500/30"
                   : "bg-white/60 dark:bg-slate-900/50 text-slate-400 border-slate-200 dark:border-slate-800"
               }`}
               title="Chuỗi 7 ngày mở khóa Mèo ghé vườn"
             >
-              7d 🐈
+              7d🐈
             </span>
             <span
-              className={`inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full font-bold border ${
+              className={`inline-flex items-center gap-0.5 px-1.5 sm:px-2 py-0.5 rounded-full font-bold border whitespace-nowrap ${
                 streak >= 14
                   ? "bg-emerald-50 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-500/30"
                   : "bg-white/60 dark:bg-slate-900/50 text-slate-400 border-slate-200 dark:border-slate-800"
               }`}
               title="Chuỗi 14 ngày mở khóa Mưa hoa & Khiên bảo vệ"
             >
-              14d <Shield className="w-3 h-3" />
+              14d<Shield className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
             </span>
           </div>
         </div>
