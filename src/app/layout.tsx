@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "N1 JLPT Master — Điền Sao · Ngữ Pháp · Đọc Hiểu · Từ Vựng",
+  title: "JLPT Master — Mỗi ngày 20 từ · Chạm đỉnh JLPT",
   description:
-    "Hệ thống học và luyện thi JLPT N1: 320 câu Điền Sao, 130 mẫu Ngữ pháp chuẩn editorial, 130 câu Luyện Ngữ pháp, 5 bài Đọc hiểu và 590 câu Từ vựng.",
+    "Hệ thống học và luyện thi JLPT N3 · N2 · N1: Flashcard SRS, Điền Sao, Đọc hiểu, Từ vựng & Khu vườn cây học tập.",
 };
 
 export default function RootLayout({

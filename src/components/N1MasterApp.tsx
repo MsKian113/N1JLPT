@@ -720,15 +720,15 @@ export default function N1MasterApp() {
               {/* Brand + Mobile Quick Tools on Row 1 */}
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center gap-2">
-                  <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-[#003838] border border-[#27c4b5]/40 text-[#27c4b5] flex items-center justify-center font-extrabold text-xs sm:text-sm">
-                    N1
+                  <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-[#003838] border border-[#27c4b5]/40 flex items-center justify-center text-sm sm:text-base">
+                    🌸
                   </div>
                   <div>
                     <h1 className="font-bold text-sm sm:text-base leading-tight tracking-tight">
                       JLPT Master
                     </h1>
-                    <p className="text-[11px] text-white/70 hidden sm:block">
-                      Học Ngữ Pháp (SRS) · Luyện Tập Toàn Diện
+                    <p className="text-[11px] text-[#5eead4] hidden sm:block font-medium">
+                      Mỗi ngày 20 từ · Chạm đỉnh JLPT
                     </p>
                   </div>
                 </div>
