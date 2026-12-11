@@ -222,8 +222,13 @@ export default function N1MasterApp() {
             : Math.min(ACTIONS_PER_WATER - 1, savedTodayCount);
         const migratedLastWatered =
           savedAct.lastWateredDate === utcTodayKey ? todayKey : savedAct.lastWateredDate || "";
+        const wateredSet = new Set<string>(
+          Array.isArray(savedAct.wateredDates) ? savedAct.wateredDates : []
+        );
+        if (migratedLastWatered) wateredSet.add(migratedLastWatered);
         const hydrated: StudyActivity = {
           dates: Array.from(mergedDates).sort(),
+          wateredDates: Array.from(wateredSet).sort(),
           todayDate: todayKey,
           todayCount: savedTodayCount,
           waterUsed: Number(savedAct.waterUsed || 0),
@@ -237,6 +242,7 @@ export default function N1MasterApp() {
       } else {
         setActivity({
           dates: [],
+          wateredDates: [],
           todayDate: todayKey,
           todayCount: 0,
           waterUsed: 0,
@@ -333,11 +339,16 @@ export default function N1MasterApp() {
       const currentPoints = prev.waterPoints ?? 0;
       if (currentPoints < ACTIONS_PER_WATER) return prev;
       const dates = prev.dates.includes(todayKey) ? prev.dates : [...prev.dates, todayKey];
+      const prevWatered = prev.wateredDates || [];
+      const wateredDates = prevWatered.includes(todayKey)
+        ? prevWatered
+        : [...prevWatered, todayKey];
       const todayWaterCount =
         prev.lastWateredDate === todayKey ? (prev.todayWaterCount || 0) + 1 : 1;
       const next: StudyActivity = {
         ...prev,
         dates,
+        wateredDates,
         waterUsed: prev.waterUsed + 1,
         waterPoints: Math.max(0, currentPoints - ACTIONS_PER_WATER),
         lastWateredDate: todayKey,
