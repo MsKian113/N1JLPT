@@ -7,6 +7,7 @@ import {
   CheckCircle2,
   Copy,
   GraduationCap,
+  Pencil,
   XCircle,
 } from "lucide-react";
 import type { GrammarPoint, GrammarQuizItem } from "@/lib/types";
@@ -23,6 +24,7 @@ interface Props {
   onToggleMastered: (id: number) => void;
   onPracticeGroup: (groupId: number) => void;
   onRecordQuizAnswer?: (quizId: number, isCorrect: boolean) => void;
+  onEditGrammar?: (grammar: GrammarPoint) => void;
 }
 
 export default function GrammarDetailView({
@@ -36,6 +38,7 @@ export default function GrammarDetailView({
   onToggleMastered,
   onPracticeGroup,
   onRecordQuizAnswer,
+  onEditGrammar,
 }: Props) {
   const [copied, setCopied] = useState(false);
   const [microPicked, setMicroPicked] = useState<number | null>(null);
@@ -90,11 +93,22 @@ export default function GrammarDetailView({
             </div>
           </div>
 
-          <div className="sm:text-right shrink-0 border-t sm:border-t-0 border-white/15 pt-3 sm:pt-0">
-            <div className="text-3xl font-extrabold text-[#27c4b5] leading-none">
-              {grammar.examples?.length ?? 0}
+          <div className="flex sm:flex-col items-center sm:items-end justify-between gap-2 shrink-0 border-t sm:border-t-0 border-white/15 pt-3 sm:pt-0">
+            <div className="sm:text-right">
+              <div className="text-2xl sm:text-3xl font-extrabold text-[#27c4b5] leading-none">
+                {grammar.examples?.length ?? 0}
+              </div>
+              <div className="text-xs text-white/75 mt-1">câu ví dụ</div>
             </div>
-            <div className="text-xs text-white/75 mt-1">câu ví dụ có audio</div>
+            {onEditGrammar && (
+              <button
+                onClick={() => onEditGrammar(grammar)}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-xs font-bold text-white cursor-pointer transition"
+              >
+                <Pencil className="w-3.5 h-3.5 text-[#27c4b5]" />
+                Sửa dữ liệu
+              </button>
+            )}
           </div>
         </div>
       </section>

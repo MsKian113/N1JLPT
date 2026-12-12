@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useMemo, useState } from "react";
-import { BookOpen, Lightbulb, RotateCcw, Shuffle } from "lucide-react";
+import { BookOpen, Lightbulb, Pencil, RotateCcw, Shuffle } from "lucide-react";
 import type { GrammarPoint } from "@/lib/types";
 import {
   formatDurationVi,
@@ -20,6 +20,7 @@ interface Props {
   srsMap: Record<number, SrsCardState>;
   onRateSrs: (grammarId: number, rating: SrsRating) => void;
   onOpenDetail: (grammarId: number) => void;
+  onEditGrammar?: (grammar: GrammarPoint) => void;
 }
 
 export default function GrammarFlashcardSRS({
@@ -28,6 +29,7 @@ export default function GrammarFlashcardSRS({
   srsMap,
   onRateSrs,
   onOpenDetail,
+  onEditGrammar,
 }: Props) {
   const [groupFilter, setGroupFilter] = useState<number>(0);
   // Chuẩn Anki: mặc định bật "Đến hạn" để ưu tiên thẻ tới lịch ôn + thẻ mới
@@ -359,6 +361,16 @@ export default function GrammarFlashcardSRS({
                     >
                       <Lightbulb className="w-3.5 h-3.5 text-amber-500" />
                       <span className="hidden sm:inline">Gợi ý</span>
+                    </button>
+                  )}
+                  {onEditGrammar && (
+                    <button
+                      onClick={() => onEditGrammar(currentCard)}
+                      className="inline-flex items-center gap-1 px-2 py-1 rounded-full border border-[#e2e8f0] dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-[#f0fdfa] hover:border-[#0f766e] text-[11px] font-semibold text-slate-600 dark:text-slate-300 cursor-pointer transition whitespace-nowrap"
+                      title="Sửa mẫu ngữ pháp này trong DB"
+                    >
+                      <Pencil className="w-3 h-3" />
+                      <span className="hidden sm:inline">Sửa</span>
                     </button>
                   )}
                   <button

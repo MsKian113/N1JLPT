@@ -34,6 +34,7 @@ import type {
 } from "@/lib/types";
 import GrammarDetailView from "./GrammarDetailView";
 import GrammarFlashcardSRS, { type SrsCardState } from "./GrammarFlashcardSRS";
+import GrammarEditModal from "./GrammarEditModal";
 import { computeNextSrsState, getLocalDateKey, getSrsBadge, type SrsRating } from "@/lib/srs";
 import TapReadingView from "./TapReadingView";
 import DokkaiPracticeView from "./DokkaiPracticeView";
@@ -111,6 +112,8 @@ export default function N1MasterApp() {
   const [gSearch, setGSearch] = useState("");
   const [gOnlyUnmastered, setGOnlyUnmastered] = useState(false);
   const [activeGrammarId, setActiveGrammarId] = useState<number | null>(null);
+  const [editingGrammar, setEditingGrammar] = useState<GrammarPoint | null>(null);
+  const [overrideIds, setOverrideIds] = useState<Set<number>>(new Set());
 
   const openGrammarDetail = (id: number) => {
     setActiveGrammarId(id);
@@ -534,20 +537,191 @@ export default function N1MasterApp() {
     }
   };
 
+  const applyOverridesToPayload = (
+    payload: AppDataPayload,
+    overrideMap: Record<number, Partial<GrammarPoint>>
+  ): AppDataPayload => {
+    const keys = Object.keys(overrideMap);
+    if (keys.length === 0) return payload;
+    return {
+      ...payload,
+      grammarPoints: payload.grammarPoints.map((g) => {
+        const ov = overrideMap[g.id];
+        if (!ov) return g;
+        return {
+          ...g,
+          pattern: ov.pattern ?? g.pattern,
+          meaning: ov.meaning ?? g.meaning,
+          core: ov.core ?? g.core,
+          structure: ov.structure ?? g.structure,
+          explanation: ov.explanation ?? g.explanation,
+          comparison: ov.comparison ?? g.comparison,
+          notes: ov.notes ?? g.notes,
+          examples: Array.isArray(ov.examples)
+            ? ov.examples.map((ex) => ({ jp: ex.jp || "", vi: ex.vi || "" }))
+            : g.examples,
+        };
+      }),
+    };
+  };
+
   const loadData = async (activeUserKey = userKey) => {
     setLoading(true);
     setError(null);
     try {
-      const dataRes = await fetch("/api/data?v=20260410c", { cache: "no-cache" });
+      const [dataRes, ovRes] = await Promise.all([
+        fetch("/api/data?v=20260410c", { cache: "no-cache" }),
+        fetch("/api/grammar-override", { cache: "no-store" }).catch(() => null),
+      ]);
       if (!dataRes.ok) throw new Error("Không tải được dữ liệu từ API");
-      const payload: AppDataPayload = await dataRes.json();
-      setData(payload);
+      const rawPayload: AppDataPayload = await dataRes.json();
+
+      const mergedOverrides: Record<number, Partial<GrammarPoint>> = {};
+      try {
+        const localRaw = localStorage.getItem("n1_grammar_overrides");
+        if (localRaw) {
+          const parsed = JSON.parse(localRaw) as Record<string, Partial<GrammarPoint>>;
+          Object.entries(parsed).forEach(([k, v]) => {
+            const id = Number(k);
+            if (Number.isInteger(id) && v) mergedOverrides[id] = v;
+          });
+        }
+      } catch {
+        // ignore localStorage parse error
+      }
+
+      if (ovRes && ovRes.ok) {
+        const ovJson = (await ovRes.json()) as {
+          overrides?: Array<{
+            grammar_id: number;
+            pattern?: string | null;
+            meaning?: string | null;
+            core?: string | null;
+            structure?: string | null;
+            explanation?: string | null;
+            comparison?: string | null;
+            notes?: string | null;
+            examples_json?: Array<{ jp?: string; vi?: string }> | null;
+          }>;
+        };
+        if (Array.isArray(ovJson.overrides)) {
+          ovJson.overrides.forEach((row) => {
+            const id = Number(row.grammar_id);
+            if (!Number.isInteger(id)) return;
+            mergedOverrides[id] = {
+              pattern: row.pattern ?? undefined,
+              meaning: row.meaning ?? undefined,
+              core: row.core ?? undefined,
+              structure: row.structure ?? undefined,
+              explanation: row.explanation ?? undefined,
+              comparison: row.comparison ?? undefined,
+              notes: row.notes ?? undefined,
+              examples: Array.isArray(row.examples_json)
+                ? row.examples_json.map((ex) => ({ jp: ex.jp || "", vi: ex.vi || "" }))
+                : undefined,
+            };
+          });
+        }
+      }
+
+      const ids = new Set<number>(Object.keys(mergedOverrides).map(Number));
+      setOverrideIds(ids);
+      try {
+        localStorage.setItem("n1_grammar_overrides", JSON.stringify(mergedOverrides));
+      } catch {
+        // ignore storage quota
+      }
+
+      setData(applyOverridesToPayload(rawPayload, mergedOverrides));
       setLoading(false);
       void syncProgressBackground(activeUserKey);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Lỗi tải dữ liệu");
       setLoading(false);
     }
+  };
+
+  const handleSaveGrammarOverride = async (updated: GrammarPoint) => {
+    const cleanUpdated: GrammarPoint = {
+      ...updated,
+      examples: (updated.examples || []).map((ex) => ({ jp: ex.jp, vi: ex.vi })),
+    };
+
+    const res = await fetch("/api/grammar-override", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        grammar_id: cleanUpdated.id,
+        pattern: cleanUpdated.pattern,
+        meaning: cleanUpdated.meaning,
+        core: cleanUpdated.core ?? "",
+        structure: cleanUpdated.structure ?? "",
+        explanation: cleanUpdated.explanation ?? "",
+        comparison: cleanUpdated.comparison ?? "",
+        notes: cleanUpdated.notes ?? "",
+        examples: cleanUpdated.examples,
+      }),
+    });
+    if (!res.ok) {
+      const errData = await res.json().catch(() => ({}));
+      throw new Error(errData.error || "Không lưu được vào database");
+    }
+
+    setData((prev) =>
+      prev
+        ? {
+            ...prev,
+            grammarPoints: prev.grammarPoints.map((g) =>
+              g.id === cleanUpdated.id ? cleanUpdated : g
+            ),
+          }
+        : prev
+    );
+    setOverrideIds((prev) => {
+      const next = new Set(prev);
+      next.add(cleanUpdated.id);
+      return next;
+    });
+    try {
+      const existing = JSON.parse(localStorage.getItem("n1_grammar_overrides") || "{}") as Record<
+        string,
+        Partial<GrammarPoint>
+      >;
+      existing[String(cleanUpdated.id)] = {
+        pattern: cleanUpdated.pattern,
+        meaning: cleanUpdated.meaning,
+        core: cleanUpdated.core,
+        structure: cleanUpdated.structure,
+        explanation: cleanUpdated.explanation,
+        comparison: cleanUpdated.comparison,
+        notes: cleanUpdated.notes,
+        examples: cleanUpdated.examples,
+      };
+      localStorage.setItem("n1_grammar_overrides", JSON.stringify(existing));
+    } catch {
+      // ignore
+    }
+  };
+
+  const handleResetGrammarOverride = async (grammarId: number) => {
+    const res = await fetch(`/api/grammar-override?id=${grammarId}`, { method: "DELETE" });
+    if (!res.ok) throw new Error("Không thể khôi phục bản gốc");
+    try {
+      const existing = JSON.parse(localStorage.getItem("n1_grammar_overrides") || "{}") as Record<
+        string,
+        Partial<GrammarPoint>
+      >;
+      delete existing[String(grammarId)];
+      localStorage.setItem("n1_grammar_overrides", JSON.stringify(existing));
+    } catch {
+      // ignore
+    }
+    setOverrideIds((prev) => {
+      const next = new Set(prev);
+      next.delete(grammarId);
+      return next;
+    });
+    await loadData();
   };
 
   useEffect(() => {
@@ -1061,6 +1235,7 @@ export default function N1MasterApp() {
                         onRecordQuizAnswer={(quizId, isCorrect) =>
                           recordAnswer("grammar_mcq", quizId, isCorrect)
                         }
+                        onEditGrammar={(g) => setEditingGrammar(g)}
                       />
                     );
                   })()
@@ -1073,6 +1248,7 @@ export default function N1MasterApp() {
                     onOpenDetail={(id) => {
                       openGrammarDetail(id);
                     }}
+                    onEditGrammar={(g) => setEditingGrammar(g)}
                   />
                 ) : (
                   <div className="space-y-4">
@@ -2522,6 +2698,16 @@ export default function N1MasterApp() {
           </>
         )}
       </main>
+
+      {editingGrammar && (
+        <GrammarEditModal
+          grammar={editingGrammar}
+          hasOverride={overrideIds.has(editingGrammar.id)}
+          onSave={handleSaveGrammarOverride}
+          onReset={handleResetGrammarOverride}
+          onClose={() => setEditingGrammar(null)}
+        />
+      )}
     </div>
   );
 }
