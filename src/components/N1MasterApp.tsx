@@ -570,7 +570,7 @@ export default function N1MasterApp() {
     setError(null);
     try {
       const [dataRes, ovRes] = await Promise.all([
-        fetch("/api/data?v=20260410d", { cache: "no-cache" }),
+        fetch("/api/data?v=20260410e", { cache: "no-cache" }),
         fetch("/api/grammar-override", { cache: "no-store" }).catch(() => null),
       ]);
       if (!dataRes.ok) throw new Error("Không tải được dữ liệu từ API");
