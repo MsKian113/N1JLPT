@@ -273,11 +273,13 @@ function StudyTreeSvg({
 }) {
   const isWilting = !watering && (mood === "wilting" || mood === "critical");
   const isCritical = !watering && mood === "critical";
-  const [c1, c2, c3] = isCritical
-    ? ["#a16207", "#ca8a04", "#eab308"]
-    : isWilting
-    ? ["#65a30d", "#a3a334", "#d9f99d"]
-    : species.canopyColors;
+
+  const imageSrc =
+    growthIdx === 0
+      ? "/garden/seed.webp"
+      : growthIdx === 1
+      ? "/garden/sapling.webp"
+      : `/garden/${species.id}.webp`;
 
   const speechText = watering
     ? "Đã quá! Cảm ơn bạn 💧"
@@ -286,286 +288,178 @@ function StudyTreeSvg({
     : mood === "wilting"
     ? "🥺 Mình khát lắm rồi…"
     : mood === "thirsty" && hasWater
-    ? "💧 Chạm bình tưới mình đi!"
+    ? "💧 Chạm vào cây để tưới!"
     : null;
+
+  const filterClass = watering
+    ? "brightness-105 saturate-115 scale-[1.03]"
+    : isCritical
+    ? "saturate-[0.38] sepia-[0.35] brightness-90"
+    : isWilting
+    ? "saturate-[0.65] sepia-[0.18] brightness-95"
+    : mood === "hydrated"
+    ? "brightness-[1.03] saturate-110"
+    : "brightness-100 saturate-100";
+
+  const frameRingClass = watering
+    ? "ring-sky-400 shadow-sky-200/70 dark:shadow-sky-900/40"
+    : isCritical
+    ? "ring-rose-300 dark:ring-rose-800 shadow-rose-100/60"
+    : isWilting
+    ? "ring-amber-300 dark:ring-amber-800 shadow-amber-100/60"
+    : growthIdx >= 4
+    ? "ring-emerald-400/80 dark:ring-emerald-600/70 shadow-emerald-200/60 dark:shadow-emerald-950/50"
+    : "ring-[#cce3df] dark:ring-slate-700";
+
+  const petalColor =
+    species.id === "sakura"
+      ? "#f9a8d4"
+      : species.id === "momiji"
+      ? "#f97316"
+      : species.id === "matsu"
+      ? "#4ade80"
+      : "#86efac";
+
+  const stageLabel = GROWTH_LABELS[Math.min(growthIdx, GROWTH_LABELS.length - 1)];
 
   return (
     <div
       onClick={() => {
         if (hasWater) onClickWater();
       }}
-      className={`relative w-48 h-48 mx-auto flex items-center justify-center select-none ${
+      className={`relative w-56 h-56 sm:w-64 sm:h-64 mx-auto select-none ${
         hasWater ? "cursor-pointer group" : ""
       }`}
-      title={hasWater ? "Chạm bình nước để tưới cây" : "Học đủ 20 từ để tích bình nước"}
+      title={hasWater ? "Chạm vào cây hoặc bình nước để tưới" : "Học đủ 20 từ để tích bình nước"}
     >
       {/* Speech Bubble (khát nước / vừa tưới) */}
       {speechText && (
         <div
-          className={`absolute -top-1 left-1/2 -translate-x-1/2 z-20 px-2.5 py-0.5 rounded-full text-[10.5px] font-extrabold shadow-sm whitespace-nowrap border ${
+          className={`absolute -top-2.5 left-1/2 -translate-x-1/2 z-30 px-3 py-1 rounded-full text-[11px] font-extrabold shadow-md whitespace-nowrap border backdrop-blur-sm ${
             watering
-              ? "bg-sky-500 text-white border-sky-400 animate-bounce"
+              ? "bg-sky-500/95 text-white border-sky-300 animate-bounce"
               : mood === "critical"
-              ? "bg-rose-50 dark:bg-rose-950/90 text-rose-700 dark:text-rose-200 border-rose-300 dark:border-rose-700 animate-pulse"
+              ? "bg-rose-50/95 dark:bg-rose-950/95 text-rose-700 dark:text-rose-200 border-rose-300 dark:border-rose-700 animate-pulse"
               : mood === "wilting"
-              ? "bg-amber-50 dark:bg-amber-950/90 text-amber-800 dark:text-amber-200 border-amber-300 dark:border-amber-700"
-              : "bg-sky-50 dark:bg-sky-950/90 text-sky-700 dark:text-sky-200 border-sky-200 dark:border-sky-700"
+              ? "bg-amber-50/95 dark:bg-amber-950/95 text-amber-800 dark:text-amber-200 border-amber-300 dark:border-amber-700"
+              : "bg-sky-50/95 dark:bg-sky-950/95 text-sky-700 dark:text-sky-200 border-sky-200 dark:border-sky-700"
           }`}
         >
           {speechText}
         </div>
       )}
 
-      <svg viewBox="0 0 220 200" className="w-full h-full overflow-visible">
-        {/* Ground */}
-        <ellipse
-          cx="96"
-          cy="174"
-          rx="66"
-          ry="12"
-          fill={mood === "hydrated" || watering ? "#bae6fd" : isCritical ? "#fef3c7" : "#ccfbf1"}
-          className="dark:fill-teal-950/70 transition-colors duration-500"
+      {/* Living Watercolor Garden Frame */}
+      <div
+        className={`relative w-full h-full rounded-3xl overflow-hidden ring-2 shadow-lg transition-all duration-500 bg-[#eef6f4] dark:bg-[#0d1c20] ${frameRingClass} ${
+          hasWater ? "group-hover:scale-[1.015]" : ""
+        }`}
+      >
+        <img
+          src={imageSrc}
+          alt={`${species.name} — ${stageLabel}`}
+          className={`w-full h-full object-cover transition-all duration-700 ${filterClass} ${
+            !isWilting && !watering ? "animate-garden-breathe" : ""
+          }`}
+          draggable={false}
         />
 
-        {/* Pot */}
-        <path d="M64 152 L128 152 L120 176 L72 176 Z" fill="#b45309" />
-        <rect x="60" y="145" width="72" height="9" rx="4" fill="#d97706" />
-        {/* Soil */}
-        <ellipse
-          cx="96"
-          cy="152"
-          rx="30"
-          ry="4.5"
-          fill={mood === "hydrated" || watering ? "#451a03" : "#a16207"}
-          className="transition-colors duration-500"
-        />
-        {(mood === "hydrated" || watering) && (
-          <ellipse cx="96" cy="152" rx="18" ry="2" fill="#38bdf8" opacity="0.55" />
-        )}
-
-        {/* Fallen wilted leaves when critical */}
-        {isCritical && (
-          <g opacity="0.85">
-            <ellipse cx="52" cy="170" rx="6" ry="3" transform="rotate(-15 52 170)" fill="#ca8a04" />
-            <ellipse cx="142" cy="172" rx="6" ry="3" transform="rotate(20 142 172)" fill="#a16207" />
-          </g>
-        )}
-
-        {/* Tree Body (droops slightly if wilting/critical) */}
-        <g
-          transform={isWilting ? "rotate(4 96 150)" : undefined}
-          style={{ transition: "transform 400ms ease" }}
-          className={watering ? "animate-pulse" : ""}
-        >
-          {/* Stage 0: Hạt giống */}
-          {growthIdx === 0 && (
-            <g>
-              <ellipse cx="96" cy="144" rx="10" ry="7" fill="#92400e" />
-              <path
-                d="M96 139 Q100 128 109 126"
-                stroke={isCritical ? "#ca8a04" : "#16a34a"}
-                strokeWidth="3.5"
-                fill="none"
-                strokeLinecap="round"
-              />
-            </g>
-          )}
-
-          {/* Stage 1: Chồi non */}
-          {growthIdx === 1 && (
-            <g>
-              <path
-                d="M96 150 Q96 128 96 112"
-                stroke={isCritical ? "#a16207" : "#15803d"}
-                strokeWidth="5"
-                fill="none"
-                strokeLinecap="round"
-              />
-              <ellipse cx="82" cy="118" rx="14" ry="8" transform="rotate(-25 82 118)" fill={c2} />
-              <ellipse cx="110" cy="114" rx="14" ry="8" transform="rotate(25 110 114)" fill={c3} />
-            </g>
-          )}
-
-          {/* Stage 2: Cây nhỏ */}
-          {growthIdx === 2 && (
-            <g>
-              {species.id === "take" ? (
-                <>
-                  <path d="M90 150 L90 78 M104 150 L104 88" stroke={c1} strokeWidth="7" strokeLinecap="round" />
-                  <path d="M86 124 L94 124 M86 100 L94 100 M100 128 L108 128" stroke="#dcfce7" strokeWidth="2" />
-                  <ellipse cx="76" cy="88" rx="14" ry="6" transform="rotate(-25 76 88)" fill={c2} />
-                  <ellipse cx="118" cy="96" rx="14" ry="6" transform="rotate(20 118 96)" fill={c3} />
-                </>
-              ) : (
-                <>
-                  <path d="M96 150 L96 94" stroke="#78350f" strokeWidth="8" strokeLinecap="round" />
-                  <circle cx="96" cy="86" r="28" fill={c1} />
-                  <circle cx="76" cy="96" r="20" fill={c2} />
-                  <circle cx="116" cy="96" r="20" fill={c2} />
-                  <circle cx="96" cy="70" r="18" fill={c3} />
-                </>
-              )}
-            </g>
-          )}
-
-          {/* Stage 3: Sắp trưởng thành */}
-          {growthIdx === 3 && (
-            <g>
-              {species.id === "take" ? (
-                <>
-                  <path d="M84 150 L84 62 M98 150 L98 52 M112 150 L112 72" stroke={c1} strokeWidth="7.5" strokeLinecap="round" />
-                  <path d="M80 120 L88 120 M80 92 L88 92 M94 112 L102 112 M94 82 L102 82 M108 118 L116 118" stroke="#dcfce7" strokeWidth="2" />
-                  <ellipse cx="68" cy="76" rx="17" ry="7" transform="rotate(-25 68 76)" fill={c2} />
-                  <ellipse cx="126" cy="84" rx="17" ry="7" transform="rotate(22 126 84)" fill={c2} />
-                  <ellipse cx="98" cy="52" rx="18" ry="8" fill={c3} />
-                </>
-              ) : (
-                <>
-                  <path d="M96 150 L96 82" stroke="#78350f" strokeWidth="12" strokeLinecap="round" />
-                  <path d="M96 112 L72 94 M96 105 L120 90" stroke="#78350f" strokeWidth="5.5" strokeLinecap="round" />
-                  <circle cx="96" cy="72" r="36" fill={c1} />
-                  <circle cx="66" cy="88" r="26" fill={c2} />
-                  <circle cx="126" cy="88" r="26" fill={c2} />
-                  <circle cx="96" cy="52" r="24" fill={c3} />
-                </>
-              )}
-            </g>
-          )}
-
-          {/* Stage 4: Nở rộ hoàn mỹ */}
-          {growthIdx >= 4 && (
-            <g>
-              {species.id === "take" ? (
-                <>
-                  <path d="M80 150 L80 54 M96 150 L96 42 M112 150 L112 60" stroke={c1} strokeWidth="8.5" strokeLinecap="round" />
-                  <path d="M76 122 L84 122 M76 92 L84 92 M92 112 L100 112 M92 80 L100 80 M108 116 L116 116" stroke="#dcfce7" strokeWidth="2" />
-                  <ellipse cx="62" cy="68" rx="20" ry="8" transform="rotate(-25 62 68)" fill={c2} />
-                  <ellipse cx="130" cy="74" rx="20" ry="8" transform="rotate(22 130 74)" fill={c2} />
-                  <ellipse cx="96" cy="40" rx="24" ry="10" fill={c3} />
-                </>
-              ) : (
-                <>
-                  <path d="M96 150 L96 76" stroke="#713f12" strokeWidth="14" strokeLinecap="round" />
-                  <path
-                    d="M96 112 L64 88 M96 104 L128 86 M96 94 L78 68"
-                    stroke="#713f12"
-                    strokeWidth="6"
-                    strokeLinecap="round"
-                  />
-                  <circle cx="96" cy="64" r="42" fill={c1} />
-                  <circle cx="58" cy="84" r="30" fill={c2} />
-                  <circle cx="134" cy="84" r="30" fill={c2} />
-                  <circle cx="96" cy="42" r="28" fill={c3} />
-                  <circle cx="72" cy="56" r="18" fill={c3} opacity="0.85" />
-                  <circle cx="120" cy="56" r="18" fill={c3} opacity="0.85" />
-                </>
-              )}
-              {!isWilting && (
-                <text x="96" y="47" textAnchor="middle" fontSize="16">
-                  {species.icon}
-                </text>
-              )}
-            </g>
-          )}
-        </g>
-
-        {/* Streak Visitors! */}
-        {/* 3+ days: Butterfly fluttering */}
-        {streak >= 3 && !isCritical && (
-          <text x="36" y="64" fontSize="18" className="animate-bounce">
-            🦋
-          </text>
-        )}
-        {/* 7+ days: Cute bird/cat friend near pot */}
-        {streak >= 7 && !isCritical && (
-          <text x="142" y="166" fontSize="20">
-            🐈
-          </text>
-        )}
-        {/* 14+ days: Falling petals */}
-        {streak >= 14 && !isWilting && (
-          <g>
-            <circle cx="46" cy="118" r="3.5" fill={species.accentColor} />
-            <circle cx="146" cy="112" r="3" fill={species.accentColor} />
-            <circle cx="56" cy="138" r="3" fill={species.canopyColors[1]} />
-          </g>
-        )}
-
-        {/* Dew sparkles when hydrated today */}
+        {/* Soft Sunlight Shimmer when hydrated */}
         {mood === "hydrated" && !watering && (
-          <g>
-            <path d="M48 82 Q51 88 48 91 Q45 88 48 82 Z" fill="#38bdf8" opacity="0.85" />
-            <path d="M138 118 Q141 124 138 127 Q135 124 138 118 Z" fill="#38bdf8" opacity="0.85" />
-          </g>
+          <div
+            className="pointer-events-none absolute inset-0"
+            style={{
+              background:
+                "radial-gradient(circle at 22% 16%, rgba(255,250,220,0.28) 0%, rgba(255,255,255,0) 56%)",
+            }}
+          />
         )}
 
-        {/* Watering Can right inside the Garden Scene */}
-        <g
-          transform={
-            watering
-              ? "translate(126, 22) rotate(-32 32 28)"
-              : "translate(142, 40) rotate(-6 32 28)"
-          }
-          style={{ transition: "transform 350ms ease" }}
-        >
-          {hasWater && !watering && (
-            <circle
-              cx="30"
-              cy="28"
-              r="28"
-              fill="#38bdf8"
-              opacity="0.16"
-              className="animate-pulse"
-            />
-          )}
-          <path
-            d="M20 30 L5 20 L8 16 L22 25 Z"
-            fill={hasWater || watering ? "#0284c7" : "#94a3b8"}
-          />
-          <ellipse
-            cx="6"
-            cy="18"
-            rx="3.8"
-            ry="5.5"
-            transform="rotate(-38 6 18)"
-            fill={hasWater || watering ? "#0369a1" : "#64748b"}
-          />
-          <path
-            d="M26 18 C26 9, 41 9, 41 18 M46 22 C56 22, 56 38, 46 38"
-            fill="none"
-            stroke={hasWater || watering ? "#0284c7" : "#94a3b8"}
-            strokeWidth="3.5"
-            strokeLinecap="round"
-          />
-          <rect
-            x="20"
-            y="18"
-            width="27"
-            height="24"
-            rx="5"
-            fill={hasWater || watering ? "#0ea5e9" : "#cbd5e1"}
-            stroke={hasWater || watering ? "#0369a1" : "#94a3b8"}
-            strokeWidth="2"
-          />
-          <path
-            d="M33.5 24 Q37 30 33.5 34 Q30 30 33.5 24 Z"
-            fill="#e0f2fe"
-            opacity={hasWater || watering ? 0.95 : 0.6}
-          />
-        </g>
+        {/* Organic Drifting Petals / Leaves when healthy */}
+        {!isWilting && growthIdx >= 2 && (
+          <div className="pointer-events-none absolute inset-0 overflow-hidden">
+            {[
+              { left: "14%", delay: "0s", dur: "5.2s", size: 8 },
+              { left: "42%", delay: "1.6s", dur: "6.1s", size: 7 },
+              { left: "68%", delay: "2.9s", dur: "5.6s", size: 9 },
+              { left: "82%", delay: "0.8s", dur: "6.5s", size: 7 },
+            ].map((p, i) => (
+              <span
+                key={i}
+                className="animate-garden-petal absolute top-0 block rounded-tl-full rounded-br-full shadow-xs"
+                style={{
+                  left: p.left,
+                  width: `${p.size}px`,
+                  height: `${Math.round(p.size * 0.65)}px`,
+                  backgroundColor: petalColor,
+                  animationDelay: p.delay,
+                  animationDuration: p.dur,
+                }}
+              />
+            ))}
+          </div>
+        )}
 
-        {/* Pouring Water Streams when watering */}
+        {/* Pouring Water Rain Overlay when watering */}
         {watering && (
-          <g className="animate-bounce">
-            <path d="M122 52 Q112 72 104 94" stroke="#38bdf8" strokeWidth="2.5" strokeDasharray="4 4" fill="none" strokeLinecap="round" />
-            <path d="M116 56 Q102 78 92 104" stroke="#0ea5e9" strokeWidth="2.5" strokeDasharray="4 4" fill="none" strokeLinecap="round" />
-            <path d="M112 62 Q94 86 82 110" stroke="#7dd3fc" strokeWidth="2.2" strokeDasharray="4 4" fill="none" strokeLinecap="round" />
-            <path d="M100 100 Q104 109 100 113 Q96 109 100 100 Z" fill="#0ea5e9" />
-            <path d="M84 114 Q88 123 84 127 Q80 123 84 114 Z" fill="#38bdf8" />
-            <path d="M114 106 Q118 115 114 119 Q110 115 114 106 Z" fill="#0284c7" />
-          </g>
+          <div className="pointer-events-none absolute inset-0 bg-sky-400/15 backdrop-blur-[0.5px] overflow-hidden">
+            {[18, 30, 44, 56, 68, 78, 36, 62].map((leftPct, i) => (
+              <span
+                key={i}
+                className="animate-garden-rain absolute top-2 block w-[2.5px] h-5 rounded-full bg-gradient-to-b from-sky-200 to-sky-500 shadow-xs"
+                style={{
+                  left: `${leftPct}%`,
+                  animationDelay: `${(i * 0.11).toFixed(2)}s`,
+                  animationDuration: `${0.62 + (i % 3) * 0.12}s`,
+                }}
+              />
+            ))}
+          </div>
         )}
-      </svg>
+
+        {/* Interactive Watering Can Corner Badge */}
+        <div
+          className={`absolute top-2.5 right-2.5 z-20 flex items-center justify-center w-10 h-10 rounded-2xl border backdrop-blur-md transition-all duration-300 shadow-md ${
+            watering
+              ? "bg-sky-500/95 border-sky-300 -rotate-24 scale-110"
+              : hasWater
+              ? "bg-white/90 dark:bg-slate-900/90 border-sky-300 dark:border-sky-600 ring-2 ring-sky-400/50 animate-pulse"
+              : "bg-white/75 dark:bg-slate-900/75 border-white/60 dark:border-slate-700 opacity-85"
+          }`}
+        >
+          <WateringCanIcon
+            fillPercent={hasWater || watering ? 100 : 15}
+            className="w-6 h-6"
+            clipId="garden-corner-can"
+          />
+        </div>
+
+        {/* Hydrated Dew Pill (top-left) */}
+        {mood === "hydrated" && !watering && (
+          <div className="absolute top-2.5 left-2.5 z-20 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-600/85 text-white text-[10px] font-bold backdrop-blur-md shadow-xs">
+            <span>💧</span>
+            <span>Tươi tốt</span>
+          </div>
+        )}
+
+        {/* Bottom Glassmorphic Info Strip (Stage + Streak Milestones) */}
+        <div className="absolute inset-x-0 bottom-0 z-20 bg-gradient-to-t from-black/70 via-black/35 to-transparent pt-6 pb-2.5 px-3 flex items-end justify-between gap-2">
+          <div className="min-w-0">
+            <div className="text-[11px] font-extrabold text-white leading-tight truncate drop-shadow-xs">
+              {species.icon} {species.name}
+            </div>
+            <div className="text-[10px] font-semibold text-white/85 leading-tight truncate">
+              {stageLabel}
+            </div>
+          </div>
+          {streak >= 3 && !isCritical && (
+            <div className="shrink-0 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-white/20 border border-white/30 text-[10px] font-bold text-white backdrop-blur-md">
+              <span>{streak >= 14 ? "✨" : streak >= 7 ? "🐦" : "🦋"}</span>
+              <span>{streak}d</span>
+            </div>
+          )}
+        </div>
+      </div>
     </div>
   );
 }
