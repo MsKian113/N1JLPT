@@ -582,75 +582,84 @@ export default function N1MasterApp() {
     };
   };
 
+  const syncOverridesBackground = async (
+    rawPayload: AppDataPayload,
+    localOverrides: Record<number, Partial<GrammarPoint>>
+  ) => {
+    try {
+      const ovRes = await fetch("/api/grammar-override", { cache: "no-store" });
+      if (!ovRes.ok) return;
+      const ovJson = (await ovRes.json()) as {
+        overrides?: Array<{
+          grammar_id: number;
+          pattern?: string | null;
+          meaning?: string | null;
+          core?: string | null;
+          structure?: string | null;
+          explanation?: string | null;
+          comparison?: string | null;
+          notes?: string | null;
+          examples_json?: Array<{ jp?: string; vi?: string }> | null;
+        }>;
+      };
+      if (!Array.isArray(ovJson.overrides) || ovJson.overrides.length === 0) return;
+      const mergedOverrides: Record<number, Partial<GrammarPoint>> = { ...localOverrides };
+      ovJson.overrides.forEach((row) => {
+        const id = Number(row.grammar_id);
+        if (!Number.isInteger(id)) return;
+        mergedOverrides[id] = {
+          pattern: row.pattern ?? undefined,
+          meaning: row.meaning ?? undefined,
+          core: row.core ?? undefined,
+          structure: row.structure ?? undefined,
+          explanation: row.explanation ?? undefined,
+          comparison: row.comparison ?? undefined,
+          notes: row.notes ?? undefined,
+          examples: Array.isArray(row.examples_json)
+            ? row.examples_json.map((ex) => ({ jp: ex.jp || "", vi: ex.vi || "" }))
+            : undefined,
+        };
+      });
+      setOverrideIds(new Set<number>(Object.keys(mergedOverrides).map(Number)));
+      try {
+        localStorage.setItem("n1_grammar_overrides", JSON.stringify(mergedOverrides));
+      } catch {
+        // ignore storage quota
+      }
+      setData(applyOverridesToPayload(rawPayload, mergedOverrides));
+    } catch {
+      // ignore offline
+    }
+  };
+
   const loadData = async (activeUserKey = userKey) => {
     setLoading(true);
     setError(null);
     try {
-      const [dataRes, ovRes] = await Promise.all([
-        fetch("/api/data?v=20260410e", { cache: "no-cache" }),
-        fetch("/api/grammar-override", { cache: "no-store" }).catch(() => null),
-      ]);
+      const dataRes = await fetch("/api/data?v=20260410e", { cache: "force-cache" });
       if (!dataRes.ok) throw new Error("Không tải được dữ liệu từ API");
       const rawPayload: AppDataPayload = await dataRes.json();
 
-      const mergedOverrides: Record<number, Partial<GrammarPoint>> = {};
+      const localOverrides: Record<number, Partial<GrammarPoint>> = {};
       try {
         const localRaw = localStorage.getItem("n1_grammar_overrides");
         if (localRaw) {
           const parsed = JSON.parse(localRaw) as Record<string, Partial<GrammarPoint>>;
           Object.entries(parsed).forEach(([k, v]) => {
             const id = Number(k);
-            if (Number.isInteger(id) && v) mergedOverrides[id] = v;
+            if (Number.isInteger(id) && v) localOverrides[id] = v;
           });
         }
       } catch {
         // ignore localStorage parse error
       }
 
-      if (ovRes && ovRes.ok) {
-        const ovJson = (await ovRes.json()) as {
-          overrides?: Array<{
-            grammar_id: number;
-            pattern?: string | null;
-            meaning?: string | null;
-            core?: string | null;
-            structure?: string | null;
-            explanation?: string | null;
-            comparison?: string | null;
-            notes?: string | null;
-            examples_json?: Array<{ jp?: string; vi?: string }> | null;
-          }>;
-        };
-        if (Array.isArray(ovJson.overrides)) {
-          ovJson.overrides.forEach((row) => {
-            const id = Number(row.grammar_id);
-            if (!Number.isInteger(id)) return;
-            mergedOverrides[id] = {
-              pattern: row.pattern ?? undefined,
-              meaning: row.meaning ?? undefined,
-              core: row.core ?? undefined,
-              structure: row.structure ?? undefined,
-              explanation: row.explanation ?? undefined,
-              comparison: row.comparison ?? undefined,
-              notes: row.notes ?? undefined,
-              examples: Array.isArray(row.examples_json)
-                ? row.examples_json.map((ex) => ({ jp: ex.jp || "", vi: ex.vi || "" }))
-                : undefined,
-            };
-          });
-        }
-      }
-
-      const ids = new Set<number>(Object.keys(mergedOverrides).map(Number));
-      setOverrideIds(ids);
-      try {
-        localStorage.setItem("n1_grammar_overrides", JSON.stringify(mergedOverrides));
-      } catch {
-        // ignore storage quota
-      }
-
-      setData(applyOverridesToPayload(rawPayload, mergedOverrides));
+      setOverrideIds(new Set<number>(Object.keys(localOverrides).map(Number)));
+      setData(applyOverridesToPayload(rawPayload, localOverrides));
       setLoading(false);
+
+      // Đồng bộ nền với Neon DB (không chặn màn hình Tổng quan)
+      void syncOverridesBackground(rawPayload, localOverrides);
       void syncProgressBackground(activeUserKey);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Lỗi tải dữ liệu");

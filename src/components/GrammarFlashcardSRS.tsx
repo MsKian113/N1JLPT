@@ -405,19 +405,33 @@ export default function GrammarFlashcardSRS({
                   {currentCard.pattern}
                 </div>
 
-                {!revealed && firstExample && (
-                  <div className="mt-4 w-full max-w-[600px] rounded-xl bg-[#f8fafc] dark:bg-[#0b1120] border border-[#e2e8f0] dark:border-slate-700 px-4 py-3 text-left sm:text-center">
-                    <RubyText
-                      key={`front-${currentCard.id}`}
-                      text={firstExample.jp.replace(/^[①②③④⑤]\s*/, "")}
-                      ruby={
-                        /^[①②③④⑤]\s*/.test(firstExample.jp) ? undefined : firstExample.ruby
-                      }
-                      highlightPattern={currentCard.pattern}
-                      className="font-jp text-[15px] sm:text-[17px] font-medium text-[#1e293b] dark:text-slate-100"
-                    />
-                  </div>
-                )}
+                {!revealed && firstExample && (() => {
+                  const hasTwoMeanings =
+                    (currentCard.examples?.length || 0) >= 2 &&
+                    /(?:^|\s|\/)(?:2\)|②)|\s\/\s/.test(currentCard.meaning || "");
+                  const shownExamples = hasTwoMeanings
+                    ? currentCard.examples.slice(0, 2)
+                    : [firstExample];
+                  return (
+                    <div className="mt-4 w-full max-w-[600px] rounded-xl bg-[#f8fafc] dark:bg-[#0b1120] border border-[#e2e8f0] dark:border-slate-700 px-4 py-3 text-left sm:text-center space-y-2">
+                      {shownExamples.map((ex, idx) => (
+                        <div key={`front-${currentCard.id}-${idx}`} className="flex items-start sm:justify-center gap-1.5">
+                          {shownExamples.length > 1 && (
+                            <span className="shrink-0 mt-0.5 text-[11px] font-extrabold text-[#0f766e] dark:text-teal-400">
+                              {idx === 0 ? "①" : "②"}
+                            </span>
+                          )}
+                          <RubyText
+                            text={ex.jp.replace(/^[①②③④⑤]\s*/, "")}
+                            ruby={/^[①②③④⑤]\s*/.test(ex.jp) ? undefined : ex.ruby}
+                            highlightPattern={currentCard.pattern}
+                            className="font-jp text-[15px] sm:text-[17px] font-medium text-[#1e293b] dark:text-slate-100"
+                          />
+                        </div>
+                      ))}
+                    </div>
+                  );
+                })()}
 
                 {!revealed && showHint && currentCard.structure && (
                   <div className="mt-3 inline-block px-4 py-2 rounded-xl bg-[#fefce8] dark:bg-yellow-500/15 border border-[#fef08a] dark:border-yellow-500/35 text-[#854d0e] dark:text-yellow-200 text-xs sm:text-sm font-semibold font-jp-sans whitespace-pre-line">
@@ -449,28 +463,47 @@ export default function GrammarFlashcardSRS({
                     </div>
                   </div>
 
-                  {/* Tier 2: Example Card */}
-                  {firstExample && (
-                    <div>
-                      <div className="text-[10.5px] font-extrabold uppercase tracking-wider text-[#64748b] dark:text-slate-400 mb-1">
-                        Ví dụ
-                      </div>
-                      <div className="bg-[#f8fafc] dark:bg-[#0b1120] border border-[#e2e8f0] dark:border-slate-700 rounded-xl px-3.5 py-2.5 space-y-1">
-                        <RubyText
-                          key={`back-${currentCard.id}`}
-                          text={firstExample.jp.replace(/^[①②③④⑤]\s*/, "")}
-                          ruby={
-                            /^[①②③④⑤]\s*/.test(firstExample.jp) ? undefined : firstExample.ruby
-                          }
-                          highlightPattern={currentCard.pattern}
-                          className="font-jp text-[14.5px] sm:text-base font-medium text-[#1e293b] dark:text-slate-100"
-                        />
-                        <div className="text-xs sm:text-sm text-[#475569] dark:text-slate-400 leading-relaxed">
-                          {firstExample.vi}
+                  {/* Tier 2: Example Card (hiện 2 ví dụ tương ứng nếu mẫu có 2 nghĩa) */}
+                  {firstExample && (() => {
+                    const hasTwoMeanings =
+                      (currentCard.examples?.length || 0) >= 2 &&
+                      /(?:^|\s|\/)(?:2\)|②)|\s\/\s/.test(currentCard.meaning || "");
+                    const shownExamples = hasTwoMeanings
+                      ? currentCard.examples.slice(0, 2)
+                      : [firstExample];
+                    return (
+                      <div>
+                        <div className="text-[10.5px] font-extrabold uppercase tracking-wider text-[#64748b] dark:text-slate-400 mb-1">
+                          {shownExamples.length > 1 ? "Ví dụ (2 nghĩa)" : "Ví dụ"}
+                        </div>
+                        <div className="space-y-2">
+                          {shownExamples.map((ex, idx) => (
+                            <div
+                              key={`back-${currentCard.id}-${idx}`}
+                              className="bg-[#f8fafc] dark:bg-[#0b1120] border border-[#e2e8f0] dark:border-slate-700 rounded-xl px-3.5 py-2.5 space-y-1"
+                            >
+                              <div className="flex items-start gap-1.5">
+                                {shownExamples.length > 1 && (
+                                  <span className="shrink-0 mt-0.5 text-xs font-extrabold text-[#0f766e] dark:text-teal-400">
+                                    {idx === 0 ? "①" : "②"}
+                                  </span>
+                                )}
+                                <RubyText
+                                  text={ex.jp.replace(/^[①②③④⑤]\s*/, "")}
+                                  ruby={/^[①②③④⑤]\s*/.test(ex.jp) ? undefined : ex.ruby}
+                                  highlightPattern={currentCard.pattern}
+                                  className="font-jp text-[14.5px] sm:text-base font-medium text-[#1e293b] dark:text-slate-100"
+                                />
+                              </div>
+                              <div className="text-xs sm:text-sm text-[#475569] dark:text-slate-400 leading-relaxed">
+                                {ex.vi}
+                              </div>
+                            </div>
+                          ))}
                         </div>
                       </div>
-                    </div>
-                  )}
+                    );
+                  })()}
 
                   {/* Tier 3: Nuance / Comparison / Core Note */}
                   {nuanceText && (

@@ -6,7 +6,7 @@ import type { AppDataPayload } from "@/lib/types";
 export const dynamic = "force-static";
 
 const CACHE_HEADERS = {
-  "Cache-Control": "public, max-age=0, must-revalidate",
+  "Cache-Control": "public, max-age=86400, s-maxage=86400, stale-while-revalidate=604800",
 };
 
 /**
