@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 import type { GrammarPoint } from "@/lib/types";
 import { getLocalDateKey, type SrsCardState } from "@/lib/srs";
+import StudyRoadmapCard from "./StudyRoadmapCard";
 
 export const ACTIONS_PER_WATER = 20;
 const WATERS_PER_TREE = 30;
@@ -43,6 +44,7 @@ interface Props {
   activity: StudyActivity;
   onWaterTree: () => void;
   onJumpToLevel: (lv: "N3" | "N2" | "N1") => void;
+  onStudyGroup?: (lv: "N3" | "N2" | "N1", groupId: number) => void;
   focusActive: boolean;
   onStartFocus: (minutes: number) => void;
   onStopFocus: () => void;
@@ -442,6 +444,7 @@ export default function OverviewDashboard({
   activity,
   onWaterTree,
   onJumpToLevel,
+  onStudyGroup,
   focusActive,
   onStartFocus,
   onStopFocus,
@@ -811,6 +814,17 @@ export default function OverviewDashboard({
           </div>
         </div>
       </div>
+
+      {/* 1.5. LỘ TRÌNH HỌC THEO NHÓM (CÓ THỂ CHỈNH SỬA) */}
+      <StudyRoadmapCard
+        grammarPoints={grammarPoints}
+        srsMap={srsMap}
+        masteredGrammar={masteredGrammar}
+        onStudyGroup={(lv, groupId) => {
+          if (onStudyGroup) onStudyGroup(lv, groupId);
+          else onJumpToLevel(lv);
+        }}
+      />
 
       {/* 2. LỘ TRÌNH NGỮ PHÁP N3 -> N2 -> N1 */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">

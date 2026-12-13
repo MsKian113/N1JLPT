@@ -21,6 +21,7 @@ interface Props {
   onRateSrs: (grammarId: number, rating: SrsRating) => void;
   onOpenDetail: (grammarId: number) => void;
   onEditGrammar?: (grammar: GrammarPoint) => void;
+  initialGroupFilter?: number;
 }
 
 export default function GrammarFlashcardSRS({
@@ -30,8 +31,12 @@ export default function GrammarFlashcardSRS({
   onRateSrs,
   onOpenDetail,
   onEditGrammar,
+  initialGroupFilter = 0,
 }: Props) {
-  const [groupFilter, setGroupFilter] = useState<number>(0);
+  const [groupFilter, setGroupFilter] = useState<number>(initialGroupFilter);
+  useEffect(() => {
+    setGroupFilter(initialGroupFilter);
+  }, [initialGroupFilter]);
   // Chuẩn Anki: mặc định bật "Đến hạn" để ưu tiên thẻ tới lịch ôn + thẻ mới
   const [dueOnly, setDueOnly] = useState<boolean>(true);
   const [queue, setQueue] = useState<number[]>([]);

@@ -111,7 +111,7 @@ export default function N1MasterApp() {
   const [focusSecondsLeft, setFocusSecondsLeft] = useState(25 * 60);
 
   // Grammar browse filters
-  const [gLevel, setGLevel] = useState<"N1" | "N2" | "N3">("N1");
+  const [gLevel, setGLevel] = useState<"N1" | "N2" | "N3">("N3");
   const [gGroup, setGGroup] = useState<number>(0);
   const [gSearch, setGSearch] = useState("");
   const [gOnlyUnmastered, setGOnlyUnmastered] = useState(false);
@@ -1149,6 +1149,13 @@ export default function N1MasterApp() {
                   setLearnSub("flashcard");
                   setPillar("learn");
                 }}
+                onStudyGroup={(lv, groupId) => {
+                  setGLevel(lv);
+                  setGGroup(groupId);
+                  setActiveGrammarId(null);
+                  setLearnSub("flashcard");
+                  setPillar("learn");
+                }}
                 focusActive={focusActive}
                 onStartFocus={startFocusMode}
                 onStopFocus={() => setFocusActive(false)}
@@ -1266,6 +1273,7 @@ export default function N1MasterApp() {
                       openGrammarDetail(id);
                     }}
                     onEditGrammar={(g) => setEditingGrammar(g)}
+                    initialGroupFilter={gGroup}
                   />
                 ) : (
                   <div className="space-y-4">
