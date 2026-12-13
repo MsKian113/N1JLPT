@@ -276,9 +276,13 @@ function StudyTreeSvg({
 
   const imageSrc =
     growthIdx === 0
-      ? "/garden/seed.webp"
+      ? "/garden/stage0.webp"
       : growthIdx === 1
+      ? "/garden/stage1.webp"
+      : growthIdx === 2
       ? "/garden/sapling.webp"
+      : growthIdx === 3
+      ? "/garden/stage3.webp"
       : `/garden/${species.id}.webp`;
 
   const filterClass = watering

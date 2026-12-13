@@ -77,7 +77,7 @@ function shuffleArray<T>(arr: T[]): T[] {
 
 export default function N1MasterApp() {
   // 3-Pillar Navigation matching approved mockup
-  const [pillar, setPillar] = useState<PillarKey>("learn");
+  const [pillar, setPillar] = useState<PillarKey>("overview");
   const [learnSub, setLearnSub] = useState<LearnSubKey>("flashcard");
   const [practiceMode, setPracticeMode] = useState<PracticeMode>("hub");
 
