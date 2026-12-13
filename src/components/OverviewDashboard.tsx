@@ -91,11 +91,11 @@ const TREE_SPECIES: TreeSpecies[] = [
 ];
 
 const GROWTH_LABELS = [
-  "Hạt giống",
-  "Chồi non",
-  "Cây nhỏ",
-  "Sắp trưởng thành",
-  "Nở rộ hoàn mỹ",
+  "Chồi non đầu tiên",
+  "Cây anh đào thứ 1",
+  "Hàng 3 cây anh đào",
+  "Con đường hoa anh đào",
+  "Đại lộ hoa anh đào nở rộ",
 ];
 
 type TreeMood = "hydrated" | "thirsty" | "wilting" | "critical";
@@ -276,13 +276,15 @@ function StudyTreeSvg({
 
   const imageSrc =
     growthIdx === 0
-      ? "/garden/stage0.webp"
+      ? "/garden/avenue0.webp"
       : growthIdx === 1
-      ? "/garden/stage1.webp"
+      ? "/garden/avenue1.webp"
       : growthIdx === 2
-      ? "/garden/sapling.webp"
+      ? "/garden/avenue2.webp"
       : growthIdx === 3
-      ? "/garden/stage3.webp"
+      ? "/garden/avenue3.webp"
+      : species.id === "sakura"
+      ? "/garden/avenue3.webp"
       : `/garden/${species.id}.webp`;
 
   const filterClass = watering
