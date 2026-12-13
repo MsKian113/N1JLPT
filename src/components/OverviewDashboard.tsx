@@ -281,35 +281,40 @@ function StudyTreeSvg({
       ? "/garden/sapling.webp"
       : `/garden/${species.id}.webp`;
 
-  const speechText = watering
-    ? "Đã quá! Cảm ơn bạn 💧"
-    : mood === "critical"
-    ? "🆘 Học 20 từ cứu mình!"
-    : mood === "wilting"
-    ? "🥺 Mình khát lắm rồi…"
-    : mood === "thirsty" && hasWater
-    ? "💧 Chạm vào cây để tưới!"
-    : null;
-
   const filterClass = watering
-    ? "brightness-105 saturate-115 scale-[1.03]"
+    ? "brightness-105 saturate-115 scale-[1.02]"
     : isCritical
-    ? "saturate-[0.38] sepia-[0.35] brightness-90"
+    ? "saturate-[0.35] sepia-[0.35] brightness-85"
     : isWilting
     ? "saturate-[0.65] sepia-[0.18] brightness-95"
     : mood === "hydrated"
-    ? "brightness-[1.03] saturate-110"
+    ? "brightness-[1.03] saturate-108"
     : "brightness-100 saturate-100";
 
-  const frameRingClass = watering
-    ? "ring-sky-400 shadow-sky-200/70 dark:shadow-sky-900/40"
-    : isCritical
-    ? "ring-rose-300 dark:ring-rose-800 shadow-rose-100/60"
-    : isWilting
-    ? "ring-amber-300 dark:ring-amber-800 shadow-amber-100/60"
-    : growthIdx >= 4
-    ? "ring-emerald-400/80 dark:ring-emerald-600/70 shadow-emerald-200/60 dark:shadow-emerald-950/50"
-    : "ring-[#cce3df] dark:ring-slate-700";
+  const statusBadge = watering
+    ? {
+        label: "Đang tưới nước…",
+        cls: "bg-sky-500/90 text-white border-sky-300/60",
+      }
+    : mood === "hydrated"
+    ? {
+        label: "💧 Đã tưới hôm nay",
+        cls: "bg-emerald-600/85 text-white border-emerald-300/40",
+      }
+    : mood === "critical"
+    ? {
+        label: "🍂 Cây bị héo — tưới để cứu",
+        cls: "bg-rose-600/90 text-white border-rose-300/50 animate-pulse",
+      }
+    : mood === "wilting"
+    ? {
+        label: "🥀 Cây đang khát nước",
+        cls: "bg-amber-600/90 text-white border-amber-300/50",
+      }
+    : {
+        label: hasWater ? "💧 Chạm vườn để tưới" : "☀️ Chưa tưới hôm nay",
+        cls: "bg-black/50 text-white border-white/25",
+      };
 
   const petalColor =
     species.id === "sakura"
@@ -327,137 +332,95 @@ function StudyTreeSvg({
       onClick={() => {
         if (hasWater) onClickWater();
       }}
-      className={`relative w-56 h-56 sm:w-64 sm:h-64 mx-auto select-none ${
+      className={`relative w-full aspect-[16/9] sm:aspect-[21/9] rounded-2xl overflow-hidden shadow-md ring-1 ring-black/10 dark:ring-white/10 bg-[#0d1c20] select-none ${
         hasWater ? "cursor-pointer group" : ""
       }`}
-      title={hasWater ? "Chạm vào cây hoặc bình nước để tưới" : "Học đủ 20 từ để tích bình nước"}
+      title={hasWater ? "Chạm vào khu vườn hoặc bình nước để tưới" : "Học đủ 20 từ để tích bình nước"}
     >
-      {/* Speech Bubble (khát nước / vừa tưới) */}
-      {speechText && (
-        <div
-          className={`absolute -top-2.5 left-1/2 -translate-x-1/2 z-30 px-3 py-1 rounded-full text-[11px] font-extrabold shadow-md whitespace-nowrap border backdrop-blur-sm ${
-            watering
-              ? "bg-sky-500/95 text-white border-sky-300 animate-bounce"
-              : mood === "critical"
-              ? "bg-rose-50/95 dark:bg-rose-950/95 text-rose-700 dark:text-rose-200 border-rose-300 dark:border-rose-700 animate-pulse"
-              : mood === "wilting"
-              ? "bg-amber-50/95 dark:bg-amber-950/95 text-amber-800 dark:text-amber-200 border-amber-300 dark:border-amber-700"
-              : "bg-sky-50/95 dark:bg-sky-950/95 text-sky-700 dark:text-sky-200 border-sky-200 dark:border-sky-700"
-          }`}
-        >
-          {speechText}
+      <img
+        src={imageSrc}
+        alt={`Khu vườn ${species.name} — ${stageLabel}`}
+        className={`w-full h-full object-cover transition-all duration-700 ${filterClass} ${
+          hasWater ? "group-hover:scale-[1.02]" : ""
+        }`}
+        draggable={false}
+      />
+
+      {/* Subtle Drifting Petals / Leaves when healthy */}
+      {!isWilting && growthIdx >= 2 && (
+        <div className="pointer-events-none absolute inset-0 overflow-hidden">
+          {[
+            { left: "12%", delay: "0s", dur: "6.2s", size: 7 },
+            { left: "38%", delay: "1.8s", dur: "7.0s", size: 6 },
+            { left: "65%", delay: "3.1s", dur: "6.5s", size: 8 },
+            { left: "84%", delay: "0.9s", dur: "7.2s", size: 6 },
+          ].map((p, i) => (
+            <span
+              key={i}
+              className="animate-garden-petal absolute top-0 block rounded-tl-full rounded-br-full opacity-80"
+              style={{
+                left: p.left,
+                width: `${p.size}px`,
+                height: `${Math.round(p.size * 0.65)}px`,
+                backgroundColor: petalColor,
+                animationDelay: p.delay,
+                animationDuration: p.dur,
+              }}
+            />
+          ))}
         </div>
       )}
 
-      {/* Living Watercolor Garden Frame */}
+      {/* Rain Overlay when watering */}
+      {watering && (
+        <div className="pointer-events-none absolute inset-0 bg-sky-400/15 overflow-hidden">
+          {[12, 24, 36, 48, 60, 72, 84, 30, 54, 78].map((leftPct, i) => (
+            <span
+              key={i}
+              className="animate-garden-rain absolute top-0 block w-[2px] h-6 rounded-full bg-gradient-to-b from-white/80 to-sky-400"
+              style={{
+                left: `${leftPct}%`,
+                animationDelay: `${(i * 0.09).toFixed(2)}s`,
+                animationDuration: `${0.6 + (i % 3) * 0.12}s`,
+              }}
+            />
+          ))}
+        </div>
+      )}
+
+      {/* Top-Left: Single Clean Status Pill */}
       <div
-        className={`relative w-full h-full rounded-3xl overflow-hidden ring-2 shadow-lg transition-all duration-500 bg-[#eef6f4] dark:bg-[#0d1c20] ${frameRingClass} ${
-          hasWater ? "group-hover:scale-[1.015]" : ""
+        className={`absolute top-3 left-3 z-20 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold border backdrop-blur-md shadow-xs ${statusBadge.cls}`}
+      >
+        {statusBadge.label}
+      </div>
+
+      {/* Top-Right: Interactive Watering Can */}
+      <div
+        className={`absolute top-3 right-3 z-20 flex items-center justify-center w-10 h-10 rounded-xl border backdrop-blur-md transition-all duration-300 shadow-md ${
+          watering
+            ? "bg-sky-500/95 border-sky-300 -rotate-24 scale-110"
+            : hasWater
+            ? "bg-white/90 dark:bg-slate-900/90 border-sky-300 ring-2 ring-sky-400/50 animate-pulse"
+            : "bg-white/75 dark:bg-slate-900/75 border-white/50 opacity-85"
         }`}
       >
-        <img
-          src={imageSrc}
-          alt={`${species.name} — ${stageLabel}`}
-          className={`w-full h-full object-cover transition-all duration-700 ${filterClass} ${
-            !isWilting && !watering ? "animate-garden-breathe" : ""
-          }`}
-          draggable={false}
+        <WateringCanIcon
+          fillPercent={hasWater || watering ? 100 : 15}
+          className="w-6 h-6"
+          clipId="garden-corner-can"
         />
+      </div>
 
-        {/* Soft Sunlight Shimmer when hydrated */}
-        {mood === "hydrated" && !watering && (
-          <div
-            className="pointer-events-none absolute inset-0"
-            style={{
-              background:
-                "radial-gradient(circle at 22% 16%, rgba(255,250,220,0.28) 0%, rgba(255,255,255,0) 56%)",
-            }}
-          />
-        )}
-
-        {/* Organic Drifting Petals / Leaves when healthy */}
-        {!isWilting && growthIdx >= 2 && (
-          <div className="pointer-events-none absolute inset-0 overflow-hidden">
-            {[
-              { left: "14%", delay: "0s", dur: "5.2s", size: 8 },
-              { left: "42%", delay: "1.6s", dur: "6.1s", size: 7 },
-              { left: "68%", delay: "2.9s", dur: "5.6s", size: 9 },
-              { left: "82%", delay: "0.8s", dur: "6.5s", size: 7 },
-            ].map((p, i) => (
-              <span
-                key={i}
-                className="animate-garden-petal absolute top-0 block rounded-tl-full rounded-br-full shadow-xs"
-                style={{
-                  left: p.left,
-                  width: `${p.size}px`,
-                  height: `${Math.round(p.size * 0.65)}px`,
-                  backgroundColor: petalColor,
-                  animationDelay: p.delay,
-                  animationDuration: p.dur,
-                }}
-              />
-            ))}
+      {/* Bottom-Left: Single Species & Stage Title (no duplicate below) */}
+      <div className="absolute inset-x-0 bottom-0 z-20 bg-gradient-to-t from-black/70 via-black/25 to-transparent pt-8 pb-3 px-4 flex items-end justify-between gap-2">
+        <div>
+          <div className="text-sm sm:text-base font-extrabold text-white leading-tight drop-shadow-sm">
+            {species.icon} Khu vườn {species.name}
           </div>
-        )}
-
-        {/* Pouring Water Rain Overlay when watering */}
-        {watering && (
-          <div className="pointer-events-none absolute inset-0 bg-sky-400/15 backdrop-blur-[0.5px] overflow-hidden">
-            {[18, 30, 44, 56, 68, 78, 36, 62].map((leftPct, i) => (
-              <span
-                key={i}
-                className="animate-garden-rain absolute top-2 block w-[2.5px] h-5 rounded-full bg-gradient-to-b from-sky-200 to-sky-500 shadow-xs"
-                style={{
-                  left: `${leftPct}%`,
-                  animationDelay: `${(i * 0.11).toFixed(2)}s`,
-                  animationDuration: `${0.62 + (i % 3) * 0.12}s`,
-                }}
-              />
-            ))}
+          <div className="text-[11px] sm:text-xs font-semibold text-white/85 leading-tight mt-0.5">
+            Giai đoạn: {stageLabel}
           </div>
-        )}
-
-        {/* Interactive Watering Can Corner Badge */}
-        <div
-          className={`absolute top-2.5 right-2.5 z-20 flex items-center justify-center w-10 h-10 rounded-2xl border backdrop-blur-md transition-all duration-300 shadow-md ${
-            watering
-              ? "bg-sky-500/95 border-sky-300 -rotate-24 scale-110"
-              : hasWater
-              ? "bg-white/90 dark:bg-slate-900/90 border-sky-300 dark:border-sky-600 ring-2 ring-sky-400/50 animate-pulse"
-              : "bg-white/75 dark:bg-slate-900/75 border-white/60 dark:border-slate-700 opacity-85"
-          }`}
-        >
-          <WateringCanIcon
-            fillPercent={hasWater || watering ? 100 : 15}
-            className="w-6 h-6"
-            clipId="garden-corner-can"
-          />
-        </div>
-
-        {/* Hydrated Dew Pill (top-left) */}
-        {mood === "hydrated" && !watering && (
-          <div className="absolute top-2.5 left-2.5 z-20 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-600/85 text-white text-[10px] font-bold backdrop-blur-md shadow-xs">
-            <span>💧</span>
-            <span>Tươi tốt</span>
-          </div>
-        )}
-
-        {/* Bottom Glassmorphic Info Strip (Stage + Streak Milestones) */}
-        <div className="absolute inset-x-0 bottom-0 z-20 bg-gradient-to-t from-black/70 via-black/35 to-transparent pt-6 pb-2.5 px-3 flex items-end justify-between gap-2">
-          <div className="min-w-0">
-            <div className="text-[11px] font-extrabold text-white leading-tight truncate drop-shadow-xs">
-              {species.icon} {species.name}
-            </div>
-            <div className="text-[10px] font-semibold text-white/85 leading-tight truncate">
-              {stageLabel}
-            </div>
-          </div>
-          {streak >= 3 && !isCritical && (
-            <div className="shrink-0 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-white/20 border border-white/30 text-[10px] font-bold text-white backdrop-blur-md">
-              <span>{streak >= 14 ? "✨" : streak >= 7 ? "🐦" : "🦋"}</span>
-              <span>{streak}d</span>
-            </div>
-          )}
         </div>
       </div>
     </div>
@@ -617,49 +580,19 @@ export default function OverviewDashboard({
     <div className="max-w-[900px] mx-auto space-y-4">
       {/* 1. KHU VƯỜN JLPT — CÂY KHÁT NƯỚC · BỘ SƯU TẬP 4 LOÀI · LỊCH 7 NGÀY */}
       <div className="rounded-2xl bg-gradient-to-br from-[#f0fdfa] via-white to-[#fffbeb] dark:from-[#0f2626] dark:via-[#111c20] dark:to-[#1e1b18] border border-[#99f6e4] dark:border-teal-900 p-4 sm:p-5 shadow-xs space-y-3.5">
-        <div className="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
-          {/* Tree + Interactive Watering Can Illustration */}
-          <div className="sm:col-span-5 text-center space-y-2">
-            <StudyTreeSvg
-              species={activeSpecies}
-              growthIdx={growthIdx}
-              mood={mood}
-              streak={streak}
-              watering={wateringAnim}
-              hasWater={waterAvailable > 0}
-              onClickWater={handleWaterClick}
-            />
+        {/* Khu vườn toàn cảnh 16:9 / 21:9 */}
+        <StudyTreeSvg
+          species={activeSpecies}
+          growthIdx={growthIdx}
+          mood={mood}
+          streak={streak}
+          watering={wateringAnim}
+          hasWater={waterAvailable > 0}
+          onClickWater={handleWaterClick}
+        />
 
-            {/* Nhãn loài cây & trạng thái đã tưới / khát nước */}
-            <div className="flex flex-wrap items-center justify-center gap-1.5">
-              <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#004646] text-[#27c4b5] text-[11px] font-extrabold">
-                <span>{activeSpecies.icon}</span>
-                {activeSpecies.name} · {GROWTH_LABELS[growthIdx]}
-              </span>
-              {mood === "hydrated" ? (
-                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-emerald-50 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-500/30 text-[11px] font-extrabold">
-                  <CheckCircle2 className="w-3 h-3" />
-                  Đã tưới{(activity.todayWaterCount || 0) > 1 ? ` ×${activity.todayWaterCount}` : ""}
-                </span>
-              ) : mood === "critical" ? (
-                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-rose-50 dark:bg-rose-500/15 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-500/30 text-[11px] font-extrabold">
-                  🍂 Bị héo — tưới để cứu!
-                </span>
-              ) : mood === "wilting" ? (
-                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-50 dark:bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-500/30 text-[11px] font-extrabold">
-                  🥀 Đang khát nước
-                </span>
-              ) : (
-                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-50 dark:bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-500/30 text-[11px] font-extrabold">
-                  <Sun className="w-3 h-3" />
-                  Chưa tưới hôm nay
-                </span>
-              )}
-            </div>
-          </div>
-
-          {/* Watering Shelf, Streak Milestones & 7-Day Calendar */}
-          <div className="sm:col-span-7 space-y-2.5">
+        {/* Thống kê & Khay bình nước */}
+        <div className="space-y-2.5">
             {/* Streak / Today / Trees */}
             <div className="grid grid-cols-3 gap-2">
               <div className="rounded-xl bg-white dark:bg-[#0b1215] border border-[#e2e8f0] dark:border-slate-800 p-2 text-center">
@@ -765,7 +698,6 @@ export default function OverviewDashboard({
                 </button>
               </div>
             </div>
-          </div>
         </div>
 
         {/* Lịch 7 ngày gần nhất — trải ngang đồng nhất trên cả máy tính & điện thoại */}
