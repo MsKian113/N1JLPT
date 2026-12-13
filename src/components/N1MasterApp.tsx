@@ -39,7 +39,11 @@ import { computeNextSrsState, getLocalDateKey, getSrsBadge, type SrsRating } fro
 import TapReadingView from "./TapReadingView";
 import DokkaiPracticeView from "./DokkaiPracticeView";
 import StarStrategyGuide from "./StarStrategyGuide";
-import OverviewDashboard, { ACTIONS_PER_WATER, type StudyActivity } from "./OverviewDashboard";
+import OverviewDashboard, {
+  ACTIONS_PER_WATER,
+  GARDEN_RESET_VERSION,
+  type StudyActivity,
+} from "./OverviewDashboard";
 import AiTranslateButton from "./AiTranslateButton";
 import RubyText from "./RubyText";
 
@@ -466,39 +470,51 @@ export default function N1MasterApp() {
         localStorage.setItem("n1_srs_cards", JSON.stringify(mergedSrs));
       }
 
-      // 2. Gộp Activity & Cây học tập
+      // 2. Gộp Activity & Cây học tập (có hỗ trợ reset vườn theo GARDEN_RESET_VERSION)
       const todayKey = getLocalDateKey();
       const lDates = Array.isArray(localAct?.dates) ? localAct.dates : [];
       const rDates = Array.isArray(remoteAct?.dates) ? remoteAct.dates : [];
-      const lWatered = Array.isArray(localAct?.wateredDates) ? localAct.wateredDates : [];
-      const rWatered = Array.isArray(remoteAct?.wateredDates) ? remoteAct.wateredDates : [];
-
       const mergedDates = Array.from(new Set([...lDates, ...rDates])).sort();
-      const mergedWatered = Array.from(new Set([...lWatered, ...rWatered])).sort();
-      const lWaterUsed = Number(localAct?.waterUsed || 0);
-      const rWaterUsed = Number(remoteAct?.waterUsed || 0);
-      const mergedWaterUsed = Math.max(lWaterUsed, rWaterUsed);
-
-      const lPoints = Number(localAct?.waterPoints || 0);
-      const rPoints = Number(remoteAct?.waterPoints || 0);
-      const mergedWaterPoints =
-        lWaterUsed > rWaterUsed
-          ? lPoints
-          : rWaterUsed > lWaterUsed
-          ? rPoints
-          : Math.max(lPoints, rPoints);
 
       const lTodayCnt = localAct?.todayDate === todayKey ? Number(localAct.todayCount || 0) : 0;
       const rTodayCnt = remoteAct?.todayDate === todayKey ? Number(remoteAct.todayCount || 0) : 0;
       const mergedTodayCnt = Math.max(lTodayCnt, rTodayCnt);
 
-      const lLastW = localAct?.lastWateredDate || "";
-      const rLastW = remoteAct?.lastWateredDate || "";
-      const mergedLastW = lLastW >= rLastW ? lLastW : rLastW;
+      const lVer = Number(localAct?.gardenResetVersion || 0);
+      const rVer = Number(remoteAct?.gardenResetVersion || 0);
+      const needsGardenReset = lVer < GARDEN_RESET_VERSION && rVer < GARDEN_RESET_VERSION;
 
-      const lTodayW = lLastW === todayKey ? Number(localAct?.todayWaterCount || 0) : 0;
-      const rTodayW = rLastW === todayKey ? Number(remoteAct?.todayWaterCount || 0) : 0;
-      const mergedTodayW = mergedLastW === todayKey ? Math.max(lTodayW, rTodayW) : 0;
+      const effLocal = lVer >= GARDEN_RESET_VERSION ? localAct : null;
+      const effRemote = rVer >= GARDEN_RESET_VERSION ? remoteAct : null;
+
+      const lWatered = Array.isArray(effLocal?.wateredDates) ? effLocal.wateredDates : [];
+      const rWatered = Array.isArray(effRemote?.wateredDates) ? effRemote.wateredDates : [];
+      const mergedWatered = needsGardenReset
+        ? []
+        : Array.from(new Set([...lWatered, ...rWatered])).sort();
+
+      const lWaterUsed = Number(effLocal?.waterUsed || 0);
+      const rWaterUsed = Number(effRemote?.waterUsed || 0);
+      const mergedWaterUsed = needsGardenReset ? 0 : Math.max(lWaterUsed, rWaterUsed);
+
+      const lPoints = Number(effLocal?.waterPoints || 0);
+      const rPoints = Number(effRemote?.waterPoints || 0);
+      const mergedWaterPoints = needsGardenReset
+        ? 0
+        : lWaterUsed > rWaterUsed
+        ? lPoints
+        : rWaterUsed > lWaterUsed
+        ? rPoints
+        : Math.max(lPoints, rPoints);
+
+      const lLastW = effLocal?.lastWateredDate || "";
+      const rLastW = effRemote?.lastWateredDate || "";
+      const mergedLastW = needsGardenReset ? "" : lLastW >= rLastW ? lLastW : rLastW;
+
+      const lTodayW = lLastW === todayKey ? Number(effLocal?.todayWaterCount || 0) : 0;
+      const rTodayW = rLastW === todayKey ? Number(effRemote?.todayWaterCount || 0) : 0;
+      const mergedTodayW =
+        needsGardenReset || mergedLastW !== todayKey ? 0 : Math.max(lTodayW, rTodayW);
 
       const mergedAct: StudyActivity = {
         dates: mergedDates,
@@ -509,9 +525,12 @@ export default function N1MasterApp() {
         waterPoints: mergedWaterPoints,
         lastWateredDate: mergedLastW,
         todayWaterCount: mergedTodayW,
+        gardenResetVersion: GARDEN_RESET_VERSION,
       };
 
       if (
+        needsGardenReset ||
+        rVer < GARDEN_RESET_VERSION ||
         !remoteAct ||
         mergedWaterUsed > rWaterUsed ||
         mergedWaterPoints > rPoints ||
@@ -522,10 +541,8 @@ export default function N1MasterApp() {
         shouldPushBack = true;
       }
 
-      if (mergedDates.length > 0 || mergedWaterUsed > 0 || mergedWaterPoints > 0) {
-        setActivity(mergedAct);
-        localStorage.setItem("n1_study_activity", JSON.stringify(mergedAct));
-      }
+      setActivity(mergedAct);
+      localStorage.setItem("n1_study_activity", JSON.stringify(mergedAct));
 
       if (shouldPushBack) {
         void persistAppState({ srsMap: mergedSrs, activity: mergedAct }, activeUserKey);

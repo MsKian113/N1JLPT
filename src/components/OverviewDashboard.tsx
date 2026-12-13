@@ -21,7 +21,8 @@ import type { GrammarPoint } from "@/lib/types";
 import { getLocalDateKey, type SrsCardState } from "@/lib/srs";
 
 export const ACTIONS_PER_WATER = 20;
-const WATERS_PER_TREE = 10;
+const WATERS_PER_TREE = 30;
+export const GARDEN_RESET_VERSION = 2;
 
 export interface StudyActivity {
   dates: string[]; // YYYY-MM-DD (giờ địa phương)
@@ -32,6 +33,7 @@ export interface StudyActivity {
   waterPoints?: number; // điểm tích nước chưa dùng (mỗi 20 lượt học = 1 bình)
   lastWateredDate?: string;
   todayWaterCount?: number;
+  gardenResetVersion?: number;
 }
 
 interface Props {
@@ -500,13 +502,13 @@ export default function OverviewDashboard({
   const currentTreeWaters = activity.waterUsed % WATERS_PER_TREE;
   const activeSpecies = TREE_SPECIES[completedTrees % TREE_SPECIES.length];
   const growthIdx =
-    currentTreeWaters >= 8
+    currentTreeWaters >= 25
       ? 4
-      : currentTreeWaters >= 6
+      : currentTreeWaters >= 16
       ? 3
-      : currentTreeWaters >= 4
+      : currentTreeWaters >= 8
       ? 2
-      : currentTreeWaters >= 2
+      : currentTreeWaters >= 3
       ? 1
       : 0;
   const treeProgressPct = Math.round((currentTreeWaters / WATERS_PER_TREE) * 100);
