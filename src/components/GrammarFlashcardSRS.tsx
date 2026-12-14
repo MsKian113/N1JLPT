@@ -392,13 +392,15 @@ export default function GrammarFlashcardSRS({
                       <span className="hidden sm:inline">Sửa</span>
                     </button>
                   )}
-                  <button
-                    onClick={() => onOpenDetail(currentCard.id)}
-                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-[#e2e8f0] dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-[#f0fdfa] hover:border-[#0f766e] text-[11px] font-semibold text-[#0f766e] dark:text-teal-300 cursor-pointer transition whitespace-nowrap"
-                  >
-                    <BookOpen className="w-3.5 h-3.5" />
-                    <span>Chi tiết</span>
-                  </button>
+                  {!lockedGroupMode && (
+                    <button
+                      onClick={() => onOpenDetail(currentCard.id)}
+                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full border border-[#e2e8f0] dark:border-slate-700 bg-white dark:bg-slate-800 hover:bg-[#f0fdfa] hover:border-[#0f766e] text-[11px] font-semibold text-[#0f766e] dark:text-teal-300 cursor-pointer transition whitespace-nowrap"
+                    >
+                      <BookOpen className="w-3.5 h-3.5" />
+                      <span>Chi tiết</span>
+                    </button>
+                  )}
                 </div>
               </div>
 

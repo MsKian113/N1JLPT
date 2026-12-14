@@ -797,18 +797,27 @@ export default function StrictStageModal({
   const practicePassed = (stageProg?.practiceBestPct || 0) >= STRICT_PASS_STAGE_PCT;
 
   return (
-    <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-start sm:items-center justify-center p-2 pt-3 sm:p-4">
-      <div className="w-full max-w-[740px] max-h-[88dvh] rounded-2xl bg-white dark:bg-[#111c20] border border-slate-200 dark:border-slate-700 shadow-2xl flex flex-col overflow-hidden">
-        {/* HEADER */}
+    <div className="w-full space-y-3">
+      {/* FULL-PAGE TOP BAR WITH BACK TO MAP */}
+      <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-slate-200 dark:border-slate-800 shadow-xs overflow-hidden">
         <div
-          className={`px-3.5 py-2.5 text-white flex items-center justify-between gap-2 shrink-0 ${
+          className={`px-3.5 py-2.5 text-white flex items-center justify-between gap-2 ${
             node.kind === "boss"
               ? "bg-gradient-to-r from-purple-700 via-rose-700 to-amber-600"
               : "bg-gradient-to-r from-[#004646] to-[#0f766e]"
           }`}
         >
-          <div className="min-w-0">
-            <div className="flex items-center gap-1.5 text-[11px] font-black uppercase tracking-wide text-amber-300">
+          <button
+            type="button"
+            onClick={onClose}
+            className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-extrabold cursor-pointer shrink-0 whitespace-nowrap"
+          >
+            <ChevronLeft className="w-4 h-4" />
+            <span>Bản đồ</span>
+          </button>
+
+          <div className="min-w-0 flex-1 text-right">
+            <div className="inline-flex items-center gap-1 text-[10.5px] font-black uppercase tracking-wide text-amber-300">
               {node.kind === "boss" ? (
                 <>
                   <Crown className="w-3.5 h-3.5 shrink-0" />
@@ -820,25 +829,17 @@ export default function StrictStageModal({
                 </span>
               )}
             </div>
-            <div className="text-sm font-extrabold truncate">
+            <div className="text-xs sm:text-sm font-extrabold truncate">
               {node.kind === "boss"
                 ? `Đạt ≥ ${STRICT_BOSS_TOTAL_MIN}/20 · mỗi vòng ≥ ${STRICT_BOSS_ROUND_MIN}/10`
                 : node.groupName}
             </div>
           </div>
-          <button
-            type="button"
-            onClick={onClose}
-            className="p-1.5 rounded-lg bg-white/15 hover:bg-white/25 cursor-pointer shrink-0"
-            aria-label="Đóng"
-          >
-            <X className="w-4 h-4" />
-          </button>
         </div>
 
-        {/* STAGE 3-STEP BAR (short crisp labels — never wrap or truncate) */}
+        {/* STAGE 3-STEP BAR */}
         {node.kind === "stage" && stageProg && (
-          <div className="px-2.5 py-2 bg-slate-50 dark:bg-[#0b1215] border-b border-slate-200 dark:border-slate-800 grid grid-cols-3 gap-1.5 shrink-0">
+          <div className="px-2.5 py-2 bg-slate-50 dark:bg-[#0b1215] grid grid-cols-3 gap-1.5">
             <button
               type="button"
               onClick={() => {
@@ -912,7 +913,7 @@ export default function StrictStageModal({
 
         {/* BOSS ROUND INDICATOR */}
         {node.kind === "boss" && !bossProg?.reviewRequired && (
-          <div className="px-4 py-2 bg-slate-900 text-white flex items-center justify-between text-xs font-extrabold shrink-0">
+          <div className="px-4 py-2 bg-slate-900 text-white flex items-center justify-between text-xs font-extrabold">
             <span className={bossPhase === "round1" ? "text-amber-300" : "text-emerald-400"}>
               V1 Ngữ pháp: {qScore}/10
             </span>
@@ -921,45 +922,46 @@ export default function StrictStageModal({
             </span>
           </div>
         )}
+      </div>
 
-        {/* BODY */}
-        <div className="p-3.5 sm:p-5 overflow-y-auto flex-1">
-          {isReviewBlocked ? (
-            renderMandatoryReview()
-          ) : node.kind === "stage" && stageTab === "lesson" ? (
-            /* ========== STEP 1: ORIGINAL GRAMMAR FLASHCARD SRS ========== */
-            <div className="space-y-4">
-              <GrammarFlashcardSRS
-                key={flashcardKey}
-                grammarPoints={targetPoints}
-                grammarGroups={[[node.groupId || 1, node.groupName || `Nhóm ${node.groupId || 1}`]]}
-                srsMap={srsMap}
-                onRateSrs={onRateSrs}
-                onOpenDetail={() => {}}
-                onEditGrammar={onEditGrammar}
-                lockedGroupMode
-                onAllDone={() => {
-                  if (node.groupId != null) {
-                    onCompleteLesson(level, node.groupId);
-                  }
-                }}
-              />
-              {stageProg?.lessonCompleted && (
-                <div className="pt-2 border-t border-slate-200 dark:border-slate-800">
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setStageTab("quiz");
-                      resetQuiz();
-                    }}
-                    className="w-full py-2.5 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white text-sm font-extrabold shadow-sm cursor-pointer"
-                  >
-                    Sang Bước 2: Quiz →
-                  </button>
-                </div>
-              )}
-            </div>
-          ) : node.kind === "stage" && stageTab === "quiz" ? (
+      {/* FULL-WIDTH BODY (no nested squeeze for Flashcards!) */}
+      {isReviewBlocked ? (
+        <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-slate-200 dark:border-slate-800 p-4 sm:p-5">
+          {renderMandatoryReview()}
+        </div>
+      ) : node.kind === "stage" && stageTab === "lesson" ? (
+        <div className="space-y-3">
+          <GrammarFlashcardSRS
+            key={flashcardKey}
+            grammarPoints={targetPoints}
+            grammarGroups={[[node.groupId || 1, node.groupName || `Nhóm ${node.groupId || 1}`]]}
+            srsMap={srsMap}
+            onRateSrs={onRateSrs}
+            onOpenDetail={() => {}}
+            onEditGrammar={onEditGrammar}
+            lockedGroupMode
+            onAllDone={() => {
+              if (node.groupId != null) {
+                onCompleteLesson(level, node.groupId);
+              }
+            }}
+          />
+          {stageProg?.lessonCompleted && (
+            <button
+              type="button"
+              onClick={() => {
+                setStageTab("quiz");
+                resetQuiz();
+              }}
+              className="w-full py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white text-sm font-extrabold shadow-sm cursor-pointer"
+            >
+              Sang Bước 2: Quiz →
+            </button>
+          )}
+        </div>
+      ) : (
+        <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-slate-200 dark:border-slate-800 p-4 sm:p-5">
+          {node.kind === "stage" && stageTab === "quiz" ? (
             /* ========== STEP 2: STAGE QUIZ ========== */
             !qFinished ? (
               renderMcqQuestion()
@@ -1148,7 +1150,7 @@ export default function StrictStageModal({
             </div>
           )}
         </div>
-      </div>
+      )}
     </div>
   );
 }

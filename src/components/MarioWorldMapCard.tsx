@@ -602,11 +602,36 @@ export default function MarioWorldMapCard({
   const handleOpenNode = (n: WorldMapNode) => {
     if (n.status === "LOCKED") return;
     setPlayingNodeId(n.id);
+    if (typeof window !== "undefined") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
   };
 
+  if (playingNode) {
+    return (
+      <StrictStageModal
+        node={playingNode}
+        strictState={strictState}
+        allGrammarPoints={grammarPoints}
+        allGrammarQuiz={grammarQuiz}
+        allStarQuestions={starQuestions}
+        srsMap={srsMap}
+        onRateSrs={onRateSrs}
+        onEditGrammar={onEditGrammar}
+        onClose={() => setPlayingNodeId(null)}
+        onCompleteLesson={onCompleteLesson}
+        onFinishStageQuiz={onFinishStageQuiz}
+        onFinishStagePractice={onFinishStagePractice}
+        onClearStageReview={onClearStageReview}
+        onFinishBoss={onFinishBoss}
+        onClearBossReview={onClearBossReview}
+        onRecordAction={onRecordAction}
+      />
+    );
+  }
+
   return (
-    <>
-      <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#cbd5e1] dark:border-slate-800 shadow-sm overflow-hidden">
+    <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#cbd5e1] dark:border-slate-800 shadow-sm overflow-hidden">
         {/* TOP GAME HUD HEADER */}
         <div className="px-3 sm:px-4 py-2.5 bg-gradient-to-r from-[#004646] via-[#0f5c5c] to-[#0d6e6e] text-white flex flex-wrap items-center justify-between gap-2">
           {/* World Switcher */}
@@ -1170,28 +1195,5 @@ export default function MarioWorldMapCard({
           </div>
         )}
       </div>
-
-      {/* STRICT STAGE & BOSS PLAY ARENA MODAL */}
-      {playingNode && (
-        <StrictStageModal
-          node={playingNode}
-          strictState={strictState}
-          allGrammarPoints={grammarPoints}
-          allGrammarQuiz={grammarQuiz}
-          allStarQuestions={starQuestions}
-          srsMap={srsMap}
-          onRateSrs={onRateSrs}
-          onEditGrammar={onEditGrammar}
-          onClose={() => setPlayingNodeId(null)}
-          onCompleteLesson={onCompleteLesson}
-          onFinishStageQuiz={onFinishStageQuiz}
-          onFinishStagePractice={onFinishStagePractice}
-          onClearStageReview={onClearStageReview}
-          onFinishBoss={onFinishBoss}
-          onClearBossReview={onClearBossReview}
-          onRecordAction={onRecordAction}
-        />
-      )}
-    </>
   );
 }
