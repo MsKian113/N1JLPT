@@ -192,236 +192,33 @@ const WORLD_THEMES: Record<JlptLevel, WorldTheme> = {
 
 type ChibiMood = "super" | "happy" | "oops" | "sleepy";
 
-/** Nội dung nhân vật Chibi Mario Nấm Lá đầu to rõ mặt với 4 biểu cảm ngộ nghĩnh. */
-function ChibiMarioBody({ mood }: { mood: ChibiMood }) {
-  const isSuper = mood === "super";
-  const isOops = mood === "oops";
-  const isSleepy = mood === "sleepy";
+const CHIBI_MOOD_META: Record<
+  ChibiMood,
+  { src: string; badge: string; ring: string }
+> = {
+  super: {
+    src: "/chibi/hero_super.webp?v=1",
+    badge: "✨ Sung sức!",
+    ring: "border-amber-400 bg-amber-100 dark:border-amber-500",
+  },
+  happy: {
+    src: "/chibi/hero_happy.webp?v=1",
+    badge: "👍 Đang học!",
+    ring: "border-emerald-400 bg-emerald-100 dark:border-emerald-500",
+  },
+  oops: {
+    src: "/chibi/hero_oops.webp?v=1",
+    badge: "💦 Ôn câu sai!",
+    ring: "border-rose-400 bg-rose-100 dark:border-rose-500",
+  },
+  sleepy: {
+    src: "/chibi/hero_sleepy.webp?v=1",
+    badge: "😴 Dậy học nào!",
+    ring: "border-sky-400 bg-sky-100 dark:border-sky-500",
+  },
+};
 
-  return (
-    <g>
-      {/* Đuôi gấu mèo sọc nâu-vàng to bông */}
-      <g transform="translate(-14, -10)">
-        <ellipse
-          cx="-6"
-          cy="1"
-          rx="12"
-          ry="6.5"
-          transform="rotate(-24)"
-          fill="#b45309"
-          stroke="#3b1d0a"
-          strokeWidth="2"
-        />
-        <path
-          d="M-10,-2 L-7,5 M-4,-3 L-1,4"
-          stroke="#fde68a"
-          strokeWidth="3.2"
-          strokeLinecap="round"
-        />
-      </g>
-
-      {/* Giày nâu nhỏ xinh */}
-      <ellipse cx="-6.5" cy="1" rx="6" ry="3.8" fill="#78350f" stroke="#3b1d0a" strokeWidth="1.8" />
-      <ellipse cx="6.5" cy="1" rx="6" ry="3.8" fill="#78350f" stroke="#3b1d0a" strokeWidth="1.8" />
-
-      {/* Thân chibi gọn (áo đỏ + quần yếm xanh) */}
-      <rect x="-11" y="-17" width="22" height="16" rx="7" fill="#ef4444" stroke="#3b1d0a" strokeWidth="2" />
-      <rect x="-9" y="-11" width="18" height="11" rx="4.5" fill="#2563eb" stroke="#1e3a8a" strokeWidth="1.6" />
-      <rect x="-6.5" y="-16" width="3.5" height="6.5" fill="#2563eb" />
-      <rect x="3" y="-16" width="3.5" height="6.5" fill="#2563eb" />
-      <circle cx="-4.8" cy="-9" r="1.9" fill="#fde047" />
-      <circle cx="4.8" cy="-9" r="1.9" fill="#fde047" />
-
-      {/* Tay găng trắng (giơ cao khi học tốt!) */}
-      <circle
-        cx="-13"
-        cy={isSuper ? -15 : -9}
-        r="4.2"
-        fill="#ffffff"
-        stroke="#3b1d0a"
-        strokeWidth="1.7"
-      />
-      <circle
-        cx="13"
-        cy={isSuper ? -16 : -10}
-        r="4.2"
-        fill="#ffffff"
-        stroke="#3b1d0a"
-        strokeWidth="1.7"
-      />
-
-      {/* Tai gấu mèo Nấm Lá */}
-      <path
-        d="M-12,-42 L-19,-58 L-3,-48 Z"
-        fill="#b45309"
-        stroke="#3b1d0a"
-        strokeWidth="2"
-        strokeLinejoin="round"
-      />
-      <path d="M-12,-45 L-16,-54 L-6,-47.5 Z" fill="#fde68a" />
-      <path
-        d="M12,-42 L19,-58 L3,-48 Z"
-        fill="#b45309"
-        stroke="#3b1d0a"
-        strokeWidth="2"
-        strokeLinejoin="round"
-      />
-      <path d="M12,-45 L16,-54 L6,-47.5 Z" fill="#fde68a" />
-
-      {/* ĐẦU CHIBI TO RÕ MẶT */}
-      <ellipse
-        cx="0"
-        cy="-31"
-        rx="19"
-        ry="16.5"
-        fill="#ffe4c4"
-        stroke="#3b1d0a"
-        strokeWidth="2.1"
-      />
-
-      {/* Mũ đỏ Mario Nấm Lá */}
-      <path
-        d="M-19.5,-36 C-19.5,-52 19.5,-52 19.5,-36 Z"
-        fill="#ef4444"
-        stroke="#3b1d0a"
-        strokeWidth="2.1"
-      />
-      {/* Vành mũ */}
-      <ellipse cx="2" cy="-36" rx="18" ry="4" fill="#dc2626" stroke="#3b1d0a" strokeWidth="1.9" />
-      {/* Huy hiệu M trắng */}
-      <circle cx="0" cy="-43.5" r="5" fill="#ffffff" stroke="#b91c1c" strokeWidth="1" />
-      <text x="0" y="-40.8" textAnchor="middle" fontSize="7.8" fontWeight="900" fill="#dc2626">
-        M
-      </text>
-
-      {/* Má hồng chibi */}
-      <ellipse
-        cx="-11.5"
-        cy="-25"
-        rx="3.8"
-        ry="2.2"
-        fill="#fb7185"
-        opacity={isSuper ? "0.75" : "0.5"}
-      />
-      <ellipse
-        cx="11.5"
-        cy="-25"
-        rx="3.8"
-        ry="2.2"
-        fill="#fb7185"
-        opacity={isSuper ? "0.75" : "0.5"}
-      />
-
-      {/* BIỂU CẢM MẮT & MIỆNG THEO TRẠNG THÁI HỌC */}
-      {isSuper ? (
-        <>
-          {/* Mắt cười cong tít ^ ^ */}
-          <path
-            d="M-10.5,-29 Q-7,-34.5 -3.5,-29"
-            fill="none"
-            stroke="#1e293b"
-            strokeWidth="2.8"
-            strokeLinecap="round"
-          />
-          <path
-            d="M3.5,-29 Q7,-34.5 10.5,-29"
-            fill="none"
-            stroke="#1e293b"
-            strokeWidth="2.8"
-            strokeLinecap="round"
-          />
-          {/* Mũi tròn nhỏ */}
-          <ellipse cx="0" cy="-25.5" rx="3" ry="2.2" fill="#fdba74" stroke="#9a3412" strokeWidth="1.1" />
-          {/* Miệng cười toe toét */}
-          <path
-            d="M-5.5,-21.5 Q0,-15.5 5.5,-21.5 Z"
-            fill="#e11d48"
-            stroke="#3b1d0a"
-            strokeWidth="1.5"
-            strokeLinejoin="round"
-          />
-          {/* Sao lấp lánh + Lá Nấm Vàng bay quanh đầu */}
-          <g transform="translate(22, -46)">
-            <path
-              d="M0,0 C5,-6 11,-5 10,1 C8.5,6 2.5,7.5 0,5 C-2.5,7.5 -7.5,5 -6,0 C-5,-5 -1.5,-3.5 0,0 Z"
-              fill="#f59e0b"
-              stroke="#78350f"
-              strokeWidth="1.3"
-            />
-            <path d="M0,5 L0,10" stroke="#78350f" strokeWidth="1.6" strokeLinecap="round" />
-          </g>
-          <text x="-23" y="-44" fontSize="11">
-            ✨
-          </text>
-        </>
-      ) : isOops ? (
-        <>
-          {/* Mắt > < ngộ nghĩnh khi cần ôn câu sai */}
-          <path
-            d="M-10,-32 L-5,-29 L-10,-26"
-            fill="none"
-            stroke="#1e293b"
-            strokeWidth="2.6"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
-          <path
-            d="M10,-32 L5,-29 L10,-26"
-            fill="none"
-            stroke="#1e293b"
-            strokeWidth="2.6"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          />
-          <ellipse cx="0" cy="-25.5" rx="3" ry="2.2" fill="#fdba74" stroke="#9a3412" strokeWidth="1.1" />
-          {/* Miệng chữ o nhỏ */}
-          <circle cx="0" cy="-20" r="2.8" fill="#e11d48" stroke="#3b1d0a" strokeWidth="1.4" />
-          {/* Giọt mồ hôi xanh */}
-          <path
-            d="M17,-37 Q21,-31 17,-28 Q13,-31 17,-37 Z"
-            fill="#38bdf8"
-            stroke="#0284c7"
-            strokeWidth="1.2"
-          />
-        </>
-      ) : isSleepy ? (
-        <>
-          {/* Mắt lim dim buồn ngủ */}
-          <path d="M-10.5,-29 L-3.5,-29" stroke="#1e293b" strokeWidth="2.6" strokeLinecap="round" />
-          <path d="M3.5,-29 L10.5,-29" stroke="#1e293b" strokeWidth="2.6" strokeLinecap="round" />
-          <ellipse cx="0" cy="-25.5" rx="3" ry="2.2" fill="#fdba74" stroke="#9a3412" strokeWidth="1.1" />
-          {/* Miệng ngáp o */}
-          <ellipse cx="0" cy="-20" rx="2.6" ry="3.2" fill="#fb7185" stroke="#3b1d0a" strokeWidth="1.4" />
-          {/* Chữ zZ nhỏ */}
-          <text x="17" y="-42" fontSize="11" fontWeight="900" fill="#1e293b" stroke="#ffffff" strokeWidth="0.6">
-            zZ
-          </text>
-        </>
-      ) : (
-        <>
-          {/* Happy: Mắt chibi to tròn long lanh có đốm sáng */}
-          <circle cx="-7" cy="-29.5" r="3.6" fill="#1e293b" />
-          <circle cx="-8.1" cy="-30.8" r="1.4" fill="#ffffff" />
-          <circle cx="-5.8" cy="-28.3" r="0.7" fill="#ffffff" />
-          <circle cx="7" cy="-29.5" r="3.6" fill="#1e293b" />
-          <circle cx="5.9" cy="-30.8" r="1.4" fill="#ffffff" />
-          <circle cx="8.2" cy="-28.3" r="0.7" fill="#ffffff" />
-          <ellipse cx="0" cy="-25.5" rx="3" ry="2.2" fill="#fdba74" stroke="#9a3412" strokeWidth="1.1" />
-          {/* Nụ cười chibi tươi tắn */}
-          <path
-            d="M-5,-21 Q0,-17 5,-21"
-            fill="none"
-            stroke="#3b1d0a"
-            strokeWidth="2.2"
-            strokeLinecap="round"
-          />
-        </>
-      )}
-    </g>
-  );
-}
-
-/** Nhân vật Chibi Mario Nấm Lá đứng trên bản đồ (to rõ nét, có vầng sáng nổi bật). */
+/** Pin Chibi Mario Nấm Lá tròn lớn nổi bật đứng ngay trên ải hiện tại trên bản đồ. */
 function RaccoonMarioSprite({
   x,
   y,
@@ -431,13 +228,19 @@ function RaccoonMarioSprite({
   y: number;
   mood: ChibiMood;
 }) {
-  const hopDur = mood === "super" ? "0.85s" : mood === "sleepy" ? "2.2s" : "1.2s";
+  const hopDur = mood === "super" ? "0.9s" : mood === "sleepy" ? "2.1s" : "1.25s";
   const hopY = mood === "super" ? -7 : mood === "sleepy" ? -2 : -5;
+  const clipId = `chibi-pin-clip-${mood}`;
+  const meta = CHIBI_MOOD_META[mood];
+
   return (
     <g transform={`translate(${x}, ${y})`} className="pointer-events-none">
-      {/* Vầng sáng trắng nhẹ giúp nhân vật nổi bật hẳn trên nền đảo */}
-      <circle cx="0" cy="-26" r="27" fill="rgba(255,255,255,0.28)" />
-      <ellipse cx="0" cy="5" rx="16" ry="5" fill="rgba(0,0,0,0.28)" />
+      <defs>
+        <clipPath id={clipId}>
+          <circle cx="0" cy="-32" r="28" />
+        </clipPath>
+      </defs>
+      <ellipse cx="0" cy="4" rx="14" ry="4.5" fill="rgba(0,0,0,0.28)" />
       <g>
         <animateTransform
           attributeName="transform"
@@ -446,29 +249,53 @@ function RaccoonMarioSprite({
           dur={hopDur}
           repeatCount="indefinite"
         />
-        <ChibiMarioBody mood={mood} />
+        {/* Mũi nhọn pin chỉ xuống ô ải */}
+        <path
+          d="M-8,-6 L0,4 L8,-6 Z"
+          fill="#ffffff"
+          stroke="#dc2626"
+          strokeWidth="2.5"
+          strokeLinejoin="round"
+        />
+        {/* Vòng tròn sticker trắng viền đỏ nổi bật */}
+        <circle cx="0" cy="-32" r="31" fill="#ffffff" stroke="#dc2626" strokeWidth="3.5" />
+        {/* Ảnh chibi sắc nét 7KB */}
+        <image
+          href={meta.src}
+          x="-29"
+          y="-61"
+          width="58"
+          height="58"
+          preserveAspectRatio="xMidYMid slice"
+          clipPath={`url(#${clipId})`}
+        />
       </g>
     </g>
   );
 }
 
-/** Avatar Chibi phóng to ở thanh hành động để nhìn rõ mặt & trạng thái học ngay trên điện thoại. */
+/** Avatar Chibi lớn rõ mặt (80x80) ở thanh hành động dưới bản đồ. */
 function ChibiAvatarBadge({ mood }: { mood: ChibiMood }) {
+  const meta = CHIBI_MOOD_META[mood];
   return (
-    <div
-      className={`w-12 h-12 rounded-2xl border-2 flex items-center justify-center shrink-0 overflow-hidden shadow-xs ${
-        mood === "super"
-          ? "bg-amber-100 border-amber-400 dark:bg-amber-950/50 dark:border-amber-600"
-          : mood === "oops"
-          ? "bg-rose-100 border-rose-300 dark:bg-rose-950/50 dark:border-rose-600"
-          : mood === "sleepy"
-          ? "bg-sky-100 border-sky-300 dark:bg-sky-950/50 dark:border-sky-700"
-          : "bg-emerald-100 border-emerald-300 dark:bg-emerald-950/50 dark:border-emerald-700"
-      }`}
-    >
-      <svg viewBox="-34 -64 68 72" className="w-11 h-11 block">
-        <ChibiMarioBody mood={mood} />
-      </svg>
+    <div className="relative shrink-0">
+      <div
+        className={`w-20 h-20 rounded-2xl border-2 overflow-hidden shadow-sm ${meta.ring}`}
+      >
+        <img
+          src={meta.src}
+          alt={meta.badge}
+          width={80}
+          height={80}
+          loading="eager"
+          decoding="async"
+          className="w-full h-full object-cover"
+          draggable={false}
+        />
+      </div>
+      <span className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 px-1.5 py-0.5 rounded-full bg-slate-900/90 text-white text-[9.5px] font-extrabold whitespace-nowrap shadow-xs">
+        {meta.badge}
+      </span>
     </div>
   );
 }
@@ -740,15 +567,15 @@ export default function MarioWorldMapCard({
 
   // Compute zig-zag S-curve coordinates for ALL nodes (Stages + Boss Fortresses!)
   const mapLayout = useMemo(() => {
-    const cols = 6;
+    const cols = 5;
     const totalItems = nodes.length;
     const rows = Math.max(1, Math.ceil(totalItems / cols));
-    const width = 760;
-    const padX = 88;
+    const width = 580;
+    const padX = 76;
     const stepX = (width - padX * 2) / (cols - 1);
-    const padTop = 104;
-    const rowGap = 98;
-    const height = Math.max(260, padTop + (rows - 1) * rowGap + 78);
+    const padTop = 108;
+    const rowGap = 96;
+    const height = Math.max(260, padTop + (rows - 1) * rowGap + 74);
 
     const positions: { x: number; y: number }[] = [];
     for (let i = 0; i < totalItems; i++) {
@@ -797,12 +624,12 @@ export default function MarioWorldMapCard({
 
   const sceneryTrees = [
     { x: 42, y: 66 },
-    { x: 720, y: 68 },
+    { x: mapLayout.width - 42, y: 68 },
     { x: 38, y: mapLayout.height - 52 },
-    { x: 724, y: mapLayout.height - 48 },
-    { x: 380, y: 40 },
-    { x: 210, y: mapLayout.height - 32 },
-    { x: 550, y: mapLayout.height - 32 },
+    { x: mapLayout.width - 40, y: mapLayout.height - 48 },
+    { x: Math.round(mapLayout.width * 0.5), y: 48 },
+    { x: Math.round(mapLayout.width * 0.28), y: mapLayout.height - 34 },
+    { x: Math.round(mapLayout.width * 0.72), y: mapLayout.height - 34 },
   ];
 
   const handleOpenNode = (n: WorldMapNode) => {
@@ -1011,12 +838,12 @@ export default function MarioWorldMapCard({
               <rect width={mapLayout.width} height={mapLayout.height} fill={`url(#ocean-${activeLv})`} />
 
               {[
-                [48, 22],
-                [210, 18],
-                [620, 20],
-                [710, mapLayout.height - 14],
-                [120, mapLayout.height - 16],
-                [460, mapLayout.height - 14],
+                [44, 18],
+                [220, 14],
+                [460, 16],
+                [510, mapLayout.height - 14],
+                [110, mapLayout.height - 15],
+                [340, mapLayout.height - 14],
               ].map(([wx, wy], i) => (
                 <path
                   key={i}
@@ -1043,9 +870,9 @@ export default function MarioWorldMapCard({
 
               {/* Background Hills */}
               <path d="M 55 82 Q 80 42 105 82 Z" fill={theme.hill1} opacity="0.35" />
-              <path d="M 640 85 Q 672 38 704 85 Z" fill={theme.hill2} opacity="0.32" />
+              <path d="M 465 85 Q 497 38 529 85 Z" fill={theme.hill2} opacity="0.32" />
               {activeLv === "N1" && (
-                <path d="M 661 54 L 672 38 L 683 54 L 677 51 L 672 55 L 667 51 Z" fill="#ffffff" opacity="0.85" />
+                <path d="M 486 54 L 497 38 L 508 54 L 502 51 L 497 55 L 492 51 Z" fill="#ffffff" opacity="0.85" />
               )}
 
               {/* Progressive Scenery */}
