@@ -24,6 +24,20 @@ import StudyRoadmapCard from "./StudyRoadmapCard";
 export const ACTIONS_PER_WATER = 20;
 const WATERS_PER_TREE = 30;
 export const GARDEN_RESET_VERSION = 2;
+const GARDEN_IMG_VERSION = "chibi1";
+
+export function getGardenImageSrc(waterUsed: number): string {
+  const safeUsed = Math.max(0, Number(waterUsed || 0));
+  const completed = Math.floor(safeUsed / WATERS_PER_TREE);
+  const current = safeUsed % WATERS_PER_TREE;
+  const idx =
+    current >= 25 ? 4 : current >= 16 ? 3 : current >= 8 ? 2 : current >= 3 ? 1 : 0;
+  const speciesId = (["sakura", "momiji", "matsu", "take"] as const)[completed % 4];
+  if (idx <= 3) return `/garden/avenue${idx}.webp?v=${GARDEN_IMG_VERSION}`;
+  return speciesId === "sakura"
+    ? `/garden/avenue4.webp?v=${GARDEN_IMG_VERSION}`
+    : `/garden/${speciesId}.webp?v=${GARDEN_IMG_VERSION}`;
+}
 
 export interface StudyActivity {
   dates: string[]; // YYYY-MM-DD (giờ địa phương)
@@ -42,6 +56,7 @@ interface Props {
   srsMap: Record<number, SrsCardState>;
   masteredGrammar: Set<number>;
   activity: StudyActivity;
+  activityReady?: boolean;
   onWaterTree: () => void;
   onJumpToLevel: (lv: "N3" | "N2" | "N1") => void;
   onStudyGroup?: (lv: "N3" | "N2" | "N1", groupId: number) => void;
@@ -265,6 +280,7 @@ function StudyTreeSvg({
   streak,
   watering,
   hasWater,
+  ready = true,
   onClickWater,
 }: {
   species: TreeSpecies;
@@ -273,23 +289,18 @@ function StudyTreeSvg({
   streak: number;
   watering: boolean;
   hasWater: boolean;
+  ready?: boolean;
   onClickWater: () => void;
 }) {
   const isWilting = !watering && (mood === "wilting" || mood === "critical");
   const isCritical = !watering && mood === "critical";
 
   const imageSrc =
-    growthIdx === 0
-      ? "/garden/avenue0.webp"
-      : growthIdx === 1
-      ? "/garden/avenue1.webp"
-      : growthIdx === 2
-      ? "/garden/avenue2.webp"
-      : growthIdx === 3
-      ? "/garden/avenue3.webp"
+    growthIdx <= 3
+      ? `/garden/avenue${growthIdx}.webp?v=${GARDEN_IMG_VERSION}`
       : species.id === "sakura"
-      ? "/garden/avenue3.webp"
-      : `/garden/${species.id}.webp`;
+      ? `/garden/avenue4.webp?v=${GARDEN_IMG_VERSION}`
+      : `/garden/${species.id}.webp?v=${GARDEN_IMG_VERSION}`;
 
   const filterClass = watering
     ? "brightness-105 saturate-115 scale-[1.02]"
@@ -342,19 +353,26 @@ function StudyTreeSvg({
       onClick={() => {
         if (hasWater) onClickWater();
       }}
-      className={`relative w-full aspect-[16/9] sm:aspect-[21/9] rounded-2xl overflow-hidden shadow-md ring-1 ring-black/10 dark:ring-white/10 bg-[#0d1c20] select-none ${
+      className={`relative w-full aspect-[16/9] sm:aspect-[21/9] rounded-2xl overflow-hidden shadow-md ring-1 ring-black/10 dark:ring-white/10 bg-gradient-to-b from-[#fde7f3] via-[#fef9e7] to-[#dcfce7] dark:from-slate-800 dark:to-emerald-950 select-none ${
         hasWater ? "cursor-pointer group" : ""
       }`}
       title={hasWater ? "Chạm vào khu vườn hoặc bình nước để tưới" : "Học đủ 20 từ để tích bình nước"}
     >
-      <img
-        src={imageSrc}
-        alt={`Khu vườn ${species.name} — ${stageLabel}`}
-        className={`w-full h-full object-cover transition-all duration-700 ${filterClass} ${
-          hasWater ? "group-hover:scale-[1.02]" : ""
-        }`}
-        draggable={false}
-      />
+      {ready && (
+        <img
+          src={imageSrc}
+          alt={`Khu vườn ${species.name} — ${stageLabel}`}
+          width={720}
+          height={405}
+          loading="eager"
+          decoding="async"
+          fetchPriority="high"
+          className={`w-full h-full object-cover transition-all duration-500 ${filterClass} ${
+            hasWater ? "group-hover:scale-[1.02]" : ""
+          }`}
+          draggable={false}
+        />
+      )}
 
       {/* Subtle Drifting Petals / Leaves when healthy */}
       {!isWilting && growthIdx >= 2 && (
@@ -442,6 +460,7 @@ export default function OverviewDashboard({
   srsMap,
   masteredGrammar,
   activity,
+  activityReady = true,
   onWaterTree,
   onJumpToLevel,
   onStudyGroup,
@@ -599,6 +618,7 @@ export default function OverviewDashboard({
           streak={streak}
           watering={wateringAnim}
           hasWater={waterAvailable > 0}
+          ready={activityReady}
           onClickWater={handleWaterClick}
         />
 

@@ -42,6 +42,7 @@ import StarStrategyGuide from "./StarStrategyGuide";
 import OverviewDashboard, {
   ACTIONS_PER_WATER,
   GARDEN_RESET_VERSION,
+  getGardenImageSrc,
   type StudyActivity,
 } from "./OverviewDashboard";
 import AiTranslateButton from "./AiTranslateButton";
@@ -105,6 +106,7 @@ export default function N1MasterApp() {
     todayCount: 0,
     waterUsed: 0,
   });
+  const [activityReady, setActivityReady] = useState(false);
 
   // Focus Mode (Chế độ Tập Trung — ẩn menu + Wake Lock + Pomodoro)
   const [focusActive, setFocusActive] = useState(false);
@@ -233,19 +235,28 @@ export default function N1MasterApp() {
           Array.isArray(savedAct.wateredDates) ? savedAct.wateredDates : []
         );
         if (migratedLastWatered) wateredSet.add(migratedLastWatered);
+        const savedVer = Number(savedAct.gardenResetVersion || 0);
+        const needsLocalReset = savedVer < GARDEN_RESET_VERSION;
         const hydrated: StudyActivity = {
           dates: Array.from(mergedDates).sort(),
-          wateredDates: Array.from(wateredSet).sort(),
+          wateredDates: needsLocalReset ? [] : Array.from(wateredSet).sort(),
           todayDate: todayKey,
           todayCount: savedTodayCount,
-          waterUsed: Number(savedAct.waterUsed || 0),
-          waterPoints: savedWaterPoints,
-          lastWateredDate: migratedLastWatered,
+          waterUsed: needsLocalReset ? 0 : Number(savedAct.waterUsed || 0),
+          waterPoints: needsLocalReset ? 0 : savedWaterPoints,
+          lastWateredDate: needsLocalReset ? "" : migratedLastWatered,
           todayWaterCount:
-            migratedLastWatered === todayKey ? Number(savedAct.todayWaterCount || 0) : 0,
+            needsLocalReset || migratedLastWatered !== todayKey
+              ? 0
+              : Number(savedAct.todayWaterCount || 0),
+          gardenResetVersion: GARDEN_RESET_VERSION,
         };
         setActivity(hydrated);
         localStorage.setItem("n1_study_activity", JSON.stringify(hydrated));
+        if (typeof window !== "undefined") {
+          const pre = new window.Image();
+          pre.src = getGardenImageSrc(hydrated.waterUsed);
+        }
       } else {
         setActivity({
           dates: [],
@@ -256,10 +267,17 @@ export default function N1MasterApp() {
           waterPoints: 0,
           lastWateredDate: "",
           todayWaterCount: 0,
+          gardenResetVersion: GARDEN_RESET_VERSION,
         });
+        if (typeof window !== "undefined") {
+          const pre = new window.Image();
+          pre.src = getGardenImageSrc(0);
+        }
       }
     } catch {
       // ignore malformed localStorage
+    } finally {
+      setActivityReady(true);
     }
   }, []);
 
@@ -1150,6 +1168,7 @@ export default function N1MasterApp() {
                 srsMap={srsMap}
                 masteredGrammar={masteredGrammar}
                 activity={activity}
+                activityReady={activityReady}
                 onWaterTree={handleWaterTree}
                 onJumpToLevel={(lv) => {
                   setGLevel(lv);
