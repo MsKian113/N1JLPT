@@ -1426,6 +1426,8 @@ export default function N1MasterApp() {
             activity={activity}
             activityReady={activityReady}
             onWaterTree={handleWaterTree}
+            onRateSrs={handleRateSrs}
+            onEditGrammar={(g) => setEditingGrammar(g)}
             onJumpToLevel={(lv) => {
               setGLevel(lv);
               setGGroup(0);

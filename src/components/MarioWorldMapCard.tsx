@@ -18,7 +18,7 @@ import {
   Swords,
 } from "lucide-react";
 import type { GrammarPoint, StarQuestionItem } from "@/lib/types";
-import { getLocalDateKey, type SrsCardState } from "@/lib/srs";
+import { getLocalDateKey, type SrsCardState, type SrsRating } from "@/lib/srs";
 import {
   STRICT_BOSS_ROUND_MIN,
   STRICT_BOSS_TOTAL_MIN,
@@ -66,6 +66,8 @@ interface Props {
   todayCount: number;
   dailyTarget: number;
   last7Days: DayBadge[];
+  onRateSrs: (grammarId: number, rating: SrsRating) => void;
+  onEditGrammar?: (grammar: GrammarPoint) => void;
   onStudyGroup: (lv: JlptLevel, groupId: number) => void;
   onJumpToLevel: (lv: JlptLevel) => void;
   onCompleteLesson: (level: JlptLevel, groupId: number) => void;
@@ -394,11 +396,14 @@ function BossFortressSvg({
 export default function MarioWorldMapCard({
   grammarPoints,
   starQuestions,
+  srsMap,
   strictState,
   streak,
   todayCount,
   dailyTarget,
   last7Days,
+  onRateSrs,
+  onEditGrammar,
   onCompleteLesson,
   onFinishStageQuiz,
   onFinishStagePractice,
@@ -1192,6 +1197,9 @@ export default function MarioWorldMapCard({
           strictState={strictState}
           allGrammarPoints={grammarPoints}
           allStarQuestions={starQuestions}
+          srsMap={srsMap}
+          onRateSrs={onRateSrs}
+          onEditGrammar={onEditGrammar}
           onClose={() => setPlayingNodeId(null)}
           onCompleteLesson={onCompleteLesson}
           onFinishStageQuiz={onFinishStageQuiz}

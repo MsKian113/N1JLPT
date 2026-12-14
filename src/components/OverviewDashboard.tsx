@@ -18,7 +18,7 @@ import {
   Target,
 } from "lucide-react";
 import type { GrammarPoint, StarQuestionItem } from "@/lib/types";
-import { getLocalDateKey, type SrsCardState } from "@/lib/srs";
+import { getLocalDateKey, type SrsCardState, type SrsRating } from "@/lib/srs";
 import type { JlptLevel, StrictGameState } from "@/lib/strict-mode";
 import MarioWorldMapCard from "./MarioWorldMapCard";
 
@@ -61,6 +61,8 @@ interface Props {
   activity: StudyActivity;
   activityReady?: boolean;
   onWaterTree: () => void;
+  onRateSrs: (grammarId: number, rating: SrsRating) => void;
+  onEditGrammar?: (grammar: GrammarPoint) => void;
   onJumpToLevel: (lv: "N3" | "N2" | "N1") => void;
   onStudyGroup?: (lv: "N3" | "N2" | "N1", groupId: number) => void;
   onCompleteLesson: (level: JlptLevel, groupId: number) => void;
@@ -491,6 +493,8 @@ export default function OverviewDashboard({
   activity,
   activityReady = true,
   onWaterTree,
+  onRateSrs,
+  onEditGrammar,
   onJumpToLevel,
   onStudyGroup,
   onCompleteLesson,
@@ -662,6 +666,8 @@ export default function OverviewDashboard({
         todayCount={activity.todayCount}
         dailyTarget={ACTIONS_PER_WATER}
         last7Days={last7Days}
+        onRateSrs={onRateSrs}
+        onEditGrammar={onEditGrammar}
         onStudyGroup={(lv, groupId) => {
           if (onStudyGroup) onStudyGroup(lv, groupId);
           else onJumpToLevel(lv);

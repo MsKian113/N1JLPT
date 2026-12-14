@@ -22,6 +22,8 @@ interface Props {
   onOpenDetail: (grammarId: number) => void;
   onEditGrammar?: (grammar: GrammarPoint) => void;
   initialGroupFilter?: number;
+  lockedGroupMode?: boolean;
+  onAllDone?: () => void;
 }
 
 export default function GrammarFlashcardSRS({
@@ -32,13 +34,15 @@ export default function GrammarFlashcardSRS({
   onOpenDetail,
   onEditGrammar,
   initialGroupFilter = 0,
+  lockedGroupMode = false,
+  onAllDone,
 }: Props) {
   const [groupFilter, setGroupFilter] = useState<number>(initialGroupFilter);
   useEffect(() => {
     setGroupFilter(initialGroupFilter);
   }, [initialGroupFilter]);
-  // Chuẩn Anki: mặc định bật "Đến hạn" để ưu tiên thẻ tới lịch ôn + thẻ mới
-  const [dueOnly, setDueOnly] = useState<boolean>(true);
+  // Chuẩn Anki: mặc định bật "Đến hạn" ở tab Ngữ pháp, còn trong ải Strict Mode ôn toàn bộ thẻ của nhóm
+  const [dueOnly, setDueOnly] = useState<boolean>(!lockedGroupMode);
   const [queue, setQueue] = useState<number[]>([]);
   const [revealed, setRevealed] = useState(false);
   const [showHint, setShowHint] = useState(false);
@@ -176,6 +180,9 @@ export default function GrammarFlashcardSRS({
         next.splice(insertAt, 0, currentCard.id);
         return next;
       }
+      if (rest.length === 0 && onAllDone) {
+        setTimeout(() => onAllDone(), 0);
+      }
       return rest;
     });
 
@@ -231,18 +238,24 @@ export default function GrammarFlashcardSRS({
       <div className="bg-white dark:bg-[#1e293b] p-3 rounded-xl border border-[#e2e8f0] dark:border-slate-700 space-y-2.5">
         {/* Hàng 1: Chọn nhóm + Nút Xáo trộn */}
         <div className="flex items-center gap-2">
-          <select
-            value={groupFilter}
-            onChange={(e) => setGroupFilter(Number(e.target.value))}
-            className="flex-1 min-w-0 px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-[#f8fafc] dark:bg-[#0b1120] border border-[#e2e8f0] dark:border-slate-700 text-slate-800 dark:text-slate-100"
-          >
-            <option value={0}>Tất cả ({grammarPoints.length} mẫu)</option>
-            {grammarGroups.map(([id, name]) => (
-              <option key={id} value={id}>
-                Nhóm {id}: {name}
-              </option>
-            ))}
-          </select>
+          {lockedGroupMode ? (
+            <div className="flex-1 min-w-0 text-xs font-extrabold text-[#004646] dark:text-teal-300 truncate">
+              {grammarGroups[0]?.[1] || "Ôn tập Flashcard"} ({grammarPoints.length} mẫu)
+            </div>
+          ) : (
+            <select
+              value={groupFilter}
+              onChange={(e) => setGroupFilter(Number(e.target.value))}
+              className="flex-1 min-w-0 px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-[#f8fafc] dark:bg-[#0b1120] border border-[#e2e8f0] dark:border-slate-700 text-slate-800 dark:text-slate-100"
+            >
+              <option value={0}>Tất cả ({grammarPoints.length} mẫu)</option>
+              {grammarGroups.map(([id, name]) => (
+                <option key={id} value={id}>
+                  Nhóm {id}: {name}
+                </option>
+              ))}
+            </select>
+          )}
 
           <button
             onClick={() => buildQueue(true)}
