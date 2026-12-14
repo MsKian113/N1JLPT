@@ -88,6 +88,7 @@ export default function N1MasterApp() {
 
   const [dark, setDark] = useState(false);
   const [loading, setLoading] = useState(true);
+  const [practiceReady, setPracticeReady] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [data, setData] = useState<AppDataPayload | null>(null);
 
@@ -644,7 +645,33 @@ export default function N1MasterApp() {
       } catch {
         // ignore storage quota
       }
-      setData(applyOverridesToPayload(rawPayload, mergedOverrides));
+      setData((prev) => (prev ? applyOverridesToPayload(prev, mergedOverrides) : applyOverridesToPayload(rawPayload, mergedOverrides)));
+    } catch {
+      // ignore offline
+    }
+  };
+
+  const loadPracticeBackground = async () => {
+    try {
+      const pRes = await fetch("/api/data/practice?v=20260414", { cache: "force-cache" });
+      if (!pRes.ok) return;
+      const pJson = (await pRes.json()) as Pick<
+        AppDataPayload,
+        "starQuestions" | "grammarQuiz" | "readingPassages" | "tapReadings" | "vocabQuiz"
+      >;
+      setData((prev) =>
+        prev
+          ? {
+              ...prev,
+              starQuestions: pJson.starQuestions || [],
+              grammarQuiz: pJson.grammarQuiz || [],
+              readingPassages: pJson.readingPassages || [],
+              tapReadings: pJson.tapReadings || [],
+              vocabQuiz: pJson.vocabQuiz || [],
+            }
+          : prev
+      );
+      setPracticeReady(true);
     } catch {
       // ignore offline
     }
@@ -654,9 +681,21 @@ export default function N1MasterApp() {
     setLoading(true);
     setError(null);
     try {
-      const dataRes = await fetch("/api/data?v=20260410e", { cache: "force-cache" });
-      if (!dataRes.ok) throw new Error("Không tải được dữ liệu từ API");
-      const rawPayload: AppDataPayload = await dataRes.json();
+      const coreRes = await fetch("/api/data/core?v=20260414", { cache: "force-cache" });
+      if (!coreRes.ok) throw new Error("Không tải được dữ liệu từ API");
+      const coreJson = (await coreRes.json()) as Pick<
+        AppDataPayload,
+        "storageMode" | "grammarPoints"
+      >;
+      const rawPayload: AppDataPayload = {
+        storageMode: coreJson.storageMode,
+        grammarPoints: coreJson.grammarPoints || [],
+        starQuestions: [],
+        grammarQuiz: [],
+        readingPassages: [],
+        tapReadings: [],
+        vocabQuiz: [],
+      };
 
       const localOverrides: Record<number, Partial<GrammarPoint>> = {};
       try {
@@ -676,7 +715,8 @@ export default function N1MasterApp() {
       setData(applyOverridesToPayload(rawPayload, localOverrides));
       setLoading(false);
 
-      // Đồng bộ nền với Neon DB (không chặn màn hình Tổng quan)
+      // Tải nền bộ đề luyện tập + đồng bộ Neon DB (không chặn màn hình Tổng quan)
+      void loadPracticeBackground();
       void syncOverridesBackground(rawPayload, localOverrides);
       void syncProgressBackground(activeUserKey);
     } catch (err) {
@@ -1149,46 +1189,47 @@ export default function N1MasterApp() {
       </header>
 
       <main className="max-w-[1140px] mx-auto px-3 sm:px-4 pt-4 sm:pt-6">
-        {loading && (
-          <div className="p-10 text-center text-[#667279]">Đang tải dữ liệu...</div>
-        )}
-
         {error && (
-          <div className="p-4 rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800 text-rose-700 dark:text-rose-300 text-sm">
+          <div className="mb-3 p-4 rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800 text-rose-700 dark:text-rose-300 text-sm">
             {error}
           </div>
         )}
 
+        {/* ==================== PILLAR 0: BẢNG TỔNG QUAN & CÂY HỌC TẬP (hiện ngay lập tức) ==================== */}
+        {pillar === "overview" && (
+          <OverviewDashboard
+            grammarPoints={data?.grammarPoints ?? []}
+            srsMap={srsMap}
+            masteredGrammar={masteredGrammar}
+            activity={activity}
+            activityReady={activityReady}
+            onWaterTree={handleWaterTree}
+            onJumpToLevel={(lv) => {
+              setGLevel(lv);
+              setGGroup(0);
+              setActiveGrammarId(null);
+              setLearnSub("flashcard");
+              setPillar("learn");
+            }}
+            onStudyGroup={(lv, groupId) => {
+              setGLevel(lv);
+              setGGroup(groupId);
+              setActiveGrammarId(null);
+              setLearnSub("flashcard");
+              setPillar("learn");
+            }}
+            focusActive={focusActive}
+            onStartFocus={startFocusMode}
+            onStopFocus={() => setFocusActive(false)}
+          />
+        )}
+
+        {loading && pillar !== "overview" && (
+          <div className="p-10 text-center text-[#667279]">Đang tải dữ liệu...</div>
+        )}
+
         {!loading && data && (
           <>
-            {/* ==================== PILLAR 0: BẢNG TỔNG QUAN & CÂY HỌC TẬP ==================== */}
-            {pillar === "overview" && (
-              <OverviewDashboard
-                grammarPoints={data.grammarPoints}
-                srsMap={srsMap}
-                masteredGrammar={masteredGrammar}
-                activity={activity}
-                activityReady={activityReady}
-                onWaterTree={handleWaterTree}
-                onJumpToLevel={(lv) => {
-                  setGLevel(lv);
-                  setGGroup(0);
-                  setActiveGrammarId(null);
-                  setLearnSub("flashcard");
-                  setPillar("learn");
-                }}
-                onStudyGroup={(lv, groupId) => {
-                  setGLevel(lv);
-                  setGGroup(groupId);
-                  setActiveGrammarId(null);
-                  setLearnSub("flashcard");
-                  setPillar("learn");
-                }}
-                focusActive={focusActive}
-                onStartFocus={startFocusMode}
-                onStopFocus={() => setFocusActive(false)}
-              />
-            )}
             {/* ==================== PILLAR 1: HỌC NGỮ PHÁP (130 MẪU) ==================== */}
             {pillar === "learn" && (
               <section className="space-y-3.5">
@@ -1409,7 +1450,10 @@ export default function N1MasterApp() {
             )}
 
             {/* ==================== PILLAR 2: TRUNG TÂM LUYỆN TẬP (CẤU TRÚC ĐỀ THI JLPT THẬT) ==================== */}
-            {pillar === "practice" && (
+            {pillar === "practice" && !practiceReady && (
+              <div className="p-10 text-center text-[#667279]">Đang tải bộ đề luyện tập...</div>
+            )}
+            {pillar === "practice" && practiceReady && (
               <section className="space-y-6">
                 {practiceMode === "hub" ? (
                   <>
