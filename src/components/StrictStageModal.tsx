@@ -160,6 +160,7 @@ export default function StrictStageModal({
     return "lesson";
   });
 
+  const [flashcardKey, setFlashcardKey] = useState(0);
   // Step 1 uses the exact GrammarFlashcardSRS component from the Grammar tab.
   void ChevronLeft;
   void ChevronRight;
@@ -401,20 +402,16 @@ export default function StrictStageModal({
         </div>
 
         {/* Prompt box */}
-        <div className="rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-700 p-4 space-y-1.5">
-          <div className="text-[11px] font-extrabold uppercase tracking-wide text-teal-700 dark:text-teal-300">
-            {cur.promptType === "book_mcq"
-              ? "Chọn đáp án đúng nhất điền vào chỗ trống （　）:"
-              : cur.promptType === "cloze"
-              ? "Chọn mẫu ngữ pháp điền vào chỗ trống:"
-              : "Chọn ý nghĩa đúng của mẫu ngữ pháp:"}
+        <div className="rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-700 p-3.5 space-y-1.5">
+          <div className="text-[11px] font-extrabold text-teal-700 dark:text-teal-300">
+            {cur.promptType === "meaning" ? "Chọn nghĩa đúng:" : "Chọn đáp án đúng:"}
           </div>
-          <div className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white leading-relaxed">
+          <div className="text-base font-extrabold text-slate-900 dark:text-white leading-relaxed">
             <RubyText text={cur.promptMain} />
           </div>
           {cur.promptSub && (
             <div className="text-xs text-slate-600 dark:text-slate-300">
-              {cur.promptType === "cloze" ? `Nghĩa: ${cur.promptSub}` : `Cấu trúc: ${cur.promptSub}`}
+              {cur.promptType === "cloze" ? cur.promptSub : cur.promptSub}
             </div>
           )}
         </div>
@@ -441,7 +438,7 @@ export default function StrictStageModal({
                 type="button"
                 disabled={answered}
                 onClick={() => handleSelectMcq(idx)}
-                className={`w-full text-left px-3.5 py-3 rounded-xl border-2 text-sm font-bold transition cursor-pointer flex items-center gap-2.5 ${cls}`}
+                className={`w-full text-left px-3.5 py-2.5 rounded-xl border-2 text-sm font-bold transition cursor-pointer flex items-center gap-2.5 ${cls}`}
               >
                 <span className="w-6 h-6 rounded-full bg-slate-100 dark:bg-slate-800 text-xs font-black flex items-center justify-center shrink-0">
                   {idx + 1}
@@ -464,16 +461,16 @@ export default function StrictStageModal({
             <div className="font-extrabold flex items-center gap-1.5 text-sm">
               {isCorrect ? (
                 <>
-                  <CheckCircle2 className="w-4 h-4 text-emerald-600" />
+                  <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
                   <span className="text-emerald-700 dark:text-emerald-300">
-                    Chính xác! (Đáp án: {cur.pattern})
+                    Đúng · {cur.pattern}
                   </span>
                 </>
               ) : (
                 <>
-                  <XCircle className="w-4 h-4 text-rose-600" />
+                  <XCircle className="w-4 h-4 text-rose-600 shrink-0" />
                   <span className="text-rose-700 dark:text-rose-300">
-                    Chưa đúng — Đáp án đúng: {cur.pattern}
+                    Sai · Đáp án: {cur.pattern}
                   </span>
                 </>
               )}
@@ -800,34 +797,32 @@ export default function StrictStageModal({
   const practicePassed = (stageProg?.practiceBestPct || 0) >= STRICT_PASS_STAGE_PCT;
 
   return (
-    <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-2 sm:p-4">
-      <div className="w-full max-w-[740px] max-h-[92vh] rounded-2xl bg-white dark:bg-[#111c20] border border-slate-200 dark:border-slate-700 shadow-2xl flex flex-col overflow-hidden">
+    <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-start sm:items-center justify-center p-2 pt-3 sm:p-4">
+      <div className="w-full max-w-[740px] max-h-[88dvh] rounded-2xl bg-white dark:bg-[#111c20] border border-slate-200 dark:border-slate-700 shadow-2xl flex flex-col overflow-hidden">
         {/* HEADER */}
         <div
-          className={`px-4 py-3 text-white flex items-center justify-between gap-2 ${
+          className={`px-3.5 py-2.5 text-white flex items-center justify-between gap-2 shrink-0 ${
             node.kind === "boss"
               ? "bg-gradient-to-r from-purple-700 via-rose-700 to-amber-600"
               : "bg-gradient-to-r from-[#004646] to-[#0f766e]"
           }`}
         >
           <div className="min-w-0">
-            <div className="flex items-center gap-1.5 text-[11px] font-black uppercase tracking-wider text-amber-300">
+            <div className="flex items-center gap-1.5 text-[11px] font-black uppercase tracking-wide text-amber-300">
               {node.kind === "boss" ? (
                 <>
-                  <Crown className="w-3.5 h-3.5" />
-                  <span>{node.bossTitle}</span>
+                  <Crown className="w-3.5 h-3.5 shrink-0" />
+                  <span className="truncate">{node.bossTitle}</span>
                 </>
               ) : (
-                <>
-                  <span>
-                    STRICT MODE · {level} · Ải {node.stageNum} (Tuần {node.weekNum})
-                  </span>
-                </>
+                <span>
+                  {level} · Ải {node.stageNum} (Tuần {node.weekNum})
+                </span>
               )}
             </div>
-            <div className="text-sm sm:text-base font-extrabold truncate">
+            <div className="text-sm font-extrabold truncate">
               {node.kind === "boss"
-                ? `Thắng khi đạt ≥ ${STRICT_BOSS_TOTAL_MIN}/20 & mỗi vòng ≥ ${STRICT_BOSS_ROUND_MIN}/10`
+                ? `Đạt ≥ ${STRICT_BOSS_TOTAL_MIN}/20 · mỗi vòng ≥ ${STRICT_BOSS_ROUND_MIN}/10`
                 : node.groupName}
             </div>
           </div>
@@ -841,13 +836,16 @@ export default function StrictStageModal({
           </button>
         </div>
 
-        {/* STAGE 3-STEP BAR */}
+        {/* STAGE 3-STEP BAR (short crisp labels — never wrap or truncate) */}
         {node.kind === "stage" && stageProg && (
-          <div className="px-3 py-2 bg-slate-50 dark:bg-[#0b1215] border-b border-slate-200 dark:border-slate-800 grid grid-cols-3 gap-1.5">
+          <div className="px-2.5 py-2 bg-slate-50 dark:bg-[#0b1215] border-b border-slate-200 dark:border-slate-800 grid grid-cols-3 gap-1.5 shrink-0">
             <button
               type="button"
-              onClick={() => setStageTab("lesson")}
-              className={`px-2 py-2 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1.5 border transition cursor-pointer ${
+              onClick={() => {
+                setStageTab("lesson");
+                setFlashcardKey((k) => k + 1);
+              }}
+              className={`px-2 py-2 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1 border transition cursor-pointer whitespace-nowrap ${
                 stageTab === "lesson"
                   ? "bg-[#004646] text-white border-[#004646]"
                   : stageProg.lessonCompleted
@@ -855,8 +853,8 @@ export default function StrictStageModal({
                   : "bg-white dark:bg-slate-900 text-slate-600 border-slate-200 dark:border-slate-700"
               }`}
             >
-              <BookOpen className="w-3.5 h-3.5" />
-              <span className="truncate">1. Ôn Flashcard</span>
+              <BookOpen className="w-3.5 h-3.5 shrink-0" />
+              <span>1. Thẻ</span>
               {stageProg.lessonCompleted && <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />}
             </button>
 
@@ -867,7 +865,7 @@ export default function StrictStageModal({
                 setStageTab("quiz");
                 resetQuiz();
               }}
-              className={`px-2 py-2 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1.5 border transition ${
+              className={`px-2 py-2 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1 border transition whitespace-nowrap ${
                 !stageProg.lessonCompleted
                   ? "bg-slate-100 dark:bg-slate-900 text-slate-400 border-slate-200 dark:border-slate-800 cursor-not-allowed"
                   : stageTab === "quiz"
@@ -878,13 +876,11 @@ export default function StrictStageModal({
               }`}
             >
               {!stageProg.lessonCompleted ? (
-                <Lock className="w-3.5 h-3.5" />
+                <Lock className="w-3.5 h-3.5 shrink-0" />
               ) : (
-                <Sparkles className="w-3.5 h-3.5" />
+                <Sparkles className="w-3.5 h-3.5 shrink-0" />
               )}
-              <span className="truncate">
-                2. Kiểm tra ({stageProg.quizBestPct}%)
-              </span>
+              <span>2. Quiz{stageProg.quizBestPct > 0 ? ` ${stageProg.quizBestPct}%` : ""}</span>
             </button>
 
             <button
@@ -894,7 +890,7 @@ export default function StrictStageModal({
                 setStageTab("practice");
                 resetStar();
               }}
-              className={`px-2 py-2 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1.5 border transition ${
+              className={`px-2 py-2 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1 border transition whitespace-nowrap ${
                 !stageProg.lessonCompleted
                   ? "bg-slate-100 dark:bg-slate-900 text-slate-400 border-slate-200 dark:border-slate-800 cursor-not-allowed"
                   : stageTab === "practice"
@@ -905,37 +901,36 @@ export default function StrictStageModal({
               }`}
             >
               {!stageProg.lessonCompleted ? (
-                <Lock className="w-3.5 h-3.5" />
+                <Lock className="w-3.5 h-3.5 shrink-0" />
               ) : (
-                <Swords className="w-3.5 h-3.5" />
+                <Swords className="w-3.5 h-3.5 shrink-0" />
               )}
-              <span className="truncate">
-                3. Giải Sao ({stageProg.practiceBestPct}%)
-              </span>
+              <span>3. Sao ★{stageProg.practiceBestPct > 0 ? ` ${stageProg.practiceBestPct}%` : ""}</span>
             </button>
           </div>
         )}
 
         {/* BOSS ROUND INDICATOR */}
         {node.kind === "boss" && !bossProg?.reviewRequired && (
-          <div className="px-4 py-2 bg-slate-900 text-white flex items-center justify-between text-xs font-extrabold">
+          <div className="px-4 py-2 bg-slate-900 text-white flex items-center justify-between text-xs font-extrabold shrink-0">
             <span className={bossPhase === "round1" ? "text-amber-300" : "text-emerald-400"}>
-              Vòng 1 · Ngữ pháp tuần: {qScore}/10
+              V1 Ngữ pháp: {qScore}/10
             </span>
             <span className={bossPhase === "round2" ? "text-amber-300" : bossPhase === "result" ? "text-emerald-400" : "text-slate-400"}>
-              Vòng 2 · Giải Sao ★: {sScore}/10
+              V2 Giải Sao ★: {sScore}/10
             </span>
           </div>
         )}
 
         {/* BODY */}
-        <div className="p-4 sm:p-5 overflow-y-auto flex-1">
+        <div className="p-3.5 sm:p-5 overflow-y-auto flex-1">
           {isReviewBlocked ? (
             renderMandatoryReview()
           ) : node.kind === "stage" && stageTab === "lesson" ? (
             /* ========== STEP 1: ORIGINAL GRAMMAR FLASHCARD SRS ========== */
             <div className="space-y-4">
               <GrammarFlashcardSRS
+                key={flashcardKey}
                 grammarPoints={targetPoints}
                 grammarGroups={[[node.groupId || 1, node.groupName || `Nhóm ${node.groupId || 1}`]]}
                 srsMap={srsMap}
@@ -957,9 +952,9 @@ export default function StrictStageModal({
                       setStageTab("quiz");
                       resetQuiz();
                     }}
-                    className="w-full py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white text-sm font-extrabold shadow-sm cursor-pointer"
+                    className="w-full py-2.5 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white text-sm font-extrabold shadow-sm cursor-pointer"
                   >
-                    ✓ Đã hoàn thành Flashcard → Sang Bước 2: Kiểm tra &amp; Giải Sao ★
+                    Sang Bước 2: Quiz →
                   </button>
                 </div>
               )}

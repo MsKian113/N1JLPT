@@ -50,11 +50,12 @@ export default function GrammarFlashcardSRS({
   const [sessionLearning, setSessionLearning] = useState<Set<number>>(new Set());
   const [toastMsg, setToastMsg] = useState("");
 
-  const buildQueue = (shuffle = false) => {
+  const buildQueue = (shuffle = false, forceAll = false) => {
     const now = Date.now();
+    const useDueFilter = forceAll ? false : dueOnly;
     const filtered = grammarPoints.filter((g) => {
       if (groupFilter !== 0 && g.group_id !== groupFilter) return false;
-      if (dueOnly) {
+      if (useDueFilter) {
         const st = srsMap[g.id];
         // Giữ thẻ mới (!st || reps === 0) hoặc thẻ đã đến hạn (dueAt <= now)
         if (st && st.reps > 0 && st.dueAt > now) return false;
@@ -300,27 +301,27 @@ export default function GrammarFlashcardSRS({
 
       {/* Main Flashcard Stage with Stacked-Card Illusion */}
       {!currentCard ? (
-        <div className="rounded-[20px] bg-white dark:bg-[#1e293b] border border-[#e2e8f0] dark:border-slate-700 p-10 text-center space-y-4 shadow-sm">
-          <div className="text-3xl">🎉</div>
-          <h3 className="text-lg font-extrabold text-[#0d5c56] dark:text-teal-300">
-            Hoàn thành lịch ôn SRS hôm nay!
+        <div className="rounded-[20px] bg-white dark:bg-[#1e293b] border border-[#e2e8f0] dark:border-slate-700 p-6 text-center space-y-3 shadow-sm">
+          <div className="text-2xl">🎉</div>
+          <h3 className="text-base font-extrabold text-[#0d5c56] dark:text-teal-300">
+            Đã ôn xong toàn bộ thẻ!
           </h3>
-          <p className="text-sm text-[#64748b] dark:text-slate-400">
-            {stats.nearestFutureDue
-              ? `Thẻ tiếp theo sẽ đến hạn ôn lại sau ${formatDurationVi(
-                  Math.max(60_000, stats.nearestFutureDue - Date.now())
-                )}.`
-              : "Bạn đã ôn hết tất cả thẻ đến hạn trong bộ lọc hiện tại."}
-          </p>
-          <div className="flex justify-center gap-2.5 pt-1">
+          {!lockedGroupMode && stats.nearestFutureDue && (
+            <p className="text-xs text-[#64748b] dark:text-slate-400">
+              Lượt ôn tiếp theo sau{" "}
+              {formatDurationVi(Math.max(60_000, stats.nearestFutureDue - Date.now()))}.
+            </p>
+          )}
+          <div className="flex justify-center gap-2 pt-1">
             <button
+              type="button"
               onClick={() => {
                 setDueOnly(false);
-                buildQueue(false);
+                buildQueue(false, true);
               }}
               className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-[#0f766e] hover:bg-[#0d5c56] text-white cursor-pointer transition"
             >
-              <RotateCcw className="w-3.5 h-3.5" /> Ôn trước hạn (tất cả)
+              <RotateCcw className="w-3.5 h-3.5" /> Học lại Flashcard
             </button>
           </div>
         </div>

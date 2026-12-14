@@ -608,9 +608,9 @@ export default function MarioWorldMapCard({
     <>
       <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#cbd5e1] dark:border-slate-800 shadow-sm overflow-hidden">
         {/* TOP GAME HUD HEADER */}
-        <div className="px-3.5 sm:px-4 py-3 bg-gradient-to-r from-[#004646] via-[#0f5c5c] to-[#0d6e6e] text-white flex flex-wrap items-center justify-between gap-2">
-          {/* World Switcher with Strict Lock icons */}
-          <div className="flex items-center gap-1.5 flex-wrap">
+        <div className="px-3 sm:px-4 py-2.5 bg-gradient-to-r from-[#004646] via-[#0f5c5c] to-[#0d6e6e] text-white flex flex-wrap items-center justify-between gap-2">
+          {/* World Switcher */}
+          <div className="flex items-center gap-1.5">
             {(["N3", "N2", "N1"] as const).map((lv) => {
               const wt = WORLD_THEMES[lv];
               const active = activeLv === lv;
@@ -620,9 +620,9 @@ export default function MarioWorldMapCard({
                   key={lv}
                   type="button"
                   onClick={() => setActiveLv(lv)}
-                  className={`px-2.5 py-1 rounded-xl text-xs font-extrabold transition cursor-pointer flex items-center gap-1 ${
+                  className={`px-2.5 py-1 rounded-xl text-xs font-extrabold transition cursor-pointer flex items-center gap-1 whitespace-nowrap ${
                     active
-                      ? "bg-amber-400 text-slate-950 shadow-sm scale-[1.02]"
+                      ? "bg-amber-400 text-slate-950 shadow-sm"
                       : unlocked
                       ? "bg-white/15 hover:bg-white/25 text-white"
                       : "bg-black/25 text-white/65 hover:bg-black/35"
@@ -634,29 +634,27 @@ export default function MarioWorldMapCard({
                 </button>
               );
             })}
-            <span className="px-2 py-0.5 rounded-md bg-rose-500/90 text-[10px] font-black uppercase tracking-wider">
-              STRICT MODE
-            </span>
           </div>
 
           {/* Game HUD Counters */}
-          <div className="flex items-center gap-1.5 sm:gap-2 flex-wrap text-xs font-extrabold">
-            <span className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-black/25 text-amber-300" title="Chuỗi ngày liên tiếp">
+          <div className="flex items-center gap-1.5 text-xs font-extrabold">
+            <span className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-black/25 text-amber-300 whitespace-nowrap" title="Chuỗi ngày liên tiếp">
               <Flame className="w-3.5 h-3.5 text-orange-400" />
               {streak}d
             </span>
-            <span className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-black/25 text-emerald-300" title="Lượt học hôm nay">
+            <span className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-black/25 text-emerald-300 whitespace-nowrap" title="Lượt học hôm nay">
               <Star className="w-3.5 h-3.5 text-yellow-300" />
               {todayCount}/{dailyTarget}
             </span>
-            <span className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-black/25 text-white" title="Ải & Boss đã vượt qua">
+            <span className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-black/25 text-white whitespace-nowrap" title="Ải & Boss đã vượt qua">
               <Flag className="w-3.5 h-3.5 text-rose-300" />
               {clearedStages}/{stageNodes.length} · 👑 {clearedBosses}/{bossNodes.length}
             </span>
             <button
               type="button"
               onClick={() => setEditing((v) => !v)}
-              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/15 hover:bg-white/25 text-white text-[11px] font-bold transition cursor-pointer"
+              className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-white/15 hover:bg-white/25 text-white text-[11px] font-bold transition cursor-pointer whitespace-nowrap"
+              title="Chỉnh lộ trình"
             >
               <Pencil className="w-3 h-3" />
               <span className="hidden sm:inline">Lộ trình</span>
@@ -666,43 +664,43 @@ export default function MarioWorldMapCard({
 
         {/* LOCKED WORLD NOTICE */}
         {!worldUnlockedMap[activeLv] && (
-          <div className="px-4 py-2.5 bg-slate-900 text-amber-300 text-xs font-bold flex items-center gap-2">
-            <Lock className="w-4 h-4 shrink-0" />
+          <div className="px-3.5 py-2 bg-slate-900 text-amber-300 text-xs font-bold flex items-center gap-2">
+            <Lock className="w-3.5 h-3.5 shrink-0" />
             <span>
               {activeLv === "N2"
-                ? "World 2 · N2 đang khóa — Hãy vượt qua Final Boss của World 1 · N3 để mở khóa!"
-                : "World 3 · N1 đang khóa — Hãy vượt qua Final Boss của World 2 · N2 để mở khóa!"}
+                ? "Thắng Final Boss N3 để mở World 2."
+                : "Thắng Final Boss N2 để mở World 3."}
             </span>
           </div>
         )}
 
-        {/* INLINE EDIT ROADMAP PANEL */}
+        {/* INLINE EDIT ROADMAP PANEL (compact, no overlap on iOS) */}
         {editing && (
-          <div className="p-3.5 bg-teal-50/70 dark:bg-slate-900/80 border-b border-teal-200 dark:border-slate-700 space-y-3">
-            <div className="flex items-center justify-between">
-              <span className="text-xs font-extrabold text-[#004646] dark:text-teal-300">
-                ⚙️ Chỉnh lộ trình {totalWeeks} tuần (mỗi tuần kết thúc bằng 1 Boss Chủ Nhật 🏰)
+          <div className="p-3 bg-teal-50/70 dark:bg-slate-900/80 border-b border-teal-200 dark:border-slate-700 space-y-2.5">
+            <div className="flex items-center justify-between gap-2">
+              <span className="text-xs font-extrabold text-[#004646] dark:text-teal-300 whitespace-nowrap">
+                Lộ trình {totalWeeks} tuần
               </span>
               <button
                 type="button"
                 onClick={resetConfig}
-                className="inline-flex items-center gap-1 text-[11px] font-bold text-[#64748b] hover:text-rose-600 cursor-pointer"
+                className="inline-flex items-center gap-1 text-[11px] font-bold text-[#64748b] hover:text-rose-600 cursor-pointer whitespace-nowrap"
               >
                 <RotateCcw className="w-3 h-3" />
-                Mặc định (2-3-5 tuần)
+                Mặc định
               </button>
             </div>
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-              <label className="space-y-1">
+            <div className="grid grid-cols-3 sm:grid-cols-4 gap-2">
+              <label className="col-span-3 sm:col-span-1 space-y-1 min-w-0">
                 <span className="text-[11px] font-bold text-[#64748b] dark:text-slate-400">Ngày bắt đầu</span>
                 <input
                   type="date"
                   value={draft.startDate}
                   onChange={(e) => setDraft({ ...draft, startDate: e.target.value })}
-                  className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0b1215] text-xs font-semibold"
+                  className="w-full min-w-0 px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0b1215] text-xs font-semibold"
                 />
               </label>
-              <label className="space-y-1">
+              <label className="space-y-1 min-w-0">
                 <span className="text-[11px] font-bold text-[#64748b] dark:text-slate-400">N3 (tuần)</span>
                 <input
                   type="number"
@@ -710,10 +708,10 @@ export default function MarioWorldMapCard({
                   max={12}
                   value={draft.weeksN3}
                   onChange={(e) => setDraft({ ...draft, weeksN3: Number(e.target.value) })}
-                  className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0b1215] text-xs font-bold"
+                  className="w-full min-w-0 px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0b1215] text-xs font-bold"
                 />
               </label>
-              <label className="space-y-1">
+              <label className="space-y-1 min-w-0">
                 <span className="text-[11px] font-bold text-[#64748b] dark:text-slate-400">N2 (tuần)</span>
                 <input
                   type="number"
@@ -721,10 +719,10 @@ export default function MarioWorldMapCard({
                   max={16}
                   value={draft.weeksN2}
                   onChange={(e) => setDraft({ ...draft, weeksN2: Number(e.target.value) })}
-                  className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0b1215] text-xs font-bold"
+                  className="w-full min-w-0 px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0b1215] text-xs font-bold"
                 />
               </label>
-              <label className="space-y-1">
+              <label className="space-y-1 min-w-0">
                 <span className="text-[11px] font-bold text-[#64748b] dark:text-slate-400">N1 (tuần)</span>
                 <input
                   type="number"
@@ -732,30 +730,25 @@ export default function MarioWorldMapCard({
                   max={20}
                   value={draft.weeksN1}
                   onChange={(e) => setDraft({ ...draft, weeksN1: Number(e.target.value) })}
-                  className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0b1215] text-xs font-bold"
+                  className="w-full min-w-0 px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-[#0b1215] text-xs font-bold"
                 />
               </label>
             </div>
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <span className="text-[11px] text-slate-500">
-                * Chủ nhật là mốc mục tiêu linh hoạt — cứ qua đủ các ải trong tuần là mở Boss ngay!
-              </span>
-              <div className="flex items-center gap-2">
-                <button
-                  type="button"
-                  onClick={() => setEditing(false)}
-                  className="px-3 py-1.5 rounded-lg text-xs font-bold text-[#64748b] hover:bg-slate-200/70 dark:hover:bg-slate-800 cursor-pointer"
-                >
-                  Hủy
-                </button>
-                <button
-                  type="button"
-                  onClick={saveConfig}
-                  className="px-3.5 py-1.5 rounded-lg bg-[#004646] hover:bg-[#005f5f] text-white text-xs font-extrabold cursor-pointer"
-                >
-                  Lưu lộ trình
-                </button>
-              </div>
+            <div className="flex items-center justify-end gap-2">
+              <button
+                type="button"
+                onClick={() => setEditing(false)}
+                className="px-3 py-1.5 rounded-lg text-xs font-bold text-[#64748b] hover:bg-slate-200/70 dark:hover:bg-slate-800 cursor-pointer"
+              >
+                Hủy
+              </button>
+              <button
+                type="button"
+                onClick={saveConfig}
+                className="px-3.5 py-1.5 rounded-lg bg-[#004646] hover:bg-[#005f5f] text-white text-xs font-extrabold cursor-pointer"
+              >
+                Lưu
+              </button>
             </div>
           </div>
         )}
@@ -771,7 +764,7 @@ export default function MarioWorldMapCard({
               viewBox={`0 0 ${mapLayout.width} ${mapLayout.height}`}
               className="w-full h-auto block select-none min-w-[320px]"
               role="img"
-              aria-label={`Bản đồ Strict Mode ${theme.title}`}
+              aria-label={`Bản đồ ${theme.title}`}
             >
               <defs>
                 <linearGradient id={`ocean-${activeLv}`} x1="0" y1="0" x2="0" y2="1">
@@ -816,14 +809,6 @@ export default function MarioWorldMapCard({
                 stroke="rgba(255,255,255,0.45)"
                 strokeWidth="2"
               />
-
-              {/* World Banner */}
-              <g transform="translate(46, 12)">
-                <rect x="0" y="0" width="246" height="24" rx="12" fill="rgba(15, 23, 42, 0.8)" />
-                <text x="12" y="16" fill="#fde047" fontSize="11.5" fontWeight="900">
-                  WORLD {theme.worldNum} · {theme.title.toUpperCase()}
-                </text>
-              </g>
 
               {/* Background Hills */}
               <path d="M 55 82 Q 80 42 105 82 Z" fill={theme.hill1} opacity="0.35" />
@@ -972,13 +957,13 @@ export default function MarioWorldMapCard({
           )}
         </div>
 
-        {/* STRICT ACTION BAR FOR SELECTED NODE */}
+        {/* COMPACT ACTION BAR FOR SELECTED NODE */}
         {selectedNode && (
-          <div className="px-3.5 sm:px-4 py-3 bg-gradient-to-r from-amber-50/90 via-white to-emerald-50/70 dark:from-slate-900 dark:via-[#111c20] dark:to-teal-950/30 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+          <div className="px-3.5 py-2.5 bg-gradient-to-r from-amber-50/90 via-white to-emerald-50/70 dark:from-slate-900 dark:via-[#111c20] dark:to-teal-950/30 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div className="min-w-0">
               <div className="flex items-center gap-1.5 flex-wrap">
                 <span
-                  className={`px-2 py-0.5 rounded-md text-[10.5px] font-black uppercase tracking-wide ${
+                  className={`px-2 py-0.5 rounded-md text-[10.5px] font-black uppercase tracking-wide whitespace-nowrap ${
                     selectedNode.kind === "boss"
                       ? "bg-purple-700 text-amber-300"
                       : selectedNode.status === "LOCKED"
@@ -988,54 +973,48 @@ export default function MarioWorldMapCard({
                 >
                   {selectedNode.kind === "boss"
                     ? selectedNode.isFinalBoss
-                      ? `FINAL BOSS · ${activeLv}`
-                      : `BOSS TUẦN ${selectedNode.weekNum}`
-                    : `Ải ${selectedNode.stageNum} · Tuần ${selectedNode.weekNum}`}
+                      ? `FINAL · ${activeLv}`
+                      : `BOSS W${selectedNode.weekNum}`
+                    : `Ải ${selectedNode.stageNum}`}
                 </span>
 
                 {selectedNode.status === "CLEARED" && (
-                  <span className="inline-flex items-center gap-0.5 text-[11px] font-extrabold text-emerald-600">
-                    <CheckCircle2 className="w-3.5 h-3.5" /> CLEARED
-                  </span>
-                )}
-                {selectedNode.status === "LOCKED" && (
-                  <span className="inline-flex items-center gap-0.5 text-[11px] font-extrabold text-slate-500">
-                    <Lock className="w-3.5 h-3.5" /> Đang khóa
+                  <span className="inline-flex items-center gap-0.5 text-[11px] font-extrabold text-emerald-600 whitespace-nowrap">
+                    <CheckCircle2 className="w-3.5 h-3.5" /> Đã qua
                   </span>
                 )}
                 {selectedNode.status === "REVIEW_REQUIRED" && (
-                  <span className="inline-flex items-center gap-0.5 text-[11px] font-extrabold text-amber-700">
-                    <ShieldAlert className="w-3.5 h-3.5" /> Cần ôn câu sai
+                  <span className="inline-flex items-center gap-0.5 text-[11px] font-extrabold text-amber-700 whitespace-nowrap">
+                    <ShieldAlert className="w-3.5 h-3.5" /> Ôn câu sai
                   </span>
                 )}
 
                 {selectedNode.kind === "stage" && selectedNode.stageProgress && (
-                  <span className="text-[11px] font-bold text-slate-600 dark:text-slate-300">
-                    Bài học: {selectedNode.stageProgress.lessonCompleted ? "✓" : "○"} · Kiểm tra:{" "}
-                    {selectedNode.stageProgress.quizBestPct}% · Giải Sao ★:{" "}
+                  <span className="text-[11px] font-bold text-slate-600 dark:text-slate-300 whitespace-nowrap">
+                    Thẻ {selectedNode.stageProgress.lessonCompleted ? "✓" : "○"} · Quiz{" "}
+                    {selectedNode.stageProgress.quizBestPct}% · ★{" "}
                     {selectedNode.stageProgress.practiceBestPct}%
                   </span>
                 )}
 
                 {selectedNode.kind === "boss" && selectedNode.bossProgress && (
-                  <span className="text-[11px] font-bold text-slate-600 dark:text-slate-300">
-                    Kỷ lục: {selectedNode.bossProgress.totalBest}/20 (V1: {selectedNode.bossProgress.round1Best}/10 · V2:{" "}
-                    {selectedNode.bossProgress.round2Best}/10)
+                  <span className="text-[11px] font-bold text-slate-600 dark:text-slate-300 whitespace-nowrap">
+                    Kỷ lục {selectedNode.bossProgress.totalBest}/20
                   </span>
                 )}
               </div>
 
               <div className="text-sm font-extrabold text-[#004646] dark:text-white truncate mt-0.5">
                 {selectedNode.kind === "boss"
-                  ? `${selectedNode.bossTitle} — 20 câu (Ngữ pháp tuần + Giải Sao ★)`
+                  ? `${selectedNode.bossTitle} · 20 câu`
                   : selectedNode.groupName}
               </div>
 
               {selectedNode.status === "LOCKED" && (
                 <div className="text-[11px] text-rose-600 dark:text-rose-400 font-semibold mt-0.5">
                   {selectedNode.kind === "boss"
-                    ? `Hoàn thành toàn bộ ải Tuần ${selectedNode.weekNum} (đạt ≥ ${STRICT_PASS_STAGE_PCT}% Kiểm tra & Giải Sao) để mở Boss!`
-                    : "Strict Mode: Phải vượt qua ải trước đó mới được mở khóa ải này."}
+                    ? `Qua đủ ải Tuần ${selectedNode.weekNum} để mở Boss.`
+                    : "Qua ải trước để mở khóa."}
                 </div>
               )}
             </div>

@@ -489,10 +489,20 @@ function makeBookQuizQuestion(
   };
 }
 
+function quizMatchesPoints(q: GrammarQuizItem, cores: string[]): boolean {
+  if (cores.length === 0) return false;
+  const correctIdx = Math.max(0, Math.min(3, (q.correct_option || 1) - 1));
+  const ansText = q.options[correctIdx] || "";
+  const expText = q.explanation || "";
+  return cores.some((c) => ansText.includes(c) || expText.includes(c));
+}
+
 /**
  * Generate grammar MCQ test:
- * 1) Prioritizes real book GrammarQuizItem questions matching targetGroupIds (~70%) + cleared review groups (~30%)
- * 2) Falls back to cloze/meaning questions from targetPoints if fewer real quiz items exist for a stage.
+ * 1) Strictly selects real book GrammarQuizItem questions whose tested answer/explanation matches
+ *    the exact grammar patterns in targetPoints (~70%) or previously cleared reviewPoints (~30%).
+ * 2) Fills remaining slots with cloze/meaning questions from targetPoints & reviewPoints
+ *    so 100% of questions only test grammar the user has actually studied.
  */
 export function generateGrammarQuiz(
   targetPoints: GrammarPoint[],
@@ -503,15 +513,30 @@ export function generateGrammarQuiz(
   targetGroupIds: number[] = [],
   clearedGroupIds: number[] = []
 ): StrictGrammarQuestion[] {
+  void targetGroupIds;
+  void clearedGroupIds;
   const results: StrictGrammarQuestion[] = [];
   const usedQuizIds = new Set<number>();
 
-  if (levelQuizItems.length > 0 && targetGroupIds.length > 0) {
-    const targetSet = new Set(targetGroupIds);
-    const clearedSet = new Set(clearedGroupIds.filter((gid) => !targetSet.has(gid)));
+  const targetCores = targetPoints
+    .map((g) => cleanPatternCore(g.pattern))
+    .filter((c) => c.length >= 2);
+  const reviewCores = reviewPoints
+    .map((g) => cleanPatternCore(g.pattern))
+    .filter((c) => c.length >= 2);
 
-    const stageBookQs = shuffle(levelQuizItems.filter((q) => targetSet.has(q.group_id)));
-    const reviewBookQs = shuffle(levelQuizItems.filter((q) => clearedSet.has(q.group_id)));
+  if (levelQuizItems.length > 0 && targetCores.length > 0) {
+    const stageBookQs = shuffle(
+      levelQuizItems.filter((q) => quizMatchesPoints(q, targetCores))
+    );
+    const reviewBookQs =
+      reviewCores.length > 0
+        ? shuffle(
+            levelQuizItems.filter(
+              (q) => !quizMatchesPoints(q, targetCores) && quizMatchesPoints(q, reviewCores)
+            )
+          )
+        : [];
 
     const reviewQuota =
       reviewBookQs.length > 0 ? Math.min(Math.floor(count * 0.3), reviewBookQs.length) : 0;
