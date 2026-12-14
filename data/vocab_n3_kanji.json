@@ -1212,8 +1212,8 @@
     "mondai": 1,
     "exam_period": "450 Kanji N3 · Set 8",
     "q_num": 72,
-    "target_word": "横5",
-    "question": "この箱は【横5】0センチあります。",
+    "target_word": "横",
+    "question": "この箱は【横】50センチあります。",
     "options": [
       "よこ",
       "たて",
@@ -1221,7 +1221,7 @@
       "うら"
     ],
     "correct_option": 1,
-    "explanation": "Đáp án đúng: 1. よこ (Từ hỏi: 横5)"
+    "explanation": "Đáp án đúng: 1. よこ (Từ hỏi: 横)"
   },
   {
     "id": 2573,
@@ -1688,8 +1688,8 @@
     "mondai": 1,
     "exam_period": "450 Kanji N3 · Set 10",
     "q_num": 100,
-    "target_word": "生物",
-    "question": "新しい【生物】が発見された。",
+    "target_word": "発見",
+    "question": "新しい生物が【発見】された。",
     "options": [
       "はけん",
       "はっけん",
@@ -1697,7 +1697,7 @@
       "ぱつけん"
     ],
     "correct_option": 2,
-    "explanation": "Đáp án đúng: 2. はっけん (Từ hỏi: 生物)"
+    "explanation": "Đáp án đúng: 2. はっけん (Từ hỏi: 発見)"
   },
   {
     "id": 2601,
@@ -2866,8 +2866,8 @@
     "options": [
       "輸出",
       "論出",
-      "輸出",
-      "論出"
+      "輪出",
+      "諭出"
     ],
     "correct_option": 1,
     "explanation": "Đáp án đúng: 1. 輸出 (Từ hỏi: ゆしゅつ)"
@@ -2997,8 +2997,8 @@
     "mondai": 2,
     "exam_period": "450 Kanji N3 · Set 18",
     "q_num": 177,
-    "target_word": "1びょう",
-    "question": "その競技は100分の【1びょう】を争う競技だ。",
+    "target_word": "びょう",
+    "question": "その競技は100分の1【びょう】を争う競技だ。",
     "options": [
       "培",
       "抄",
@@ -3006,7 +3006,7 @@
       "秒"
     ],
     "correct_option": 4,
-    "explanation": "Đáp án đúng: 4. 秒 (Từ hỏi: 1びょう)"
+    "explanation": "Đáp án đúng: 4. 秒 (Từ hỏi: びょう)"
   },
   {
     "id": 2678,
@@ -3456,8 +3456,8 @@
     "mondai": 2,
     "exam_period": "450 Kanji N3 · Set 21",
     "q_num": 204,
-    "target_word": "3ばい",
-    "question": "赤ちゃんは1年で体重が【3ばい】になった。",
+    "target_word": "ばい",
+    "question": "赤ちゃんは1年で体重が3【ばい】になった。",
     "options": [
       "倍",
       "部",
@@ -3465,7 +3465,7 @@
       "足"
     ],
     "correct_option": 1,
-    "explanation": "Đáp án đúng: 1. 倍 (Từ hỏi: 3ばい)"
+    "explanation": "Đáp án đúng: 1. 倍 (Từ hỏi: ばい)"
   },
   {
     "id": 2705,
@@ -4018,7 +4018,7 @@
     "exam_period": "450 Kanji N3 · Set 24",
     "q_num": 237,
     "target_word": "は",
-    "question": "わたし【は】寝る前にかならずはをみがく。",
+    "question": "わたしは寝る前にかならず【は】をみがく。",
     "options": [
       "首",
       "顔",
@@ -4208,8 +4208,8 @@
     "question": "わたしは【けんこう】のために毎日走っています。",
     "options": [
       "建庫",
-      "健康",
       "健庫",
+      "建康",
       "健康"
     ],
     "correct_option": 4,
@@ -6431,8 +6431,8 @@
     "mondai": 2,
     "exam_period": "450 Kanji N3 · Set 38",
     "q_num": 379,
-    "target_word": "さいてい5",
-    "question": "わたしは睡眠時間を【さいてい5】時間は取るようにしています。",
+    "target_word": "さいてい",
+    "question": "わたしは睡眠時間を【さいてい】5時間は取るようにしています。",
     "options": [
       "再低",
       "再底",
@@ -6440,7 +6440,7 @@
       "最底"
     ],
     "correct_option": 3,
-    "explanation": "Đáp án đúng: 3. 最低 (Từ hỏi: さいてい5)"
+    "explanation": "Đáp án đúng: 3. 最低 (Từ hỏi: さいてい)"
   },
   {
     "id": 2880,
@@ -6604,7 +6604,7 @@
     "target_word": "ちゅうしゃじょう",
     "question": "【ちゅうしゃじょう】が狭いので、公共交通機関をご利用ください。",
     "options": [
-      "駐車場",
+      "駐輪場",
       "駐車場",
       "馳車場",
       "騒車場"
@@ -6720,13 +6720,13 @@
     "mondai": 2,
     "exam_period": "450 Kanji N3 · Set 40",
     "q_num": 396,
-    "target_word": "さい",
-    "question": "庭に白い花が【さい】ています。",
+    "target_word": "さいて",
+    "question": "庭に白い花が【さいて】います。",
     "options": [
       "吹いて",
       "咲いて",
-      "吹いて",
-      "咲いて"
+      "笑いて",
+      "泣いて"
     ],
     "correct_option": 2,
     "explanation": "Đáp án đúng: 2. 咲いて (Từ hỏi: さい)"
@@ -6788,8 +6788,8 @@
     "mondai": 2,
     "exam_period": "450 Kanji N3 · Set 40",
     "q_num": 400,
-    "target_word": "2ひき",
-    "question": "きのう金魚を【2ひき】買った。",
+    "target_word": "ひき",
+    "question": "きのう金魚を2【ひき】買った。",
     "options": [
       "匹",
       "皿",
@@ -6797,7 +6797,7 @@
       "尾"
     ],
     "correct_option": 1,
-    "explanation": "Đáp án đúng: 1. 匹 (Từ hỏi: 2ひき)"
+    "explanation": "Đáp án đúng: 1. 匹 (Từ hỏi: ひき)"
   },
   {
     "id": 2901,
@@ -7644,7 +7644,7 @@
       "刑式",
       "刑弐",
       "形式",
-      "形式"
+      "形弐"
     ],
     "correct_option": 3,
     "explanation": "Đáp án đúng: 3. 形式 (Từ hỏi: けいしき)"

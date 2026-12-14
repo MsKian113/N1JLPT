@@ -2294,7 +2294,7 @@
     "question": "ロンドンオリンピックで、強いAチームに（　）と思って、毎日一生懸命練習を続けています。",
     "options": [
       "勝つものか",
-      "勝とうと",
+      "勝とう",
       "勝つとして",
       "勝ちそうに"
     ],
@@ -6575,7 +6575,7 @@
     "group_id": 18,
     "test_num": 27,
     "question_number": 2,
-    "question": "（　）やりたくてもやらなければならないんだから、早めにやってしまいましょう。",
+    "question": "（　）やりたくなくてもやらなければならないんだから、早めにやってしまいましょう。",
     "options": [
       "いっそ",
       "いまにも",
@@ -6583,7 +6583,7 @@
       "どうせ"
     ],
     "correct_option": 4,
-    "completed_sentence": "どうせやりたくてもやらなければならないんだから、早めにやってしまいましょう。",
+    "completed_sentence": "どうせやりたくなくてもやらなければならないんだから、早めにやってしまいましょう。",
     "translation": "Đằng nào thì cũng phải làm rồi, nên chúng ta hãy làm sớm cho xong đi.",
     "explanation": "Phó từ 「どうせ」 (đằng nào thì cũng...) thường đi với 「～んだから」 để diễn tả tâm trạng chấp nhận thực tế không thể tránh khỏi rồi đưa ra đề nghị. Đáp án 1 (いっそ: thà rằng), 2 (いまにも: sắp sửa), 3 (どうか: xin hãy) đều không hợp ngữ cảnh."
   },
@@ -6917,7 +6917,7 @@
     "group_id": 4,
     "test_num": 28,
     "question_number": 7,
-    "question": "A: おかさんはもう出かけたの？\nB: ええ。ちょっとコンビニへ行って来る（　）。",
+    "question": "A: おかあさんはもう出かけたの？\nB: ええ。ちょっとコンビニへ行って来る（　）。",
     "options": [
       "ものだ",
       "だものだ",
@@ -6925,7 +6925,7 @@
       "って"
     ],
     "correct_option": 4,
-    "completed_sentence": "A: おかさんはもう出かけたの？\nB: ええ。ちょっとコンビニへ行って来るって。",
+    "completed_sentence": "A: おかあさんはもう出かけたの？\nB: ええ。ちょっとコンビニへ行って来るって。",
     "translation": "A: Mẹ đã ra ngoài rồi à?\nB: Ừ. Mẹ bảo là đi ra cửa hàng tiện lợi một chút rồi về.",
     "explanation": "「Thể thông thường + って」 đứng ở cuối câu trong văn nói dùng để truyền đạt lại lời người khác nói (tương đương 「～と言っていた」). Đáp án 3 (だって) không nối trực tiếp sau động từ 「行って来る」; 1 (ものだ) và 2 (だものだ) sai nghĩa/ngữ pháp."
   },

@@ -1929,7 +1929,7 @@
     "pattern": "～ないことには",
     "meaning": "Nếu không ... thì không (thể) ...",
     "core": "Nếu chưa có điều kiện A thì vế sau không thực hiện được; vế sau luôn là phủ định hay điều xấu.",
-    "structure": "V(ない形) ＋ ないことには\nA い形(くない) ＋ ことには\nN／A な形 ＋ でないことには",
+    "structure": "V(ない形) ＋ ことには\nA い形(くない) ＋ ことには\nN／A な形 ＋ でないことには",
     "explanation": "Nếu không thực hiện điều kiện A thì kết quả B không thành hiện thực. Vế sau luôn ở dạng phủ định hoặc là tình trạng xấu (「～ない」「～できない」「～わからない」). Dùng khi A là điều kiện tiên quyết.",
     "examples": [
       {
@@ -2084,7 +2084,7 @@
     "pattern": "～ない限り",
     "meaning": "Chừng nào chưa ... thì (không)",
     "core": "Nếu điều kiện A không thay đổi thì tình trạng B sẽ không thay đổi.",
-    "structure": "V(ない形) ＋ ない限り\nA い形(くない) ＋ 限り\nN／A な形 ＋ でない限り",
+    "structure": "V(ない形) ＋ 限り\nA い形(くない) ＋ 限り\nN／A な形 ＋ でない限り",
     "explanation": "Chỉ khi nào A xảy ra thì B mới thay đổi; nếu A chưa xảy ra thì B vẫn như cũ. Vế sau thường là phủ định hoặc trạng thái tiếp diễn, không có ý nghĩa thay đổi. Nghĩa tương tự 「ないかぎり」 là \"trừ phi ...\".",
     "examples": [
       {
@@ -2518,7 +2518,7 @@
     "pattern": "～ないわけにはいかない",
     "meaning": "Không thể không ..., buộc phải ...",
     "core": "Vì lý do xã hội, trách nhiệm hay lẽ thường nên không thể không làm A.",
-    "structure": "V(ない形) ＋ ないわけにはいかない",
+    "structure": "V(ない形) ＋ わけにはいかない",
     "explanation": "Dựa vào trách nhiệm, tình hình xã hội hay lẽ thường mà phải làm A, không thể bỏ qua. Là cách nói phủ định đôi (không thể không). Vế trước là hành động có thể làm được, nhưng người nói bị ràng buộc bởi lý do nào đó.",
     "examples": [
       {
@@ -2766,7 +2766,7 @@
     "pattern": "～ないではいられない",
     "meaning": "Không thể không ..., không nhịn được mà ...",
     "core": "Nghĩa như 「ずにはいられない」 nhưng dùng với dạng ない; cảm xúc mạnh khiến phải làm.",
-    "structure": "V(ない形) ＋ ないではいられない",
+    "structure": "V(ない形) ＋ ではいられない",
     "explanation": "Diễn tả việc không kìm nén được cảm xúc, ham muốn mà phải làm A, tương tự 「ずにはいられない」 nhưng thân mật hơn. Chủ thể là người nói. Cũng có thể dùng ở dạng 「～ずにはおかない」 (nhất định sẽ làm) trong văn viết (khác nghĩa).",
     "examples": [
       {
@@ -3231,7 +3231,7 @@
     "pattern": "～ことだ",
     "meaning": "Nên ..., hãy ...",
     "core": "Lời khuyên hoặc lời nhắc nhở mạnh mẽ, thường từ người trên với người dưới.",
-    "structure": "V 辞書形 ＋ ことだ\nV(ない形) ＋ ないことだ",
+    "structure": "V 辞書形 ＋ ことだ\nV(ない形) ＋ ことだ",
     "explanation": "Lời khuyên hoặc chỉ dẫn mạnh mẽ về điều nên làm, thường từ người lớn tuổi hay cấp trên với người dưới. Không dùng với người trên một cách bất lịch sự. Nghĩa khác với 「ことだ」 trong 「～ことに」 hay 「～ことから」.",
     "examples": [
       {
@@ -3262,7 +3262,7 @@
     "pattern": "～てならない",
     "meaning": "Không chịu nổi, ... vô cùng",
     "core": "Cảm xúc hay cảm giác tự phát mạnh đến mức không thể kìm nén.",
-    "structure": "V(て形) ＋ てならない\nA い形(くて) ＋ てならない\nA な形 ＋ で ＋ ならない",
+    "structure": "V(て形) ＋ ならない\nA い形(くて) ＋ ならない\nA な形 ＋ で ＋ ならない",
     "explanation": "Cảm xúc hoặc cảm giác (lo lắng, nhớ nhung, bực bội) tự nhiên dâng lên mạnh mẽ đến mức không thể kiềm chế, thường dùng trong văn viết. Đi với động từ chỉ cảm xúc (気になる・思える・感じられる) hoặc tính từ chỉ cảm xúc. Chủ thể là người nói.",
     "examples": [
       {

@@ -315,35 +315,35 @@
     "id": 2014,
     "level": "N3",
     "part": 1,
-    "prefix": "子供たち",
-    "suffix": "で遊んでいる。",
+    "prefix": "子供たちは",
+    "suffix": "いる。",
     "choices": [
       "楽し",
-      "は",
-      "公園",
-      "そうに"
+      "公園で",
+      "そうに",
+      "遊んで"
     ],
     "order": [
       1,
-      2,
       0,
+      2,
       3
     ],
     "star": 3,
-    "answer": 1,
+    "answer": 3,
     "full_sentence": "子供たちは公園で楽しそうに遊んでいる。",
     "meaning": "Bọn trẻ đang chơi đùa vui vẻ ở công viên.",
-    "explanation": "Mẫu: Aな bỏ な＋そうに＋V（làm gì một cách có vẻ...） | BẢN CHẤT: Gốc tính từ な＋そうに＋động từ diễn tả cách thức hành động: \"một cách có vẻ...\". TẠI SAO CHỌN: 子供たちは (bọn trẻ thì) 公園で (ở công viên) 楽しそうに遊んでいる (đang chơi một cách vui vẻ). Dấu hiệu khóa ★: そうに phải đứng ngay trước động từ 遊んでいる, và trước そう là gốc tính từ 楽し, nên 楽し rơi vào ô ★. MẸO: 楽し là tính từ な — đừng nhầm với động từ 楽しむ."
+    "explanation": "Mẫu: Aな bỏ な＋そうに＋V（làm gì một cách có vẻ...） | BẢN CHẤT: Gốc tính từ い (bỏ い + そうに)＋そうに＋động từ diễn tả cách thức hành động: \"một cách có vẻ...\". TẠI SAO CHỌN: 子供たちは (bọn trẻ thì) 公園で (ở công viên) 楽しそうに遊んでいる (đang chơi một cách vui vẻ). Dấu hiệu khóa ★: そうに phải đứng ngay trước động từ 遊んでいる, và trước そう là gốc tính từ 楽し, nên 楽し rơi vào ô ★. MẸO: 楽し là tính từ い (bỏ い + そうに) — đừng nhầm với động từ 楽しむ."
   },
   {
     "id": 2015,
     "level": "N3",
     "part": 1,
     "prefix": "誕生日の",
-    "suffix": "を送った。",
+    "suffix": "送った。",
     "choices": [
       "に",
-      "本",
+      "本を",
       "プレゼント",
       "友達に"
     ],
@@ -484,9 +484,9 @@
     "level": "N3",
     "part": 1,
     "prefix": "妹",
-    "suffix": "に着て出かけちゃった。",
+    "suffix": "着て出かけちゃった。",
     "choices": [
-      "勝手",
+      "勝手に",
       "ったら",
       "を",
       "私の服"
@@ -2451,11 +2451,11 @@
     "id": 2103,
     "level": "N3",
     "part": 3,
-    "prefix": "一緒",
+    "prefix": "",
     "suffix": "よう。",
     "choices": [
       "から",
-      "に",
+      "一緒に",
       "ダイエットし",
       "明日"
     ],
@@ -2652,16 +2652,16 @@
       "を"
     ],
     "order": [
-      0,
-      1,
       2,
-      3
+      0,
+      3,
+      1
     ],
-    "star": 2,
-    "answer": 2,
-    "full_sentence": "部長は絶対社員に残業させない。",
-    "meaning": "Trưởng phòng tuyệt đối không bắt nhân viên làm thêm giờ. 検品注記 — Câu này trong file gốc có dấu hiệu lỗi đánh máy, xem phần 本質.",
-    "explanation": "Mẫu: 〜に〜（を）Vさせる（sai khiến: bắt ai làm gì） | BẢN CHẤT: Thể sai khiến 「Vさせる」 = “bắt/ép ai làm V”; người bị ép đi với 「に」. Ý định của câu này rõ ràng là “trưởng phòng tuyệt đối không bắt nhân viên làm thêm giờ”. TẠI SAO CHỌN: 「社員に」 (bắt nhân viên) + 「残業させ」 (làm thêm — sai khiến) + 「ない」. Dấu hiệu khóa ★: 「させ」 phải đứng ngay sau việc bị ép 「残業」, nên ★ = 「残業させ」. LƯU Ý QUAN TRỌNG: File gốc có đáp án 4.「を」 nhưng KHÔNG có vị trí nào đặt được を mà câu vẫn đúng ngữ pháp (を không đi được với させない ở đây) — nhiều khả năng đây là lỗi đánh máy của bản tổng hợp (có lẽ đáp án 2 gốc là 「残業を」 và đuôi câu là 「させない」). Câu này được đánh dấu cần kiểm tra lại."
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "部長は絶対に社員を残業させない。",
+    "meaning": "Trưởng phòng tuyệt đối không bắt nhân viên làm thêm giờ.",
+    "explanation": "絶対に + 社員を残業させない (tuyệt đối không bắt nhân viên tăng ca)."
   },
   {
     "id": 2112,
@@ -3451,7 +3451,7 @@
     ],
     "star": 3,
     "answer": 4,
-    "full_sentence": "週末に家族でドライブに行ってみてはどう？",
+    "full_sentence": "家族で週末にドライブに行ってみてはどう？",
     "meaning": "Cuối tuần cả gia đình đi lái xe dạo chơi thì thế nào?",
     "explanation": "Mẫu: Vてみてはどうですか（gợi ý: thử... thì sao?） | BẢN CHẤT: Vてみてはどうですか là mẫu gợi ý rủ rê lịch sự: \"thử... thì sao?\". TẠI SAO CHỌN: はどう? cuối câu \"khóa\" với Vてみて → 行ってみて; 週末に家族で là thời gian + cùng ai đứng đầu; ドライブに行 く (đi lái xe chơi) là hành động được gợi ý. MẸO: thấy はどう/いかが ở cuối câu → tìm ngay mảnh Vてみ て."
   },
@@ -4734,7 +4734,7 @@
     "prefix": "明日は",
     "suffix": "でくださいね。",
     "choices": [
-      "会議があった",
+      "会議がある",
       "大事な",
       "遅刻しない",
       "ので"
@@ -4747,7 +4747,7 @@
     ],
     "star": 3,
     "answer": 4,
-    "full_sentence": "明日は大事な会議があったので遅刻しないでくださいね。",
+    "full_sentence": "明日は大事な会議があるので遅刻しないでくださいね。",
     "meaning": "Ngày mai có cuộc họp quan trọng nên đừng đến muộn nhé.",
     "explanation": "Mẫu: 〜ので ＋ 〜ないでください | BẢN CHẤT: ので = \"vì...\" (nêu lý do); 〜ないでください = \"xin đừng...\". TẠI SAO CHỌN: 大事な会議があっ たので (lý do) + 遅刻しないでください (yêu cầu) — ので nối mệnh đề lý do với yêu cầu/kết quả → ★. MẸO: ので luôn đứng giữa \"lý do\" và \"kết quả/yêu cầu\"."
   },

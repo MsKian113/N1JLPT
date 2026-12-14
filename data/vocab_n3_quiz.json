@@ -1966,7 +1966,7 @@
     "exam_period": "Đề 22",
     "q_num": 26,
     "target_word": "価格",
-    "question": "電車で【価格】を聞いてみた。",
+    "question": "電話で【価格】を聞いてみた。",
     "options": [
       "結果",
       "返事",
@@ -3073,9 +3073,9 @@
       "考えすぎて、頭がオーバーになった。",
       "料理がオーバーして、もう食べられない。"
     ],
-    "correct_option": 1,
+    "correct_option": 2,
     "translation": "lố, quá (over)",
-    "explanation": "「オーバー」nghĩa là vượt quá giới hạn, lố thời gian (飛行機の出発時間がオーバーになった). Câu 2 dùng 1万円もする, câu 3 dùng 頭痛（ずつう）.",
+    "explanation": "「オーバー」nghĩa là vượt quá hạn mức/ngân sách (安いのがなくて、1万円もオーバーしてしまった = không có cái rẻ nên bị lố mất 1 man yên). Câu 1 giờ máy bay trễ dùng 遅れた; câu 3 dùng パンクした; câu 4 dùng 量が多すぎて.",
     "note": "over: lố, quá; 2: 1万円もする; 3: 頭痛（ずつう）",
     "grammar_analysis": ""
   },
@@ -3333,9 +3333,9 @@
       "道に迷ってしまったんですが、駅はこの行き先であっていますか。",
       "この川は行き先で二つに分かれて、それぞれ別の湖に注いでいる。"
     ],
-    "correct_option": 3,
+    "correct_option": 2,
     "translation": "đích đến",
-    "explanation": "「行き先」nghĩa là đích đến, nơi đi tới. Câu 1 dùng あて先 (địa chỉ gửi), câu 4 dùng 流れで. (Lưu ý: trên tài liệu khoanh đỏ câu 3, đáp án chuẩn JLPT 12/2012 là câu 2).",
+    "explanation": "「行き先」nghĩa là nơi đến/điểm đến (仕事中に外出するときは、必ず誰かに行き先を伝えておいてください = khi ra ngoài trong giờ làm hãy nhớ báo điểm đến cho ai đó). Câu 1 dùng あて先 (địa chỉ gửi); câu 3 dùng 方向/道; câu 4 dùng 途中/下流.",
     "note": "1: あて先 địa chỉ gửi; 4: 流れで (Trên trang khoanh 3, đáp án chuẩn JLPT là 2)",
     "grammar_analysis": ""
   },
@@ -3988,14 +3988,14 @@
     "target_word": "参加",
     "question": "Chọn câu dùng từ 「参加」 đúng nhất:",
     "options": [
-      "高橋さんは今度の留学ゼミナーに参加しますか。",
+      "高橋さんは今度の留学セミナーに参加しますか。",
       "林の中に参加したら、涼しくて気持ちがいいですよ。",
       "昨日タクシーに乗ったとき、渋滞に参加してしまった。",
       "猫が私の家族に参加しました。"
     ],
     "correct_option": 1,
     "translation": "tham gia",
-    "explanation": "「参加 (さんか)」 nghĩa là tham gia sự kiện, hội thảo (留学ゼミナーに参加する). Câu 2 dùng 行った; câu 3 dùng 渋滞にはまる (mắc kẹt); câu 4 dùng 家族のメンバーになった.",
+    "explanation": "「参加 (さんか)」 nghĩa là tham gia sự kiện, hội thảo (留学セミナーに参加する). Câu 2 dùng 行った; câu 3 dùng 渋滞にはまる (mắc kẹt); câu 4 dùng 家族のメンバーになった.",
     "note": "2: 行った; 3: 渋滞にはまる mắc kẹt; 4: 家族のメンバーになった",
     "grammar_analysis": ""
   },
@@ -4055,8 +4055,8 @@
     ],
     "correct_option": 2,
     "translation": "sủa (chó)",
-    "explanation": "「ほえる (吠える)」 là chó sủa (犬がほえている). Câu 1 dùng 鳥が鳴る; câu 3 dùng 鳴る; câu 4 dùng 音楽が流れる (chạy nhạc).",
-    "note": "1: 鳥が鳴る; 3: 鳴る; 4: 音楽が流れる chạy nhạc ~",
+    "explanation": "「ほえる (吠える)」 là chó sủa (犬がほえている). Câu 1 dùng 鳥が鳴く; câu 3 dùng 鳴る; câu 4 dùng 音楽が流れる (chạy nhạc).",
+    "note": "1: 鳥が鳴く; 3: 鳴る; 4: 音楽が流れる chạy nhạc ~",
     "grammar_analysis": ""
   },
   {

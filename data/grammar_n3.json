@@ -97,7 +97,7 @@
     "group_id": 1,
     "group_name": "Thời điểm – Khoảng thời gian – Cách làm",
     "pattern": "～とおりだ／～とおり(に)／～どおりだ／～どおり(に)",
-    "meaning": "Theo như, thông qua",
+    "meaning": "Đúng như, theo như",
     "core": "Làm theo y hệt khuôn mẫu, hướng dẫn hoặc sự việc diễn ra đúng như dự đoán.",
     "structure": "Nの・Vる・Vた・Vてある・Vている + とおりだ・とおり(に) ｜ N + どおりだ・どおり(に)",
     "explanation": "Diễn tả hành động làm giống hệt một mẫu/chỉ thị, hoặc kết quả xảy ra trùng khớp với suy nghĩ, dự báo.",
@@ -214,7 +214,7 @@
     "pattern": "～くらいだ／～ぐらいだ／～くらい／～ぐらい／～ほどだ／～ほど",
     "meaning": "Đến mức mà / đến mức như",
     "core": "Nêu một ví dụ cụ thể hoặc phóng đại để diễn tả mức độ rất lớn của trạng thái/cảm xúc.",
-    "structure": "[動 - 普通形 / [な形 - な] + ~くらい・~ぐらい・~くらいだ・~ぐらいだ・ほどだ・ほど",
+    "structure": "[動・い形 - 普通形] / [な形 - な] + ~くらい・~ぐらい・~くらいだ・~ぐらいだ・ほどだ・ほど",
     "explanation": "Dùng để giải thích mức độ mạnh đến cỡ nào bằng cách ví von với một kết quả hoặc hiện tượng dễ hình dung.",
     "examples": [
       {
@@ -858,7 +858,7 @@
     "pattern": "～ことは～が、…",
     "meaning": "Quả đúng là ～ nhưng vì sự thật đó không mấy quan trọng nên...",
     "core": "Tạm thừa nhận một sự thật ở vế trước, rồi đưa ra điểm hạn chế hoặc ý ngược lại ở vế sau.",
-    "structure": "V普通形（な形ーな）+ こちは + V普通形・丁寧形 + が",
+    "structure": "V普通形（な形ーな）+ ことは + V普通形・丁寧形 + が",
     "explanation": "Lặp lại cùng một động từ/tính từ trước và sau 「ことは」 để thừa nhận phần nào, sau đó nhấn mạnh điều muốn nói thực sự ở vế sau 「が」.",
     "examples": [
       {
@@ -908,12 +908,8 @@
     "explanation": "Kết hợp thể sai khiến với 「もらいたい / いただきたい / ほしい」 để xin sự cho phép của đối phương. 「～させていただきたい」 cực kỳ phổ biến trong môi trường công sở Nhật.",
     "examples": [
       {
-        "jp": "今日は入館へ行かなければならないので、早く帰らせていただきたいのですが…",
+        "jp": "今日は入管へ行かなければならないので、早く帰らせていただきたいのですが…",
         "vi": "Hôm nay tôi phải đến cục để làm thủ tục nên tôi xin phép được về sớm ạ..."
-      },
-      {
-        "jp": "それはさっきも説明したことだよ。何度も同じことを言わないでもらいたいよ。",
-        "vi": "Cái đó tôi đã giải thích rồi mà. Mong bạn đừng nói đi nói lại cùng một chuyện nữa."
       }
     ],
     "comparison": "⇄ ～たい: Dùng 「～させていただきたい」 thể hiện sự tôn trọng đối phương vì xin phép họ thay vì chỉ nói ý muốn cá nhân.",
@@ -1069,7 +1065,7 @@
     "explanation": "Vる/Vない + ようにしている: thể hiện sự nỗ lực vẫn đang được duy trì — Diễn tả sự cố gắng, chú ý hàng ngày. So với 「ことにする」, 「ようにする」 nhấn mạnh quá trình nỗ lực và lưu ý hơn là quyết định cứng nhắc.",
     "examples": [
       {
-        "jp": "水やり電気は大切に使うようにしましょう。",
+        "jp": "水や電気は大切に使うようにしましょう。",
         "vi": "Chúng ta hãy cố gắng sử dụng nước và điện một cách tiết kiệm/cẩn thận nhé."
       },
       {
@@ -1092,7 +1088,7 @@
     "explanation": "Có 3 sắc thái: (1) Vừa định làm A thì B xảy ra (～ようとしたとき); (2) Cố gắng làm gì đó (nhưng khó hoặc không thành); (3) Trạng thái sắp xảy ra (mặt trời sắp lặn, hoa sắp nở).",
     "examples": [
       {
-        "jp": "昨日の夜は眠ろうとしてもなかなか眠れんかった。",
+        "jp": "昨日の夜は眠ろうとしてもなかなか眠れなかった。",
         "vi": "Đêm qua dù cố ngủ nhưng mãi tôi không ngủ được."
       },
       {
@@ -1100,7 +1096,7 @@
         "vi": "Khi tôi vừa định ra khỏi nhà thì đột nhiên trời bắt đầu mưa lớn."
       },
       {
-        "jp": "いくら進めても夫は病院へ行こうとしない。",
+        "jp": "いくら勧めても夫は病院へ行こうとしない。",
         "vi": "Dù có khuyên thế nào đi nữa thì chồng tôi cũng không chịu đi bệnh viện."
       }
     ],
@@ -1772,7 +1768,7 @@
         "vi": "Tôi nghĩ là kế hoạch này có chút quá sức chăng?"
       },
       {
-        "jp": "そろそろ梅雨が開けるんじゃないかな。",
+        "jp": "そろそろ梅雨が明けるんじゃないかな。",
         "vi": "Chẳng phải là mùa mưa sắp kết thúc rồi sao nhỉ?"
       }
     ],

@@ -887,7 +887,7 @@ export default function N1MasterApp() {
 
   const loadPracticeBackground = async () => {
     try {
-      const pRes = await fetch("/api/data/practice?v=20260416", { cache: "force-cache" });
+      const pRes = await fetch("/api/data/practice?v=20260417", { cache: "force-cache" });
       if (!pRes.ok) return;
       const pJson = (await pRes.json()) as Pick<
         AppDataPayload,
@@ -915,7 +915,7 @@ export default function N1MasterApp() {
     setLoading(true);
     setError(null);
     try {
-      const coreRes = await fetch("/api/data/core?v=20260416", { cache: "force-cache" });
+      const coreRes = await fetch("/api/data/core?v=20260417", { cache: "force-cache" });
       if (!coreRes.ok) throw new Error("Không tải được dữ liệu từ API");
       const coreJson = (await coreRes.json()) as Pick<
         AppDataPayload,

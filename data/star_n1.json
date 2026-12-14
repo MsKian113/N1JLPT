@@ -898,7 +898,7 @@
     ],
     "star": 3,
     "answer": 1,
-    "full_sentence": "彼女は優しいかと思えば、仕事となると厳しいと態度を見せる。",
+    "full_sentence": "彼女は優しいかと思えば、仕事となると厳しい態度を見せる。",
     "meaning": "Cứ tưởng cô ấy hiền lành, ai ngờ hễ đụng đến công việc là cô ấy lại tỏ thái độ nghiêm khắc. 検品注記 Câu này có dấu hiệu đáp án gốc sai — xem phần 本質.\nMẫu: 〜となると (hễ đụng đến... là)\nBản chất: ĐÁP ÁN GỐC SAI: đáp án gốc 2431 cho ra「仕事となるとと厳しい態度を見せる」(とと — sai ngữ pháp). Thứ tự đúng 2413: 仕事となると厳しいと態度を見せる (と trích dẫn nội dung của thái độ). 仕事と なると là cụm cố định (hễ đụng đến công việc); 厳しい là mảnh ở vị trí ★, đứng trước 態度を見せる.\nとなると diễn tả sự thay đổi khi chuyển sang chủ đề khác: 仕事となると... = cứ đụng đến công việc là..."
   },
   {
@@ -1625,7 +1625,7 @@
     "star": 3,
     "answer": 3,
     "full_sentence": "その技術は応用のしようによっては、大きなビジネスチャンスになり得る。",
-    "meaning": "Tùy theo thông số ứng dụng của công nghệ này mà nó có thể trở thành cơ hội kinh doanh lớn. 検品注記 Câu này có dấu hiệu lỗi in trong đề gốc — xem phần 本質.\nMẫu: Nによっては\nBản chất: 応用のしようによっては — tùy theo cách/thông số ứng dụng (しよう có thể là 仕様・使用 viết kana).\nによっては＝tùy theo; 仕様 (しよう): thông số kỹ thuật. (Cũng có thể đọc là 使用: cách dùng.)"
+    "meaning": "Tùy theo cách ứng dụng của công nghệ này mà nó có thể trở thành cơ hội kinh doanh lớn. 検品注記 Câu này có dấu hiệu lỗi in trong đề gốc — xem phần 本質.\nMẫu: Nによっては\nBản chất: 応用のしようによっては — tùy theo cách/cách ứng dụng (しよう có thể là 仕様・使用 viết kana).\nによっては＝tùy theo; 仕様 (しよう): thông số kỹ thuật. (Cũng có thể đọc là 使用: cách dùng.)"
   },
   {
     "id": 75,
@@ -1859,15 +1859,15 @@
       "専門分野"
     ],
     "order": [
+      0,
       3,
       1,
-      2,
-      0
+      2
     ],
     "star": 3,
-    "answer": 3,
-    "full_sentence": "彼の専門分野は言うに及ばず知識は、他の分野にも広がっている。",
-    "meaning": "Chuyên môn của anh ấy thì khỏi phải nói, kiến thức còn lan rộng sang các lĩnh vực khác. 検品注記 Câu này có dấu hiệu đáp án gốc sai — xem phần 本質.\nMẫu: Nは言うに及ばず\nBản chất: ĐÁP ÁN GỐC SAI: đáp án gốc 1423 cho ra「知識はは言うに及ばず」(はは — sai). Thứ tự đúng 4231: 専門分野は言うに及ばず知識は、他の分野にも広がっている. 専門分野は言うに及ばず — chuyên môn thì khỏi phải nói; 知識は他の分野にも広がっている.\nは言うに及ばず: khỏi phải nói, đương nhiên; 及ぶ (およぶ): lan tới."
+    "answer": 2,
+    "full_sentence": "彼の知識は専門分野は言うに及ばず、他の分野にも広がっている。",
+    "meaning": "Kiến thức của anh ấy không chỉ trong lĩnh vực chuyên môn mà còn mở rộng sang cả các lĩnh vực khác.\nMẫu: ～は言うに及ばず (khỏi phải nói đến ~, ngay cả ~ cũng)"
   },
   {
     "id": 86,
@@ -2087,7 +2087,7 @@
     "star": 3,
     "answer": 3,
     "full_sentence": "困難に直面したときは、まず落ち着くにしくはない。",
-    "meaning": "(Đề có dấu hiệu lỗi in, chưa dịch được.) 検品注記 Câu này có dấu hiệu lỗi in trong đề gốc — xem phần 本質.\nMẫu: ?\nBản chất: NGHI VẤN: しくはない không tạo thành câu đúng ngữ pháp với các mảnh còn lại — nhiều khả năng đề in sai (có thể là しかない hoặc một mẫu khác).\nKhông giải thích được do đề có dấu hiệu lỗi in."
+    "meaning": "Khi đối mặt với khó khăn, trước hết tốt nhất là hãy bình tĩnh lại.\nMẫu: ～にしくはない (～に如くはない: không gì tốt bằng ~ / tốt nhất là ~)"
   },
   {
     "id": 96,
@@ -3979,7 +3979,7 @@
     "star": 3,
     "answer": 2,
     "full_sentence": "この小説は、現代社会なるものの歪みを描き出している。",
-    "meaning": "(Câu gượng do lỗi đề) Tiểu thuyết này khắc họa những méo mó của cái gọi là xã hội hiện đại. 検品注記 Câu này có dấu hiệu lỗi in trong đề gốc — xem phần 本質.\nMẫu: NGHI VẤN ĐỀ GỐC — Nなるもの (văn chương)\nBản chất: NGHI VẤN ĐỀ GỐC: đáp án gốc 1324 cho ra「現代社会なるものの歪みを」— Nなるもの (“những gì thuộc về N”) là cách nói văn chương cổ, cả câu rất gượng. Gần chắc đề gốc thiếu trợ từ の: câu tự nhiên phải là「現代社会の歪みを描き出している」. Không nên học thuộc câu này.\nNなるもの là văn chương (vd 自然なるもの); văn nói/viết thường dùng NのN."
+    "meaning": "Tiểu thuyết này khắc họa những méo mó của cái gọi là xã hội hiện đại.\nMẫu: NGHI VẤN ĐỀ GỐC — Nなるもの (văn chương)\nBản chất: NGHI VẤN ĐỀ GỐC: đáp án gốc 1324 cho ra「現代社会なるものの歪みを」— Nなるもの (“những gì thuộc về N”) là cách nói văn chương cổ, cả câu rất gượng. Gần chắc đề gốc thiếu trợ từ の: câu tự nhiên phải là「現代社会の歪みを描き出している」. Không nên học thuộc câu này.\nNなるもの là văn chương (vd 自然なるもの); văn nói/viết thường dùng NのN."
   },
   {
     "id": 182,
@@ -4249,7 +4249,7 @@
     "id": 194,
     "part": 5,
     "prefix": "海外旅行",
-    "suffix": "にしたことはない。",
+    "suffix": "にこしたことはない。",
     "choices": [
       "には",
       "に",
@@ -4264,8 +4264,8 @@
     ],
     "star": 3,
     "answer": 2,
-    "full_sentence": "海外旅行には保険に入るにしたことはない。",
-    "meaning": "(Câu lỗi in) Về du lịch nước ngoài, tôi chưa bao giờ quyết định mua bảo hiểm. 検品注記 Câu này có dấu hiệu lỗi in trong đề gốc — xem phần 本質.\nMẫu: NGHI VẤN ĐỀ GỐC — Vるにした (thiếu こと/の)\nBản chất: NGHI VẤN ĐỀ GỐC: đáp án gốc 1324 cho ra「保険に入るにしたことはない」— Vるにした thiếu こと/の để danh từ hóa (đúng phải là「入ることにしたことはない」hoặc「入ったことはない」). Gần chắc lỗi in. Không nên học thuộc câu này.\nVることにする = quyết định làm V; đừng nhầm với Vたことがある."
+    "full_sentence": "海外旅行には保険に入るにこしたことはない。",
+    "meaning": "Khi đi du lịch nước ngoài, tốt nhất là nên mua bảo hiểm.\nMẫu: ～にこしたことはない (～に越したことはない: tốt nhất là ~)"
   },
   {
     "id": 195,
@@ -5700,24 +5700,24 @@
   {
     "id": 260,
     "part": 7,
-    "prefix": "値段はともかく、まず",
+    "prefix": "値段はともかく、",
     "suffix": "を確かめたい。",
     "choices": [
       "質",
-      "は",
+      "まず",
       "商品",
       "の"
     ],
     "order": [
-      0,
       1,
       2,
-      3
+      3,
+      0
     ],
     "star": 3,
-    "answer": 1,
+    "answer": 4,
     "full_sentence": "値段はともかく、まず商品の質を確かめたい。",
-    "meaning": "Giá cả thì khoan nói, trước hết tôi muốn kiểm tra chất lượng sản phẩm. 検品注記 Câu này có dấu hiệu lỗi in trong đề gốc — xem phần 本質.\nMẫu: NGHI VẤN ĐỀ GỐC — NのN (は thừa)\nBản chất: NGHI VẤN ĐỀ GỐC: với 4 mảnh 質・は・商品・の không có cách xếp nào đúng ngữ pháp nếu giữ cả は và を (まず商品の質はを確かめたい — sai). Câu đúng phải là「まず商品の質を確かめたい」(bỏ は — gần chắc は là mảnh in thừa). Đáp án gốc 2341 (質は商品のを…) cũng sai.\nKhi 4 mảnh đều là danh từ/trợ từ rời, hãy thử ráp cụm NのN trước rồi mới đặt は — đây là bẫy tách cụm danh từ quen thuộc của đề thi."
+    "meaning": "Giá cả thì khoan nói, trước hết tôi muốn kiểm tra chất lượng sản phẩm.\nMẫu: ～はともかく (khoan hãy nói đến ~)"
   },
   {
     "id": 261,
@@ -6207,7 +6207,7 @@
     "id": 283,
     "part": 8,
     "prefix": "エレベーターをご利用の際に、",
-    "suffix": "ようにしてください。",
+    "suffix": "してください。",
     "choices": [
       "ように",
       "大きな荷物は",
@@ -6757,23 +6757,23 @@
     "id": 308,
     "part": 8,
     "prefix": "この商品は、",
-    "suffix": "ものがあるわけではない。",
+    "suffix": "があるわけではない。",
     "choices": [
       "新機能",
-      "といって",
-      "だ",
+      "という",
+      "もの",
       "画期的な"
     ],
     "order": [
       3,
       0,
-      2,
-      1
+      1,
+      2
     ],
     "star": 3,
-    "answer": 3,
-    "full_sentence": "この商品は、画期的な新機能だといってものがあるわけではない。",
-    "meaning": "Không phải cứ nói sản phẩm này có tính năng mới mang tính đột phá là đúng đâu. 検品注記 Câu này có dấu hiệu đáp án gốc sai — xem phần 本質.\nMẫu: といって〜わけではない\nBản chất: ĐÁP ÁN GỐC SAI: đáp án gốc 1324 cho ra「画期的なだもの」(な-tính từ＋だ trực tiếp — sai). Thứ tự đúng 4132: 画期的な新機能だといってものがあるわけではない. 画期的な新機能だ (là tính năng mới đột phá) + といって (dù có nói là) + ものがあるわけではない — phủ định cách đánh giá quá lời.\nといって〜わけではない: phủ định việc gắn mác, dán nhãn một cách dễ dãi."
+    "answer": 2,
+    "full_sentence": "この商品は、画期的な新機能というものがあるわけではない。",
+    "meaning": "Sản phẩm này không hẳn là có tính năng mới nào mang tính đột phá cả.\nMẫu: ～というわけではない / ～わけではない (không hẳn là ~)"
   },
   {
     "id": 309,

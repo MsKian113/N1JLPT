@@ -149,7 +149,7 @@
       "注文して"
     ],
     "correct_option": 4,
-    "translation": "Oder, đặt hàng",
+    "translation": "Order, đặt hàng",
     "explanation": "Nghĩa từ gốc: Oder, đặt hàng → đồng nghĩa với 「注文して」."
   },
   {
@@ -1237,8 +1237,8 @@
       "何も持っていない人"
     ],
     "correct_option": 2,
-    "translation": "Nghiệp dư, trái nghĩa với: 玄人（しろうと）",
-    "explanation": "Nghĩa từ gốc: Nghiệp dư, trái nghĩa với: 玄人（しろうと） → đồng nghĩa với 「知識がない人」."
+    "translation": "Nghiệp dư, trái nghĩa với: 玄人（くろうと）",
+    "explanation": "Nghĩa từ gốc: Nghiệp dư, trái nghĩa với: 玄人（くろうと） → đồng nghĩa với 「知識がない人」."
   },
   {
     "id": 1074,
@@ -1706,7 +1706,7 @@
       "電車に乗り遅れて、待ち合わせに長引いてしまった。",
       "彼のメールは、文章が長引いて読みにくい。",
       "家から会社まで遠いので、毎日通勤時間が 長引いています。",
-      "打ち合わせの時間が長引いて、次に約束に遅れてしまいました。"
+      "打ち合わせの時間が長引いて、次の約束に遅れてしまいました。"
     ],
     "correct_option": 4,
     "translation": "Cuộc họp kéo dài nên tôi bị trễ cuộc hẹn tiếp theo.",
@@ -2334,7 +2334,7 @@
     "question": "Cách dùng đúng của từ 「楽」:",
     "options": [
       "楽そうに遊ぶ子供たちの声が聞こえてくる。",
-      "では、こちらに楽な姿勢でこし(腰: lưng)かけてください。",
+      "では、こちらに楽な姿勢でこしかけてください。",
       "昨日は、久しぶりにお目にかかれて本当に 楽でした。",
       "どうぞ楽にいらっしゃってくださいね。お待ちしています。"
     ],
@@ -2412,7 +2412,7 @@
     ],
     "correct_option": 4,
     "translation": "Tôi xoay xở để sống trong căn phòng chật hẹp.",
-    "explanation": "工夫（こうふ） [CÔNG PHU]: Sự nghĩ cách, xoay xở khéo léo; bỏ công sức tìm cách hay | 工夫する là nghĩ cách, xoay xở khéo léo để dùng/vượt qua hạn chế: 工夫して使う・工夫を 凝らす. Câu 4 đúng vì xoay xở để sống trong phòng chật. | Câu sai: 1 Tự may váy thể hiện sự khéo tay, phải nói 器用ですね, không phải 工夫していますね. 2 Muốn đỗ đại học phải nói 努力すれば・頑張れば; 工夫すれば không tạo ra khả năng đỗ. 3 Quan hệ bạn bè không dùng 工夫して付き合う (phải nói 仲良く・うまく付き合う)."
+    "explanation": "工夫（くふう） [CÔNG PHU]: Sự nghĩ cách, xoay xở khéo léo; bỏ công sức tìm cách hay | 工夫する là nghĩ cách, xoay xở khéo léo để dùng/vượt qua hạn chế: 工夫して使う・工夫を 凝らす. Câu 4 đúng vì xoay xở để sống trong phòng chật. | Câu sai: 1 Tự may váy thể hiện sự khéo tay, phải nói 器用ですね, không phải 工夫していますね. 2 Muốn đỗ đại học phải nói 努力すれば・頑張れば; 工夫すれば không tạo ra khả năng đỗ. 3 Quan hệ bạn bè không dùng 工夫して付き合う (phải nói 仲良く・うまく付き合う)."
   },
   {
     "id": 1153,
@@ -2693,7 +2693,7 @@
     "target_word": "支配する",
     "question": "Cách dùng đúng của từ 「支配する」:",
     "options": [
-      "このサルのグループを支配しているのは、あの大きいなサルらしい。",
+      "このサルのグループを支配しているのは、あの大きなサルらしい。",
       "お土産りんごをたくさんもらったので、近所の人に 支配した。",
       "上から押す力と下から支配する力のバランスがうまくとれている。",
       "クラスの友人たちに支配してもらって、すばらしい留学生活を送ることができ た。"
@@ -3056,7 +3056,7 @@
       "このエアコンは、強気で冷やすことができる。",
       "このガラスはとても強気で、たたいても割れない。",
       "彼はとても頭がいいが、強気が読めないところがある。",
-      "売り上げがよいせいか(良い成果)、社長は強気な発言ばかりしている。"
+      "売り上げがよいせいか、社長は強気な発言ばかりしている。"
     ],
     "correct_option": 4,
     "translation": "Có lẽ do doanh số tốt nên giám đốc toàn phát biểu đầy tự tin.",
@@ -3413,7 +3413,7 @@
     "target_word": "せっかく",
     "question": "Cách dùng đúng của từ 「せっかく」:",
     "options": [
-      "せっかく休みをとって旅行をしたんだから、仕事のことの考えるのはやめよう。",
+      "せっかく休みをとって旅行をしたんだから、仕事のことを考えるのはやめよう。",
       "彼女にせっかくお土産をあげたら、いらないと言われた。",
       "せっかく考えて下さって、ありがとうございます。",
       "彼はせっかくパソコンを買って、Eメールを始めた。"
@@ -3438,7 +3438,7 @@
     ],
     "correct_option": 3,
     "translation": "Thêm rượu vào, món ăn càng trở nên ngon hơn.",
-    "explanation": "一層（いっそう）: Càng thêm, hơn nữa | 一層 (=一段と) là phó từ chỉ mức độ tăng thêm, đi với tính từ/động từ chỉ sự thay đổi; câu 3 thêm rượu, món ăn càng ngon hơn. | Câu sai: 1 いっそう không đi với phủ định 来ていない (phải là まだ来ていない). 2 いっそう không đứng trước động từ ý chí 建て直してしまおう (muốn nói 'thà rằng' phải dùng いっそ). 4 Uống quá chén vì lỡ tay là つい飲みすぎた, không nói いっそう飲んでしまった. =一段と 検品注記Đáp án gốc ghi 2, nhưng câu đúng là 3 — いっそう chỉ mức độ tăng thêm, không đứng trước động từ ý chí."
+    "explanation": "一層（いっそう）: Càng thêm, hơn nữa | 一層 (=一段と) là phó từ chỉ mức độ tăng thêm, đi với tính từ/động từ chỉ sự thay đổi; câu 3 thêm rượu, món ăn càng ngon hơn. | Câu sai: 1 いっそう không đi với phủ định 来ていない (phải là まだ来ていない). 2 いっそう không đứng trước động từ ý chí 建て直してしまおう (muốn nói 'thà rằng' phải dùng いっそ). 4 Uống quá chén vì lỡ tay là つい飲みすぎた, không nói いっそう飲んでしまった. =一段と"
   },
   {
     "id": 1210,
@@ -3506,11 +3506,11 @@
       "せめて死んでも話すことはできない。",
       "せめておいしいのか、５個も食べた。",
       "見たところ、せめて 30 個ほどはある。",
-      "せめて名前だけでも数えてください。"
+      "せめて名前だけでも教えてください。"
     ],
     "correct_option": 4,
     "translation": "Ít nhất cũng hãy cho tôi biết tên.",
-    "explanation": "せめて（せめて）: Ít nhất (mức tối thiểu mong muốn, thường với 〜だけでも) | せめて〜だけでも là mẫu cố định: ít nhất cũng...; câu 4 ít nhất cũng hãy cho biết tên. | Câu sai: 1 せめて không kết hợp với 死んでも trong câu vô nghĩa này. 2 Câu 2 không có cấu trúc mong muốn tối thiểu, せめて đặt vô lý. 3 Ước lượng số lượng phải dùng 少なくとも, không phải せめて. 検品注記Câu 4 in là 数えて, có lẽ là lỗi in của 教えて."
+    "explanation": "せめて（せめて）: Ít nhất (mức tối thiểu mong muốn, thường với 〜だけでも) | せめて〜だけでも là mẫu cố định: ít nhất cũng...; câu 4 ít nhất cũng hãy cho biết tên. | Câu sai: 1 せめて không kết hợp với 死んでも trong câu vô nghĩa này. 2 Câu 2 không có cấu trúc mong muốn tối thiểu, せめて đặt vô lý. 3 Ước lượng số lượng phải dùng 少なくとも, không phải せめて."
   },
   {
     "id": 1214,
@@ -3667,12 +3667,12 @@
     "options": [
       "彼は最近いきいきと仕事をしている。",
       "このさしみはいきいきとしている。",
-      "テレビから地震のいきいきとしたようすがわか。",
-      "テレビから地震のいきいきとしたようすがわか。"
+      "テレビから地震のいきいきとしたようすがわかる。",
+      "この小説は登場人物がいきいきと描かれていない。"
     ],
     "correct_option": 1,
     "translation": "Gần đây anh ấy làm việc rất hăng hái.",
-    "explanation": "いきいき（いきいき）: Tràn đầy sức sống, hăng hái | いきいき tả người làm việc hăng hái, tràn đầy sức sống; câu 1 gần đây anh ấy làm việc rất hăng hái. | Câu sai: 2 Sashimi tươi là 新鮮だ, không nói いきいきとしている. 3 Tin tức động đất sinh động, chân thực là 生々しい, không phải いきいきとした. 4 Câu 4 trùng hệt câu 3 trong tài liệu gốc và cũng sai như câu 3. 検品注記Câu 3 và câu 4 in trùng nhau (lỗi in của nguồn)."
+    "explanation": "いきいき（いきいき）: Tràn đầy sức sống, hăng hái | いきいき tả người làm việc hăng hái, tràn đầy sức sống; câu 1 gần đây anh ấy làm việc rất hăng hái. | Câu sai: 2 Sashimi tươi là 新鮮だ, không nói いきいきとしている. 3 Tin tức động đất sinh động, chân thực là 生々しい, không phải いきいきとした. 4 Câu 4 trùng hệt câu 3 trong tài liệu gốc và cũng sai như câu 3."
   },
   {
     "id": 1223,
@@ -3791,7 +3791,7 @@
     "target_word": "遂に",
     "question": "Cách dùng đúng của từ 「遂に」:",
     "options": [
-      "彼は長い努力を重ね、ついに新たしい技術の開発に成功した。",
+      "彼は長い努力を重ね、ついに新しい技術の開発に成功した。",
       "彼女は悩んだついに自殺してしまった。",
       "姉が夫と別れたのは、ついにのことがあったからだろう。",
       "家を出るのが遅くなって、ついにバスに乗り遅れた。"
@@ -4118,7 +4118,7 @@
       "箱の中身はスカーフ、それともセーターでしょう。",
       "18 歳未満の場合は父親、それとも母親の許可が必要です。",
       "あしたうかがいます。それともあさってになるかもしれません。",
-      "あなたが知りたいのは住所ですが、それとも電話番号ですか。"
+      "あなたが知りたいのは住所ですか、それとも電話番号ですか。"
     ],
     "correct_option": 4,
     "translation": "Bạn muốn biết địa chỉ hay là số điện thoại?",
@@ -4154,7 +4154,7 @@
       "明日では間に合わないので、いまに掃除してしまってください。",
       "もう勝負は始まったのだから、いまにやめたいと言っても遅すぎる。",
       "最後のテストが終わったら、いまに覚えていたことを全部忘れた。",
-      "毎日休まずけいこ(khổ luyện)をしていれば、いまに上手になるよ。"
+      "毎日休まずけいこをしていれば、いまに上手になるよ。"
     ],
     "correct_option": 4,
     "translation": "Nếu ngày nào cũng khổ luyện mà không nghỉ ngơi thì chẳng mấy chốc sẽ giỏi lên thôi.",
@@ -4277,7 +4277,7 @@
     "target_word": "ほこり",
     "question": "Cách dùng đúng của từ 「ほこり」:",
     "options": [
-      "部屋の隅すみにほこりが積もっている。",
+      "部屋の隅々にほこりが積もっている。",
       "寒いと思ったら、ほこりが降ってきた。",
       "服にコーヒーのほこりがついてしまった。",
       "タバコのほこりを外に出してください。"
@@ -4386,12 +4386,12 @@
     "question": "Cách dùng đúng của từ 「ドライブ」:",
     "options": [
       "雨が降っていたので、駅まで息子をドライブしてやった。",
-      "家族を海の近くをドライブするのが、休日の楽しみだ。",
+      "家族と海の近くをドライブするのが、休日の楽しみだ。",
       "オートバイをドライブするには、特別な免許が必要だ。",
       "子供のころ、飛行機をドライブするのが夢だった。"
     ],
     "correct_option": 2,
     "translation": "Lái xe dạo cùng gia đình gần biển là niềm vui ngày nghỉ.",
-    "explanation": "ドライブ（ドライブ）: Lái xe đi chơi (bằng ô tô) | ドライブ là lái xe đi dạo/chơi bằng ô tô. Câu 2: lái xe dạo gần biển cùng gia đình là niềm vui ngày nghỉ. | Câu sai: 1 Đưa con đến ga bằng xe phải dùng 車で送ってやった. 3 Lái xe máy phải dùng 運転する. 4 Lái máy bay phải dùng 操縦する. 検品注記Câu 2 in thừa を (家族を海の近くを), có lẽ là 家族と."
+    "explanation": "ドライブ（ドライブ）: Lái xe đi chơi (bằng ô tô) | ドライブ là lái xe đi dạo/chơi bằng ô tô. Câu 2: lái xe dạo gần biển cùng gia đình là niềm vui ngày nghỉ. | Câu sai: 1 Đưa con đến ga bằng xe phải dùng 車で送ってやった. 3 Lái xe máy phải dùng 運転する. 4 Lái máy bay phải dùng 操縦する."
   }
 ]

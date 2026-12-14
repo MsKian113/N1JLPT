@@ -138,7 +138,7 @@
     "exam_period": "12/2011",
     "q_num": 2,
     "target_word": "",
-    "question": "高校生のごろ、「将来は海外で働きたい」と【漠然】と考えていた。",
+    "question": "高校生のころ、「将来は海外で働きたい」と【漠然】と考えていた。",
     "options": [
       "まくぜん",
       "ばくぜん",
@@ -240,7 +240,7 @@
       "ぐんしゅ",
       "ぐんしゅう"
     ],
-    "correct_option": 3,
+    "correct_option": 4,
     "translation": "đám đông",
     "explanation": "群衆 đọc là ぐんしゅう, vì 群 đọc ぐん và 衆 đọc しゅう. Phương án 1 và 2 sai ở âm đầu của 群, còn phương án 3 sai vì thiếu trường âm ở cuối.",
     "note": "",
@@ -392,7 +392,7 @@
       "めいよう",
       "めいよ"
     ],
-    "correct_option": 3,
+    "correct_option": 4,
     "translation": "danh dự, vinh dự",
     "explanation": "名誉 đọc là めいよ, vì 名 đọc めい và 誉 đọc よ. Phương án 1 và 2 sai ở âm cuối của 誉, còn phương án 3 sai vì thêm trường âm ở cuối.",
     "note": "",
@@ -1475,7 +1475,7 @@
       "ぼうろ",
       "ぼうろう"
     ],
-    "correct_option": 1,
+    "correct_option": 2,
     "translation": "phơi bày, làm lộ ra (bí mật)",
     "explanation": "暴露 đọc ばくろ, vì 暴 là バク và 露 là ロ. ばくろう kéo dài âm う không đúng, còn ぼうろ và ぼうろう sai âm đầu của 暴.",
     "note": "",
@@ -1608,7 +1608,7 @@
       "かいそう",
       "かいそ"
     ],
-    "correct_option": 1,
+    "correct_option": 2,
     "translation": "hồi tưởng, nhìn lại quá khứ",
     "explanation": "回顧 đọc かいこ, vì 回 là カイ và 顧 là コ. かいこう kéo dài âm う không đúng, còn かいそう và かいそ nhầm 顧 thành ソウ và ソ.",
     "note": "",
@@ -1753,9 +1753,9 @@
     "exam_period": "12/2018",
     "q_num": 3,
     "target_word": "",
-    "question": "今、アイディアを募っ【て】いるところですので、ご協力をお願いします。",
+    "question": "今、アイディアを【募って】いるところですので、ご協力をお願いします。",
     "options": [
-      "しほって",
+      "しぼって",
       "ねって",
       "つのって",
       "さぐって"
@@ -1950,7 +1950,7 @@
       "ばくろう",
       "ばくろ"
     ],
-    "correct_option": 1,
+    "correct_option": 2,
     "translation": "trình bày, công bố trước mọi người",
     "explanation": "披 đọc là ひ, 露 đọc là ろう nên đáp án là ひろう. Phương án 1 thiếu trường âm う, còn phương án 3 và 4 là cách đọc của 暴露.",
     "note": "",
@@ -2197,7 +2197,7 @@
       "へいそ",
       "へいさ"
     ],
-    "correct_option": 2,
+    "correct_option": 4,
     "translation": "đóng cửa, khóa kín (không cho ra vào)",
     "explanation": "閉 đọc là へい, 鎖 đọc là さ nên đáp án là へいさ. Phương án 1 và 2 đọc sai chữ 鎖 thành そく và さく, còn phương án 3 thiếu âm cuối.",
     "note": "",
@@ -2254,7 +2254,7 @@
       "ひんぷ",
       "ぴんぷう"
     ],
-    "correct_option": 2,
+    "correct_option": 3,
     "translation": "giàu nghèo, chênh lệch giàu nghèo",
     "explanation": "貧 đọc là ひん, 富 đọc là ふ và biến âm thành ぷ nên đáp án là ひんぷ. Phương án 1 và 4 đọc sai chữ 貧 thành ぴん, còn phương án 2 và 4 thừa trường âm う.",
     "note": "",
@@ -3558,14 +3558,14 @@
     "exam_period": "07/2014",
     "q_num": 12,
     "target_word": "",
-    "question": "当選した林氏は取材に対して、今回の選挙は終盤まで（　　）を許さない厳しい戦いだったと語っ",
+    "question": "当選した林氏は取材に対して、今回の選挙は終盤まで（　　）を許さない厳しい戦いだったと語った。",
     "options": [
-      "た。",
+      "予断",
       "予期",
       "見通し",
       "見込み"
     ],
-    "correct_option": 4,
+    "correct_option": 1,
     "translation": "Ông Hayashi, người vừa trúng cử, nói với báo chí rằng cuộc bầu cử lần này là một cuộc đua gay gắt, đến phút cuối vẫn không thể đoán trước kết quả.",
     "explanation": "「予断を許さない」 là cụm cố định, nghĩa là không thể lường trước được. 予期 là dự đoán trước, 見通し là tầm nhìn về diễn biến, còn 見込み là triển vọng, và cả ba đều không tạo thành cụm này với 「を許さない」.",
     "note": "",
@@ -3843,14 +3843,14 @@
     "exam_period": "07/2015",
     "q_num": 13,
     "target_word": "",
-    "question": "机の上に置いたはずのレポートが見つからないが、ほかの書類や資料に（　　）しまったのだろう",
+    "question": "机の上に置いたはずのレポートが見つからないが、ほかの書類や資料に（　　）しまったのだろうか。",
     "options": [
-      "か。",
+      "紛れて",
       "なじんで",
       "絡んで",
       "おさまって"
     ],
-    "correct_option": 4,
+    "correct_option": 1,
     "translation": "Bản báo cáo rõ ràng tôi đã để trên bàn mà tìm không thấy, không biết có lẫn vào đống giấy tờ khác rồi không.",
     "explanation": "書類に紛れる nghĩa là lẫn vào giữa đống giấy tờ khác, nên hợp với việc bản báo cáo biến mất. なじんで là trở nên quen thuộc, 絡んで là vướng vào, còn おさまって là lắng xuống hoặc vừa vào, nên cả ba đều không diễn tả được việc lẫn lộn này.",
     "note": "",
@@ -4641,14 +4641,14 @@
     "exam_period": "07/2018",
     "q_num": 13,
     "target_word": "",
-    "question": "部長は昨日の会議で、新企画について大枠は説明したが、具体的な開始時期には（　　）しなかっ",
+    "question": "部長は昨日の会議で、新企画について大枠は説明したが、具体的な開始時期には（　　）しなかった。",
     "options": [
-      "た。",
+      "通話",
       "供述",
       "言及",
       "告白"
     ],
-    "correct_option": 2,
+    "correct_option": 3,
     "translation": "Trong cuộc họp hôm qua, trưởng phòng đã giải thích khung chung của kế hoạch mới, nhưng lại không đả động gì tới thời điểm bắt đầu cụ thể.",
     "explanation": "「開始時期に言及する」nghĩa là nhắc tới, đề cập tới, nên hợp với しなかった. 「供述」là khai báo trước tòa hay cảnh sát, 「告白」là thú nhận hay tỏ tình, 「通話」là gọi điện, cả ba đều không hợp với ngữ cảnh họp bàn kế hoạch.",
     "note": "",
@@ -5845,7 +5845,7 @@
       "評価が高まっている",
       "形が気に入っている"
     ],
-    "correct_option": 4,
+    "correct_option": 2,
     "translation": "Dùng rất tiện, rất được việc nên quý và hay dùng.",
     "explanation": "重宝する là đồ dùng tiện lợi, giúp ích nhiều nên gần nhất với 便利で役に立っている. Còn 以前より値上がり している chỉ nói giá tăng, 評価が高まっている chỉ nói được đánh giá cao, 形が気に入っている chỉ nói thích hình dáng, cả ba đều không nói về sự tiện dụng.",
     "note": "",
@@ -6662,7 +6662,7 @@
       "分担",
       "分別"
     ],
-    "correct_option": 2,
+    "correct_option": 3,
     "translation": "chia nhau ra, mỗi người một phần việc",
     "explanation": "分担 đúng vì 手分けする là chia việc cho từng người cùng làm. Còn 分配 là phân phát đồ đạc hoặc tiền bạc, 分 解 là tháo rời ra, còn 分別 là phân loại.",
     "note": "",
@@ -8502,7 +8502,7 @@
     "options": [
       "学校は地域と連携して生徒の安全を守っている。",
       "複数の社員で一台のプリンターを連携して使っている。",
-      "最近の株価は、為替レールと連携して上下している。",
+      "最近の株価は、為替レートと連携して上下している。",
       "登山のときには、必ず地図を連携してください。"
     ],
     "correct_option": 1,
@@ -9303,7 +9303,7 @@
       "この塾は、今年度から生徒を30人まで抱え込むことができるようになった。",
       "母は私が子どものころに描いた絵を、今まで大事に抱え込んでくれていた。"
     ],
-    "correct_option": 1,
+    "correct_option": 2,
     "translation": "Nghĩa từ 「抱え込む」: Nghĩa từ 「抱え込む」: ôm giữ một mình, không chia sẻ (vấn đề, gánh nặng)",
     "explanation": "抱え込む chỉ việc ôm vấn đề vào lòng mà không nhờ ai giúp, nên câu 2 đúng vì có vấn đề thì đừng ôm một mình mà nên hỏi cấp trên hay đồng nghiệp. Câu 1 nói ghi nhớ chắc chắn thì dùng 保つ, câu 3 nói trường nhận thêm học sinh thì dùng 受け入れる, còn câu 4 nói mẹ giữ gìn bức tranh thì dùng 保管する.",
     "note": "",
@@ -9322,7 +9322,7 @@
       "前向きな言葉とは裏腹に課長の態度は消極的で、計画は一向に進まない。",
       "みんなが私を見るので変だと思ったら、セーターを裏腹に着ていた。"
     ],
-    "correct_option": 1,
+    "correct_option": 3,
     "translation": "Nghĩa từ 「裏腹」: Nghĩa từ 「裏腹」: trái ngược hẳn với bề ngoài hay lời nói",
     "explanation": "裏腹 chỉ mặt trái ngược hẳn với điều thể hiện ra ngoài, nên câu 3 đúng vì lời nói tích cực mà thái độ của trưởng phòng lại tiêu cực. Câu 1 nói tính cách đối lập nhau thì dùng 正反対な性格, câu 2 nói hai khu phố ở hai hướng khác nhau thì dùng 東/西/南/北の方角, còn câu 4 nói mặc trái áo len thì dùng 裏返しに着る.",
     "note": "",
@@ -9360,7 +9360,7 @@
       "仕事を辞めて自由な時間ができたので、新しい趣味に携わりはじめた。",
       "今日は午前中に来客と面会し、午後は2時間企画会議に携わる予定だ。"
     ],
-    "correct_option": 1,
+    "correct_option": 2,
     "translation": "Nghĩa từ 「携わる」: Nghĩa từ 「携わる」: tham gia, đảm nhận (công việc, dự án)",
     "explanation": "携わる chỉ việc trực tiếp tham gia vào một công việc hay dự án, nên câu 2 đúng vì làm ở công ty và trực tiếp tham gia phát triển thuốc. Câu 1 nói dồn sức ôn thi thì dùng 専念する, câu 3 nói dành thời gian cho sở thích mới thì dùng 時間を趣味に費やす, còn câu 4 nói tham dự cuộc họp thì dùng 参加する.",
     "note": "",
@@ -9398,7 +9398,7 @@
       "今年の冬はひどい風邪をひいてしまい、仕事になかなか復旧できなかった。",
       "昨夜から停電が続いていたが、先ほど12時間振りにようやく復旧した。"
     ],
-    "correct_option": 1,
+    "correct_option": 4,
     "translation": "Nghĩa từ 「復旧」: Nghĩa từ 「復旧」: khôi phục lại trạng thái ban đầu (điện, hệ thống bị dừng hay hỏng)",
     "explanation": "復旧 chỉ việc đưa thứ bị dừng hay hỏng trở lại hoạt động bình thường, nên câu 4 đúng vì mất điện từ đêm qua và sau 12 tiếng thì điện đã có lại. Câu 1 nói trận đấu bị hoãn vì mưa sắp đấu lại thì dùng 再開される, câu 2 nói hai người cãi nhau rồi lại làm lành thì dùng 仲直りする, còn câu 3 nói đi làm lại sau khi ốm thì dùng 復帰する.",
     "note": "",
@@ -10443,7 +10443,7 @@
       "必要な書類をすべて窓口に出せば、パスポートの要望ができる。",
       "進学か就職か迷っていたが、両親と相談し、担当の先生に進学の要望を出した。"
     ],
-    "correct_option": 1,
+    "correct_option": 2,
     "translation": "Nghĩa từ 「要望」: Nghĩa từ 「要望」: yêu cầu, nguyện vọng gửi tới ai đó (thường là cơ quan, tổ chức)",
     "explanation": "Câu 2 dùng chuẩn vì người dân đưa ra yêu cầu nên đường mới được lắp thêm biển báo, đúng nghĩa của 要望。 Câu 1 sai vì ước mơ từ nhỏ thành hiện thực thì nói 夢が実現した, còn 要望 là nguyện vọng gửi tới người khác chứ không phải ước mơ. Câu 3 sai vì làm mới hộ chiếu thì dùng パスポートの更新, còn 要望 không dùng cho thủ tục hành chính này. Câu 4 sai vì nói với thầy về nguyện vọng lên đại học thì dùng 進学を希望する, còn '要望を出す' không đi với chuyện chọn hướng đi sau tốt nghiệp.",
     "note": "",
@@ -10462,7 +10462,7 @@
       "記入後はアンケート用紙を覆して、裏面を上にして置いてください。",
       "これまでの定説を覆すような新しい研究結果が発表された。"
     ],
-    "correct_option": 1,
+    "correct_option": 4,
     "translation": "Nghĩa từ 「覆す」: Nghĩa từ 「覆す」: lật ngược, bác bỏ (thuyết, kết quả, quyết định đã có)",
     "explanation": "Câu 4 dùng chuẩn vì kết quả nghiên cứu mới bác bỏ thuyết đã được công nhận từ trước, đúng nghĩa của 覆す。 Câu 1 sai vì muốn lấy lại tuổi trẻ thì nói 年齢を取り戻す, còn 覆す không dùng cho tuổi tác. Câu 2 sai vì đổi lịch hẹn thì nói 予定を変更する, còn 覆す chỉ dùng khi lật ngược hẳn một điều đã được khẳng định là đúng, như định thuyết hay phán quyết. Câu 3 sai vì lật tờ giấy lại để mặt sau ngửa lên thì dùng 裏返す, còn 覆す không dùng cho hành động lật đồ vật.",
     "note": "",
@@ -10500,7 +10500,7 @@
       "失敗してくじけそうになった時、親友が励ましてくれた。",
       "今は晴れているが、午後は天気がくじけそうだから、傘を持っていこう。"
     ],
-    "correct_option": 1,
+    "correct_option": 3,
     "translation": "Nghĩa từ 「くじける」: Nghĩa từ 「くじける」: nản lòng, suy sụp tinh thần sau thất bại hay khó khăn",
     "explanation": "Câu 3 dùng chuẩn vì thất bại khiến người ta suýt nản lòng, rồi được bạn động viên, đúng nghĩa của くじける。 Câu 1 sai vì thể lực suy yếu theo tuổi thì nói 体力が衰える, còn くじける chỉ nói về tinh thần. Câu 2 sai vì cây cỏ héo vì nắng nóng thì dùng 枯れる, còn くじける không dùng cho thực vật. Câu 4 sai vì trời âm u thì nói どんよりし た天気, còn くじける không dùng để tả thời tiết.",
     "note": "",
@@ -10519,7 +10519,7 @@
       "いつも出張で使うホテルが満室だったので、互角の料金のところを見つけた。",
       "エアコンが壊れているみたいで、室温が外の気温と互角になってしまった。"
     ],
-    "correct_option": 1,
+    "correct_option": 2,
     "translation": "Nghĩa từ 「互角」: Nghĩa từ 「互角」: ngang tài ngang sức, không bên nào hơn bên nào",
     "explanation": "Câu 2 dùng chuẩn vì các tay vợt vào chung kết có thực lực ngang nhau nên chưa biết ai thắng, đúng nghĩa của 互 角。Câu 1 sai vì chia lợi nhuận đều cho mọi người thì dùng 等しく分配する, còn 互角 chỉ nói về thực lực ngang nhau. Câu 3 sai vì khách sạn có giá tiền như nhau thì nói 同じ料金, còn 互角 không dùng cho giá cả. Câu 4 sai vì nhiệt độ trong phòng bằng nhiệt độ ngoài trời thì dùng 同じ, còn 互角 chỉ dùng khi so sức mạnh hay năng lực.",
     "note": "LỖI IN — Phương án 4 in thừa dấu | trước エアコン (đã gõ nguyên văn kèm dấu |).",
@@ -10666,10 +10666,10 @@
     "target_word": "素早い",
     "question": "Chọn câu dùng từ 「素早い」 đúng nhất:",
     "options": [
-      "警察の素早い対応によって、逃走した犯人はその日のうちに逮捕されて。",
+      "警察の素早い対応によって、逃走した犯人はその日のうちに逮捕された。",
       "窓を開けていたら強い風が吹いて、机の紙が素早く飛んでしまった。",
       "鈴木教授の話し方が素早いので、講義の内容が聞き取れないことがある。",
-      "森氏の小説は人気があって、新しい作品が発売されてと素早く売り切れてしまう。"
+      "森氏の小説は人気があって、新しい作品が発売されると素早く売り切れてしまう。"
     ],
     "correct_option": 1,
     "translation": "Nghĩa từ 「素早い」: Nghĩa từ 「素早い」: nhanh nhẹn, mau lẹ (nói về hành động, phản ứng)",
@@ -10782,7 +10782,7 @@
     "options": [
       "マラソン大会では、途中で、けがしてしまったので(リタイア)した。",
       "健康への影響を考えて、たばこは(リタイア)しようと考えている。",
-      "昼食の時間になってので読書はいったん(リタイア)することにした。",
+      "昼食の時間になったので読書はいったん(リタイア)することにした。",
       "症状が悪化した場合、薬の使用はすぐに(リタイア)してください。"
     ],
     "correct_option": 1,
@@ -10800,8 +10800,8 @@
     "question": "Chọn câu dùng từ 「押収」 đúng nhất:",
     "options": [
       "ていねいな調査のおかげで、解決への方策を(押収)できた。",
-      "個の書類のお名前の横に、印鑑を(押収)してください。",
-      "申込書を書いた方は、(押収)しまうので窓口までお待ちください。",
+      "この書類のお名前の横に、印鑑を(押収)してください。",
+      "申込書を書いた方は、(押収)しますので窓口までお待ちください。",
       "警察は、昨夜の捜査で犯人のものと見られる凶器を(押収)した。"
     ],
     "correct_option": 4,

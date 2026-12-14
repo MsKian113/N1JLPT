@@ -1547,7 +1547,7 @@
     "pattern": "～だけのことはある",
     "meaning": "Quả là xứng đáng, không hổ danh là …",
     "core": "Kết quả tương xứng với nỗ lực, danh tiếng; người nói công nhận và khen.",
-    "structure": "普通形 ＋ だけのことはある\nN な／N ＋ だけのことはある",
+    "structure": "普通形 ＋ だけのことはある\nA な／N ＋ だけのことはある",
     "explanation": "Người nói thấy kết quả hoặc đặc điểm hiện tại tương xứng với lý do (nỗ lực, danh tiếng, giá tiền) và đánh giá cao. Dạng 「～だけのことはあって」 dùng ở giữa câu.",
     "examples": [
       {
@@ -3198,7 +3198,7 @@
     "pattern": "～ないものでもない",
     "meaning": "Cũng không phải là không …",
     "core": "Khẳng định yếu: có khả năng, tùy điều kiện thì có thể làm.",
-    "structure": "V ない形 ＋ ないものでもない\nV ない ＋ ないでもない",
+    "structure": "V ない形 ＋ ものでもない\nV ない形 ＋ でもない",
     "explanation": "Phủ định của phủ định, mang nghĩa khẳng định ở mức yếu, dè dặt: 'nếu điều kiện cho phép thì cũng có thể …'.",
     "examples": [
       {
