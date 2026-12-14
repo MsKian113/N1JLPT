@@ -39,8 +39,13 @@ async function ensureProgressTables() {
       user_key TEXT PRIMARY KEY,
       srs_json JSONB NOT NULL DEFAULT '{}'::jsonb,
       activity_json JSONB NOT NULL DEFAULT '{}'::jsonb,
+      strict_json JSONB NOT NULL DEFAULT '{}'::jsonb,
       updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
     )
+  `;
+  await sql`
+    ALTER TABLE user_app_state
+    ADD COLUMN IF NOT EXISTS strict_json JSONB NOT NULL DEFAULT '{}'::jsonb
   `;
   progressTablesReady = true;
 }
@@ -74,14 +79,18 @@ export async function GET(req: NextRequest) {
         LIMIT 30
       `,
       sql`
-        SELECT srs_json, activity_json, updated_at
+        SELECT srs_json, activity_json, strict_json, updated_at
         FROM user_app_state
         WHERE user_key = ${userKey}
         LIMIT 1
       `,
     ]);
     const stateRow = stateRows[0] as
-      | { srs_json?: Record<string, unknown>; activity_json?: Record<string, unknown> }
+      | {
+          srs_json?: Record<string, unknown>;
+          activity_json?: Record<string, unknown>;
+          strict_json?: Record<string, unknown>;
+        }
       | undefined;
     return NextResponse.json({
       storageMode: "neon",
@@ -91,6 +100,7 @@ export async function GET(req: NextRequest) {
         ? {
             srsMap: stateRow.srs_json || {},
             activity: stateRow.activity_json || null,
+            strictState: stateRow.strict_json || null,
           }
         : null,
     });
@@ -121,23 +131,27 @@ export async function POST(req: NextRequest) {
     if (body.action === "sync_state") {
       const hasSrs = body.srsMap && typeof body.srsMap === "object";
       const hasActivity = body.activity && typeof body.activity === "object";
-      if (!hasSrs && !hasActivity) {
+      const hasStrict = body.strictState && typeof body.strictState === "object";
+      if (!hasSrs && !hasActivity && !hasStrict) {
         return NextResponse.json({ ok: false, error: "Nothing to sync" }, { status: 400 });
       }
       const srsStr = hasSrs ? JSON.stringify(body.srsMap) : null;
       const actStr = hasActivity ? JSON.stringify(body.activity) : null;
+      const strictStr = hasStrict ? JSON.stringify(body.strictState) : null;
       await sql`
-        INSERT INTO user_app_state (user_key, srs_json, activity_json, updated_at)
+        INSERT INTO user_app_state (user_key, srs_json, activity_json, strict_json, updated_at)
         VALUES (
           ${userKey},
           COALESCE(${srsStr}::jsonb, '{}'::jsonb),
           COALESCE(${actStr}::jsonb, '{}'::jsonb),
+          COALESCE(${strictStr}::jsonb, '{}'::jsonb),
           NOW()
         )
         ON CONFLICT (user_key)
         DO UPDATE SET
           srs_json = CASE WHEN ${srsStr}::text IS NOT NULL THEN ${srsStr}::jsonb ELSE user_app_state.srs_json END,
           activity_json = CASE WHEN ${actStr}::text IS NOT NULL THEN ${actStr}::jsonb ELSE user_app_state.activity_json END,
+          strict_json = CASE WHEN ${strictStr}::text IS NOT NULL THEN ${strictStr}::jsonb ELSE user_app_state.strict_json END,
           updated_at = NOW()
       `;
       return NextResponse.json({ ok: true, storageMode: "neon" });

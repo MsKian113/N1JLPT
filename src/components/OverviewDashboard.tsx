@@ -17,8 +17,9 @@ import {
   Sun,
   Target,
 } from "lucide-react";
-import type { GrammarPoint } from "@/lib/types";
+import type { GrammarPoint, StarQuestionItem } from "@/lib/types";
 import { getLocalDateKey, type SrsCardState } from "@/lib/srs";
+import type { JlptLevel, StrictGameState } from "@/lib/strict-mode";
 import MarioWorldMapCard from "./MarioWorldMapCard";
 
 export const ACTIONS_PER_WATER = 20;
@@ -53,13 +54,39 @@ export interface StudyActivity {
 
 interface Props {
   grammarPoints: GrammarPoint[];
+  starQuestions: StarQuestionItem[];
   srsMap: Record<number, SrsCardState>;
   masteredGrammar: Set<number>;
+  strictState: StrictGameState;
   activity: StudyActivity;
   activityReady?: boolean;
   onWaterTree: () => void;
   onJumpToLevel: (lv: "N3" | "N2" | "N1") => void;
   onStudyGroup?: (lv: "N3" | "N2" | "N1", groupId: number) => void;
+  onCompleteLesson: (level: JlptLevel, groupId: number) => void;
+  onFinishStageQuiz: (
+    level: JlptLevel,
+    groupId: number,
+    pct: number,
+    wrongGrammarIds: number[]
+  ) => void;
+  onFinishStagePractice: (
+    level: JlptLevel,
+    groupId: number,
+    pct: number,
+    wrongStarIds: number[]
+  ) => void;
+  onClearStageReview: (level: JlptLevel, groupId: number) => void;
+  onFinishBoss: (
+    level: JlptLevel,
+    weekNum: number,
+    round1Score: number,
+    round2Score: number,
+    wrongGrammarIds: number[],
+    wrongStarIds: number[]
+  ) => void;
+  onClearBossReview: (level: JlptLevel, weekNum: number) => void;
+  onRecordAction?: (count?: number) => void;
   focusActive: boolean;
   onStartFocus: (minutes: number) => void;
   onStopFocus: () => void;
@@ -457,13 +484,22 @@ function StudyTreeSvg({
 
 export default function OverviewDashboard({
   grammarPoints,
+  starQuestions,
   srsMap,
   masteredGrammar,
+  strictState,
   activity,
   activityReady = true,
   onWaterTree,
   onJumpToLevel,
   onStudyGroup,
+  onCompleteLesson,
+  onFinishStageQuiz,
+  onFinishStagePractice,
+  onClearStageReview,
+  onFinishBoss,
+  onClearBossReview,
+  onRecordAction,
   focusActive,
   onStartFocus,
   onStopFocus,
@@ -615,11 +651,13 @@ export default function OverviewDashboard({
 
   return (
     <div className="max-w-[900px] mx-auto space-y-4">
-      {/* 1. BẢN ĐỒ PHIÊU LƯU MARIO NẤM LÁ + LỘ TRÌNH 10 TUẦN (SIÊU NHẸ, VÀO HỌC 1 CHẠM) */}
+      {/* 1. BẢN ĐỒ PHIÊU LƯU MARIO NẤM LÁ + STRICT MODE + BOSS CHỦ NHẬT */}
       <MarioWorldMapCard
         grammarPoints={grammarPoints}
+        starQuestions={starQuestions}
         srsMap={srsMap}
         masteredGrammar={masteredGrammar}
+        strictState={strictState}
         streak={streak}
         todayCount={activity.todayCount}
         dailyTarget={ACTIONS_PER_WATER}
@@ -629,6 +667,13 @@ export default function OverviewDashboard({
           else onJumpToLevel(lv);
         }}
         onJumpToLevel={onJumpToLevel}
+        onCompleteLesson={onCompleteLesson}
+        onFinishStageQuiz={onFinishStageQuiz}
+        onFinishStagePractice={onFinishStagePractice}
+        onClearStageReview={onClearStageReview}
+        onFinishBoss={onFinishBoss}
+        onClearBossReview={onClearBossReview}
+        onRecordAction={onRecordAction}
       />
 
       {/* 2. LỘ TRÌNH NGỮ PHÁP N3 -> N2 -> N1 */}

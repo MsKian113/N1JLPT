@@ -44,6 +44,21 @@ import OverviewDashboard, {
   GARDEN_RESET_VERSION,
   type StudyActivity,
 } from "./OverviewDashboard";
+import {
+  STRICT_BOSS_ROUND_MIN,
+  STRICT_BOSS_TOTAL_MIN,
+  STRICT_PASS_STAGE_PCT,
+  STRICT_STORAGE_KEY,
+  bossKey,
+  createEmptyStrictState,
+  getBossProgress,
+  getStageProgress,
+  mergeStrictStates,
+  recordWrongInBank,
+  stageKey,
+  type JlptLevel,
+  type StrictGameState,
+} from "@/lib/strict-mode";
 import AiTranslateButton from "./AiTranslateButton";
 import RubyText from "./RubyText";
 
@@ -107,6 +122,7 @@ export default function N1MasterApp() {
     waterUsed: 0,
   });
   const [activityReady, setActivityReady] = useState(false);
+  const [strictState, setStrictState] = useState<StrictGameState>(createEmptyStrictState);
 
   // Focus Mode (Chế độ Tập Trung — ẩn menu + Wake Lock + Pomodoro)
   const [focusActive, setFocusActive] = useState(false);
@@ -266,6 +282,10 @@ export default function N1MasterApp() {
           gardenResetVersion: GARDEN_RESET_VERSION,
         });
       }
+      const savedStrict = JSON.parse(localStorage.getItem(STRICT_STORAGE_KEY) || "null");
+      if (savedStrict && typeof savedStrict === "object") {
+        setStrictState(mergeStrictStates(savedStrict as StrictGameState, null));
+      }
     } catch {
       // ignore malformed localStorage
     } finally {
@@ -334,7 +354,11 @@ export default function N1MasterApp() {
   }, []);
 
   const persistAppState = async (
-    payload: { srsMap?: Record<number, SrsCardState>; activity?: StudyActivity },
+    payload: {
+      srsMap?: Record<number, SrsCardState>;
+      activity?: StudyActivity;
+      strictState?: StrictGameState;
+    },
     activeUserKey = userKey
   ) => {
     try {
@@ -350,6 +374,195 @@ export default function N1MasterApp() {
     } catch {
       // ignore offline
     }
+  };
+
+  const updateStrictState = (updater: (prev: StrictGameState) => StrictGameState) => {
+    setStrictState((prev) => {
+      const next = updater(prev);
+      try {
+        localStorage.setItem(STRICT_STORAGE_KEY, JSON.stringify(next));
+      } catch {
+        // ignore quota
+      }
+      void persistAppState({ strictState: next });
+      return next;
+    });
+  };
+
+  const handleStrictCompleteLesson = (level: JlptLevel, groupId: number) => {
+    updateStrictState((prev) => {
+      const k = stageKey(level, groupId);
+      const cur = getStageProgress(prev, level, groupId);
+      return {
+        ...prev,
+        stages: {
+          ...prev.stages,
+          [k]: {
+            ...cur,
+            lessonCompleted: true,
+          },
+        },
+      };
+    });
+  };
+
+  const handleStrictFinishQuiz = (
+    level: JlptLevel,
+    groupId: number,
+    pct: number,
+    wrongGrammarIds: number[]
+  ) => {
+    updateStrictState((prev) => {
+      const k = stageKey(level, groupId);
+      const cur = getStageProgress(prev, level, groupId);
+      const bestQuiz = Math.max(cur.quizBestPct, pct);
+      const passedThis = pct >= STRICT_PASS_STAGE_PCT;
+      const clearedNow =
+        cur.cleared ||
+        (cur.lessonCompleted &&
+          bestQuiz >= STRICT_PASS_STAGE_PCT &&
+          cur.practiceBestPct >= STRICT_PASS_STAGE_PCT);
+      let nextBank = { ...prev.wrongBank };
+      wrongGrammarIds.forEach((gid) => {
+        nextBank = recordWrongInBank(nextBank, "grammar", level, gid);
+      });
+      return {
+        ...prev,
+        wrongBank: nextBank,
+        stages: {
+          ...prev.stages,
+          [k]: {
+            ...cur,
+            quizBestPct: bestQuiz,
+            attempts: cur.attempts + 1,
+            reviewRequired: !clearedNow && !passedThis && wrongGrammarIds.length > 0,
+            lastWrongGrammarIds: passedThis ? [] : wrongGrammarIds,
+            cleared: clearedNow,
+            clearedAt: clearedNow ? cur.clearedAt || new Date().toISOString() : undefined,
+          },
+        },
+      };
+    });
+  };
+
+  const handleStrictFinishPractice = (
+    level: JlptLevel,
+    groupId: number,
+    pct: number,
+    wrongStarIds: number[]
+  ) => {
+    updateStrictState((prev) => {
+      const k = stageKey(level, groupId);
+      const cur = getStageProgress(prev, level, groupId);
+      const bestPractice = Math.max(cur.practiceBestPct, pct);
+      const passedThis = pct >= STRICT_PASS_STAGE_PCT;
+      const clearedNow =
+        cur.cleared ||
+        (cur.lessonCompleted &&
+          cur.quizBestPct >= STRICT_PASS_STAGE_PCT &&
+          bestPractice >= STRICT_PASS_STAGE_PCT);
+      let nextBank = { ...prev.wrongBank };
+      wrongStarIds.forEach((sid) => {
+        nextBank = recordWrongInBank(nextBank, "star", level, sid);
+      });
+      return {
+        ...prev,
+        wrongBank: nextBank,
+        stages: {
+          ...prev.stages,
+          [k]: {
+            ...cur,
+            practiceBestPct: bestPractice,
+            attempts: cur.attempts + 1,
+            reviewRequired: !clearedNow && !passedThis && wrongStarIds.length > 0,
+            lastWrongStarIds: passedThis ? [] : wrongStarIds,
+            cleared: clearedNow,
+            clearedAt: clearedNow ? cur.clearedAt || new Date().toISOString() : undefined,
+          },
+        },
+      };
+    });
+  };
+
+  const handleStrictClearStageReview = (level: JlptLevel, groupId: number) => {
+    updateStrictState((prev) => {
+      const k = stageKey(level, groupId);
+      const cur = getStageProgress(prev, level, groupId);
+      return {
+        ...prev,
+        stages: {
+          ...prev.stages,
+          [k]: {
+            ...cur,
+            reviewRequired: false,
+          },
+        },
+      };
+    });
+  };
+
+  const handleStrictFinishBoss = (
+    level: JlptLevel,
+    weekNum: number,
+    round1Score: number,
+    round2Score: number,
+    wrongGrammarIds: number[],
+    wrongStarIds: number[]
+  ) => {
+    updateStrictState((prev) => {
+      const k = bossKey(level, weekNum);
+      const cur = getBossProgress(prev, level, weekNum);
+      const total = round1Score + round2Score;
+      const won =
+        total >= STRICT_BOSS_TOTAL_MIN &&
+        round1Score >= STRICT_BOSS_ROUND_MIN &&
+        round2Score >= STRICT_BOSS_ROUND_MIN;
+      const clearedNow = cur.cleared || won;
+      let nextBank = { ...prev.wrongBank };
+      wrongGrammarIds.forEach((gid) => {
+        nextBank = recordWrongInBank(nextBank, "grammar", level, gid);
+      });
+      wrongStarIds.forEach((sid) => {
+        nextBank = recordWrongInBank(nextBank, "star", level, sid);
+      });
+      return {
+        ...prev,
+        wrongBank: nextBank,
+        bosses: {
+          ...prev.bosses,
+          [k]: {
+            ...cur,
+            round1Best: Math.max(cur.round1Best, round1Score),
+            round2Best: Math.max(cur.round2Best, round2Score),
+            totalBest: Math.max(cur.totalBest, total),
+            attempts: cur.attempts + 1,
+            reviewRequired:
+              !won && (wrongGrammarIds.length > 0 || wrongStarIds.length > 0),
+            lastWrongGrammarIds: won ? [] : wrongGrammarIds,
+            lastWrongStarIds: won ? [] : wrongStarIds,
+            cleared: clearedNow,
+            clearedAt: clearedNow ? cur.clearedAt || new Date().toISOString() : undefined,
+          },
+        },
+      };
+    });
+  };
+
+  const handleStrictClearBossReview = (level: JlptLevel, weekNum: number) => {
+    updateStrictState((prev) => {
+      const k = bossKey(level, weekNum);
+      const cur = getBossProgress(prev, level, weekNum);
+      return {
+        ...prev,
+        bosses: {
+          ...prev.bosses,
+          [k]: {
+            ...cur,
+            reviewRequired: false,
+          },
+        },
+      };
+    });
   };
 
   const recordStudyActivity = () => {
@@ -554,8 +767,24 @@ export default function N1MasterApp() {
       setActivity(mergedAct);
       localStorage.setItem("n1_study_activity", JSON.stringify(mergedAct));
 
+      // 3. Gộp Strict Mode Game State (Stages + Weekly Bosses + Wrong Bank)
+      const localStrict: StrictGameState | null = JSON.parse(
+        localStorage.getItem(STRICT_STORAGE_KEY) || "null"
+      );
+      const remoteStrict: StrictGameState | null =
+        (progJson.appState?.strictState as StrictGameState | null) || null;
+      const mergedStrict = mergeStrictStates(localStrict, remoteStrict);
+      setStrictState(mergedStrict);
+      localStorage.setItem(STRICT_STORAGE_KEY, JSON.stringify(mergedStrict));
+      if (JSON.stringify(mergedStrict) !== JSON.stringify(remoteStrict)) {
+        shouldPushBack = true;
+      }
+
       if (shouldPushBack) {
-        void persistAppState({ srsMap: mergedSrs, activity: mergedAct }, activeUserKey);
+        void persistAppState(
+          { srsMap: mergedSrs, activity: mergedAct, strictState: mergedStrict },
+          activeUserKey
+        );
       }
     } catch {
       // keep localStorage smoothly
@@ -1190,8 +1419,10 @@ export default function N1MasterApp() {
         {pillar === "overview" && (
           <OverviewDashboard
             grammarPoints={data?.grammarPoints ?? []}
+            starQuestions={data?.starQuestions ?? []}
             srsMap={srsMap}
             masteredGrammar={masteredGrammar}
+            strictState={strictState}
             activity={activity}
             activityReady={activityReady}
             onWaterTree={handleWaterTree}
@@ -1208,6 +1439,15 @@ export default function N1MasterApp() {
               setActiveGrammarId(null);
               setLearnSub("flashcard");
               setPillar("learn");
+            }}
+            onCompleteLesson={handleStrictCompleteLesson}
+            onFinishStageQuiz={handleStrictFinishQuiz}
+            onFinishStagePractice={handleStrictFinishPractice}
+            onClearStageReview={handleStrictClearStageReview}
+            onFinishBoss={handleStrictFinishBoss}
+            onClearBossReview={handleStrictClearBossReview}
+            onRecordAction={(cnt = 1) => {
+              for (let i = 0; i < cnt; i++) recordStudyActivity();
             }}
             focusActive={focusActive}
             onStartFocus={startFocusMode}
