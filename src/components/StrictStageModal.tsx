@@ -934,6 +934,7 @@ export default function StrictStageModal({
           <GrammarFlashcardSRS
             key={flashcardKey}
             grammarPoints={targetPoints}
+            allGrammar={allGrammarPoints}
             grammarGroups={[[node.groupId || 1, node.groupName || `Nhóm ${node.groupId || 1}`]]}
             srsMap={srsMap}
             onRateSrs={onRateSrs}

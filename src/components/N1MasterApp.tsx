@@ -61,6 +61,7 @@ import {
 } from "@/lib/strict-mode";
 import AiTranslateButton from "./AiTranslateButton";
 import RubyText from "./RubyText";
+import MaziiDictModal from "./MaziiDictModal";
 
 type PillarKey = "overview" | "learn" | "practice" | "review";
 type LearnSubKey = "flashcard" | "browse";
@@ -136,6 +137,19 @@ export default function N1MasterApp() {
   const [activeGrammarId, setActiveGrammarId] = useState<number | null>(null);
   const [editingGrammar, setEditingGrammar] = useState<GrammarPoint | null>(null);
   const [overrideIds, setOverrideIds] = useState<Set<number>>(new Set());
+  const [dictOpen, setDictOpen] = useState(false);
+  const [dictQuery, setDictQuery] = useState("");
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const onLookup = (ev: Event) => {
+      const detail = (ev as CustomEvent<{ query?: string }>).detail;
+      setDictQuery(detail?.query || "");
+      setDictOpen(true);
+    };
+    window.addEventListener("jlpt-dict-lookup", onLookup);
+    return () => window.removeEventListener("jlpt-dict-lookup", onLookup);
+  }, []);
 
   const openGrammarDetail = (id: number) => {
     setActiveGrammarId(id);
@@ -1332,6 +1346,17 @@ export default function N1MasterApp() {
 
                 <div className="flex sm:hidden items-center gap-1.5">
                   <button
+                    onClick={() => {
+                      setDictQuery("");
+                      setDictOpen(true);
+                    }}
+                    className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-[#27c4b5] text-[#003838] font-extrabold text-[11px] hover:bg-[#1fb3a4] transition cursor-pointer"
+                    title="Tra từ điển Nhật–Việt (giống Mazii)"
+                  >
+                    <Search className="w-3.5 h-3.5" />
+                    <span>Tra từ</span>
+                  </button>
+                  <button
                     onClick={() => startFocusMode(25)}
                     className="p-1.5 rounded-full bg-[#003838] border border-white/15 hover:bg-white/10 transition cursor-pointer"
                     title="Bật chế độ Tập Trung (25 phút)"
@@ -1381,6 +1406,17 @@ export default function N1MasterApp() {
               </nav>
 
               <div className="hidden sm:flex items-center gap-2">
+                <button
+                  onClick={() => {
+                    setDictQuery("");
+                    setDictOpen(true);
+                  }}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#27c4b5] text-[#003838] hover:bg-[#1fb3a4] text-xs font-extrabold transition cursor-pointer"
+                  title="Tra từ điển Nhật–Việt (giống Mazii)"
+                >
+                  <Search className="w-3.5 h-3.5" />
+                  <span>Tra từ</span>
+                </button>
                 <div className="hidden md:flex items-center gap-3 text-xs font-semibold px-3 py-1.5 rounded-full bg-[#003838] border border-white/10">
                   <span className="text-[#27c4b5]">
                     Thuộc: {masteredGrammar.size}/{data?.grammarPoints.length ?? 0}
@@ -1533,6 +1569,7 @@ export default function N1MasterApp() {
                       <GrammarDetailView
                         key={activeGrammar.id}
                         grammar={activeGrammar}
+                        allGrammar={data.grammarPoints}
                         prevGrammar={prevGrammar}
                         nextGrammar={nextGrammar}
                         isMastered={masteredGrammar.has(activeGrammar.id)}
@@ -1544,6 +1581,14 @@ export default function N1MasterApp() {
                           }
                         }}
                         onSelectGrammar={(id) => {
+                          const targetG = data.grammarPoints.find((x) => x.id === id);
+                          if (
+                            (targetG?.level === "N1" || targetG?.level === "N2" || targetG?.level === "N3") &&
+                            targetG.level !== gLevel
+                          ) {
+                            setGLevel(targetG.level);
+                            setGGroup(0);
+                          }
                           setActiveGrammarId(id);
                           if (typeof window !== "undefined") {
                             window.history.pushState({ grammarId: id }, "", `#grammar-${id}`);
@@ -1569,6 +1614,7 @@ export default function N1MasterApp() {
                 ) : learnSub === "flashcard" ? (
                   <GrammarFlashcardSRS
                     grammarPoints={levelGrammarPoints}
+                    allGrammar={data.grammarPoints}
                     grammarGroups={grammarGroups}
                     srsMap={srsMap}
                     onRateSrs={handleRateSrs}
@@ -3039,6 +3085,19 @@ export default function N1MasterApp() {
           onClose={() => setEditingGrammar(null)}
         />
       )}
+
+      <MaziiDictModal
+        open={dictOpen}
+        initialQuery={dictQuery}
+        allGrammar={data?.grammarPoints ?? []}
+        onClose={() => setDictOpen(false)}
+        onSelectGrammar={(id, lv) => {
+          setGLevel(lv);
+          setGGroup(0);
+          setPillar("learn");
+          openGrammarDetail(id);
+        }}
+      />
     </div>
   );
 }

@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useMemo, useState } from "react";
-import { BookOpen, Lightbulb, Pencil, RotateCcw, Shuffle } from "lucide-react";
+import { BookOpen, ChevronDown, Layers, Lightbulb, Pencil, RotateCcw, Shuffle } from "lucide-react";
 import type { GrammarPoint } from "@/lib/types";
 import {
   formatDurationVi,
@@ -10,12 +10,14 @@ import {
   type SrsCardState,
   type SrsRating,
 } from "@/lib/srs";
+import { findCrossLevelRelatedGrammar } from "@/lib/related-grammar";
 import RubyText from "./RubyText";
 
 export type { SrsCardState };
 
 interface Props {
   grammarPoints: GrammarPoint[];
+  allGrammar?: GrammarPoint[];
   grammarGroups: [number, string][];
   srsMap: Record<number, SrsCardState>;
   onRateSrs: (grammarId: number, rating: SrsRating) => void;
@@ -28,6 +30,7 @@ interface Props {
 
 export default function GrammarFlashcardSRS({
   grammarPoints,
+  allGrammar = [],
   grammarGroups,
   srsMap,
   onRateSrs,
@@ -46,6 +49,7 @@ export default function GrammarFlashcardSRS({
   const [queue, setQueue] = useState<number[]>([]);
   const [revealed, setRevealed] = useState(false);
   const [showHint, setShowHint] = useState(false);
+  const [expandedRelId, setExpandedRelId] = useState<number | null>(null);
   const [sessionDone, setSessionDone] = useState(0);
   const [sessionLearning, setSessionLearning] = useState<Set<number>>(new Set());
   const [toastMsg, setToastMsg] = useState("");
@@ -101,6 +105,15 @@ export default function GrammarFlashcardSRS({
     if (queue.length === 0) return undefined;
     return grammarPoints.find((g) => g.id === queue[0]);
   }, [queue, grammarPoints]);
+
+  const crossLevelRelated = useMemo(() => {
+    if (!currentCard || allGrammar.length === 0) return [];
+    return findCrossLevelRelatedGrammar(currentCard, allGrammar, 4);
+  }, [currentCard, allGrammar]);
+
+  useEffect(() => {
+    setExpandedRelId(null);
+  }, [currentCard?.id]);
 
   const stats = useMemo(() => {
     const now = Date.now();
@@ -525,6 +538,92 @@ export default function GrammarFlashcardSRS({
                   {nuanceText && (
                     <div className="bg-[#fffbeb] dark:bg-amber-500/12 border border-[#fde68a] dark:border-amber-500/35 rounded-xl px-3.5 py-2 text-xs sm:text-[13px] text-[#78350f] dark:text-amber-200 leading-relaxed whitespace-pre-line max-h-36 overflow-y-auto">
                       <strong>💡 Sắc thái / Lưu ý:</strong> {nuanceText}
+                    </div>
+                  )}
+
+                  {/* Tier 4: Học gộp mẫu gần nghĩa ở cấp khác (N3 ↔ N2 ↔ N1) */}
+                  {crossLevelRelated.length > 0 && (
+                    <div
+                      onClick={(e) => e.stopPropagation()}
+                      className="rounded-xl bg-[#f1f5f9] dark:bg-[#0b151a] border border-[#cbd5e1] dark:border-slate-700/80 px-3 py-2.5 space-y-2"
+                    >
+                      <div className="flex items-center justify-between gap-2 text-[11px] font-extrabold uppercase tracking-wider text-[#0f766e] dark:text-teal-400">
+                        <span className="inline-flex items-center gap-1">
+                          <Layers className="w-3.5 h-3.5" />
+                          Học gộp mẫu gần nghĩa ở cấp khác
+                        </span>
+                        <span className="text-[10px] font-bold text-slate-400">Chạm để mở rộng</span>
+                      </div>
+                      <div className="space-y-1.5">
+                        {crossLevelRelated.map(({ grammar: rel, reason }) => {
+                          const lv = rel.level || "N1";
+                          const isExp = expandedRelId === rel.id;
+                          const badgeCls =
+                            lv === "N3"
+                              ? "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300"
+                              : lv === "N2"
+                              ? "bg-amber-100 text-amber-800 dark:bg-amber-950/70 dark:text-amber-300"
+                              : "bg-rose-100 text-rose-800 dark:bg-rose-950/70 dark:text-rose-300";
+                          const relEx = rel.examples?.[0];
+                          return (
+                            <div
+                              key={rel.id}
+                              className="rounded-lg bg-white dark:bg-[#111c20] border border-[#e2e8f0] dark:border-slate-700/70 overflow-hidden"
+                            >
+                              <button
+                                type="button"
+                                onClick={() => setExpandedRelId(isExp ? null : rel.id)}
+                                className="w-full px-2.5 py-2 flex items-center justify-between gap-2 text-left cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/60 transition"
+                              >
+                                <div className="min-w-0 flex items-center gap-1.5 flex-wrap">
+                                  <span className={`px-1.5 py-0.5 rounded text-[10px] font-extrabold shrink-0 ${badgeCls}`}>
+                                    {lv}
+                                  </span>
+                                  <span className="font-jp font-extrabold text-xs sm:text-sm text-[#004646] dark:text-[#27c4b5]">
+                                    {rel.pattern}
+                                  </span>
+                                  <span className="text-[11px] text-slate-600 dark:text-slate-300 truncate max-w-[200px] sm:max-w-[300px]">
+                                    — {rel.meaning}
+                                  </span>
+                                </div>
+                                <ChevronDown
+                                  className={`w-3.5 h-3.5 text-slate-400 shrink-0 transition-transform ${
+                                    isExp ? "rotate-180" : ""
+                                  }`}
+                                />
+                              </button>
+                              {isExp && (
+                                <div className="px-3 pb-2.5 pt-1 border-t border-slate-100 dark:border-slate-800 space-y-1.5 text-xs">
+                                  <div className="text-[11px] font-bold text-teal-700 dark:text-teal-400">
+                                    {reason}
+                                  </div>
+                                  <p className="font-semibold text-slate-800 dark:text-slate-100">
+                                    {rel.meaning}
+                                  </p>
+                                  {rel.structure && (
+                                    <div className="font-jp-sans text-[11px] px-2 py-1 rounded bg-[#f7f4ed] dark:bg-slate-800 text-slate-700 dark:text-slate-200">
+                                      {rel.structure.split("\n").filter(Boolean).join(" ／ ")}
+                                    </div>
+                                  )}
+                                  {relEx && (
+                                    <div className="pt-0.5 space-y-0.5">
+                                      <RubyText
+                                        text={relEx.jp}
+                                        ruby={relEx.ruby}
+                                        highlightPattern={rel.pattern}
+                                        className="font-jp text-[13px] font-medium text-slate-900 dark:text-slate-100"
+                                      />
+                                      <p className="text-[11px] text-slate-500 dark:text-slate-400">
+                                        {relEx.vi}
+                                      </p>
+                                    </div>
+                                  )}
+                                </div>
+                              )}
+                            </div>
+                          );
+                        })}
+                      </div>
                     </div>
                   )}
                 </div>

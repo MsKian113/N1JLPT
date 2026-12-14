@@ -1,10 +1,11 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import { X } from "lucide-react";
+import { Search, X } from "lucide-react";
 import type { RubyToken } from "@/lib/types";
 import { autoTokenizeKanji, useKanjiDict } from "@/lib/kanji-dict";
 import { findGrammarHighlightRanges } from "@/lib/highlight-grammar";
+import { openMaziiDict } from "./MaziiDictModal";
 
 interface RubyTextProps {
   text: string;
@@ -172,6 +173,18 @@ export default function RubyText({
               {activeTok.hv}
             </span>
           )}
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              openMaziiDict(activeTok.t);
+            }}
+            className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-[#27c4b5] text-[#003838] font-extrabold text-[11px] hover:bg-[#1fb3a4] cursor-pointer transition"
+            title="Tra từ này trong từ điển Nhật–Việt"
+          >
+            <Search className="w-3 h-3" />
+            Tra từ
+          </button>
           <button
             onClick={(e) => {
               e.stopPropagation();
