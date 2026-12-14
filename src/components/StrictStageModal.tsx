@@ -150,20 +150,41 @@ export default function StrictStageModal({
     return "lesson";
   });
 
-  // ==================== LESSON STEP STATE ====================
+  // ==================== STEP 1: FLASHCARD REVIEW STATE ====================
   const [lessonIdx, setLessonIdx] = useState(0);
-  const [viewedSet, setViewedSet] = useState<Set<number>>(() => new Set([0]));
-  const allViewed =
-    targetPoints.length === 0 || viewedSet.size >= targetPoints.length;
+  const [flipped, setFlipped] = useState(false);
+  const [rememberedSet, setRememberedSet] = useState<Set<number>>(() => new Set());
+  const allRemembered =
+    targetPoints.length === 0 || rememberedSet.size >= targetPoints.length;
 
-  const goLesson = (nextIdx: number) => {
+  const goFlashcard = (nextIdx: number) => {
     const clamped = Math.max(0, Math.min(targetPoints.length - 1, nextIdx));
     setLessonIdx(clamped);
-    setViewedSet((prev) => {
-      const n = new Set(prev);
-      n.add(clamped);
-      return n;
-    });
+    setFlipped(false);
+  };
+
+  const handleRateFlashcard = (remembered: boolean) => {
+    onRecordAction?.(1);
+    let nextRemembered = rememberedSet;
+    if (remembered) {
+      nextRemembered = new Set(rememberedSet);
+      nextRemembered.add(lessonIdx);
+      setRememberedSet(nextRemembered);
+    }
+    // Find next unremembered card (wrap around)
+    const total = targetPoints.length;
+    if (nextRemembered.size >= total) {
+      setFlipped(false);
+      return;
+    }
+    for (let step = 1; step <= total; step++) {
+      const cand = (lessonIdx + step) % total;
+      if (!nextRemembered.has(cand)) {
+        setLessonIdx(cand);
+        setFlipped(false);
+        return;
+      }
+    }
   };
 
   // ==================== QUIZ (MCQ) STATE ====================
@@ -798,7 +819,7 @@ export default function StrictStageModal({
               }`}
             >
               <BookOpen className="w-3.5 h-3.5" />
-              <span className="truncate">1. Học bài</span>
+              <span className="truncate">1. Ôn Flashcard</span>
               {stageProg.lessonCompleted && <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />}
             </button>
 
@@ -875,123 +896,183 @@ export default function StrictStageModal({
           {isReviewBlocked ? (
             renderMandatoryReview()
           ) : node.kind === "stage" && stageTab === "lesson" ? (
-            /* ========== STEP 1: LESSON VIEWER ========== */
+            /* ========== STEP 1: FLASHCARD FLIP REVIEW ========== */
             <div className="space-y-4">
               {targetPoints[lessonIdx] ? (
-                <>
-                  <div className="flex items-center justify-between text-xs font-bold text-slate-500">
-                    <span>
-                      Mẫu {lessonIdx + 1}/{targetPoints.length} · Đã đọc {viewedSet.size}/{targetPoints.length}
-                    </span>
-                    <div className="flex items-center gap-1">
-                      <button
-                        type="button"
-                        disabled={lessonIdx === 0}
-                        onClick={() => goLesson(lessonIdx - 1)}
-                        className="p-1.5 rounded-lg border border-slate-200 dark:border-slate-700 disabled:opacity-40 cursor-pointer"
-                      >
-                        <ChevronLeft className="w-4 h-4" />
-                      </button>
-                      <button
-                        type="button"
-                        disabled={lessonIdx >= targetPoints.length - 1}
-                        onClick={() => goLesson(lessonIdx + 1)}
-                        className="p-1.5 rounded-lg border border-slate-200 dark:border-slate-700 disabled:opacity-40 cursor-pointer"
-                      >
-                        <ChevronRight className="w-4 h-4" />
-                      </button>
-                    </div>
-                  </div>
+                (() => {
+                  const card = targetPoints[lessonIdx];
+                  const hasTwoSenses =
+                    /(?:^|\s|\/)(?:2\)|②)|\s\/\s/.test(card.meaning || "") &&
+                    (card.examples?.length || 0) >= 2;
+                  const shownExamples = (card.examples || []).slice(0, hasTwoSenses ? 2 : 1);
 
-                  {/* Pattern Card */}
-                  <div className="rounded-2xl border border-teal-200 dark:border-teal-800 bg-teal-50/40 dark:bg-teal-950/20 p-4 space-y-2.5">
-                    <div className="text-xl font-black text-[#004646] dark:text-teal-300">
-                      {targetPoints[lessonIdx].pattern}
-                    </div>
-                    <div className="text-sm font-extrabold text-slate-800 dark:text-white">
-                      {targetPoints[lessonIdx].meaning}
-                    </div>
-                    {targetPoints[lessonIdx].structure && (
-                      <div className="inline-block px-2.5 py-1 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs font-bold text-teal-700 dark:text-teal-300">
-                        {targetPoints[lessonIdx].structure}
-                      </div>
-                    )}
-                    {targetPoints[lessonIdx].explanation && (
-                      <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-                        {targetPoints[lessonIdx].explanation}
-                      </p>
-                    )}
-                  </div>
-
-                  {/* Examples */}
-                  <div className="space-y-2">
-                    <div className="text-xs font-extrabold text-slate-500">
-                      Ví dụ (chạm vào chữ Hán gạch chân để xem Hiragana &amp; Hán Việt):
-                    </div>
-                    {(targetPoints[lessonIdx].examples || []).slice(0, 3).map((ex, i) => (
-                      <div
-                        key={i}
-                        className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#0b1215] p-3 text-sm space-y-1"
-                      >
-                        <div className="font-bold text-slate-900 dark:text-white">
-                          <RubyText text={ex.jp} />
+                  return (
+                    <>
+                      <div className="flex items-center justify-between text-xs font-bold text-slate-500">
+                        <span>
+                          Thẻ {lessonIdx + 1}/{targetPoints.length} · Đã nhớ{" "}
+                          <strong className="text-emerald-600">
+                            {rememberedSet.size}/{targetPoints.length}
+                          </strong>
+                        </span>
+                        <div className="flex items-center gap-1">
+                          <button
+                            type="button"
+                            disabled={lessonIdx === 0}
+                            onClick={() => goFlashcard(lessonIdx - 1)}
+                            className="p-1.5 rounded-lg border border-slate-200 dark:border-slate-700 disabled:opacity-40 cursor-pointer"
+                          >
+                            <ChevronLeft className="w-4 h-4" />
+                          </button>
+                          <button
+                            type="button"
+                            disabled={lessonIdx >= targetPoints.length - 1}
+                            onClick={() => goFlashcard(lessonIdx + 1)}
+                            className="p-1.5 rounded-lg border border-slate-200 dark:border-slate-700 disabled:opacity-40 cursor-pointer"
+                          >
+                            <ChevronRight className="w-4 h-4" />
+                          </button>
                         </div>
-                        <div className="text-xs text-slate-600 dark:text-slate-300">{ex.vi}</div>
                       </div>
-                    ))}
-                  </div>
 
-                  {/* Pattern Dots Navigation */}
-                  <div className="flex flex-wrap gap-1.5 pt-1">
-                    {targetPoints.map((g, idx) => (
-                      <button
-                        key={g.id}
-                        type="button"
-                        onClick={() => goLesson(idx)}
-                        className={`px-2 py-1 rounded-lg text-[11px] font-bold border transition cursor-pointer ${
-                          idx === lessonIdx
-                            ? "bg-[#004646] text-white border-[#004646]"
-                            : viewedSet.has(idx)
-                            ? "bg-emerald-50 dark:bg-emerald-950/30 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800"
-                            : "bg-white dark:bg-slate-900 text-slate-500 border-slate-200 dark:border-slate-700"
-                        }`}
-                      >
-                        {idx + 1}. {g.pattern.slice(0, 10)}
-                      </button>
-                    ))}
-                  </div>
+                      {/* Progress Bar */}
+                      <div className="h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                        <div
+                          className="h-full bg-emerald-500 transition-all duration-300"
+                          style={{
+                            width: `${(rememberedSet.size / Math.max(1, targetPoints.length)) * 100}%`,
+                          }}
+                        />
+                      </div>
 
-                  {/* Complete Lesson CTA */}
-                  <div className="pt-2 flex items-center justify-between gap-2 border-t border-slate-200 dark:border-slate-800">
-                    {lessonIdx < targetPoints.length - 1 ? (
-                      <button
-                        type="button"
-                        onClick={() => goLesson(lessonIdx + 1)}
-                        className="w-full py-2.5 rounded-xl bg-[#004646] hover:bg-[#005f5f] text-white text-sm font-extrabold cursor-pointer"
-                      >
-                        Xem mẫu tiếp theo ({lessonIdx + 2}/{targetPoints.length}) →
-                      </button>
-                    ) : (
-                      <button
-                        type="button"
-                        disabled={!allViewed && !stageProg?.lessonCompleted}
-                        onClick={() => {
-                          if (node.groupId != null) {
-                            onCompleteLesson(level, node.groupId);
-                            onRecordAction?.(2);
-                            setStageTab("quiz");
-                            resetQuiz();
-                          }
-                        }}
-                        className="w-full py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 disabled:opacity-40 text-white text-sm font-extrabold shadow-sm cursor-pointer"
-                      >
-                        {allViewed || stageProg?.lessonCompleted
-                          ? "✓ Hoàn thành bài học → Mở Kiểm tra & Giải Sao ★"
-                          : `Hãy xem đủ ${targetPoints.length} mẫu để mở Kiểm tra`}
-                      </button>
-                    )}
-                  </div>
-                </>
+                      {/* FLASHCARD */}
+                      <div className="rounded-2xl border-2 border-teal-200 dark:border-teal-800 bg-gradient-to-b from-teal-50/50 to-white dark:from-teal-950/20 dark:to-[#0b1215] p-5 space-y-4 shadow-xs">
+                        {/* FRONT: Pattern + Japanese example(s) only */}
+                        <div className="text-center space-y-2">
+                          <span className="inline-block px-2.5 py-0.5 rounded-full bg-teal-100 dark:bg-teal-900/50 text-teal-800 dark:text-teal-200 text-[10.5px] font-extrabold">
+                            {flipped ? "MẶT SAU · ĐÁP ÁN" : "MẶT TRƯỚC · TỰ NHỚ NGHĨA"}
+                          </span>
+                          <div className="text-2xl sm:text-3xl font-black text-[#004646] dark:text-teal-300">
+                            {card.pattern}
+                          </div>
+                        </div>
+
+                        {/* Front Examples (Japanese only before flip) */}
+                        {shownExamples.length > 0 && (
+                          <div className="space-y-2">
+                            {shownExamples.map((ex, i) => (
+                              <div
+                                key={i}
+                                className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111c20] p-3 text-sm space-y-1"
+                              >
+                                <div className="font-bold text-slate-900 dark:text-white leading-relaxed">
+                                  {hasTwoSenses && (
+                                    <span className="mr-1.5 text-teal-600 font-black">
+                                      {i === 0 ? "①" : "②"}
+                                    </span>
+                                  )}
+                                  <RubyText text={ex.jp} />
+                                </div>
+                                {flipped && (
+                                  <div className="text-xs text-slate-600 dark:text-slate-300 pt-0.5">
+                                    → {ex.vi}
+                                  </div>
+                                )}
+                              </div>
+                            ))}
+                          </div>
+                        )}
+
+                        {/* BACK: Revealed Meaning, Structure, Explanation */}
+                        {flipped ? (
+                          <div className="rounded-xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800 p-3.5 space-y-2">
+                            <div className="text-sm sm:text-base font-extrabold text-slate-900 dark:text-white">
+                              {card.meaning}
+                            </div>
+                            {card.structure && (
+                              <div className="inline-block px-2.5 py-1 rounded-lg bg-white dark:bg-slate-900 border border-emerald-200 dark:border-emerald-800 text-xs font-bold text-teal-700 dark:text-teal-300">
+                                {card.structure}
+                              </div>
+                            )}
+                            {card.explanation && (
+                              <p className="text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
+                                {card.explanation}
+                              </p>
+                            )}
+                          </div>
+                        ) : (
+                          <button
+                            type="button"
+                            onClick={() => setFlipped(true)}
+                            className="w-full py-3 rounded-xl bg-[#004646] hover:bg-[#005f5f] text-white text-sm font-extrabold shadow-xs cursor-pointer"
+                          >
+                            👁️ Lật thẻ xem nghĩa &amp; cấu trúc
+                          </button>
+                        )}
+
+                        {/* Rate buttons after flip */}
+                        {flipped && (
+                          <div className="grid grid-cols-2 gap-2.5 pt-1">
+                            <button
+                              type="button"
+                              onClick={() => handleRateFlashcard(false)}
+                              className="py-2.5 rounded-xl border-2 border-amber-300 bg-amber-50 hover:bg-amber-100 dark:border-amber-700 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200 text-xs sm:text-sm font-extrabold cursor-pointer"
+                            >
+                              🔄 Chưa nhớ (lặp lại)
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => handleRateFlashcard(true)}
+                              className="py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-extrabold shadow-xs cursor-pointer"
+                            >
+                              ✓ Đã nhớ →
+                            </button>
+                          </div>
+                        )}
+                      </div>
+
+                      {/* Pattern Pills */}
+                      <div className="flex flex-wrap gap-1.5">
+                        {targetPoints.map((g, idx) => (
+                          <button
+                            key={g.id}
+                            type="button"
+                            onClick={() => goFlashcard(idx)}
+                            className={`px-2 py-1 rounded-lg text-[11px] font-bold border transition cursor-pointer ${
+                              idx === lessonIdx
+                                ? "bg-[#004646] text-white border-[#004646]"
+                                : rememberedSet.has(idx)
+                                ? "bg-emerald-50 dark:bg-emerald-950/30 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800"
+                                : "bg-white dark:bg-slate-900 text-slate-500 border-slate-200 dark:border-slate-700"
+                            }`}
+                          >
+                            {rememberedSet.has(idx) ? "✓ " : `${idx + 1}. `}
+                            {g.pattern.slice(0, 10)}
+                          </button>
+                        ))}
+                      </div>
+
+                      {/* Unlock Step 2 & 3 CTA */}
+                      {(allRemembered || stageProg?.lessonCompleted) && (
+                        <div className="pt-2 border-t border-slate-200 dark:border-slate-800">
+                          <button
+                            type="button"
+                            onClick={() => {
+                              if (node.groupId != null) {
+                                onCompleteLesson(level, node.groupId);
+                                setStageTab("quiz");
+                                resetQuiz();
+                              }
+                            }}
+                            className="w-full py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white text-sm font-extrabold shadow-sm cursor-pointer"
+                          >
+                            ✓ Đã ôn xong toàn bộ Flashcard → Mở Kiểm tra &amp; Giải Sao ★
+                          </button>
+                        </div>
+                      )}
+                    </>
+                  );
+                })()
               ) : (
                 <div className="p-6 text-center text-sm text-slate-500">Không có mẫu ngữ pháp.</div>
               )}
