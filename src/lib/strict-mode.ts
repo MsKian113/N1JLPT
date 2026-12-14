@@ -1,4 +1,4 @@
-import type { GrammarPoint, StarQuestionItem } from "./types";
+import type { GrammarPoint, GrammarQuizItem, StarQuestionItem } from "./types";
 
 export type JlptLevel = "N3" | "N2" | "N1";
 
@@ -371,7 +371,7 @@ export interface StrictGrammarQuestion {
   id: string;
   grammarId: number;
   isReview: boolean; // true if drawn from previously cleared stages (spaced repetition!)
-  promptType: "meaning" | "cloze";
+  promptType: "meaning" | "cloze" | "book_mcq";
   promptMain: string;
   promptSub?: string;
   choices: string[];
@@ -379,6 +379,7 @@ export interface StrictGrammarQuestion {
   pattern: string;
   meaning: string;
   structure: string;
+  explanation?: string;
   exampleJp?: string;
   exampleVi?: string;
 }
@@ -416,7 +417,6 @@ function makeGrammarQuestion(
     (ex) => core.length >= 2 && ex.jp.includes(core)
   );
 
-  // Alternate between Cloze (fill blank in Japanese sentence) and Meaning-to-Pattern
   const useCloze = Boolean(matchingEx) && idx % 2 === 0;
 
   if (useCloze && matchingEx) {
@@ -437,12 +437,12 @@ function makeGrammarQuestion(
       pattern: g.pattern,
       meaning: g.meaning,
       structure: g.structure || "",
+      explanation: g.explanation || undefined,
       exampleJp: matchingEx.jp,
       exampleVi: matchingEx.vi,
     };
   }
 
-  // Meaning match: show pattern + structure -> choose correct Vietnamese meaning
   const optionObjs = shuffle([
     { label: g.meaning, ok: true },
     ...distractors.map((d) => ({ label: d.meaning, ok: false })),
@@ -460,42 +460,102 @@ function makeGrammarQuestion(
     pattern: g.pattern,
     meaning: g.meaning,
     structure: g.structure || "",
+    explanation: g.explanation || undefined,
     exampleJp: ex0?.jp,
     exampleVi: ex0?.vi,
   };
 }
 
+function makeBookQuizQuestion(
+  q: GrammarQuizItem,
+  isReview: boolean
+): StrictGrammarQuestion {
+  const correctIdx = Math.max(0, Math.min(3, (q.correct_option || 1) - 1));
+  const correctText = q.options[correctIdx] || "";
+  return {
+    id: `bq-${q.id}`,
+    grammarId: q.id,
+    isReview,
+    promptType: "book_mcq",
+    promptMain: q.question,
+    choices: q.options,
+    correctIndex: correctIdx,
+    pattern: correctText,
+    meaning: q.translation || "",
+    structure: "",
+    explanation: q.explanation || "",
+    exampleJp: q.completed_sentence || q.question,
+    exampleVi: q.translation || "",
+  };
+}
+
 /**
- * Generate grammar MCQ test mixing ~70% current target points + ~30% spaced-review from prior stages / wrongBank.
+ * Generate grammar MCQ test:
+ * 1) Prioritizes real book GrammarQuizItem questions matching targetGroupIds (~70%) + cleared review groups (~30%)
+ * 2) Falls back to cloze/meaning questions from targetPoints if fewer real quiz items exist for a stage.
  */
 export function generateGrammarQuiz(
   targetPoints: GrammarPoint[],
   reviewPoints: GrammarPoint[],
   allLevelPoints: GrammarPoint[],
-  count: number
+  count: number,
+  levelQuizItems: GrammarQuizItem[] = [],
+  targetGroupIds: number[] = [],
+  clearedGroupIds: number[] = []
 ): StrictGrammarQuestion[] {
-  const pool = allLevelPoints.length >= 4 ? allLevelPoints : targetPoints;
-  const reviewQuota =
-    reviewPoints.length > 0 ? Math.min(Math.floor(count * 0.3), reviewPoints.length) : 0;
-  const targetQuota = Math.max(1, count - reviewQuota);
+  const results: StrictGrammarQuestion[] = [];
+  const usedQuizIds = new Set<number>();
 
-  const chosenTargets: { g: GrammarPoint; isReview: boolean }[] = [];
-  const shuffledTargets = shuffle(targetPoints);
-  while (chosenTargets.length < targetQuota && shuffledTargets.length > 0) {
-    for (const g of shuffledTargets) {
-      if (chosenTargets.length >= targetQuota) break;
-      chosenTargets.push({ g, isReview: false });
+  if (levelQuizItems.length > 0 && targetGroupIds.length > 0) {
+    const targetSet = new Set(targetGroupIds);
+    const clearedSet = new Set(clearedGroupIds.filter((gid) => !targetSet.has(gid)));
+
+    const stageBookQs = shuffle(levelQuizItems.filter((q) => targetSet.has(q.group_id)));
+    const reviewBookQs = shuffle(levelQuizItems.filter((q) => clearedSet.has(q.group_id)));
+
+    const reviewQuota =
+      reviewBookQs.length > 0 ? Math.min(Math.floor(count * 0.3), reviewBookQs.length) : 0;
+    const targetQuota = Math.max(1, count - reviewQuota);
+
+    for (const q of stageBookQs.slice(0, targetQuota)) {
+      results.push(makeBookQuizQuestion(q, false));
+      usedQuizIds.add(q.id);
+    }
+    for (const q of reviewBookQs.slice(0, reviewQuota)) {
+      if (results.length >= count) break;
+      if (usedQuizIds.has(q.id)) continue;
+      results.push(makeBookQuizQuestion(q, true));
+      usedQuizIds.add(q.id);
     }
   }
 
-  const chosenReviews = shuffle(reviewPoints)
-    .slice(0, reviewQuota)
-    .map((g) => ({ g, isReview: true }));
+  // Fill any remaining slots with cloze/meaning questions from targetPoints & reviewPoints
+  const remaining = count - results.length;
+  if (remaining > 0 && targetPoints.length > 0) {
+    const pool = allLevelPoints.length >= 4 ? allLevelPoints : targetPoints;
+    const reviewQuota =
+      reviewPoints.length > 0 ? Math.min(Math.floor(remaining * 0.3), reviewPoints.length) : 0;
+    const targetQuota = Math.max(1, remaining - reviewQuota);
 
-  const combined = shuffle([...chosenTargets, ...chosenReviews]).slice(0, count);
-  return combined.map((item, idx) =>
-    makeGrammarQuestion(item.g, pool, item.isReview, idx)
-  );
+    const chosenTargets: { g: GrammarPoint; isReview: boolean }[] = [];
+    const shuffledTargets = shuffle(targetPoints);
+    while (chosenTargets.length < targetQuota && shuffledTargets.length > 0) {
+      for (const g of shuffledTargets) {
+        if (chosenTargets.length >= targetQuota) break;
+        chosenTargets.push({ g, isReview: false });
+      }
+    }
+    const chosenReviews = shuffle(reviewPoints)
+      .slice(0, reviewQuota)
+      .map((g) => ({ g, isReview: true }));
+
+    const combined = shuffle([...chosenTargets, ...chosenReviews]).slice(0, remaining);
+    combined.forEach((item, idx) => {
+      results.push(makeGrammarQuestion(item.g, pool, item.isReview, idx));
+    });
+  }
+
+  return shuffle(results).slice(0, count);
 }
 
 /**

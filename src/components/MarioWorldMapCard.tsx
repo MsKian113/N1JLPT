@@ -17,7 +17,7 @@ import {
   Star,
   Swords,
 } from "lucide-react";
-import type { GrammarPoint, StarQuestionItem } from "@/lib/types";
+import type { GrammarPoint, GrammarQuizItem, StarQuestionItem } from "@/lib/types";
 import { getLocalDateKey, type SrsCardState, type SrsRating } from "@/lib/srs";
 import {
   STRICT_BOSS_ROUND_MIN,
@@ -58,6 +58,7 @@ interface DayBadge {
 
 interface Props {
   grammarPoints: GrammarPoint[];
+  grammarQuiz: GrammarQuizItem[];
   starQuestions: StarQuestionItem[];
   srsMap: Record<number, SrsCardState>;
   masteredGrammar: Set<number>;
@@ -395,6 +396,7 @@ function BossFortressSvg({
 
 export default function MarioWorldMapCard({
   grammarPoints,
+  grammarQuiz,
   starQuestions,
   srsMap,
   strictState,
@@ -1196,6 +1198,7 @@ export default function MarioWorldMapCard({
           node={playingNode}
           strictState={strictState}
           allGrammarPoints={grammarPoints}
+          allGrammarQuiz={grammarQuiz}
           allStarQuestions={starQuestions}
           srsMap={srsMap}
           onRateSrs={onRateSrs}

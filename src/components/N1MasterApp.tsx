@@ -873,7 +873,7 @@ export default function N1MasterApp() {
 
   const loadPracticeBackground = async () => {
     try {
-      const pRes = await fetch("/api/data/practice?v=20260414", { cache: "force-cache" });
+      const pRes = await fetch("/api/data/practice?v=20260415", { cache: "force-cache" });
       if (!pRes.ok) return;
       const pJson = (await pRes.json()) as Pick<
         AppDataPayload,
@@ -1419,6 +1419,7 @@ export default function N1MasterApp() {
         {pillar === "overview" && (
           <OverviewDashboard
             grammarPoints={data?.grammarPoints ?? []}
+            grammarQuiz={data?.grammarQuiz ?? []}
             starQuestions={data?.starQuestions ?? []}
             srsMap={srsMap}
             masteredGrammar={masteredGrammar}

@@ -17,7 +17,7 @@ import {
   Sun,
   Target,
 } from "lucide-react";
-import type { GrammarPoint, StarQuestionItem } from "@/lib/types";
+import type { GrammarPoint, GrammarQuizItem, StarQuestionItem } from "@/lib/types";
 import { getLocalDateKey, type SrsCardState, type SrsRating } from "@/lib/srs";
 import type { JlptLevel, StrictGameState } from "@/lib/strict-mode";
 import MarioWorldMapCard from "./MarioWorldMapCard";
@@ -54,6 +54,7 @@ export interface StudyActivity {
 
 interface Props {
   grammarPoints: GrammarPoint[];
+  grammarQuiz: GrammarQuizItem[];
   starQuestions: StarQuestionItem[];
   srsMap: Record<number, SrsCardState>;
   masteredGrammar: Set<number>;
@@ -486,6 +487,7 @@ function StudyTreeSvg({
 
 export default function OverviewDashboard({
   grammarPoints,
+  grammarQuiz,
   starQuestions,
   srsMap,
   masteredGrammar,
@@ -658,6 +660,7 @@ export default function OverviewDashboard({
       {/* 1. BẢN ĐỒ PHIÊU LƯU MARIO NẤM LÁ + STRICT MODE + BOSS CHỦ NHẬT */}
       <MarioWorldMapCard
         grammarPoints={grammarPoints}
+        grammarQuiz={grammarQuiz}
         starQuestions={starQuestions}
         srsMap={srsMap}
         masteredGrammar={masteredGrammar}

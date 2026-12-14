@@ -17,7 +17,7 @@ import {
   X,
   XCircle,
 } from "lucide-react";
-import type { GrammarPoint, StarQuestionItem } from "@/lib/types";
+import type { GrammarPoint, GrammarQuizItem, StarQuestionItem } from "@/lib/types";
 import type { SrsCardState, SrsRating } from "@/lib/srs";
 import GrammarFlashcardSRS from "./GrammarFlashcardSRS";
 import RubyText from "./RubyText";
@@ -39,6 +39,7 @@ interface Props {
   node: WorldMapNode;
   strictState: StrictGameState;
   allGrammarPoints: GrammarPoint[];
+  allGrammarQuiz: GrammarQuizItem[];
   allStarQuestions: StarQuestionItem[];
   srsMap: Record<number, SrsCardState>;
   onRateSrs: (grammarId: number, rating: SrsRating) => void;
@@ -76,6 +77,7 @@ export default function StrictStageModal({
   node,
   strictState,
   allGrammarPoints,
+  allGrammarQuiz,
   allStarQuestions,
   srsMap,
   onRateSrs,
@@ -162,15 +164,54 @@ export default function StrictStageModal({
   void ChevronLeft;
   void ChevronRight;
 
+  const levelGrammarQuiz = useMemo(
+    () => allGrammarQuiz.filter((q) => (q.level || "N1") === level),
+    [allGrammarQuiz, level]
+  );
+
+  const clearedGroupIdsList = useMemo(() => {
+    const ids: number[] = [];
+    Object.entries(strictState.stages).forEach(([k, st]) => {
+      if (k.startsWith(`${level}:`) && st.cleared) {
+        ids.push(Number(k.split(":")[1]));
+      }
+    });
+    return ids;
+  }, [strictState.stages, level]);
+
+  const targetGroupIdsList = useMemo(() => {
+    if (node.kind === "stage" && node.groupId != null) return [node.groupId];
+    if (node.kind === "boss" && node.weekGroupIds) return node.weekGroupIds;
+    return [];
+  }, [node]);
+
   // ==================== QUIZ (MCQ) STATE ====================
   const [quizSeed, setQuizSeed] = useState(0);
   const stageQuizCount = Math.min(10, Math.max(5, targetPoints.length));
   const quizQuestions: StrictGrammarQuestion[] = useMemo(() => {
     void quizSeed;
-    if (targetPoints.length === 0) return [];
+    if (targetPoints.length === 0 && levelGrammarQuiz.length === 0) return [];
     const cnt = node.kind === "boss" ? 10 : stageQuizCount;
-    return generateGrammarQuiz(targetPoints, reviewPool, levelGrammar, cnt);
-  }, [targetPoints, reviewPool, levelGrammar, node.kind, stageQuizCount, quizSeed]);
+    return generateGrammarQuiz(
+      targetPoints,
+      reviewPool,
+      levelGrammar,
+      cnt,
+      levelGrammarQuiz,
+      targetGroupIdsList,
+      clearedGroupIdsList
+    );
+  }, [
+    targetPoints,
+    reviewPool,
+    levelGrammar,
+    node.kind,
+    stageQuizCount,
+    quizSeed,
+    levelGrammarQuiz,
+    targetGroupIdsList,
+    clearedGroupIdsList,
+  ]);
 
   const [qIdx, setQIdx] = useState(0);
   const [qSelected, setQSelected] = useState<number | null>(null);
@@ -362,7 +403,9 @@ export default function StrictStageModal({
         {/* Prompt box */}
         <div className="rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-700 p-4 space-y-1.5">
           <div className="text-[11px] font-extrabold uppercase tracking-wide text-teal-700 dark:text-teal-300">
-            {cur.promptType === "cloze"
+            {cur.promptType === "book_mcq"
+              ? "Chọn đáp án đúng nhất điền vào chỗ trống （　）:"
+              : cur.promptType === "cloze"
               ? "Chọn mẫu ngữ pháp điền vào chỗ trống:"
               : "Chọn ý nghĩa đúng của mẫu ngữ pháp:"}
           </div>
@@ -412,7 +455,7 @@ export default function StrictStageModal({
         {/* Explanation after answering */}
         {answered && (
           <div
-            className={`rounded-xl border p-3.5 space-y-1.5 text-xs ${
+            className={`rounded-xl border p-3.5 space-y-2 text-xs ${
               isCorrect
                 ? "border-emerald-300 bg-emerald-50/70 dark:bg-emerald-950/30"
                 : "border-rose-300 bg-rose-50/70 dark:bg-rose-950/30"
@@ -422,24 +465,43 @@ export default function StrictStageModal({
               {isCorrect ? (
                 <>
                   <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                  <span className="text-emerald-700 dark:text-emerald-300">Chính xác!</span>
+                  <span className="text-emerald-700 dark:text-emerald-300">
+                    Chính xác! (Đáp án: {cur.pattern})
+                  </span>
                 </>
               ) : (
                 <>
                   <XCircle className="w-4 h-4 text-rose-600" />
                   <span className="text-rose-700 dark:text-rose-300">
-                    Chưa đúng — Đáp án: {cur.pattern}
+                    Chưa đúng — Đáp án đúng: {cur.pattern}
                   </span>
                 </>
               )}
             </div>
-            <div className="text-slate-700 dark:text-slate-200">
-              <strong>{cur.pattern}</strong> ({cur.structure}): {cur.meaning}
-            </div>
+
             {cur.exampleJp && (
-              <div className="text-slate-600 dark:text-slate-300 pt-0.5">
+              <div className="text-slate-800 dark:text-slate-100 font-semibold">
                 <RubyText text={cur.exampleJp} />
-                {cur.exampleVi && <span className="block opacity-85">→ {cur.exampleVi}</span>}
+                {cur.exampleVi && (
+                  <span className="block text-slate-600 dark:text-slate-300 font-normal mt-0.5">
+                    → {cur.exampleVi}
+                  </span>
+                )}
+              </div>
+            )}
+
+            {cur.explanation && (
+              <div className="rounded-lg bg-white/80 dark:bg-black/25 border border-slate-200/80 dark:border-slate-700 p-2.5 text-slate-700 dark:text-slate-200 leading-relaxed">
+                <span className="font-extrabold text-[#004646] dark:text-teal-300">
+                  💡 Vì sao chọn:{" "}
+                </span>
+                {cur.explanation}
+              </div>
+            )}
+
+            {!cur.explanation && cur.structure && (
+              <div className="text-slate-700 dark:text-slate-200">
+                <strong>{cur.pattern}</strong> ({cur.structure}): {cur.meaning}
               </div>
             )}
             <div className="pt-2 flex justify-end">
