@@ -13,7 +13,7 @@ const subscribers = new Set<(d: KanjiWordDict) => void>();
 function loadKanjiDict(): Promise<KanjiWordDict> {
   if (globalDict) return Promise.resolve(globalDict);
   if (!fetchPromise) {
-    fetchPromise = fetch("/api/kanji-dict")
+    fetchPromise = fetch("/api/kanji-dict?v=20260414")
       .then((res) => (res.ok ? res.json() : {}))
       .then((data: KanjiWordDict) => {
         globalDict = data || {};
