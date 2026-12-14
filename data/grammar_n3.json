@@ -99,7 +99,7 @@
     "pattern": "～とおりだ／～とおり(に)／～どおりだ／～どおり(に)",
     "meaning": "Theo như, thông qua",
     "core": "Làm theo y hệt khuôn mẫu, hướng dẫn hoặc sự việc diễn ra đúng như dự đoán.",
-    "structure": "Nの・Vる・Vた・Vてある・Vている + とおりだ・とおり(に) ｜ N + どおりだ・どうり(に)",
+    "structure": "Nの・Vる・Vた・Vてある・Vている + とおりだ・とおり(に) ｜ N + どおりだ・どおり(に)",
     "explanation": "Diễn tả hành động làm giống hệt một mẫu/chỉ thị, hoặc kết quả xảy ra trùng khớp với suy nghĩ, dự báo.",
     "examples": [
       {
@@ -150,14 +150,14 @@
     "examples": [
       {
         "jp": "その歌を歌うたび、幼い日のことを思い出す",
-        "vi": "Mỗi lần nghe bài hát đó, tôi lại nhớ về những ngày thơ ấu"
+        "vi": "Mỗi lần hát bài hát đó, tôi lại nhớ về những ngày thơ ấu."
       },
       {
         "jp": "この曲を聴くたびに、高校時代を思い出します。",
         "vi": "Mỗi lần nghe bài hát này là tôi lại nhớ về thời cấp 3."
       }
     ],
-    "comparison": "⇄ ～と / ～たら: 「～たびに」 nhấn mạnh tính lặp lại nhiều lần; không dùng cho sự việc chỉ xảy ra 1 lần hay thói quen hiển nhiên hằng ngày như 朝起きるたびに.",
+    "comparison": "⇄ ～と / ～たら: 「～たびに」 nhấn mạnh tính lặp lại mỗi khi A xảy ra; phù hợp với sự việc/hành động có tính lặp lại, không dùng khi A chỉ xảy ra một lần.",
     "notes": "Chỉ đi với Vる (không dùng Vた) hoặc Nの."
   },
   {
@@ -287,8 +287,8 @@
     "explanation": "Dùng khi người nói tự tin khẳng định theo kinh nghiệm hoặc sở thích cá nhân rằng A là số một.",
     "examples": [
       {
-        "jp": "風を引いた時は、部屋を暖かくして寝るに限る",
-        "vi": "Khi bị cảm, nên giữ ấm phòng và ngủ là tốt nhất"
+        "jp": "風邪をひいた時は、部屋を暖かくして寝るに限る",
+        "vi": "Khi bị cảm, tốt nhất là giữ ấm phòng và đi ngủ."
       },
       {
         "jp": "暑い日は、冷たいビールに限ります。",
@@ -352,7 +352,7 @@
     "pattern": "～一方(で)",
     "meaning": "A nhưng đồng thời mặt khác B",
     "core": "Diễn tả hai mặt, hai hành động hoặc hai xu hướng song song/đối lập cùng tồn tại.",
-    "structure": "普通形 (な形ーな/である・名である)",
+    "structure": "普通形 ＋ 一方で（な形容詞：な／である・名詞：である）",
     "explanation": "Có thể dùng cho cùng một chủ thể làm song song 2 việc (một mặt làm A, mặt khác làm B) hoặc so sánh 2 mặt trái ngược nhau.",
     "examples": [
       {

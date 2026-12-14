@@ -149,7 +149,7 @@
     "group_id": 4,
     "test_num": 1,
     "question_number": 9,
-    "question": "車は200キロ（　）走っていました。",
+    "question": "車は時速200キロ（　）走っていました。",
     "options": [
       "は",
       "を",
@@ -157,7 +157,7 @@
       "と"
     ],
     "correct_option": 3,
-    "completed_sentence": "車は200キロで走っていました。",
+    "completed_sentence": "車は時速200キロで走っていました。",
     "translation": "Chiếc ô tô đang chạy với tốc độ 200 km/giờ.",
     "explanation": "Trợ từ 「で」 đi sau đơn vị tốc độ, số lượng, giá cả để chỉ trạng thái/mức độ thực hiện hành động (chạy với vận tốc 200 km/h). Loại 1 「は」, 2 「を」, 4 「と」 không biểu thị vận tốc."
   },
@@ -365,7 +365,7 @@
     "group_id": 2,
     "test_num": 2,
     "question_number": 7,
-    "question": "火事で全焼して、家を失った友だちに見舞い（　）20万円あげた。",
+    "question": "火事で全焼して家を失った友だちに、お見舞い（　）20万円を渡した。",
     "options": [
       "が",
       "は",
@@ -373,9 +373,9 @@
       "に"
     ],
     "correct_option": 4,
-    "completed_sentence": "火事で全焼して、家を失った友だちに見舞いに20万円あげた。",
-    "translation": "Tôi đã đưa 20 vạn yên làm tiền thăm hỏi cho người bạn bị cháy rụi mất hết nhà cửa trong vụ hỏa hoạn.",
-    "explanation": "Trợ từ 「に」 sau danh từ 「見舞い」 biểu thị mục đích, danh nghĩa (làm quà thăm hỏi/để thăm hỏi). Loại 1 「が」, 2 「は」, 3 「を」 đều sai vai trò ngữ pháp vì tân ngữ của 「あげた」 là 「20万円」."
+    "completed_sentence": "火事で全焼して家を失った友だちに、お見舞いに20万円を渡した。",
+    "translation": "Tôi đã gửi 20 vạn yên tiền thăm hỏi cho người bạn bị mất nhà trong vụ hỏa hoạn.",
+    "explanation": "Trợ từ 「に」 trong 「お見舞いに20万円を渡す」 biểu thị mục đích/danh nghĩa của khoản tiền được gửi (tiền thăm hỏi). Các đáp án 「が」「は」「を」 không phù hợp với cấu trúc này."
   },
   {
     "id": 2022,
@@ -455,7 +455,7 @@
     "group_id": 10,
     "test_num": 2,
     "question_number": 12,
-    "question": "岩山の中間地点（　）、上の部分は雪に覆われています。",
+    "question": "岩山の中間地点（　）上の部分は雪に覆われています。",
     "options": [
       "こそ",
       "だけ",
@@ -463,7 +463,7 @@
       "しか"
     ],
     "correct_option": 3,
-    "completed_sentence": "岩山の中間地点より、上の部分は雪に覆われています。",
+    "completed_sentence": "岩山の中間地点より上の部分は雪に覆われています。",
     "translation": "Phần phía trên điểm giữa của núi đá được bao phủ bởi tuyết.",
     "explanation": "Trợ từ 「より」 kết hợp với từ chỉ phương hướng/vị trí 「上」 mang nghĩa 'cao hơn/từ điểm mốc đó trở lên'. Loại 1 「こそ」 (nhấn mạnh), 2 「だけ」 (chỉ), 4 「しか」 (cần phủ định) không phù hợp."
   },
