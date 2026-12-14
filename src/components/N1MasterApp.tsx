@@ -42,7 +42,6 @@ import StarStrategyGuide from "./StarStrategyGuide";
 import OverviewDashboard, {
   ACTIONS_PER_WATER,
   GARDEN_RESET_VERSION,
-  getGardenImageSrc,
   type StudyActivity,
 } from "./OverviewDashboard";
 import AiTranslateButton from "./AiTranslateButton";
@@ -254,10 +253,6 @@ export default function N1MasterApp() {
         };
         setActivity(hydrated);
         localStorage.setItem("n1_study_activity", JSON.stringify(hydrated));
-        if (typeof window !== "undefined") {
-          const pre = new window.Image();
-          pre.src = getGardenImageSrc(hydrated.waterUsed);
-        }
       } else {
         setActivity({
           dates: [],
@@ -270,10 +265,6 @@ export default function N1MasterApp() {
           todayWaterCount: 0,
           gardenResetVersion: GARDEN_RESET_VERSION,
         });
-        if (typeof window !== "undefined") {
-          const pre = new window.Image();
-          pre.src = getGardenImageSrc(0);
-        }
       }
     } catch {
       // ignore malformed localStorage

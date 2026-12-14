@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 import type { GrammarPoint } from "@/lib/types";
 import { getLocalDateKey, type SrsCardState } from "@/lib/srs";
-import StudyRoadmapCard from "./StudyRoadmapCard";
+import MarioWorldMapCard from "./MarioWorldMapCard";
 
 export const ACTIONS_PER_WATER = 20;
 const WATERS_PER_TREE = 30;
@@ -606,244 +606,29 @@ export default function OverviewDashboard({
   const visibleFullCans = Math.min(waterAvailable, 6);
   const extraCans = Math.max(0, waterAvailable - visibleFullCans);
 
+  void onWaterTree;
+  void activityReady;
+  void handleWaterClick;
+  void visibleFullCans;
+  void extraCans;
+  void StudyTreeSvg;
+
   return (
     <div className="max-w-[900px] mx-auto space-y-4">
-      {/* 1. KHU VƯỜN JLPT — CÂY KHÁT NƯỚC · BỘ SƯU TẬP 4 LOÀI · LỊCH 7 NGÀY */}
-      <div className="rounded-2xl bg-gradient-to-br from-[#f0fdfa] via-white to-[#fffbeb] dark:from-[#0f2626] dark:via-[#111c20] dark:to-[#1e1b18] border border-[#99f6e4] dark:border-teal-900 p-4 sm:p-5 shadow-xs space-y-3.5">
-        {/* Khu vườn toàn cảnh 16:9 / 21:9 */}
-        <StudyTreeSvg
-          species={activeSpecies}
-          growthIdx={growthIdx}
-          mood={mood}
-          streak={streak}
-          watering={wateringAnim}
-          hasWater={waterAvailable > 0}
-          ready={activityReady}
-          onClickWater={handleWaterClick}
-        />
-
-        {/* Thống kê & Khay bình nước */}
-        <div className="space-y-2.5">
-            {/* Streak / Today / Trees */}
-            <div className="grid grid-cols-3 gap-2">
-              <div className="rounded-xl bg-white dark:bg-[#0b1215] border border-[#e2e8f0] dark:border-slate-800 p-2 text-center">
-                <div className="inline-flex items-center justify-center gap-1 text-orange-500 font-extrabold text-base">
-                  <Flame className="w-4 h-4" />
-                  {streak}
-                </div>
-                <div className="text-[10.5px] font-semibold text-[#64748b] dark:text-slate-400">
-                  Ngày liên tiếp
-                </div>
-              </div>
-              <div className="rounded-xl bg-white dark:bg-[#0b1215] border border-[#e2e8f0] dark:border-slate-800 p-2 text-center">
-                <div className="inline-flex items-center justify-center gap-1 text-[#0f766e] dark:text-[#27c4b5] font-extrabold text-base">
-                  <Target className="w-4 h-4" />
-                  {activity.todayCount}/{ACTIONS_PER_WATER}
-                </div>
-                <div className="text-[10.5px] font-semibold text-[#64748b] dark:text-slate-400">
-                  Hôm nay
-                </div>
-              </div>
-              <div className="rounded-xl bg-white dark:bg-[#0b1215] border border-[#e2e8f0] dark:border-slate-800 p-2 text-center">
-                <div className="inline-flex items-center justify-center gap-1 text-emerald-600 dark:text-emerald-400 font-extrabold text-base">
-                  <Sparkles className="w-4 h-4" />
-                  {completedTrees}
-                </div>
-                <div className="text-[10.5px] font-semibold text-[#64748b] dark:text-slate-400">
-                  Cây nở rộ
-                </div>
-              </div>
-            </div>
-
-            {/* Khay bình nước trực quan + tiến độ nở hoa cây hiện tại */}
-            <div className="rounded-xl bg-white dark:bg-[#0b1215] border border-[#e2e8f0] dark:border-slate-800 p-3 space-y-2">
-              <div className="space-y-1">
-                <div className="flex items-center justify-between text-[11px] font-bold text-[#64748b] dark:text-slate-400">
-                  <span>
-                    {activeSpecies.icon} {activeSpecies.name}
-                  </span>
-                  <span className="text-[#0f766e] dark:text-[#27c4b5]">
-                    {currentTreeWaters}/{WATERS_PER_TREE} 💧
-                  </span>
-                </div>
-                <div className="h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
-                  <div
-                    className="h-full bg-gradient-to-r from-emerald-400 to-teal-500 transition-all duration-500"
-                    style={{ width: `${treeProgressPct}%` }}
-                  />
-                </div>
-              </div>
-
-              <div className="flex items-center justify-between gap-2 pt-0.5">
-                <div className="flex items-center gap-1 flex-wrap">
-                  {Array.from({ length: visibleFullCans }).map((_, idx) => (
-                    <button
-                      key={`full-${idx}`}
-                      type="button"
-                      onClick={handleWaterClick}
-                      className="p-0.5 rounded-lg hover:bg-sky-50 dark:hover:bg-sky-950/50 active:scale-90 transition cursor-pointer"
-                      title="Chạm bình nước để tưới cây"
-                    >
-                      <WateringCanIcon
-                        fillPercent={100}
-                        className="w-8 h-7"
-                        clipId={`can-full-${idx}`}
-                      />
-                    </button>
-                  ))}
-                  {extraCans > 0 && (
-                    <span className="px-1.5 py-0.5 rounded-full bg-sky-100 dark:bg-sky-900/50 text-sky-700 dark:text-sky-300 text-[11px] font-extrabold">
-                      +{extraCans}
-                    </span>
-                  )}
-
-                  {/* Bình đang tích nước (0/20 -> 19/20) */}
-                  <div
-                    className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-lg bg-slate-50 dark:bg-slate-900 border border-dashed border-slate-200 dark:border-slate-700"
-                    title={`${unitsTowardNextWater}/${ACTIONS_PER_WATER} lượt học`}
-                  >
-                    <WateringCanIcon
-                      fillPercent={nextCanPercent}
-                      className="w-7 h-6"
-                      clipId="can-charging"
-                    />
-                    <span className="text-[10.5px] font-bold text-[#64748b] dark:text-slate-400">
-                      {unitsTowardNextWater}/{ACTIONS_PER_WATER}
-                    </span>
-                  </div>
-                </div>
-
-                <button
-                  onClick={handleWaterClick}
-                  disabled={waterAvailable <= 0 || wateringAnim}
-                  className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-extrabold transition cursor-pointer whitespace-nowrap shrink-0 ${
-                    justWatered
-                      ? "bg-emerald-500 text-white shadow-sm"
-                      : waterAvailable > 0
-                      ? "bg-sky-500 hover:bg-sky-600 text-white shadow-sm"
-                      : "bg-slate-100 dark:bg-slate-800 text-slate-400 cursor-not-allowed"
-                  }`}
-                >
-                  <Droplets className="w-3.5 h-3.5" />
-                  {justWatered ? "✓ Đã tưới!" : "Tưới cây"}
-                </button>
-              </div>
-            </div>
-        </div>
-
-        {/* Lịch 7 ngày gần nhất — trải ngang đồng nhất trên cả máy tính & điện thoại */}
-        <div className="rounded-xl bg-white dark:bg-[#0b1215] border border-[#e2e8f0] dark:border-slate-800 px-3 py-2">
-          <div className="grid grid-cols-7 gap-1 sm:gap-2 text-center">
-            {last7Days.map((day) => (
-              <div
-                key={day.key}
-                className="flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-1.5"
-              >
-                <span
-                  className={`text-[10px] sm:text-xs font-bold ${
-                    day.isToday
-                      ? "text-[#0f766e] dark:text-[#27c4b5]"
-                      : "text-[#64748b] dark:text-slate-400"
-                  }`}
-                >
-                  {day.label}
-                </span>
-                <div
-                  className={`w-7 h-7 rounded-full flex items-center justify-center text-[11px] font-extrabold border transition shrink-0 ${
-                    day.watered
-                      ? "bg-sky-500 text-white border-sky-500 shadow-xs"
-                      : day.studied
-                      ? "bg-emerald-100 dark:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border-emerald-300 dark:border-emerald-500/40"
-                      : day.isToday
-                      ? "bg-amber-50 dark:bg-amber-500/10 text-amber-500 border-dashed border-amber-300 dark:border-amber-600"
-                      : "bg-slate-50 dark:bg-slate-900 text-slate-300 dark:text-slate-600 border-dashed border-slate-200 dark:border-slate-800"
-                  }`}
-                  title={
-                    day.watered
-                      ? "Đã học & tưới cây"
-                      : day.studied
-                      ? "Đã học (chưa tưới)"
-                      : "Chưa học"
-                  }
-                >
-                  {day.watered ? "💧" : day.studied ? "✓" : "·"}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* Bộ sưu tập 4 loài cây + Mốc thưởng Streak (gom gọn 1 hàng duy nhất, không rớt dòng) */}
-        <div className="pt-2 border-t border-dashed border-[#99f6e4] dark:border-teal-900/70 flex items-center justify-between gap-1.5 overflow-x-auto flex-nowrap text-[10px] sm:text-[11px]">
-          <div className="flex items-center gap-1 shrink-0">
-            {TREE_SPECIES.map((sp, idx) => {
-              const count =
-                Math.floor(completedTrees / TREE_SPECIES.length) +
-                (completedTrees % TREE_SPECIES.length > idx ? 1 : 0);
-              const isCurrent = completedTrees % TREE_SPECIES.length === idx;
-              return (
-                <span
-                  key={sp.id}
-                  className={`inline-flex items-center gap-0.5 px-1.5 sm:px-2 py-0.5 rounded-full font-bold border whitespace-nowrap ${
-                    count > 0
-                      ? "bg-emerald-50 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-500/30"
-                      : isCurrent
-                      ? "bg-[#f0fdfa] dark:bg-teal-500/15 text-[#0f766e] dark:text-teal-300 border-[#5eead4] dark:border-teal-500/40"
-                      : "bg-white/60 dark:bg-slate-900/50 text-slate-400 border-slate-200 dark:border-slate-800 opacity-65"
-                  }`}
-                >
-                  <span>{sp.icon}</span>
-                  <span>{sp.jp}</span>
-                  {count > 0 && <span>×{count}</span>}
-                </span>
-              );
-            })}
-          </div>
-
-          <div className="flex items-center gap-1 shrink-0">
-            <span
-              className={`px-1.5 sm:px-2 py-0.5 rounded-full font-bold border whitespace-nowrap ${
-                streak >= 3
-                  ? "bg-amber-50 dark:bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-200 dark:border-amber-500/30"
-                  : "bg-white/60 dark:bg-slate-900/50 text-slate-400 border-slate-200 dark:border-slate-800"
-              }`}
-              title="Chuỗi 3 ngày mở khóa Bướm ghé vườn"
-            >
-              3d🦋
-            </span>
-            <span
-              className={`px-1.5 sm:px-2 py-0.5 rounded-full font-bold border whitespace-nowrap ${
-                streak >= 7
-                  ? "bg-amber-50 dark:bg-amber-500/15 text-amber-700 dark:text-amber-300 border-amber-200 dark:border-amber-500/30"
-                  : "bg-white/60 dark:bg-slate-900/50 text-slate-400 border-slate-200 dark:border-slate-800"
-              }`}
-              title="Chuỗi 7 ngày mở khóa Mèo ghé vườn"
-            >
-              7d🐈
-            </span>
-            <span
-              className={`inline-flex items-center gap-0.5 px-1.5 sm:px-2 py-0.5 rounded-full font-bold border whitespace-nowrap ${
-                streak >= 14
-                  ? "bg-emerald-50 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-500/30"
-                  : "bg-white/60 dark:bg-slate-900/50 text-slate-400 border-slate-200 dark:border-slate-800"
-              }`}
-              title="Chuỗi 14 ngày mở khóa Mưa hoa & Khiên bảo vệ"
-            >
-              14d<Shield className="w-2.5 h-2.5 sm:w-3 sm:h-3" />
-            </span>
-          </div>
-        </div>
-      </div>
-
-      {/* 1.5. LỘ TRÌNH HỌC THEO NHÓM (CÓ THỂ CHỈNH SỬA) */}
-      <StudyRoadmapCard
+      {/* 1. BẢN ĐỒ PHIÊU LƯU MARIO NẤM LÁ + LỘ TRÌNH 10 TUẦN (SIÊU NHẸ, VÀO HỌC 1 CHẠM) */}
+      <MarioWorldMapCard
         grammarPoints={grammarPoints}
         srsMap={srsMap}
         masteredGrammar={masteredGrammar}
+        streak={streak}
+        todayCount={activity.todayCount}
+        dailyTarget={ACTIONS_PER_WATER}
+        last7Days={last7Days}
         onStudyGroup={(lv, groupId) => {
           if (onStudyGroup) onStudyGroup(lv, groupId);
           else onJumpToLevel(lv);
         }}
+        onJumpToLevel={onJumpToLevel}
       />
 
       {/* 2. LỘ TRÌNH NGỮ PHÁP N3 -> N2 -> N1 */}
