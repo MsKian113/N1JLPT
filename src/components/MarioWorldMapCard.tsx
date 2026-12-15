@@ -194,31 +194,35 @@ type ChibiMood = "super" | "happy" | "oops" | "sleepy";
 
 const CHIBI_MOOD_META: Record<
   ChibiMood,
-  { src: string; badge: string; ring: string }
+  { src: string; faceSrc: string; badge: string; ring: string }
 > = {
   super: {
     src: "/chibi/hero_super.webp?v=1",
+    faceSrc: "/chibi/face_super.webp?v=2",
     badge: "✨ Sung sức!",
     ring: "border-amber-400 bg-amber-100 dark:border-amber-500",
   },
   happy: {
     src: "/chibi/hero_happy.webp?v=1",
+    faceSrc: "/chibi/face_happy.webp?v=2",
     badge: "👍 Đang học!",
     ring: "border-emerald-400 bg-emerald-100 dark:border-emerald-500",
   },
   oops: {
     src: "/chibi/hero_oops.webp?v=1",
+    faceSrc: "/chibi/face_oops.webp?v=2",
     badge: "💦 Ôn câu sai!",
     ring: "border-rose-400 bg-rose-100 dark:border-rose-500",
   },
   sleepy: {
     src: "/chibi/hero_sleepy.webp?v=1",
+    faceSrc: "/chibi/face_sleepy.webp?v=2",
     badge: "😴 Dậy học nào!",
     ring: "border-sky-400 bg-sky-100 dark:border-sky-500",
   },
 };
 
-/** Pin Chibi Mario Nấm Lá tròn lớn nổi bật đứng ngay trên ải hiện tại trên bản đồ. */
+/** Pin mặt Chibi Mario tròn (cận mặt to đầy vòng tròn) đứng ngay trên ải hiện tại trên bản đồ. */
 function RaccoonMarioSprite({
   x,
   y,
@@ -229,18 +233,18 @@ function RaccoonMarioSprite({
   mood: ChibiMood;
 }) {
   const hopDur = mood === "super" ? "0.9s" : mood === "sleepy" ? "2.1s" : "1.25s";
-  const hopY = mood === "super" ? -7 : mood === "sleepy" ? -2 : -5;
-  const clipId = `chibi-pin-clip-${mood}`;
+  const hopY = mood === "super" ? -6 : mood === "sleepy" ? -2 : -4;
+  const clipId = `chibi-face-clip-${mood}`;
   const meta = CHIBI_MOOD_META[mood];
 
   return (
     <g transform={`translate(${x}, ${y})`} className="pointer-events-none">
       <defs>
         <clipPath id={clipId}>
-          <circle cx="0" cy="-32" r="28" />
+          <circle cx="0" cy="-26" r="24" />
         </clipPath>
       </defs>
-      <ellipse cx="0" cy="4" rx="14" ry="4.5" fill="rgba(0,0,0,0.28)" />
+      <ellipse cx="0" cy="4" rx="12" ry="4" fill="rgba(0,0,0,0.26)" />
       <g>
         <animateTransform
           attributeName="transform"
@@ -251,21 +255,20 @@ function RaccoonMarioSprite({
         />
         {/* Mũi nhọn pin chỉ xuống ô ải */}
         <path
-          d="M-8,-6 L0,4 L8,-6 Z"
+          d="M-6,-4 L0,4 L6,-4 Z"
           fill="#ffffff"
           stroke="#dc2626"
-          strokeWidth="2.5"
+          strokeWidth="2.2"
           strokeLinejoin="round"
         />
-        {/* Vòng tròn sticker trắng viền đỏ nổi bật */}
-        <circle cx="0" cy="-32" r="31" fill="#ffffff" stroke="#dc2626" strokeWidth="3.5" />
-        {/* Ảnh chibi sắc nét 7KB */}
+        {/* Vòng tròn mặt Chibi to đầy vòng tròn */}
+        <circle cx="0" cy="-26" r="26" fill="#ffffff" stroke="#dc2626" strokeWidth="3" />
         <image
-          href={meta.src}
-          x="-29"
-          y="-61"
-          width="58"
-          height="58"
+          href={meta.faceSrc}
+          x="-24"
+          y="-50"
+          width="48"
+          height="48"
           preserveAspectRatio="xMidYMid slice"
           clipPath={`url(#${clipId})`}
         />
@@ -274,26 +277,26 @@ function RaccoonMarioSprite({
   );
 }
 
-/** Avatar Chibi lớn rõ mặt (80x80) ở thanh hành động dưới bản đồ. */
+/** Avatar mặt Chibi cận cảnh rõ nét ở thanh hành động dưới bản đồ. */
 function ChibiAvatarBadge({ mood }: { mood: ChibiMood }) {
   const meta = CHIBI_MOOD_META[mood];
   return (
     <div className="relative shrink-0">
       <div
-        className={`w-20 h-20 rounded-2xl border-2 overflow-hidden shadow-sm ${meta.ring}`}
+        className={`w-16 h-16 rounded-full border-2 overflow-hidden shadow-sm ${meta.ring}`}
       >
         <img
-          src={meta.src}
+          src={meta.faceSrc}
           alt={meta.badge}
-          width={80}
-          height={80}
+          width={64}
+          height={64}
           loading="eager"
           decoding="async"
           className="w-full h-full object-cover"
           draggable={false}
         />
       </div>
-      <span className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 px-1.5 py-0.5 rounded-full bg-slate-900/90 text-white text-[9.5px] font-extrabold whitespace-nowrap shadow-xs">
+      <span className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 px-1.5 py-0.5 rounded-full bg-slate-900/90 text-white text-[9px] font-extrabold whitespace-nowrap shadow-xs">
         {meta.badge}
       </span>
     </div>
@@ -567,15 +570,15 @@ export default function MarioWorldMapCard({
 
   // Compute zig-zag S-curve coordinates for ALL nodes (Stages + Boss Fortresses!)
   const mapLayout = useMemo(() => {
-    const cols = 5;
+    const cols = 6;
     const totalItems = nodes.length;
     const rows = Math.max(1, Math.ceil(totalItems / cols));
-    const width = 580;
-    const padX = 76;
+    const width = 600;
+    const padX = 68;
     const stepX = (width - padX * 2) / (cols - 1);
-    const padTop = 108;
-    const rowGap = 96;
-    const height = Math.max(260, padTop + (rows - 1) * rowGap + 74);
+    const padTop = 78;
+    const rowGap = 74;
+    const height = Math.max(220, padTop + (rows - 1) * rowGap + 56);
 
     const positions: { x: number; y: number }[] = [];
     for (let i = 0; i < totalItems; i++) {
@@ -583,7 +586,7 @@ export default function MarioWorldMapCard({
       const cRaw = i % cols;
       const c = r % 2 === 0 ? cRaw : cols - 1 - cRaw;
       const x = padX + c * stepX;
-      const wave = cRaw % 2 === 0 ? -5 : 5;
+      const wave = cRaw % 2 === 0 ? -4 : 4;
       const y = padTop + r * rowGap + wave;
       positions.push({ x, y });
     }
@@ -596,11 +599,11 @@ export default function MarioWorldMapCard({
       let d = "";
       if (Math.abs(a.y - b.y) < 30) {
         const mx = (a.x + b.x) / 2;
-        const my = (a.y + b.y) / 2 + (i % 2 === 0 ? -6 : 6);
+        const my = (a.y + b.y) / 2 + (i % 2 === 0 ? -5 : 5);
         d = `M ${a.x} ${a.y} Q ${mx} ${my} ${b.x} ${b.y}`;
       } else {
-        const bendX = a.x > width / 2 ? a.x + 36 : a.x - 36;
-        d = `M ${a.x} ${a.y} C ${bendX} ${a.y + 12}, ${bendX} ${b.y - 12}, ${b.x} ${b.y}`;
+        const bendX = a.x > width / 2 ? a.x + 30 : a.x - 30;
+        d = `M ${a.x} ${a.y} C ${bendX} ${a.y + 10}, ${bendX} ${b.y - 10}, ${b.x} ${b.y}`;
       }
       segments.push({ d, cleared: isCleared });
     }
@@ -812,15 +815,15 @@ export default function MarioWorldMapCard({
         )}
 
         {/* INTERACTIVE SUPER MARIO 3 STRICT OVERWORLD MAP */}
-        <div className="relative w-full overflow-x-auto bg-sky-400/20">
+        <div className="relative w-full overflow-x-auto bg-gradient-to-b from-sky-400/20 to-sky-500/20 py-1.5 px-1.5 flex justify-center">
           {nodes.length === 0 ? (
-            <div className="h-[220px] flex items-center justify-center bg-gradient-to-b from-sky-200 via-emerald-100 to-emerald-200 text-[#004646] text-xs font-bold">
+            <div className="h-[180px] w-full flex items-center justify-center bg-gradient-to-b from-sky-200 via-emerald-100 to-emerald-200 text-[#004646] text-xs font-bold rounded-xl">
               Đang mở bản đồ {theme.title}...
             </div>
           ) : (
             <svg
               viewBox={`0 0 ${mapLayout.width} ${mapLayout.height}`}
-              className="w-full h-auto block select-none min-w-[320px]"
+              className="w-full max-w-[560px] h-auto block select-none rounded-xl shadow-xs"
               role="img"
               aria-label={`Bản đồ ${theme.title}`}
             >
