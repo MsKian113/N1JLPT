@@ -7558,5 +7558,2651 @@
     "completed_sentence": "A: 「○」「×」で正解を選ぶ試験をどう思いますか。\nB: そうですね。たとえば、日本語が分からなくても、この日本語能力試験に出れば零点を取ることはありませんね。",
     "translation": "A: Bạn nghĩ sao về kỳ thi chọn đáp án đúng bằng 'Đúng (○)' 'Sai (×)'?\nB: Để xem nào. Ví dụ, ngay cả khi không biết tiếng Nhật, nếu tham gia kỳ thi năng lực tiếng Nhật kiểu này thì cũng sẽ không bị điểm 0 đâu nhỉ.",
     "explanation": "Mẫu 「Vる + ことはない」 ở đây mang nghĩa 'không có chuyện ~ đâu / không xảy ra việc ~' (vì chọn Đúng/Sai 50-50 nên dù không biết tiếng Nhật cũng khó bị 0 điểm). Đáp án 1 (không cần lấy cũng được), 3 (có lẽ lỡ bị 0 điểm), 4 (nếu bị 0 điểm thì làm sao) đều trái với logic của câu."
+  },
+  {
+    "id": 2501,
+    "level": "N3",
+    "group_id": 16,
+    "test_num": 31,
+    "question_number": 1,
+    "question": "日本では、車は道の左側を走る（　）。",
+    "options": [
+      "ようにした",
+      "ようになった",
+      "ことにしている",
+      "ことになっている"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "日本では、車は道の左側を走ることになっている。",
+    "translation": "Ở Nhật Bản, xe cộ được quy định phải chạy bên trái đường.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] Diễn tả quy tắc, luật lệ chung của xã hội dùng 「ことになっている」 (「ことにしている」 là quy tắc do cá nhân tự đặt ra)."
+  },
+  {
+    "id": 2502,
+    "level": "N3",
+    "group_id": 13,
+    "test_num": 31,
+    "question_number": 2,
+    "question": "医者に、あまり酒を飲み過ぎない（　）と注意された。",
+    "options": [
+      "ようだ",
+      "ように",
+      "ことに",
+      "ことを"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "医者に、あまり酒を飲み過ぎないようにと注意された。",
+    "translation": "Tôi bị bác sĩ nhắc nhở rằng đừng uống quá nhiều rượu.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] Cấu trúc tường thuật lại lời khuyên, nhắc nhở hay yêu cầu gián tiếp dùng 「Vる/Vない＋ように＋言う/注意する」."
+  },
+  {
+    "id": 2503,
+    "level": "N3",
+    "group_id": 8,
+    "test_num": 31,
+    "question_number": 3,
+    "question": "来月は、1週間ぐらい出張する（　）だろうと思います。",
+    "options": [
+      "ことになる",
+      "ようになる",
+      "ことにする",
+      "ようにする"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "来月は、1週間ぐらい出張することになるだろうと思います。",
+    "translation": "Tôi nghĩ có lẽ tháng sau tôi sẽ phải đi công tác khoảng 1 tuần.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] 「ことになる」 diễn tả quyết định khách quan từ phía công ty hoặc tình thế đưa đẩy (không phải ý chí cá nhân tự quyết như 「ことにする」)."
+  },
+  {
+    "id": 2504,
+    "level": "N3",
+    "group_id": 19,
+    "test_num": 31,
+    "question_number": 4,
+    "question": "私は体が丈夫で、今まで病気（　）病気をしたことがない。",
+    "options": [
+      "らしい",
+      "のらしい",
+      "みたい",
+      "みたいな"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "私は体が丈夫で、今まで病気らしい病気をしたことがない。",
+    "translation": "Cơ thể tôi rất khỏe mạnh, từ trước đến nay chưa từng mắc một trận ốm nào ra hồn cả.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] Cách nói lặp danh từ 「N＋らしい＋N」 (nối trực tiếp không có 「の」) mang nghĩa 'thực sự đáng gọi là N'."
+  },
+  {
+    "id": 2505,
+    "level": "N3",
+    "group_id": 19,
+    "test_num": 31,
+    "question_number": 5,
+    "question": "「吉田さん、少し疲れている（　）ですね。顔色が良くないですよ」",
+    "options": [
+      "らしい",
+      "ような",
+      "みたい",
+      "そう"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "「吉田さん、少し疲れているみたいですね。顔色が良くないですよ」",
+    "translation": "«Anh Yoshida ơi, trông anh có vẻ hơi mệt nhỉ. Sắc mặt anh không tốt đâu đấy.»",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] Suy đoán trực giác dựa vào vẻ bề ngoài quan sát trực tiếp (「顔色が良くない」) dùng 「みたい」; 「ような」 không đứng trước 「ですね」, 「そう」 không nối sau 「疲れている」, còn 「らしい」 dùng cho tin nghe đồn/suy đoán khách quan không hợp nói trực diện như thế này."
+  },
+  {
+    "id": 2506,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 31,
+    "question_number": 6,
+    "question": "あなたの意見を（　）ください。",
+    "options": [
+      "聞いて",
+      "聞かせて",
+      "聞かれて",
+      "聞かされて"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "あなたの意見を聞かせてください。",
+    "translation": "Xin hãy cho tôi nghe ý kiến của bạn.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] Cụm nói lịch sự 'hãy cho tôi nghe' dùng thể sai khiến 「聞かせてください」 (nhờ đối phương cho mình nghe)."
+  },
+  {
+    "id": 2507,
+    "level": "N3",
+    "group_id": 4,
+    "test_num": 31,
+    "question_number": 7,
+    "question": "ごめんなさい、20分も（　）しまって。",
+    "options": [
+      "待って",
+      "待たせて",
+      "待たれて",
+      "待たされて"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "ごめんなさい、20分も待たせてしまって。",
+    "translation": "Xin lỗi nhé, mình lại lỡ để bạn phải đợi tận 20 phút.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] Người nói là người gây ra việc khiến đối phương phải đợi nên dùng thể sai khiến 「待たせてしまって」."
+  },
+  {
+    "id": 2508,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 31,
+    "question_number": 8,
+    "question": "友だちに家族のビデオを3時間も（　）いやになってしまった。",
+    "options": [
+      "見せて",
+      "見させて",
+      "見られて",
+      "見せられて"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "友だちに家族のビデオを3時間も見せられていやになってしまった。",
+    "translation": "Bị bạn bắt xem video gia đình tận 3 tiếng đồng hồ khiến tôi phát chán luôn.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] Người nói bị bạn ép cho xem (thể bị động của động từ 「見せる」 là 「見せられる」), diễn tả sự phiền toái/chịu đựng."
+  },
+  {
+    "id": 2509,
+    "level": "N3",
+    "group_id": 18,
+    "test_num": 31,
+    "question_number": 9,
+    "question": "「今度の交流会、出席してもらえますか」「はい、喜んで出席（　）ます」",
+    "options": [
+      "していただき",
+      "してさしあげ",
+      "させていただき",
+      "させてさしあげ"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "「今度の交流会、出席してもらえますか」「はい、喜んで出席させていただきます」",
+    "translation": "«Buổi giao lưu lần tới bạn có thể tham dự giúp không?» «Vâng, tôi rất vui lòng xin phép được tham dự ạ.»",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] Khiêm nhường ngữ diễn tả việc bản thân xin phép được làm gì một cách lịch sự dùng 「Vさせていただく」 → 「出席させていただきます」."
+  },
+  {
+    "id": 2510,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 31,
+    "question_number": 10,
+    "question": "これは大きすぎてそのバッグには（　）でしょう。",
+    "options": [
+      "いれない",
+      "はいれない",
+      "はいらない",
+      "はいられない"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "これは大きすぎてそのバッグにははいらないでしょう。",
+    "translation": "Cái này to quá nên chắc là không bỏ vừa vào chiếc túi đó đâu.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] Chủ ngữ là đồ vật vô tri (「これ」) không có ý chí nên không dùng thể khả năng 「はいれない」, mà dùng tự động từ phủ định 「はいらない」 (không vào vừa)."
+  },
+  {
+    "id": 2511,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 31,
+    "question_number": 11,
+    "question": "父は旅行に行く（　）、その土地の名産品をおみやげに買ってくる。",
+    "options": [
+      "うちに",
+      "ときに",
+      "とおりに",
+      "たびに"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "父は旅行に行くたびに、その土地の名産品をおみやげに買ってくる。",
+    "translation": "Cứ mỗi lần bố đi du lịch là bố lại mua đặc sản vùng đó về làm quà.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] 「たびに」 diễn tả sự việc luôn lặp đi lặp lại mỗi lần có dịp/sự kiện ở vế trước xảy ra (mỗi lần ~ lại ~)."
+  },
+  {
+    "id": 2512,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 31,
+    "question_number": 12,
+    "question": "この植物は九州から中部地方に（　）見られる。",
+    "options": [
+      "かけて",
+      "中心に",
+      "までに",
+      "うちに"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "この植物は九州から中部地方にかけて見られる。",
+    "translation": "Loài thực vật này có thể thấy trải dài từ Kyushu cho đến vùng Chubu.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] Cấu trúc cố định 「AからBにかけて」 diễn tả phạm vi địa lý hoặc thời gian kéo dài từ A đến B."
+  },
+  {
+    "id": 2513,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 31,
+    "question_number": 13,
+    "question": "校長先生（　）、先生方には大変お世話になりました。",
+    "options": [
+      "をはじめ",
+      "にくらべ",
+      "のために",
+      "について"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "校長先生をはじめ、先生方には大変お世話になりました。",
+    "translation": "Trước hết là thầy Hiệu trưởng và các thầy cô giáo, em xin cảm ơn vì đã nhận được rất nhiều sự giúp đỡ ạ.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] 「Nをはじめ」 nêu ra một đối tượng tiêu biểu đứng đầu (trước hết là thầy Hiệu trưởng) rồi mở rộng ra cả nhóm phía sau (các thầy cô giáo)."
+  },
+  {
+    "id": 2514,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 31,
+    "question_number": 14,
+    "question": "パソコンで環境問題に（　）記事を検索した。",
+    "options": [
+      "とっての",
+      "対する",
+      "関する",
+      "おいての"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "パソコンで環境問題に関する記事を検索した。",
+    "translation": "Tôi đã tìm kiếm các bài báo liên quan đến vấn đề môi trường trên máy tính.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] 「Nに関する＋N」 mang nghĩa 'liên quan đến N' (bài báo liên quan đến vấn đề môi trường), phù hợp cả về ngữ pháp lẫn ý nghĩa."
+  },
+  {
+    "id": 2515,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 31,
+    "question_number": 15,
+    "question": "台風が近づき、関東地方全域に（　）大雨警報が出された。",
+    "options": [
+      "かけて",
+      "わたって",
+      "ついて",
+      "よって"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "台風が近づき、関東地方全域にわたって大雨警報が出された。",
+    "translation": "Bão đang tiến gần nên cảnh báo mưa lớn đã được ban bố trên toàn bộ khu vực Kanto.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] 「～にわたって」 diễn tả phạm vi rộng lớn bao trùm toàn bộ (khắp toàn vùng Kanto); 「かけて」 cần có điểm đầu 「～から」."
+  },
+  {
+    "id": 2516,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 31,
+    "question_number": 16,
+    "question": "大事なことは忘れない（　）メモしておいたほうがいいですよ。",
+    "options": [
+      "あいだ",
+      "うちに",
+      "まえに",
+      "とおり"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "大事なことは忘れないうちにメモしておいたほうがいいですよ。",
+    "translation": "Những việc quan trọng thì nên ghi chú lại nhân lúc chưa quên nhé.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] Phía trước là thể phủ định 「忘れない」 nên phải chọn 「うちに」 (Vない＋うちに: trước khi/nhân lúc chưa ~). 「まえに」 chỉ đi với Vる (忘れるまえに)."
+  },
+  {
+    "id": 2517,
+    "level": "N3",
+    "group_id": 19,
+    "test_num": 31,
+    "question_number": 17,
+    "question": "この作文は文法の間違いが少ないことに（　）、主張がはっきりしていて読みやすい。",
+    "options": [
+      "くらべ",
+      "対し",
+      "くわえ",
+      "関し"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "この作文は文法の間違いが少ないことにくわえ、主張がはっきりしていて読みやすい。",
+    "translation": "Bài văn này không chỉ ít lỗi ngữ pháp mà thêm vào đó luận điểm còn rõ ràng, dễ đọc.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] Cả hai vế đều nêu ưu điểm tích cực nối tiếp nhau nên dùng 「～にくわえ（て）」 (thêm vào đó / không chỉ ~ mà còn ~)."
+  },
+  {
+    "id": 2518,
+    "level": "N3",
+    "group_id": 2,
+    "test_num": 31,
+    "question_number": 18,
+    "question": "これ（　）のかぜ、1日寝ていれば治りますよ。",
+    "options": [
+      "くらい",
+      "だけ",
+      "しか",
+      "だらけ"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "これくらいのかぜ、1日寝ていれば治りますよ。",
+    "translation": "Cảm cúm mức độ nhẹ thế này thì chỉ cần nằm nghỉ 1 ngày là khỏi ngay thôi.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] 「これくらいの＋N」 mang sắc thái xem nhẹ mức độ (chỉ cỡ này thôi, chuyện nhỏ), hợp với vế sau 'ngủ 1 ngày là khỏi'."
+  },
+  {
+    "id": 2519,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 31,
+    "question_number": 19,
+    "question": "電話に（　）お問い合わせはご遠慮ください。",
+    "options": [
+      "対して",
+      "とっての",
+      "ついて",
+      "よる"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "電話によるお問い合わせはご遠慮ください。",
+    "translation": "Xin vui lòng hạn chế việc liên hệ hỏi đáp qua điện thoại.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] 「Nによる＋N」 chỉ phương tiện/cách thức bổ nghĩa trực tiếp cho danh từ 「お問い合わせ」 (liên hệ bằng/qua điện thoại)."
+  },
+  {
+    "id": 2520,
+    "level": "N3",
+    "group_id": 11,
+    "test_num": 31,
+    "question_number": 20,
+    "question": "この番組に（　）ご意見をお聞かせください。",
+    "options": [
+      "つき",
+      "つく",
+      "ついた",
+      "ついての"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "この番組についてのご意見をお聞かせください。",
+    "translation": "Xin hãy cho chúng tôi nghe ý kiến của quý vị về chương trình này.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] Để cụm 「～について」 bổ nghĩa cho danh từ phía sau (「ご意見」), phải thêm trợ từ 「の」 thành 「についての」."
+  },
+  {
+    "id": 2521,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 31,
+    "question_number": 21,
+    "question": "Aチームは主将（　）よくまとまっている。",
+    "options": [
+      "をはじめ",
+      "を中心に",
+      "にとって",
+      "に比べ"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "Aチームは主将を中心によくまとまっている。",
+    "translation": "Đội A rất đoàn kết xoay quanh đội trưởng.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] 「Nを中心に」 mang nghĩa 'lấy N làm trung tâm / hạt nhân', hợp nghĩa với 「よくまとまっている」 (gắn kết, đoàn kết)."
+  },
+  {
+    "id": 2522,
+    "level": "N3",
+    "group_id": 2,
+    "test_num": 31,
+    "question_number": 22,
+    "question": "A大学は新入生100人に（　）アンケート調査を行った。",
+    "options": [
+      "とって",
+      "ついて",
+      "対して",
+      "おいて"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "A大学は新入生100人に対してアンケート調査を行った。",
+    "translation": "Trường đại học A đã tiến hành khảo sát bằng phiếu hỏi đối với 100 tân sinh viên.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] 「Nに対して」 chỉ đối tượng hướng tới của hành động khảo sát (khảo sát đối với 100 tân sinh viên)."
+  },
+  {
+    "id": 2523,
+    "level": "N3",
+    "group_id": 2,
+    "test_num": 31,
+    "question_number": 23,
+    "question": "お金のために嫌な仕事をする（　）、貧しくてもいい。",
+    "options": [
+      "だけでは",
+      "だけなら",
+      "くらいでは",
+      "くらいなら"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "お金のために嫌な仕事をするくらいなら、貧しくてもいい。",
+    "translation": "Nếu phải làm công việc mình ghét vì tiền thì thà nghèo cũng được.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] Mẫu câu 「Vる＋くらいなら」 diễn tả thái độ thà chọn phương án B còn hơn là phải làm việc A không hề mong muốn."
+  },
+  {
+    "id": 2524,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 31,
+    "question_number": 24,
+    "question": "我が社の車は、安全性に（　）どこにも負けません。",
+    "options": [
+      "ついては",
+      "おいては",
+      "とっては",
+      "わたっては"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "我が社の車は、安全性においてはどこにも負けません。",
+    "translation": "Xe của công ty chúng tôi xét về phương diện độ an toàn thì không thua kém bất kỳ nơi nào.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] 「～においては」 nhấn mạnh một lĩnh vực, phương diện cụ thể (về mặt/trong lĩnh vực an toàn)."
+  },
+  {
+    "id": 2525,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 31,
+    "question_number": 25,
+    "question": "体調に（　）旅行に参加できないかもしれない。",
+    "options": [
+      "おいて",
+      "おいては",
+      "よって",
+      "よっては"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "体調によっては旅行に参加できないかもしれない。",
+    "translation": "Tùy vào tình trạng sức khỏe mà có thể tôi sẽ không tham gia chuyến du lịch được.",
+    "explanation": "[まとめテスト 1 (Bài 1–38)] 「～によっては」 diễn tả trường hợp có khả năng xảy ra tùy theo điều kiện/tình huống cụ thể, thường đi cùng 「～こともある / ～かもしれない」."
+  },
+  {
+    "id": 2526,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 32,
+    "question_number": 1,
+    "question": "おもちゃを取り上げた（　）、子どもは激しく泣き出した。",
+    "options": [
+      "ままに",
+      "つれて",
+      "とたんに",
+      "とおりに"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "おもちゃを取り上げたとたんに、子どもは激しく泣き出した。",
+    "translation": "Vừa mới giật lấy món đồ chơi thì đứa trẻ lập tức òa khóc dữ dội.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: `Vた + とたんに` diễn tả sự việc bất ngờ xảy ra ngay lập tức sau hành động V. `つれて` cần trợ từ `に` và `Vる`, còn `ままに` / `とおりに` không hợp nghĩa."
+  },
+  {
+    "id": 2527,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 32,
+    "question_number": 2,
+    "question": "バスも電車も止まっているのでは、歩いて帰る（　）だろう。",
+    "options": [
+      "ほかない",
+      "ぐらい",
+      "いっぽう",
+      "にちがいない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "バスも電車も止まっているのでは、歩いて帰るほかないだろう。",
+    "translation": "Cả xe buýt lẫn tàu điện đều ngừng chạy thế này thì chắc đành phải đi bộ về thôi.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: `Vる + ほかない` nghĩa là \"không còn cách nào khác ngoài..., đành phải...\". Phù hợp nhất với tình huống giao thông bị tê liệt."
+  },
+  {
+    "id": 2528,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 32,
+    "question_number": 3,
+    "question": "着替えている（　）玄関のチャイムが鳴った。",
+    "options": [
+      "中に",
+      "たびに",
+      "ところに",
+      "最中に"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "着替えている最中に玄関のチャイムが鳴った。",
+    "translation": "Đúng lúc đang thay quần áo thì chuông cửa reo.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: `Vている + 最中に` nhấn mạnh \"đúng giữa lúc đang làm A thì sự việc B đột ngột xen ngang gây gián đoạn/bất tiện\"."
+  },
+  {
+    "id": 2529,
+    "level": "N3",
+    "group_id": 16,
+    "test_num": 32,
+    "question_number": 4,
+    "question": "今の状況が続けば、今年は赤字になるに（　）。",
+    "options": [
+      "ことはない",
+      "しかない",
+      "はずがない",
+      "ちがいない"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "今の状況が続けば、今年は赤字になるにちがいない。",
+    "translation": "Nếu tình hình hiện tại tiếp diễn thì năm nay chắc chắn sẽ bị lỗ vốn.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: Chỉ có `ちがいない` kết hợp với trợ từ `に` phía trước thành cấu trúc `～にちがいない` (chắc chắn sẽ...)."
+  },
+  {
+    "id": 2530,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 32,
+    "question_number": 5,
+    "question": "一般に、患者が若い（　）病気の進行も早いと言われている。",
+    "options": [
+      "くらい",
+      "ほど",
+      "うちに",
+      "いっぽうで"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "一般に、患者が若いほど病気の進行も早いと言われている。",
+    "translation": "Thông thường, người ta nói rằng bệnh nhân càng trẻ thì bệnh tiến triển cũng càng nhanh.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: `～ほど` (dạng rút gọn của `～ば～ほど`) diễn tả mối quan hệ tỷ lệ thuận: bệnh nhân càng trẻ thì tốc độ bệnh tiến triển càng nhanh."
+  },
+  {
+    "id": 2531,
+    "level": "N3",
+    "group_id": 17,
+    "test_num": 32,
+    "question_number": 6,
+    "question": "時間がたつ（　）、その事件のことは忘れられてしまった。",
+    "options": [
+      "とたんに",
+      "につれて",
+      "ところ",
+      "によって"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "時間がたつにつれて、その事件のことは忘れられてしまった。",
+    "translation": "Cùng với thời gian trôi qua, vụ việc đó dần bị lãng quên.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: `Vる + につれて` diễn tả sự thay đổi dần dần đi kèm với dòng thời gian. `とたんに` chỉ đi với `Vた` cho sự việc tức thời."
+  },
+  {
+    "id": 2532,
+    "level": "N3",
+    "group_id": 4,
+    "test_num": 32,
+    "question_number": 7,
+    "question": "医者の話では、2カ月ぐらいで退院できるだろう（　）。",
+    "options": [
+      "そうだ",
+      "かもしれない",
+      "にちがいない",
+      "ということだ"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "医者の話では、2カ月ぐらいで退院できるだろうということだ。",
+    "translation": "Theo lời bác sĩ thì nghe nói khoảng 2 tháng nữa có lẽ sẽ xuất viện được.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: `～ということだ` dùng để truyền đạt lại lời nghe được và có thể đứng sau `だろう`. `そうだ` (nghe nói), `かもしれない`, `にちがいない` không thể nối trực tiếp sau `だろう`."
+  },
+  {
+    "id": 2533,
+    "level": "N3",
+    "group_id": 2,
+    "test_num": 32,
+    "question_number": 8,
+    "question": "祖母の病気は入院後も悪くなる（　）。",
+    "options": [
+      "いっぽうだ",
+      "ものだ",
+      "ほかない",
+      "はずがない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "祖母の病気は入院後も悪くなるいっぽうだ。",
+    "translation": "Bệnh tình của bà tôi sau khi nhập viện vẫn cứ ngày càng xấu đi.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: `Vる + 一方だ` diễn tả sự biến đổi liên tục theo một chiều hướng (thường là chiều xấu đi hoặc tăng/giảm một chiều)."
+  },
+  {
+    "id": 2534,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 32,
+    "question_number": 9,
+    "question": "あんなサービスが悪い店、二度と行く（　）。",
+    "options": [
+      "ことか",
+      "ものか",
+      "ことだ",
+      "ものだ"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "あんなサービスが悪い店、二度と行くものか。",
+    "translation": "Cái quán phục vụ tệ như thế, đời nào tôi thèm đến lần thứ hai!",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: `Vる + ものか` thể hiện cảm xúc phủ định kịch liệt (tuyệt đối không bao giờ!)."
+  },
+  {
+    "id": 2535,
+    "level": "N3",
+    "group_id": 2,
+    "test_num": 32,
+    "question_number": 10,
+    "question": "きのうは風が強くて、目を開けていられない（　）だった。",
+    "options": [
+      "こと",
+      "もの",
+      "ほど",
+      "ところ"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "きのうは風が強くて、目を開けていられないほどだった。",
+    "translation": "Hôm qua gió mạnh đến mức không thể mở mắt ra nổi.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: `～ほどだ` diễn tả mức độ rất lớn thông qua một ví dụ cụ thể (mạnh đến mức không mở nổi mắt)."
+  },
+  {
+    "id": 2536,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 32,
+    "question_number": 11,
+    "question": "今の（　）、大学院進学は考えていない。",
+    "options": [
+      "こと",
+      "もの",
+      "ほど",
+      "ところ"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "今のところ、大学院進学は考えていない。",
+    "translation": "Hiện tại thì tôi chưa nghĩ đến việc học lên cao học.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: Cụm cố định `今のところ` mang nghĩa \"hiện tại thì, cho đến lúc này thì\"."
+  },
+  {
+    "id": 2537,
+    "level": "N3",
+    "group_id": 7,
+    "test_num": 32,
+    "question_number": 12,
+    "question": "がんばればT大学に合格できない（　）もないだろう。",
+    "options": [
+      "こと",
+      "もの",
+      "ほど",
+      "ところ"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "がんばればT大学に合格できないこともないだろう。",
+    "translation": "Nếu cố gắng thì có lẽ cũng không phải là không đậu được đại học T.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: Cấu trúc phủ định kép `～ないこともない` mang nghĩa \"không phải là hoàn toàn không thể...\"."
+  },
+  {
+    "id": 2538,
+    "level": "N3",
+    "group_id": 18,
+    "test_num": 32,
+    "question_number": 13,
+    "question": "「50キロも歩くなんて無理よ。そんなに体力ない（　）」",
+    "options": [
+      "こと",
+      "もの",
+      "ことか",
+      "ものか"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "「50キロも歩くなんて無理よ。そんなに体力ないもの」",
+    "translation": "\"Đi bộ tận 50 km thì chịu thôi. Tại mình làm gì có sức như thế đâu mà.\"",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: `～もの` đặt cuối câu trong văn nói thân mật (thường dùng bởi nữ giới/trẻ em, tương đương `～もん`) dùng để nêu lý do biện minh."
+  },
+  {
+    "id": 2539,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 32,
+    "question_number": 14,
+    "question": "会社の経営が悪化して、ボーナスは（　）給料も出なかった。",
+    "options": [
+      "もとより",
+      "はじめ",
+      "中心に",
+      "ともに"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "会社の経営が悪化して、ボーナスはもとより給料も出なかった。",
+    "translation": "Tình hình kinh doanh công ty xấu đi, tiền thưởng thì khỏi nói rồi mà đến lương cũng chẳng được trả.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: Cấu trúc `AはもとよりBも` (A là đương nhiên/khỏi bàn, đến cả B cũng...). Các lựa chọn khác đi với `を` (`をはじめ`, `を中心に`) hoặc `と` (`とともに`)."
+  },
+  {
+    "id": 2540,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 32,
+    "question_number": 15,
+    "question": "鈴木さんは高校3年間を（　）無遅刻無欠席だった。",
+    "options": [
+      "わたって",
+      "うちに",
+      "とおして",
+      "かけて"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "鈴木さんは高校3年間をとおして無遅刻無欠席だった。",
+    "translation": "Anh Suzuki trong suốt cả 3 năm cấp 3 không hề đi muộn hay nghỉ học buổi nào.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: Mẫu `N (thời gian) + をとおして` (trong suốt khoảng thời gian N). `わたって` đi với `に`, `かけて` đi với `に`, `うちに` không đi sau `を`."
+  },
+  {
+    "id": 2541,
+    "level": "N3",
+    "group_id": 19,
+    "test_num": 32,
+    "question_number": 16,
+    "question": "私は子どものころからあき（　）性格だった。",
+    "options": [
+      "向きの",
+      "ぎみな",
+      "っぽい",
+      "がちな"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "私は子どものころからあきっぽい性格だった。",
+    "translation": "Từ hồi nhỏ tôi đã là người có tính cả thèm chóng chán.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: `あきっぽい` (`Vます + っぽい`) là tính từ đuôi い quen thuộc mang nghĩa \"dễ chán, cả thèm chóng chán\"."
+  },
+  {
+    "id": 2542,
+    "level": "N3",
+    "group_id": 4,
+    "test_num": 32,
+    "question_number": 17,
+    "question": "信号が青に変わる（　）、待っていた人々は一斉に歩き始めた。",
+    "options": [
+      "とたんに",
+      "とともに",
+      "につれて",
+      "にしたがって"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "信号が青に変わるとともに、待っていた人々は一斉に歩き始めた。",
+    "translation": "Ngay khi đèn giao thông chuyển sang màu xanh, những người đang đợi đồng loạt bước đi.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: `Vる + とともに` diễn tả hành động xảy ra đồng thời tại cùng thời điểm. `とたんに` phải dùng `Vた` (`変わったとたんに`), còn `につれて` và `にしたがって` dùng cho biến đổi từ từ."
+  },
+  {
+    "id": 2543,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 32,
+    "question_number": 18,
+    "question": "あの時（　）怖かったことはない。",
+    "options": [
+      "しか",
+      "だけ",
+      "ほど",
+      "ばかり"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "あの時ほど怖かったことはない。",
+    "translation": "Chưa bao giờ tôi thấy sợ như lúc đó.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: Cấu trúc so sánh bậc nhất `Aほど～はない` (không có gì... bằng A / chưa bao giờ... như lúc ấy)."
+  },
+  {
+    "id": 2544,
+    "level": "N3",
+    "group_id": 19,
+    "test_num": 32,
+    "question_number": 19,
+    "question": "一人暮らしは栄養のバランスがかたより（　）だ。",
+    "options": [
+      "がち",
+      "っぽい",
+      "向き",
+      "ほど"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "一人暮らしは栄養のバランスがかたよりがちだ。",
+    "translation": "Sống một mình thì cân bằng dinh dưỡng rất dễ bị lệch/mất cân đối.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: `Vます + がちだ` diễn tả khuynh hướng dễ bị, hay xảy ra một trạng thái mang tính tiêu cực (`かたよりがちだ`: dễ bị mất cân bằng)."
+  },
+  {
+    "id": 2545,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 32,
+    "question_number": 20,
+    "question": "市の窓口には数カ国語で書かれた外国人（　）パンフレットが置いてある。",
+    "options": [
+      "ための",
+      "ような",
+      "らしい",
+      "向けの"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "市の窓口には数カ国語で書かれた外国人向けのパンフレットが置いてある。",
+    "translation": "Ở quầy tiếp dân của thành phố có đặt tờ rơi dành cho người nước ngoài được viết bằng nhiều thứ tiếng.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: `N + 向けの + N` (được làm ra hướng tới / dành riêng cho đối tượng N) nối trực tiếp sau danh từ `外国人`. `ための` và `ような` đều cần trợ từ `の` đứng trước."
+  },
+  {
+    "id": 2546,
+    "level": "N3",
+    "group_id": 10,
+    "test_num": 32,
+    "question_number": 21,
+    "question": "あのおとなしい西村さんが犯人だ（　）信じられない。",
+    "options": [
+      "なんか",
+      "とかは",
+      "なんて",
+      "ことは"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "あのおとなしい西村さんが犯人だなんて信じられない。",
+    "translation": "Không thể tin được cái chuyện anh Nishimura hiền lành như vậy lại là thủ phạm.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: `Thể thông thường + なんて` biểu thị sự ngạc nhiên, bất ngờ, khó tin (\"chuyện như là...\"). `なんか` không nối trực tiếp sau `だ`."
+  },
+  {
+    "id": 2547,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 32,
+    "question_number": 22,
+    "question": "やる（　）には、目標を高く持ってチャレンジしたい。",
+    "options": [
+      "から",
+      "より",
+      "ほど",
+      "くらい"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "やるからには、目標を高く持ってチャレンジしたい。",
+    "translation": "Một khi đã làm thì tôi muốn đặt mục tiêu cao và thử thách bản thân.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: Cấu trúc cố định `～からには` (một khi đã... thì phải/muốn thể hiện quyết tâm)."
+  },
+  {
+    "id": 2548,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 32,
+    "question_number": 23,
+    "question": "仕事で京都へ行った（　）、高校時代の友人に会ってきた。",
+    "options": [
+      "とおりに",
+      "ついでに",
+      "たびに",
+      "ところで"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "仕事で京都へ行ったついでに、高校時代の友人に会ってきた。",
+    "translation": "Nhân tiện đi công tác ở Kyoto, tôi đã ghé thăm người bạn thời cấp 3.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: `Vた + ついでに` mang nghĩa \"nhân tiện lúc làm A (việc chính) thì tranh thủ làm luôn B (việc phụ)\"."
+  },
+  {
+    "id": 2549,
+    "level": "N3",
+    "group_id": 4,
+    "test_num": 32,
+    "question_number": 24,
+    "question": "佐藤教授はあらゆる機会を（　）環境保護を訴えている。",
+    "options": [
+      "わたって",
+      "くわえて",
+      "よって",
+      "通じて"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "佐藤教授はあらゆる機会を通じて環境保護を訴えている。",
+    "translation": "Giáo sư Sato kêu gọi bảo vệ môi trường thông qua mọi cơ hội.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: Cấu trúc `N + を通じて` (thông qua N làm phương tiện/cơ hội). Các lựa chọn `わたって`, `くわえて`, `よって` đều đi với trợ từ `に`, không đi với `を`."
+  },
+  {
+    "id": 2550,
+    "level": "N3",
+    "group_id": 16,
+    "test_num": 32,
+    "question_number": 25,
+    "question": "このドアは、前に立つと自然に開く（　）。",
+    "options": [
+      "ものになっている",
+      "ことにした",
+      "ようになっている",
+      "ことになった"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "このドアは、前に立つと自然に開くようになっている。",
+    "translation": "Cánh cửa này được thiết kế để khi đứng trước nó sẽ tự động mở ra.",
+    "explanation": "[まとめテスト 2 (Bài 39–75)] 💡 Vì sao chọn: `Vる + ようになっている` diễn tả cơ chế hoạt động, cấu tạo hoặc thiết kế tự động của thiết bị/hệ thống."
+  },
+  {
+    "id": 2551,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 33,
+    "question_number": 1,
+    "question": "子どものころ、よくこの公園で（　）。",
+    "options": [
+      "遊んだとか",
+      "遊んだっけ",
+      "遊んだこと",
+      "遊んだはず"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "子どものころ、よくこの公園で遊んだっけ。",
+    "translation": "Hồi còn nhỏ mình hay chơi ở công viên này lắm đây.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: 「V-た＋っけ」 ngoài nghĩa hỏi xác nhận còn dùng khi tự hồi tưởng lại kỷ niệm cũ với cảm giác hoài niệm. Các đáp án khác không phù hợp sắc thái hoài niệm cuối câu."
+  },
+  {
+    "id": 2552,
+    "level": "N3",
+    "group_id": 4,
+    "test_num": 33,
+    "question_number": 2,
+    "question": "そんなのうそ（　）。信じられない。",
+    "options": [
+      "でたまらない",
+      "ばかりだ",
+      "の恐れがある",
+      "に決まっている"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "そんなのうそに決まっている。信じられない。",
+    "translation": "Chuyện đó chắc chắn là nói dối rồi. Không thể tin nổi.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: 「Nに決まっている」 biểu thị sự khẳng định chắc nịch ('chắc chắn là nói dối'), khớp hoàn toàn với vế sau 'không thể tin được'. Các đáp án khác sai về ngữ nghĩa hoặc cách nối."
+  },
+  {
+    "id": 2553,
+    "level": "N3",
+    "group_id": 13,
+    "test_num": 33,
+    "question_number": 3,
+    "question": "この参考書はだれにでもわかる（　）くわしく解説してある。",
+    "options": [
+      "ために",
+      "ためで",
+      "ように",
+      "ようで"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "この参考書はだれにでもわかるようにくわしく解説してある。",
+    "translation": "Cuốn sách tham khảo này được giải thích chi tiết để ai cũng có thể hiểu được.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: Động từ 「わかる」 là động từ không mang ý chí/trạng thái khả năng, nên để diễn tả mục đích ('để mà...') phải dùng 「ように」, không dùng 「ために」."
+  },
+  {
+    "id": 2554,
+    "level": "N3",
+    "group_id": 13,
+    "test_num": 33,
+    "question_number": 4,
+    "question": "私もくわしくは知らないので、聞かれても説明（　）がなかった。",
+    "options": [
+      "しよう",
+      "すること",
+      "するはず",
+      "するわけ"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "私もくわしくは知らないので、聞かれても説明しようがなかった。",
+    "translation": "Bản thân tôi cũng không biết rõ nên dù bị hỏi cũng chẳng có cách nào giải thích được.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: Mẫu 「V-ます＋ようがない」 ('không có cách nào làm V'). Động từ 説明する chuyển thành 「説明しようがなかった」. Các đáp án còn lại không đúng cấu trúc chỉ phương cách."
+  },
+  {
+    "id": 2555,
+    "level": "N3",
+    "group_id": 14,
+    "test_num": 33,
+    "question_number": 5,
+    "question": "一人でやると言ったからには、ほかの人に頼む（　）。",
+    "options": [
+      "はずではない",
+      "わけではない",
+      "はずがない",
+      "わけにはいかない"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "一人でやると言ったからには、ほかの人に頼むわけにはいかない。",
+    "translation": "Một khi đã nói sẽ tự làm một mình thì không thể nhờ vả người khác được.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: 「V-る＋わけにはいかない」 diễn tả việc về mặt đạo lý, lập trường hay tâm lý không thể làm được ('không thể nhờ người khác được'). Hợp với 「～からには」 (một khi đã...)."
+  },
+  {
+    "id": 2556,
+    "level": "N3",
+    "group_id": 5,
+    "test_num": 33,
+    "question_number": 6,
+    "question": "田中さんは甘いものもお酒も大好きで運動は嫌い。それで太らない（　）。",
+    "options": [
+      "わけだ",
+      "わけではない",
+      "わけがない",
+      "わけにはいかない"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "田中さんは甘いものもお酒も大好きで運動は嫌い。それで太らないわけがない。",
+    "translation": "Anh Tanaka vừa thích đồ ngọt vừa thích rượu mà lại ghét vận động. Như thế thì làm sao mà không béo được.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: 「太らないわけがない」 (phủ định kép = chắc chắn sẽ béo) dùng 「～わけがない」 để khẳng định mạnh 'không đời nào lại không béo'."
+  },
+  {
+    "id": 2557,
+    "level": "N3",
+    "group_id": 5,
+    "test_num": 33,
+    "question_number": 7,
+    "question": "日本料理が嫌いという（　）んです。作り方を知らないので作らないだけです。",
+    "options": [
+      "はずではない",
+      "わけではない",
+      "はずがない",
+      "わけにはいかない"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "日本料理が嫌いというわけではないんです。作り方を知らないので作らないだけです。",
+    "translation": "Không phải là tôi ghét món ăn Nhật đâu. Chỉ là vì không biết cách nấu nên không làm thôi.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: 「～というわけではない」 dùng để giải thích, phủ định sự hiểu lầm một cách nhẹ nhàng ('không phải là tôi ghét đâu, chỉ là...')."
+  },
+  {
+    "id": 2558,
+    "level": "N3",
+    "group_id": 12,
+    "test_num": 33,
+    "question_number": 8,
+    "question": "かぎがない。バッグに（　）のに。",
+    "options": [
+      "入れるはずだった",
+      "入れるわけだった",
+      "入れたはずな",
+      "入れたわけな"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "かぎがない。バッグに入れたはずなのに。",
+    "translation": "Không thấy chìa khóa đâu. Rõ ràng mình nhớ đã bỏ vào túi rồi mà.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: 「V-た＋はずなのに」 diễn tả sự việc theo trí nhớ chắc chắn đã làm rồi nhưng thực tế lại trái ngược (không thấy chìa khóa). Đáp án 1 là 'đáng lẽ dự định bỏ vào', sai nghĩa."
+  },
+  {
+    "id": 2559,
+    "level": "N3",
+    "group_id": 16,
+    "test_num": 33,
+    "question_number": 9,
+    "question": "健康のため、十分睡眠をとる（　）いる。",
+    "options": [
+      "ようにして",
+      "ようになって",
+      "ことになって",
+      "ものにして"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "健康のため、十分睡眠をとるようにしている。",
+    "translation": "Vì sức khỏe, tôi luôn cố gắng ngủ đủ giấc.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: 「V-る＋ようにしている」 diễn tả nỗ lực duy trì một thói quen tốt một cách có ý thức ('cố gắng / giữ thói quen làm V'). 「ようになっている」 chỉ sự biến đổi tự nhiên hoặc cơ chế."
+  },
+  {
+    "id": 2560,
+    "level": "N3",
+    "group_id": 2,
+    "test_num": 33,
+    "question_number": 10,
+    "question": "日本代表（　）がんばってください。",
+    "options": [
+      "にとって",
+      "に対して",
+      "において",
+      "として"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "日本代表としてがんばってください。",
+    "translation": "Với tư cách là đại diện của Nhật Bản, hãy cố gắng lên nhé.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: 「Nとして」 chỉ tư cách, lập trường, vai trò ('với tư cách là đại diện Nhật Bản'). 「にとって」 là 'đối với (đánh giá)', 「に対して」 là 'đối với (hướng tới)', 「において」 là 'tại'."
+  },
+  {
+    "id": 2561,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 33,
+    "question_number": 11,
+    "question": "この小説は事実に（　）書かれている。",
+    "options": [
+      "ともなって",
+      "もとに",
+      "もとづいて",
+      "よって"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "この小説は事実にもとづいて書かれている。",
+    "translation": "Cuốn tiểu thuyết này được viết dựa trên sự thật.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: 「Nにもとづいて」 ('dựa trên sự thật') đi với trợ từ 「に」 có sẵn trong câu. Đáp án 2 sai vì 「もとに」 phải đi với 「を」 (事実をもとに)."
+  },
+  {
+    "id": 2562,
+    "level": "N3",
+    "group_id": 2,
+    "test_num": 33,
+    "question_number": 12,
+    "question": "日曜日に出勤した（　）、きょうは休みを取った。",
+    "options": [
+      "によって",
+      "からには",
+      "ついでに",
+      "かわりに"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "日曜日に出勤したかわりに、きょうは休みを取った。",
+    "translation": "Đổi lại việc đã đi làm vào Chủ nhật, hôm nay tôi đã xin nghỉ bù.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: 「～かわりに」 diễn tả sự bù trừ, trao đổi ('thay cho / đổi lại việc đã đi làm Chủ nhật thì hôm nay nghỉ'). Các đáp án còn lại không mang nghĩa bù trừ."
+  },
+  {
+    "id": 2563,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 33,
+    "question_number": 13,
+    "question": "親は子どものことを心配しているから（　）しかるのだ。",
+    "options": [
+      "には",
+      "こそ",
+      "より",
+      "といって"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "親は子どものことを心配しているからこそしかるのだ。",
+    "translation": "Chính vì cha mẹ lo lắng cho con cái nên mới mắng đấy.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: Mẫu câu 「～からこそ」 nhấn mạnh nguyên nhân thực sự ('chính vì... nên mới...'). Không dùng からといって vì vế sau không mang ý phủ định lý do."
+  },
+  {
+    "id": 2564,
+    "level": "N3",
+    "group_id": 4,
+    "test_num": 33,
+    "question_number": 14,
+    "question": "吉田さんなら、風邪をひいた（　）、早退しましたよ。",
+    "options": [
+      "とかで",
+      "わけで",
+      "ことで",
+      "からで"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "吉田さんなら、風邪をひいたとかで、早退しましたよ。",
+    "translation": "Anh Yoshida ấy à, nghe nói bị cảm hay sao đó nên đã xin về sớm rồi.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: 「～とかで」 diễn tả lý do nghe truyền lại mà người nói không biết chắc hoàn toàn ('nghe nói là... nên...')."
+  },
+  {
+    "id": 2565,
+    "level": "N3",
+    "group_id": 2,
+    "test_num": 33,
+    "question_number": 15,
+    "question": "この薬はよく効く（　）、副作用も強い。",
+    "options": [
+      "わりに",
+      "にかわり",
+      "に反し",
+      "反面"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "この薬はよく効く反面、副作用も強い。",
+    "translation": "Loại thuốc này một mặt rất công hiệu, nhưng mặt khác tác dụng phụ cũng mạnh.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: 「～反面」 dùng để nêu hai mặt đối lập (tốt và xấu) của cùng một sự vật ('một mặt thì... nhưng mặt khác lại...'). 「わりに」 không hợp sắc thái song song hai mặt đi kèm 「も」."
+  },
+  {
+    "id": 2566,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 33,
+    "question_number": 16,
+    "question": "あのレストランは安い（　）味も雰囲気もいい。",
+    "options": [
+      "からこそ",
+      "としては",
+      "わりに",
+      "かわりに"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "あのレストランは安いわりに味も雰囲気もいい。",
+    "translation": "Nhà hàng đó tuy giá rẻ nhưng hương vị và không gian đều rất tốt.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: 「～わりに」 diễn tả kết quả trái ngược với những gì thường suy đoán từ vế trước (giá rẻ mà chất lượng vẫn tốt, vượt mức mong đợi)."
+  },
+  {
+    "id": 2567,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 33,
+    "question_number": 17,
+    "question": "ほしくて（　）車をやっと手に入れた。",
+    "options": [
+      "たまった",
+      "ならなかった",
+      "ほかなかった",
+      "ちがった"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "ほしくてならなかった車をやっと手に入れた。",
+    "translation": "Cuối cùng tôi cũng có được chiếc xe mà mình khao khát bấy lâu nay.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: Mẫu 「～てならない」 ('vô cùng / không kiềm chế nổi') chia quá khứ bổ nghĩa danh từ thành 「ほしくてならなかった車」. Đáp án 1 sai vì phải là phủ định 「たまらなかった」."
+  },
+  {
+    "id": 2568,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 33,
+    "question_number": 18,
+    "question": "昔の日記を読んで、忘れ（　）いたことを思い出した。",
+    "options": [
+      "だして",
+      "おわって",
+      "きって",
+      "かけて"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "昔の日記を読んで、忘れかけていたことを思い出した。",
+    "translation": "Đọc cuốn nhật ký cũ, tôi nhớ lại những điều mình gần như đã sắp quên mất.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: Mẫu 「V-ます＋かけている」 diễn tả trạng thái đang tiến triển dở dang, sắp xảy ra hoàn toàn ('đang dần quên / gần như quên mất')."
+  },
+  {
+    "id": 2569,
+    "level": "N3",
+    "group_id": 5,
+    "test_num": 33,
+    "question_number": 19,
+    "question": "人よりたくさん練習した（　）、必ず勝てるとは限らない。",
+    "options": [
+      "からには",
+      "からといって",
+      "わりには",
+      "としたら"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "人よりたくさん練習したからといって、必ず勝てるとは限らない。",
+    "translation": "Không thể nói cứ luyện tập nhiều hơn người khác là chắc chắn sẽ thắng được.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: Cấu trúc cố định 「～からといって…とは限らない／わけではない」 ('không phải cứ vì... mà nhất định sẽ...')."
+  },
+  {
+    "id": 2570,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 33,
+    "question_number": 20,
+    "question": "今のうちに対策を立てておかないと、大事故が（　）。",
+    "options": [
+      "起こる恐れがある",
+      "起こらない恐れがある",
+      "起こる恐れはない",
+      "起こらない恐れはない"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "今のうちに対策を立てておかないと、大事故が起こる恐れがある。",
+    "translation": "Nếu không lập biện pháp đối phó ngay từ bây giờ thì có nguy cơ xảy ra tai nạn lớn.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: 「～恐れがある」 dùng cho khả năng xảy ra điều tiêu cực ('có nguy cơ xảy ra tai nạn lớn'). Vế trước là 'nếu không phòng bị từ bây giờ' nên chọn khẳng định 「起こる恐れがある」."
+  },
+  {
+    "id": 2571,
+    "level": "N3",
+    "group_id": 11,
+    "test_num": 33,
+    "question_number": 21,
+    "question": "ベテランの佐藤さんにも難しい（　）、私などにできるわけがない。",
+    "options": [
+      "からには",
+      "としても",
+      "とすれば",
+      "かわり"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "ベテランの佐藤さんにも難しいとすれば、私などにできるわけがない。",
+    "translation": "Nếu giả sử ngay cả người dày dặn kinh nghiệm như anh Sato cũng thấy khó thì một người như tôi làm sao làm được.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: 「～とすれば」 đưa ra giả định hoặc thừa nhận sự việc ở vế trước để rút ra kết luận ở vế sau ('nếu là... thì...'). 「としても」 mang nghĩa nhượng bộ 'cho dù', không hợp logic."
+  },
+  {
+    "id": 2572,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 33,
+    "question_number": 22,
+    "question": "たばこの値上げを（　）、禁煙することにした。",
+    "options": [
+      "きっかけに",
+      "もとに",
+      "際に",
+      "こめて"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "たばこの値上げをきっかけに、禁煙することにした。",
+    "translation": "Nhân dịp thuốc lá tăng giá, tôi đã quyết định cai thuốc.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: Mẫu 「Nをきっかけに」 diễn tả một sự kiện làm động lực, bước ngoặt dẫn đến sự thay đổi ('nhân dịp thuốc lá tăng giá')."
+  },
+  {
+    "id": 2573,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 33,
+    "question_number": 23,
+    "question": "知っていた（　）教えてくれなかったなんて、ひどい人だ。",
+    "options": [
+      "からといって",
+      "わりに",
+      "反面",
+      "くせに"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "知っていたくせに教えてくれなかったなんて、ひどい人だ。",
+    "translation": "Biết rõ thế mà lại không chịu chỉ cho tôi, đúng là người quá đáng.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: 「～くせに」 dùng để trách móc, phê phán sự trái ngược ở người khác ('biết rồi mà vẫn không nói'). Phù hợp với cảm xúc trách móc 「ひどい人だ」 ở cuối câu."
+  },
+  {
+    "id": 2574,
+    "level": "N3",
+    "group_id": 10,
+    "test_num": 33,
+    "question_number": 24,
+    "question": "娘は親（　）相談しないで留学を決めてしまった。",
+    "options": [
+      "にこそ",
+      "でこそ",
+      "にさえ",
+      "でさえ"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "娘は親にさえ相談しないで留学を決めてしまった。",
+    "translation": "Con gái tôi đã tự quyết định đi du học mà không thèm bàn bạc ngay cả với bố mẹ.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: Động từ 「相談する」 đi với trợ từ 「に」 (親に相談する). Khi kết hợp với trợ từ nhấn mạnh mức độ cực đoan 「さえ」 ('ngay cả... cũng không'), ta được 「親にさえ」."
+  },
+  {
+    "id": 2575,
+    "level": "N3",
+    "group_id": 13,
+    "test_num": 33,
+    "question_number": 25,
+    "question": "友だちには無理だと言われたが、がんばって、絶対に優勝して（　）。",
+    "options": [
+      "しまった",
+      "おいた",
+      "みよう",
+      "みせる"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "友だちには無理だと言われたが、がんばって、絶対に優勝してみせる。",
+    "translation": "Bạn bè bảo là không thể đâu, nhưng tôi sẽ cố gắng và nhất định sẽ vô địch cho họ thấy.",
+    "explanation": "[まとめテスト 3 (Bài 76–110)] 💡 Vì sao chọn: Mẫu 「V-てみせる」 thể hiện quyết tâm sắt đá sẽ chứng minh bằng kết quả ('nhất định sẽ vô địch cho mà xem'), khớp hoàn toàn với 「絶対に」. 「～てみよう」 chỉ là 'thử làm xem sao', quá yếu."
+  },
+  {
+    "id": 2576,
+    "level": "N3",
+    "group_id": 9,
+    "test_num": 34,
+    "question_number": 1,
+    "question": "足元が暗いですから、気をつけてお帰り（　）ください。",
+    "options": [
+      "して",
+      "させて",
+      "になって",
+      "になさって"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "足元が暗いですから、気をつけてお帰りになってください。",
+    "translation": "Dưới chân tối nên xin anh/chị hãy cẩn thận trên đường về.",
+    "explanation": "[敬語の問題] Cấu trúc tôn kính ngữ 「お＋Vます＋になる」 kết hợp với 「〜てください」 thành 「お帰りになってください」. 「お〜する」 là khiêm nhường ngữ; 「なさる」 không đi với trợ từ 「に」."
+  },
+  {
+    "id": 2577,
+    "level": "N3",
+    "group_id": 9,
+    "test_num": 34,
+    "question_number": 2,
+    "question": "置きがさがありますから、よかったら、お貸し（　）か。",
+    "options": [
+      "しましょう",
+      "にしましょう",
+      "なりましょう",
+      "になりましょう"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "置きがさがありますから、よかったら、お貸ししましょうか。",
+    "translation": "Tôi có ô để sẵn ở đây, nếu anh/chị cần thì tôi cho mượn nhé?",
+    "explanation": "[敬語の問題] Người nói tự hạ hành động của mình (cho đối phương mượn ô) nên dùng khiêm nhường ngữ 「お＋Vます＋する」 → 「お貸ししましょうか」."
+  },
+  {
+    "id": 2578,
+    "level": "N3",
+    "group_id": 9,
+    "test_num": 34,
+    "question_number": 3,
+    "question": "ドアのそばに立っているのが母で（　）。",
+    "options": [
+      "います",
+      "ございます",
+      "おります",
+      "いらっしゃいます"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "ドアのそばに立っているのが母でございます。",
+    "translation": "Người đang đứng bên cạnh cửa là mẹ tôi ạ.",
+    "explanation": "[敬語の問題] 「〜でございます」 là dạng lịch sự trang trọng (丁寧語) của 「〜です」. Không dùng tôn kính ngữ 「いらっしゃいます」 cho người nhà mình khi nói chuyện với người ngoài."
+  },
+  {
+    "id": 2579,
+    "level": "N3",
+    "group_id": 9,
+    "test_num": 34,
+    "question_number": 4,
+    "question": "お近くに（　）の際には、ぜひ我が家へもお立ち寄りくださいませ。",
+    "options": [
+      "おたずね",
+      "おまいり",
+      "おうかがい",
+      "おこし"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "お近くにおこしの際には、ぜひ我が家へもお立ち寄りくださいませ。",
+    "translation": "Khi nào có dịp đến gần đây, xin anh/chị nhất định ghé qua nhà tôi chơi nhé.",
+    "explanation": "[敬語の問題] 「おこし（お越し）」 là tôn kính ngữ của 「来る」 (đến), hay dùng trong cụm 「お越しの際には」. 「おまいり」「おうかがい」 là khiêm nhường ngữ nên không dùng cho đối phương."
+  },
+  {
+    "id": 2580,
+    "level": "N3",
+    "group_id": 9,
+    "test_num": 34,
+    "question_number": 5,
+    "question": "すみません、よく見えないので、もう少し大きい字で書いて（　）ませんか。",
+    "options": [
+      "あげ",
+      "さしあげ",
+      "いただき",
+      "ください"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "すみません、よく見えないので、もう少し大きい字で書いてくださいませんか。",
+    "translation": "Xin lỗi, vì tôi nhìn không rõ nên anh/chị có thể viết chữ to hơn một chút giúp tôi được không ạ?",
+    "explanation": "[敬語の問題] Mẫu nhờ vả lịch sự là 「〜てくださいませんか」 (hoặc dạng khả năng 「〜ていただけませんか」). Phương án 3 là 「いただき」 (chưa chia sang thể khả năng 「いただけ」) nên sai."
+  },
+  {
+    "id": 2581,
+    "level": "N3",
+    "group_id": 9,
+    "test_num": 34,
+    "question_number": 6,
+    "question": "お手紙、（　）。お返事が遅くなって、申し訳ありません。",
+    "options": [
+      "ご覧になりました",
+      "拝見しました",
+      "お読みになりました",
+      "お目にかけました"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "お手紙、拝見しました。お返事が遅くなって、申し訳ありません。",
+    "translation": "Tôi đã đọc bức thư của anh/chị rồi ạ. Thành thật xin lỗi vì đã hồi âm muộn.",
+    "explanation": "[敬語の問題] Người nói tự hạ hành động xem/đọc thư của đối phương nên dùng khiêm nhường ngữ 「拝見する」. 「ご覧になる」「お読みになる」 là tôn kính ngữ; 「お目にかける」 là khiêm nhường ngữ của 「見せる」 (cho xem)."
+  },
+  {
+    "id": 2582,
+    "level": "N3",
+    "group_id": 9,
+    "test_num": 34,
+    "question_number": 7,
+    "question": "午後から2階の会議室を（　）いいでしょうか。",
+    "options": [
+      "使ってくださっても",
+      "お使いしても",
+      "使わせてくださっても",
+      "使わせていただいても"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "午後から2階の会議室を使わせていただいてもいいでしょうか。",
+    "translation": "Từ buổi chiều tôi có thể xin phép sử dụng phòng họp ở tầng 2 được không ạ?",
+    "explanation": "[敬語の問題] Mẫu xin phép lịch sự để bản thân làm gì: 「V（使役て形）＋いただいてもいいでしょうか」 → 「使わせていただいてもいいでしょうか」."
+  },
+  {
+    "id": 2583,
+    "level": "N3",
+    "group_id": 9,
+    "test_num": 34,
+    "question_number": 8,
+    "question": "「お仕事は？」「はい、看護士を（　）」",
+    "options": [
+      "なさっております",
+      "いたしております",
+      "なさっていらっしゃいます",
+      "いたしていらっしゃいます"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "「お仕事は？」「はい、看護士をいたしております」",
+    "translation": "“Công việc của anh/chị là gì?” “Vâng, tôi đang làm y tá/điều dưỡng ạ.”",
+    "explanation": "[敬語の問題] Nói về công việc của bản thân nên dùng khiêm nhường ngữ 「いたしております」 (khiêm nhường của 「しています」). 「なさる」 và 「いらっしゃる」 là tôn kính ngữ, không dùng cho bản thân."
+  },
+  {
+    "id": 2584,
+    "level": "N3",
+    "group_id": 9,
+    "test_num": 34,
+    "question_number": 9,
+    "question": "客「配達してください」　店員「はい、すぐに（　）」",
+    "options": [
+      "とどけていたします",
+      "おとどけになります",
+      "おとどけします",
+      "とどけてさしあげます"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "客「配達してください」　店員「はい、すぐにおとどけします」",
+    "translation": "Khách: “Hãy giao hàng giúp tôi.” Nhân viên: “Vâng, chúng tôi sẽ giao ngay ạ.”",
+    "explanation": "[敬語の問題] Nhân viên nói về hành động giao hàng của mình cho khách nên dùng khiêm nhường ngữ 「お＋Vます＋する」 → 「おとどけします」. Không dùng 「〜てさしあげます」 trực tiếp với khách hàng/bề trên."
+  },
+  {
+    "id": 2585,
+    "level": "N3",
+    "group_id": 9,
+    "test_num": 34,
+    "question_number": 10,
+    "question": "山田さんのお父様はお酒が（　）と（ B ）が、毎晩（ C ）のですか。",
+    "options": [
+      "お好きでいらっしゃる",
+      "お好きでおります",
+      "お好きになさる",
+      "お好きにおられる"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "山田さんのお父様はお酒がお好きでいらっしゃるとうかがいましたが、毎晩めしあがるのですか。",
+    "translation": "Tôi nghe nói bố của anh/chị Yamada thích rượu, vậy bác ấy có uống mỗi tối không ạ?",
+    "explanation": "[敬語の問題] Tôn kính ngữ cho tính từ đuôi な 「好きだ」 (dùng cho bố của đối phương) là 「お好きでいらっしゃる」. 「おります」 là khiêm nhường ngữ; 「お好きになさる」「お好きにおられる」 sai ngữ pháp."
+  },
+  {
+    "id": 2586,
+    "level": "N3",
+    "group_id": 9,
+    "test_num": 34,
+    "question_number": 11,
+    "question": "山田さんのお父様はお酒が（ A ）と（　）が、毎晩（ C ）のですか。",
+    "options": [
+      "お聞きになりました",
+      "お聞きにいたしました",
+      "うかがいました",
+      "おたずねしました"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "山田さんのお父様はお酒がお好きでいらっしゃるとうかがいましたが、毎晩めしあがるのですか。",
+    "translation": "Tôi nghe nói bố của anh/chị Yamada thích rượu, vậy bác ấy có uống mỗi tối không ạ?",
+    "explanation": "[敬語の問題] Chủ ngữ của hành động “nghe nói” là người nói nên dùng khiêm nhường ngữ 「うかがいました」 (khiêm nhường của 「聞く」). 「お聞きになりました」 là tôn kính ngữ; 「お聞きにいたしました」 sai cấu tạo (thừa 「に」); 「おたずねしました」 nghĩa là “hỏi/thăm”."
+  },
+  {
+    "id": 2587,
+    "level": "N3",
+    "group_id": 9,
+    "test_num": 34,
+    "question_number": 12,
+    "question": "山田さんのお父様はお酒が（ A ）と（ B ）が、毎晩（　）のですか。",
+    "options": [
+      "いただく",
+      "ちょうだいなさる",
+      "いただかれる",
+      "めしあがる"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "山田さんのお父様はお酒がお好きでいらっしゃるとうかがいましたが、毎晩めしあがるのですか。",
+    "translation": "Tôi nghe nói bố của anh/chị Yamada thích rượu, vậy bác ấy có uống mỗi tối không ạ?",
+    "explanation": "[敬語の問題] Tôn kính ngữ của 「飲む・食べる」 dùng cho bố của anh/chị Yamada là 「めしあがる（召し上がる）」. 「いただく」「ちょうだいする」 là khiêm nhường ngữ nên không dùng cho đối phương."
+  },
+  {
+    "id": 2588,
+    "level": "N3",
+    "group_id": 17,
+    "test_num": 35,
+    "question_number": 1,
+    "question": "ケータイを買って（　）、メールでやりとりすることが増えた。",
+    "options": [
+      "とたん",
+      "いらい",
+      "かけて",
+      "かわりに"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "ケータイを買っていらい、メールでやりとりすることが増えた。",
+    "translation": "Kể từ sau khi mua điện thoại di động, việc trao đổi qua email đã tăng lên.",
+    "explanation": "[総合問題 I] 「Vて＋いらい（以来）」 nghĩa là “kể từ sau khi ~ (trạng thái tiếp diễn đến nay)”. 「とたん」 đi với thể た (Vた)."
+  },
+  {
+    "id": 2589,
+    "level": "N3",
+    "group_id": 19,
+    "test_num": 35,
+    "question_number": 2,
+    "question": "なんだか熱（　）気がする。風邪でもひいたのだろうか。",
+    "options": [
+      "みたいな",
+      "がちな",
+      "ぎみの",
+      "っぽい"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "なんだか熱っぽい気がする。風邪でもひいたのだろうか。",
+    "translation": "Không hiểu sao tôi thấy hơi sốt sốt. Phải chăng bị cảm rồi?",
+    "explanation": "[総合問題 I] 「N＋っぽい」 mang nghĩa “có vẻ/hơi ~”; 「熱っぽい」 là cách diễn đạt cố định chỉ cảm giác hơi sốt, nóng người."
+  },
+  {
+    "id": 2590,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 35,
+    "question_number": 3,
+    "question": "このアパートは古いが、その広さに（　）、家賃の安さが気に入った。",
+    "options": [
+      "したがい",
+      "よって",
+      "加え",
+      "関して"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "このアパートは古いが、その広さに加え、家賃の安さが気に入った。",
+    "translation": "Căn hộ này tuy cũ nhưng ngoài sự rộng rãi ra, tôi còn ưng ý vì tiền thuê nhà rẻ.",
+    "explanation": "[総合問題 I] 「Nに加え（て）」 nghĩa là “ngoài N ra còn thêm ~ / hơn nữa”."
+  },
+  {
+    "id": 2591,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 35,
+    "question_number": 4,
+    "question": "このCDには1970年代から80年代に（　）流行した歌が入っている。",
+    "options": [
+      "わたって",
+      "かわって",
+      "かけて",
+      "さいして"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "このCDには1970年代から80年代にかけて流行した歌が入っている。",
+    "translation": "Chiếc CD này có chứa những bài hát thịnh hành từ thập niên 1970 đến thập niên 1980.",
+    "explanation": "[総合問題 I] 「AからBにかけて」 chỉ khoảng thời gian/phạm vi ước lượng từ A đến B. 「にわたって」 đi sau một khoảng thời gian/phạm vi cụ thể (ví dụ: 10年間にわたって)."
+  },
+  {
+    "id": 2592,
+    "level": "N3",
+    "group_id": 19,
+    "test_num": 35,
+    "question_number": 5,
+    "question": "ペットのねこが傷（　）になって帰ってきた。けんかでもしたのだろうか。",
+    "options": [
+      "どおり",
+      "ぐらい",
+      "だけ",
+      "だらけ"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "ペットのねこが傷だらけになって帰ってきた。けんかでもしたのだろうか。",
+    "translation": "Con mèo cưng về nhà với đầy vết thương trên người. Chắc nó đã đánh nhau rồi chăng?",
+    "explanation": "[総合問題 I] 「Nだらけ」 diễn tả trạng thái đầy rẫy những thứ không tốt/không mong muốn → 「傷だらけ」 (đầy vết thương)."
+  },
+  {
+    "id": 2593,
+    "level": "N3",
+    "group_id": 7,
+    "test_num": 35,
+    "question_number": 6,
+    "question": "友人からの年賀状を見て、高校時代のことがなつかしく（　）。",
+    "options": [
+      "思いついた",
+      "思い出した",
+      "思い出された",
+      "思い出させた"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "友人からの年賀状を見て、高校時代のことがなつかしく思い出された。",
+    "translation": "Nhìn tấm thiệp chúc Tết từ người bạn, những kỷ niệm thời cấp 3 bỗng ùa về đầy hoài niệm.",
+    "explanation": "[総合問題 I] Thể tự phát 「〜られる」 diễn tả cảm xúc/ký ức tự nhiên ùa về và đi với trợ từ 「が」 (「高校時代のことが〜思い出された」). Nếu dùng 「思い出した」 thì trợ từ phải là 「を」."
+  },
+  {
+    "id": 2594,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 35,
+    "question_number": 7,
+    "question": "健康診断を受ける（　）、医者から運動不足だと注意される。",
+    "options": [
+      "ところ",
+      "たびに",
+      "ように",
+      "からには"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "健康診断を受けるたびに、医者から運動不足だと注意される。",
+    "translation": "Mỗi lần đi khám sức khỏe, tôi đều bị bác sĩ nhắc nhở là thiếu vận động.",
+    "explanation": "[総合問題 I] 「V辞書形＋たびに」 nghĩa là “mỗi lần / hễ cứ làm V thì lại ~”."
+  },
+  {
+    "id": 2595,
+    "level": "N3",
+    "group_id": 7,
+    "test_num": 35,
+    "question_number": 8,
+    "question": "子どもを読書好きにする（　）、まず親が本を好きになることです。",
+    "options": [
+      "にも",
+      "のに",
+      "には",
+      "のが"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "子どもを読書好きにするには、まず親が本を好きになることです。",
+    "translation": "Để làm cho trẻ thích đọc sách, trước tiên cha mẹ cần phải thích sách đã.",
+    "explanation": "[総合問題 I] 「V辞書形＋には」 diễn tả mục đích, vế sau nêu điều kiện/phương pháp cần thiết để đạt được mục đích đó (「〜には〜ことです」)."
+  },
+  {
+    "id": 2596,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 35,
+    "question_number": 9,
+    "question": "パソコンを（　）、秋葉原がいいですよ。いろいろなお店がありますから。",
+    "options": [
+      "買うなら",
+      "買えば",
+      "買うと",
+      "買ったら"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "パソコンを買うなら、秋葉原がいいですよ。いろいろなお店がありますから。",
+    "translation": "Nếu định mua máy tính thì ở Akihabara là tốt nhất đấy. Vì có rất nhiều cửa hàng.",
+    "explanation": "[総合問題 I] 「V辞書形＋なら」 dùng để đưa ra lời khuyên/gợi ý cho dự định của đối phương (hành động ở vế sau/đi Akihabara diễn ra trước hoặc song hành với việc mua)."
+  },
+  {
+    "id": 2597,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 35,
+    "question_number": 10,
+    "question": "居眠りしていて、もう少しで電車を乗り過ごす（　）。",
+    "options": [
+      "ことだった",
+      "ところだった",
+      "わけだった",
+      "はずだった"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "居眠りしていて、もう少しで電車を乗り過ごすところだった。",
+    "translation": "Vì ngủ gật nên suýt chút nữa tôi đã đi quá ga tàu.",
+    "explanation": "[総合問題 I] 「もう少しで＋V辞書形＋ところだった」 nghĩa là “suýt chút nữa thì đã ~ (may mà không xảy ra)”."
+  },
+  {
+    "id": 2598,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 35,
+    "question_number": 11,
+    "question": "付き合いだからといって、そんなに毎晩お酒を（　）体を壊しますよ。",
+    "options": [
+      "飲むせいか",
+      "飲んでいても",
+      "飲むからには",
+      "飲んでいては"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "付き合いだからといって、そんなに毎晩お酒を飲んでいては体を壊しますよ。",
+    "translation": "Dù nói là vì giao tế xã giao đi nữa, cứ uống rượu mỗi tối như vậy sẽ hỏng sức khỏe đấy.",
+    "explanation": "[総合問題 I] 「Vていては」 diễn tả điều kiện giả định tiêu cực: “nếu cứ tiếp tục làm V như thế thì (sẽ dẫn đến kết quả xấu)”."
+  },
+  {
+    "id": 2599,
+    "level": "N3",
+    "group_id": 4,
+    "test_num": 35,
+    "question_number": 12,
+    "question": "「コンビニ」（　）、コンビニエンスストアの略である。",
+    "options": [
+      "ということは",
+      "といっては",
+      "というのは",
+      "というには"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "「コンビニ」というのは、コンビニエンスストアの略である。",
+    "translation": "“Konbini” là từ viết tắt của “convenience store” (cửa hàng tiện lợi).",
+    "explanation": "[総合問題 I] 「XというのはYである」 dùng để định nghĩa hoặc giải thích ý nghĩa của từ ngữ X."
+  },
+  {
+    "id": 2600,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 35,
+    "question_number": 13,
+    "question": "しめきりに遅れてしまったのだから、あきらめる（　）。",
+    "options": [
+      "ことない",
+      "しかない",
+      "わけがない",
+      "のはいけない"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "しめきりに遅れてしまったのだから、あきらめるしかない。",
+    "translation": "Vì đã trễ hạn chót mất rồi nên đành phải từ bỏ thôi.",
+    "explanation": "[総合問題 I] 「V辞書形＋しかない」 nghĩa là “không còn cách nào khác ngoài việc phải làm V / đành phải V”."
+  },
+  {
+    "id": 2601,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 35,
+    "question_number": 14,
+    "question": "彼女は来年のアメリカ留学（　）、英語の勉強をがんばっている。",
+    "options": [
+      "に向け",
+      "として",
+      "にかけて",
+      "を通じて"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "彼女は来年のアメリカ留学に向け、英語の勉強をがんばっている。",
+    "translation": "Cô ấy đang cố gắng học tiếng Anh để hướng tới chuyến du học Mỹ vào năm sau.",
+    "explanation": "[総合問題 I] 「Nに向け（て）」 nghĩa là “hướng tới / chuẩn bị cho mục tiêu N”."
+  },
+  {
+    "id": 2602,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 35,
+    "question_number": 15,
+    "question": "今年の（　）大掃除をすませておきたいと思ったが、忙しくてできそうもない。",
+    "options": [
+      "うちに",
+      "最中に",
+      "際に",
+      "とおりに"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "今年のうちに大掃除をすませておきたいと思ったが、忙しくてできそうもない。",
+    "translation": "Tôi muốn tranh thủ dọn tổng vệ sinh xong trong năm nay, nhưng bận quá nên chắc không làm được rồi.",
+    "explanation": "[総合問題 I] 「Nのうちに」 nghĩa là “trong lúc còn ~ / trước khi kết thúc ~” → 「今年のうちに」 (trong năm nay, trước khi hết năm)."
+  },
+  {
+    "id": 2603,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 35,
+    "question_number": 16,
+    "question": "今年はぜったいに勝って（　）。そして優勝カップを持って帰るぞ。",
+    "options": [
+      "みられる",
+      "みえる",
+      "みる",
+      "みせる"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "今年はぜったいに勝ってみせる。そして優勝カップを持って帰るぞ。",
+    "translation": "Năm nay tôi nhất định sẽ thắng cho mọi người thấy. Rồi sẽ mang cúp vô địch về!",
+    "explanation": "[総合問題 I] 「Vて＋みせる」 biểu thị quyết tâm mạnh mẽ của người nói (“nhất định sẽ làm cho thấy”), rất hợp với 「ぜったいに」 và 「〜ぞ」."
+  },
+  {
+    "id": 2604,
+    "level": "N3",
+    "group_id": 13,
+    "test_num": 35,
+    "question_number": 17,
+    "question": "あなたがどんなことに悩んでいるのか話してくれなければ、アドバイスの（　）。",
+    "options": [
+      "おそれがある",
+      "しようがない",
+      "ことはない",
+      "わけにはいかない"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "あなたがどんなことに悩んでいるのか話してくれなければ、アドバイスのしようがない。",
+    "translation": "Nếu bạn không nói cho tôi biết bạn đang phiền lòng chuyện gì thì tôi không có cách nào để khuyên bạn được.",
+    "explanation": "[総合問題 I] 「Nのしようがない」 (từ 「Vます＋ようがない」 đối với danh động từ する) nghĩa là “không có cách nào để làm ~”."
+  },
+  {
+    "id": 2605,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 35,
+    "question_number": 18,
+    "question": "趣味は切手集めなんです。面白いのがたくさんありますよ。よかったら、（　）ましょうか。",
+    "options": [
+      "拝見し",
+      "ご覧になり",
+      "お見せし",
+      "お見えになり"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "趣味は切手集めなんです。面白いのがたくさんありますよ。よかったら、お見せしましょうか。",
+    "translation": "Sở thích của tôi là sưu tầm tem. Có rất nhiều con tem thú vị đấy. Nếu anh/chị thích thì để tôi cho xem nhé?",
+    "explanation": "[総合問題 I] Người nói đề nghị cho đối phương xem bộ tem của mình nên dùng khiêm nhường ngữ 「お＋Vます＋する」 → 「お見せしましょうか」."
+  },
+  {
+    "id": 2606,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 35,
+    "question_number": 19,
+    "question": "男性向けの料理教室は、今（　）一般的になったが、昔は珍しかった。",
+    "options": [
+      "では",
+      "でも",
+      "にも",
+      "には"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "男性向けの料理教室は、今では一般的になったが、昔は珍しかった。",
+    "translation": "Lớp học nấu ăn dành cho nam giới ngày nay đã trở nên phổ biến, nhưng trước đây từng rất hiếm.",
+    "explanation": "[総合問題 I] 「今では」 (ngày nay thì) dùng để đối chiếu hiện tại đã thay đổi so với quá khứ (「昔は珍しかった」). 「今でも」 nghĩa là “ngay cả bây giờ vẫn”, không hợp ngữ cảnh."
+  },
+  {
+    "id": 2607,
+    "level": "N3",
+    "group_id": 15,
+    "test_num": 35,
+    "question_number": 20,
+    "question": "久しぶりに彼にあったが、数日前に退院したばかりだということを（　）ほど元気だった。",
+    "options": [
+      "感じられる",
+      "感じられない",
+      "感じさせる",
+      "感じさせない"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "久しぶりに彼にあったが、数日前に退院したばかりだということを感じさせないほど元気だった。",
+    "translation": "Lâu rồi mới gặp lại anh ấy, anh ấy khỏe mạnh đến mức không hề khiến người khác cảm thấy rằng anh ấy vừa mới xuất viện vài ngày trước.",
+    "explanation": "[総合問題 I] Chủ ngữ là 「彼」 và tân ngữ đi với 「を」 nên dùng thể sai khiến phủ định 「感じさせない」 (“không khiến người khác cảm thấy ~”). 「感じられない」 thường đi với chủ ngữ là người cảm nhận và trợ từ 「が」."
+  },
+  {
+    "id": 2608,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 36,
+    "question_number": 1,
+    "question": "音楽でもスポーツでも、本当に好き（　）長続きしないだろう。",
+    "options": [
+      "だったら",
+      "でなくても",
+      "だから",
+      "でなければ"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "音楽でもスポーツでも、本当に好きでなければ長続きしないだろう。",
+    "translation": "Dù là âm nhạc hay thể thao, nếu không thực sự thích thì có lẽ sẽ không duy trì được lâu.",
+    "explanation": "[総合問題 II] Mẫu 「Aな／N＋でなければ」 (nếu không phải là...). Vì vế sau là 「長続きしないだろう」 (có lẽ không kéo dài được lâu) nên cần điều kiện phủ định 「好きでなければ」. Loại 1 「だったら」 (nếu thích), 2 「でなくても」 (dù không thích), 3 「だから」 (vì thích)."
+  },
+  {
+    "id": 2609,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 36,
+    "question_number": 2,
+    "question": "海沿いの○○地区は10キロ（　）津波の被害を受けた。",
+    "options": [
+      "にわたって",
+      "にかけて",
+      "にともなって",
+      "にしたがって"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "海沿いの○○地区は10キロにわたって津波の被害を受けた。",
+    "translation": "Khu vực ○○ ven biển đã chịu thiệt hại do sóng thần trải dài suốt 10 km.",
+    "explanation": "[総合問題 II] Mẫu 「N＋にわたって」 diễn tả phạm vi rộng lớn về không gian, khoảng cách hoặc thời gian (trải dài suốt...). Loại 2 「にかけて」 phải đi theo cặp 「から〜にかけて」, còn 3 「にともなって」 và 4 「にしたがって」 đều mang nghĩa biến đổi song song (cùng với...)."
+  },
+  {
+    "id": 2610,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 36,
+    "question_number": 3,
+    "question": "3年ぶりに母の顔を見た（　）涙が出てきた。",
+    "options": [
+      "につれて",
+      "ところに",
+      "とたんに",
+      "たびに"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "3年ぶりに母の顔を見たとたんに涙が出てきた。",
+    "translation": "Vừa mới nhìn thấy khuôn mặt mẹ sau 3 năm, nước mắt tôi lập tức trào ra.",
+    "explanation": "[総合問題 II] Mẫu 「Vた＋とたんに」 diễn tả ngay khoảnh khắc hành động A vừa xảy ra thì sự việc B (thường mang tính bất ngờ, không chủ ý) liền xảy đến. Loại 1 「につれて」 và 4 「たびに」 không đi với Vた, còn 2 「ところに」 dùng khi có sự việc chen ngang đúng lúc."
+  },
+  {
+    "id": 2611,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 36,
+    "question_number": 4,
+    "question": "やると言った（　）、最後までがんばりなさい。",
+    "options": [
+      "からこそ",
+      "からには",
+      "おかげで",
+      "ものだから"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "やると言ったからには、最後までがんばりなさい。",
+    "translation": "Một khi đã nói sẽ làm thì hãy cố gắng đến cùng đi.",
+    "explanation": "[総合問題 II] Mẫu 「Vた＋からには」 nghĩa là 'một khi đã... thì đương nhiên phải...', thường đi với mệnh lệnh, lời khuyên hoặc quyết tâm ở vế sau. Loại 1 「からこそ」 (chính vì), 3 「おかげで」 (nhờ vào), 4 「ものだから」 (vì lý do nên...)."
+  },
+  {
+    "id": 2612,
+    "level": "N3",
+    "group_id": 11,
+    "test_num": 36,
+    "question_number": 5,
+    "question": "あなたのこの病気は過労に（　）ものです。",
+    "options": [
+      "よる",
+      "関する",
+      "おける",
+      "ついての"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "あなたのこの病気は過労によるものです。",
+    "translation": "Căn bệnh này của bạn là do làm việc quá sức gây ra.",
+    "explanation": "[総合問題 II] Mẫu 「NによるN」 diễn tả nguyên nhân hoặc căn nguyên (do..., bắt nguồn từ...). Loại 2 「に関する」 (liên quan đến), 3 「における」 (tại/trong), 4 「についての」 (về vấn đề...)."
+  },
+  {
+    "id": 2613,
+    "level": "N3",
+    "group_id": 2,
+    "test_num": 36,
+    "question_number": 6,
+    "question": "客席が暗くなる（　）音楽が始まった。",
+    "options": [
+      "最中に",
+      "かわりに",
+      "とともに",
+      "において"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "客席が暗くなるとともに音楽が始まった。",
+    "translation": "Cùng lúc khán đài tối dần đi, âm nhạc bắt đầu vang lên.",
+    "explanation": "[総合問題 II] Mẫu 「Vる＋とともに」 diễn tả hai sự việc xảy ra đồng thời (cùng lúc với...). Loại 1 「最中に」 phải đi với Vている/Nの, 2 「かわりに」 (thay vì), 4 「において」 chỉ đi với danh từ."
+  },
+  {
+    "id": 2614,
+    "level": "N3",
+    "group_id": 13,
+    "test_num": 36,
+    "question_number": 7,
+    "question": "がんばって練習して、中村選手（　）すばらしい選手になりたい。",
+    "options": [
+      "みたいな",
+      "らしい",
+      "ような",
+      "どおりの"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "がんばって練習して、中村選手みたいなすばらしい選手になりたい。",
+    "translation": "Tôi muốn luyện tập chăm chỉ để trở thành một vận động viên tuyệt vời giống như vận động viên Nakamura.",
+    "explanation": "[総合問題 II] Mẫu 「N＋みたいな＋N」 dùng để ví von, lấy hình mẫu (giống như...). Lưu ý bẫy kết nối: 「ような」 phải đi với 「Nの」 (中村選手のような), còn ở đây sau 「中村選手」 không có 「の」 nên phải chọn 「みたいな」. Loại 2 「らしい」 (ra dáng, đúng chất) và 4 「どおりの」 (đúng như)."
+  },
+  {
+    "id": 2615,
+    "level": "N3",
+    "group_id": 19,
+    "test_num": 36,
+    "question_number": 8,
+    "question": "体調が悪いので病院へ行ったら、鉄分が不足（　）だと言われた。",
+    "options": [
+      "むき",
+      "っぽい",
+      "がち",
+      "ぎみ"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "体調が悪いので病院へ行ったら、鉄分が不足ぎみだと言われた。",
+    "translation": "Vì thấy trong người không khỏe nên tôi đi bệnh viện, và được bác sĩ nói là có dấu hiệu hơi thiếu sắt.",
+    "explanation": "[総合問題 II] Mẫu 「N／Vます＋ぎみ」 diễn tả trạng thái/triệu chứng hơi có xu hướng như vậy (thường dùng cho tình trạng sức khỏe, cơ thể: 不足ぎみ, 風邪ぎみ, 疲れぎみ). Loại 1 「むき」 (phù hợp với), 2 「っぽい」 (là tính từ い nên không đi với だ), 3 「がち」 (chỉ xu hướng thường xuyên lặp đi lặp lại)."
+  },
+  {
+    "id": 2616,
+    "level": "N3",
+    "group_id": 11,
+    "test_num": 36,
+    "question_number": 9,
+    "question": "過去50年間（　）月ごとの平均気温の変化をグラフにまとめてみた。",
+    "options": [
+      "においた",
+      "における",
+      "にとった",
+      "にとっての"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "過去50年間における月ごとの平均気温の変化をグラフにまとめてみた。",
+    "translation": "Tôi đã thử tổng hợp thành biểu đồ sự thay đổi nhiệt độ trung bình hằng tháng trong suốt 50 năm qua.",
+    "explanation": "[総合問題 II] Mẫu 「NにおけるN」 là dạng định ngữ của 「において」, chỉ địa điểm, thời kỳ hoặc lĩnh vực (trong/tại...). Loại 1 「においた」 và 3 「にとった」 sai cấu trúc, 4 「にとっての」 (đối với lập trường của ai đó) không đi với khoảng thời gian."
+  },
+  {
+    "id": 2617,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 36,
+    "question_number": 10,
+    "question": "○○協会の奨学金は、必ず学校（　）申し込んでください。",
+    "options": [
+      "を中心に",
+      "を通して",
+      "にもとづいて",
+      "によって"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "○○協会の奨学金は、必ず学校を通して申し込んでください。",
+    "translation": "Học bổng của hiệp hội ○○ nhất định phải đăng ký thông qua nhà trường.",
+    "explanation": "[総合問題 II] Mẫu 「Nを通して」 chỉ phương tiện hoặc đối tượng trung gian (thông qua...). Loại 1 「を中心に」 (lấy làm trung tâm), 3 「にもとづいて」 (dựa trên cơ sở), 4 「によって」 (bởi/tùy theo, không dùng chỉ cơ quan trung gian khi nộp đơn)."
+  },
+  {
+    "id": 2618,
+    "level": "N3",
+    "group_id": 2,
+    "test_num": 36,
+    "question_number": 11,
+    "question": "子どもの幸せを願うのは、親（　）当然のことだ。",
+    "options": [
+      "に対して",
+      "はもとより",
+      "というより",
+      "として"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "子どもの幸せを願うのは、親として当然のことだ。",
+    "translation": "Mong muốn con cái hạnh phúc là điều đương nhiên với tư cách là cha mẹ.",
+    "explanation": "[総合問題 II] Mẫu 「Nとして」 chỉ tư cách, lập trường, vai trò (với tư cách là...). Loại 1 「に対して」 (đối với), 2 「はもとより」 (không chỉ... mà còn...), 3 「というより」 (hơn là nói...)."
+  },
+  {
+    "id": 2619,
+    "level": "N3",
+    "group_id": 4,
+    "test_num": 36,
+    "question_number": 12,
+    "question": "あれ、めがねがない。どこに（　）。",
+    "options": [
+      "置いたとか",
+      "置いたって",
+      "置いたとは",
+      "置いたっけ"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "あれ、めがねがない。どこに置いたっけ。",
+    "translation": "Ủa, kính đâu mất rồi. Mình đã để ở đâu rồi nhỉ?",
+    "explanation": "[総合問題 II] Mẫu 「Vた＋っけ」 dùng trong văn nói khi tự hỏi lại điều mình đã quên hoặc xác nhận lại ký ức (...rồi nhỉ?). Loại 1 「とか」 (nghe nói/chẳng hạn), 2 「って」 (nghe nói), 3 「とは」 (bất ngờ vì...)."
+  },
+  {
+    "id": 2620,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 36,
+    "question_number": 13,
+    "question": "新しいパソコンが（　）のだが、なかなかお金がたまらない。",
+    "options": [
+      "ほしいかもしれない",
+      "ほしいにちがいない",
+      "ほしくてならない",
+      "ほしいわけがない"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "新しいパソコンがほしくてならないのだが、なかなかお金がたまらない。",
+    "translation": "Tôi muốn có một chiếc máy tính mới đến không chịu nổi, nhưng mãi mà không tiết kiệm được tiền.",
+    "explanation": "[総合問題 II] Mẫu 「Aくて＋ならない」 diễn tả cảm xúc, mong muốn mãnh liệt không thể kìm nén (vô cùng..., đến không chịu nổi). Các đáp án 1, 2, 4 đều mang nghĩa suy đoán, không dùng với mong muốn 「ほしい」 của chính người nói."
+  },
+  {
+    "id": 2621,
+    "level": "N3",
+    "group_id": 8,
+    "test_num": 36,
+    "question_number": 14,
+    "question": "よく勉強した（　）のに、成績が悪くてショックだ。",
+    "options": [
+      "ばかりな",
+      "とおりな",
+      "わけだった",
+      "つもりだった"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "よく勉強したつもりだったのに、成績が悪くてショックだ。",
+    "translation": "Tôi cứ nghĩ là mình đã học rất kỹ rồi, thế mà kết quả lại kém nên bị sốc.",
+    "explanation": "[総合問題 II] Mẫu 「Vた＋つもりだ／つもりだった」 diễn tả việc bản thân cứ đinh ninh/tự cho rằng đã làm như vậy nhưng thực tế lại không phải thế. Loại 1 「ばかりな」 (vừa mới), 2 「とおりな」 (sai kết hợp), 3 「わけだった」 (không hợp nghĩa)."
+  },
+  {
+    "id": 2622,
+    "level": "N3",
+    "group_id": 11,
+    "test_num": 36,
+    "question_number": 15,
+    "question": "就職（　）お世話になった叔父に礼状を書いた。",
+    "options": [
+      "の際に",
+      "について",
+      "のうちに",
+      "に加え"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "就職の際にお世話になった叔父に礼状を書いた。",
+    "translation": "Tôi đã viết thư cảm ơn gửi người chú đã giúp đỡ mình khi xin việc.",
+    "explanation": "[総合問題 II] Mẫu 「Nの際に」 là cách nói trang trọng của 「〜ときに」 (nhân dịp..., khi...). Loại 2 「について」 (về), 3 「のうちに」 (trong lúc còn...), 4 「に加え」 (thêm vào đó)."
+  },
+  {
+    "id": 2623,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 36,
+    "question_number": 16,
+    "question": "電話（　）、メールは時間を気にせずにやりとりできる点がよい。",
+    "options": [
+      "をはじめ",
+      "をこめて",
+      "にくらべ",
+      "にかわり"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "電話にくらべ、メールは時間を気にせずにやりとりできる点がよい。",
+    "translation": "So với điện thoại, email có điểm tốt là có thể trao đổi mà không cần bận tâm về thời gian.",
+    "explanation": "[総合問題 II] Mẫu 「Nにくらべ（て）」 dùng để so sánh hai đối tượng (so với...). Loại 1 「をはじめ」 (tiêu biểu là), 2 「をこめて」 (gửi gắm vào), 4 「にかわり」 (thay thế cho)."
+  },
+  {
+    "id": 2624,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 36,
+    "question_number": 17,
+    "question": "このテレビは値段が安い（　）、画面が大きくてきれいだ。",
+    "options": [
+      "おかげで",
+      "わりに",
+      "に反して",
+      "ほど"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "このテレビは値段が安いわりに、画面が大きくてきれいだ。",
+    "translation": "Chiếc tivi này tuy giá rẻ nhưng màn hình lại to và đẹp.",
+    "explanation": "[総合問題 II] Mẫu 「Aい＋わりに」 diễn tả kết quả trái ngược với mức độ thông thường suy ra từ vế trước (so với... thì lại...). Loại 1 「おかげで」 (nhờ vào), 3 「に反して」 (chỉ đi với danh từ), 4 「ほど」 (đến mức)."
+  },
+  {
+    "id": 2625,
+    "level": "N3",
+    "group_id": 13,
+    "test_num": 36,
+    "question_number": 18,
+    "question": "暖冬の（　）、今年は冬物衣料の売れ行きがあまり良くないそうだ。",
+    "options": [
+      "反面",
+      "くせに",
+      "せいか",
+      "ように"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "暖冬のせいか、今年は冬物衣料の売れ行きがあまり良くないそうだ。",
+    "translation": "Có lẽ do mùa đông ấm áp nên nghe nói năm nay quần áo mùa đông bán không chạy lắm.",
+    "explanation": "[総合問題 II] Mẫu 「Nの＋せいか」 diễn tả nguyên nhân phỏng đoán không chắc chắn dẫn đến kết quả không tốt (có lẽ tại vì...). Loại 1 「反面」 (mặt khác, không đi với Nの), 2 「くせに」 (mặc dù - mang ý trách móc), 4 「ように」 (như là)."
+  },
+  {
+    "id": 2626,
+    "level": "N3",
+    "group_id": 2,
+    "test_num": 36,
+    "question_number": 19,
+    "question": "インターネットで検索した（　）、参考文献がいくつか見つかった。",
+    "options": [
+      "ところ",
+      "ことに",
+      "としたら",
+      "かわりに"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "インターネットで検索したところ、参考文献がいくつか見つかった。",
+    "translation": "Khi thử tìm kiếm trên Internet, tôi đã tìm thấy một vài tài liệu tham khảo.",
+    "explanation": "[総合問題 II] Mẫu 「Vた＋ところ」 diễn tả khi thử làm hành động A thì nhận được/phát hiện ra kết quả B. Loại 2 「ことに」 (đi với từ chỉ cảm xúc), 3 「としたら」 (nếu giả sử), 4 「かわりに」 (thay vì)."
+  },
+  {
+    "id": 2627,
+    "level": "N3",
+    "group_id": 10,
+    "test_num": 36,
+    "question_number": 20,
+    "question": "ええっ？　あの成績のいい野口さんが不合格（　）信じられない。",
+    "options": [
+      "だもの",
+      "なものか",
+      "なんか",
+      "だなんて"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "ええっ？　あの成績のいい野口さんが不合格だなんて信じられない。",
+    "translation": "Hả? Không thể tin được chuyện người có thành tích tốt như bạn Noguchi lại trượt!",
+    "explanation": "[総合問題 II] Mẫu 「N＋だなんて」 biểu thị sự kinh ngạc, khó tin trước một sự việc (chuyện như là...), thường đi kèm 「信じられない」. Loại 1 「だもの」 (vì là - đứng cuối câu), 2 「なものか」 (làm gì có chuyện - đứng cuối câu), 3 「なんか」 (như là - không hợp cấu trúc ở đây)."
+  },
+  {
+    "id": 2628,
+    "level": "N3",
+    "group_id": 2,
+    "test_num": 37,
+    "question_number": 1,
+    "question": "小学校時代の同窓会があり、20年（　）先生や当時の同級生と会った。",
+    "options": [
+      "おきに",
+      "ほどに",
+      "ぶりに",
+      "ぐらいに"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "小学校時代の同窓会があり、20年ぶりに先生や当時の同級生と会った。",
+    "translation": "Có buổi họp lớp thời tiểu học, và sau 20 năm tôi đã gặp lại thầy cô cùng các bạn cùng lớp hồi đó.",
+    "explanation": "[総合問題 III] Mẫu 「khoảng thời gian＋ぶりに」 diễn tả một việc xảy ra lại sau một quãng thời gian dài (sau bao lâu mới lại...). Loại 1 「おきに」 (cứ cách mỗi...), 2 「ほどに」 và 4 「ぐらいに」 (khoảng chừng)."
+  },
+  {
+    "id": 2629,
+    "level": "N3",
+    "group_id": 8,
+    "test_num": 37,
+    "question_number": 2,
+    "question": "ディスカッションのクラスでは、自分の意見を言わなければ参加した（　）。",
+    "options": [
+      "ことにする",
+      "ことになる",
+      "ことがない",
+      "ことにはならない"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "ディスカッションのクラスでは、自分の意見を言わなければ参加したことにはならない。",
+    "translation": "Trong lớp học thảo luận, nếu không nói ra ý kiến của bản thân thì không được tính là đã tham gia.",
+    "explanation": "[総合問題 III] Mẫu 「Vた＋ことにはならない」 nghĩa là 'không thể coi là đã... / không được tính là...'. Loại 1 「ことにする」 (quyết định), 2 「ことになる」 (trở thành/được tính là - ngược nghĩa), 3 「ことがない」 (chưa từng)."
+  },
+  {
+    "id": 2630,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 37,
+    "question_number": 3,
+    "question": "計算している（　）話しかけないでください。",
+    "options": [
+      "ところ",
+      "最中に",
+      "中心に",
+      "以来"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "計算している最中に話しかけないでください。",
+    "translation": "Xin đừng bắt chuyện đúng lúc tôi đang tính toán.",
+    "explanation": "[総合問題 III] Mẫu 「Vている＋最中に」 nghĩa là 'đúng lúc đang... (thì có việc khác chen vào gây cản trở)'. Loại 1 「ところ」 thiếu trợ từ に/を, 3 「中心に」 (lấy làm trung tâm), 4 「以来」 (kể từ khi - đi với Vて/N)."
+  },
+  {
+    "id": 2631,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 37,
+    "question_number": 4,
+    "question": "いなかの両親が心を（　）作ったりんごが、今年も届いた。",
+    "options": [
+      "ついでに",
+      "こめて",
+      "くわえて",
+      "つうじて"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "いなかの両親が心をこめて作ったりんごが、今年も届いた。",
+    "translation": "Táo mà bố mẹ ở quê dồn hết tâm huyết trồng năm nay lại được gửi đến.",
+    "explanation": "[総合問題 III] Mẫu 「Nをこめて」 (đặt/gửi gắm tình cảm, tâm huyết vào...), cụm cố định 「心をこめて」 (bằng cả tấm lòng/tâm huyết). Loại 1 「ついでに」 (tiện thể), 3 「くわえて」 (thêm vào), 4 「つうじて」 (thông qua)."
+  },
+  {
+    "id": 2632,
+    "level": "N3",
+    "group_id": 4,
+    "test_num": 37,
+    "question_number": 5,
+    "question": "お父様が退院なさった（　）。よかったですね。",
+    "options": [
+      "とか",
+      "ものか",
+      "ことか",
+      "だけか"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "お父様が退院なさったとか。よかったですね。",
+    "translation": "Nghe nói bố anh/chị đã xuất viện rồi phải không ạ. Thật tốt quá!",
+    "explanation": "[総合問題 III] Mẫu 「Thể thông thường＋とか」 dùng ở cuối câu để truyền đạt nhẹ nhàng thông tin mình nghe được mà chưa xác nhận trực tiếp (nghe nói là...). Loại 2 「ものか」 (làm gì có chuyện), 3 「ことか」 (biết bao nhiêu), 4 「だけか」 (chỉ thế thôi sao)."
+  },
+  {
+    "id": 2633,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 37,
+    "question_number": 6,
+    "question": "試験の前日は緊張で、夜中に何度も目が覚めた（　）。",
+    "options": [
+      "おそれがある",
+      "ばかりだった",
+      "ところだった",
+      "ほどだった"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "試験の前日は緊張で、夜中に何度も目が覚めたほどだった。",
+    "translation": "Hôm trước ngày thi tôi căng thẳng đến mức nửa đêm đã tỉnh giấc biết bao nhiêu lần.",
+    "explanation": "[総合問題 III] Mẫu 「Vた＋ほどだった」 dùng để nhấn mạnh mức độ cao (đến mức mà...). Loại 1 「おそれがある」 (có nguy cơ - đi với Vる), 2 「ばかりだった」 (vừa mới/chỉ toàn - không hợp nghĩa mức độ), 3 「ところだった」 (suýt chút nữa - đi với Vる)."
+  },
+  {
+    "id": 2634,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 37,
+    "question_number": 7,
+    "question": "今週は私がそうじをする（　）、来週はあなたがやってください。",
+    "options": [
+      "わりに",
+      "ついでに",
+      "かわりに",
+      "反面"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "今週は私がそうじをするかわりに、来週はあなたがやってください。",
+    "translation": "Tuần này tôi dọn dẹp, đổi lại tuần sau bạn làm nhé.",
+    "explanation": "[総合問題 III] Mẫu 「Vる＋かわりに」 diễn tả sự trao đổi, bù đắp qua lại (đổi lại thì...). Loại 1 「わりに」 (tuy... nhưng), 2 「ついでに」 (tiện thể), 4 「反面」 (mặt khác - hai mặt trái ngược của cùng một sự vật)."
+  },
+  {
+    "id": 2635,
+    "level": "N3",
+    "group_id": 21,
+    "test_num": 37,
+    "question_number": 8,
+    "question": "「（　）のに走れないのはつらいです」と、けがをした鈴木選手は言った。",
+    "options": [
+      "走りたいに決まっている",
+      "走りたいほかない",
+      "走りたくてたまらない",
+      "走りたいにちがいない"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "「走りたくてたまらないのに走れないのはつらいです」と、けがをした鈴木選手は言った。",
+    "translation": "'Muốn chạy đến không chịu nổi mà lại không chạy được thật khổ sở', vận động viên Suzuki bị chấn thương nói.",
+    "explanation": "[総合問題 III] Mẫu 「Vたくて＋たまらない」 diễn tả mong muốn mãnh liệt không kìm nén nổi (muốn... đến phát điên). Loại 1 và 4 mang nghĩa suy đoán (chắc chắn là), không dùng cho cảm xúc của chính mình; loại 2 「ほかない」 đi với Vる chứ không đi với Vたい."
+  },
+  {
+    "id": 2636,
+    "level": "N3",
+    "group_id": 3,
+    "test_num": 37,
+    "question_number": 9,
+    "question": "今（　）一生独身の人も珍しくないが、少し前まではそうではなかった。",
+    "options": [
+      "でこそ",
+      "でさえ",
+      "など",
+      "だけは"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "今でこそ一生独身の人も珍しくないが、少し前まではそうではなかった。",
+    "translation": "Chính bây giờ thì người sống độc thân cả đời cũng không hiếm, nhưng cho đến cách đây không lâu thì không phải như vậy.",
+    "explanation": "[総合問題 III] Cụm cố định 「今でこそ〜が、昔は／少し前までは〜」 dùng để nhấn mạnh sự đối lập giữa hiện tại và quá khứ (bây giờ thì đúng là... nhưng trước đây thì không). Loại 2 「でさえ」 (ngay cả... cũng) không dùng để đối lập ngược chiều với quá khứ, 3 「など」 và 4 「だけは」 không hợp nghĩa."
+  },
+  {
+    "id": 2637,
+    "level": "N3",
+    "group_id": 8,
+    "test_num": 37,
+    "question_number": 10,
+    "question": "過去3年間のデータ（　）対策を考えるつもりだ。",
+    "options": [
+      "に関して",
+      "はもちろん",
+      "をきっかけに",
+      "をもとに"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "過去3年間のデータをもとに対策を考えるつもりだ。",
+    "translation": "Tôi dự định suy nghĩ biện pháp đối phó dựa trên dữ liệu của 3 năm qua.",
+    "explanation": "[総合問題 III] Mẫu 「Nをもとに」 nghĩa là 'lấy N làm cơ sở/nền tảng để tạo ra hoặc suy nghĩ điều gì'. Loại 1 「に関して」 (liên quan đến), 2 「はもちろん」 (dĩ nhiên là), 3 「をきっかけに」 (lấy làm cơ hội/bước ngoặt)."
+  },
+  {
+    "id": 2638,
+    "level": "N3",
+    "group_id": 15,
+    "test_num": 37,
+    "question_number": 11,
+    "question": "これくらいの漢字も読めない（　）、中級クラスに入るのは無理ですよ。",
+    "options": [
+      "わけでは",
+      "かわりに",
+      "ようでは",
+      "ばかりでなく"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "これくらいの漢字も読めないようでは、中級クラスに入るのは無理ですよ。",
+    "translation": "Nếu mà đến cả chữ Hán cỡ này cũng không đọc được thì vào lớp trung cấp là không thể đâu.",
+    "explanation": "[総合問題 III] Mẫu 「Thể thông thường＋ようでは」 dùng để đưa ra điều kiện/tình trạng đáng lo ngại và kéo theo kết quả tiêu cực ở vế sau (nếu cứ ở tình trạng như thế thì...). Loại 1 「わけでは」 (cần có ない), 2 「かわりに」 (thay vì), 4 「ばかりでなく」 (không chỉ... mà còn)."
+  },
+  {
+    "id": 2639,
+    "level": "N3",
+    "group_id": 14,
+    "test_num": 37,
+    "question_number": 12,
+    "question": "仕事が早く片付けば、その日は交流会に（　）。",
+    "options": [
+      "出るわけにはいかない",
+      "出られないこともない",
+      "出るところだった",
+      "出ないはずがない"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "仕事が早く片付けば、その日は交流会に出られないこともない。",
+    "translation": "Nếu công việc xong sớm thì hôm đó tôi cũng không phải là không thể tham gia buổi giao lưu.",
+    "explanation": "[総合問題 III] Mẫu phủ định kép 「Vない＋こともない」 diễn tả khả năng có điều kiện một cách khiêm tốn/dè dặt (không phải là không thể...). Loại 1 「わけにはいかない」 (không thể - ngược nghĩa điều kiện tích cực), 3 「ところだった」 (suýt nữa thì - thì quá khứ), 4 「はずがない」 (chắc chắn không thể không - suy đoán không hợp chủ ngữ bản thân)."
+  },
+  {
+    "id": 2640,
+    "level": "N3",
+    "group_id": 19,
+    "test_num": 37,
+    "question_number": 13,
+    "question": "これは（　）アニメだが、大人が見ても十分楽しめる。",
+    "options": [
+      "子どもっぽい",
+      "子どもがちの",
+      "子ども向けの",
+      "子どもぎみの"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "これは子ども向けのアニメだが、大人が見ても十分楽しめる。",
+    "translation": "Đây là bộ anime dành cho trẻ em, nhưng người lớn xem cũng thấy rất thú vị.",
+    "explanation": "[総合問題 III] Mẫu 「N向けのN」 chỉ đối tượng mà sản phẩm/tác phẩm được tạo ra hướng tới (dành cho...). Loại 1 「子どもっぽい」 (tính cách trẻ con - mang sắc thái chê), 2 「子どもがちの」 và 4 「子どもぎみの」 sai cách kết hợp."
+  },
+  {
+    "id": 2641,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 37,
+    "question_number": 14,
+    "question": "祖父はすっかり弱ってしまって、今では起き上がること（　）できない。",
+    "options": [
+      "さえ",
+      "こそ",
+      "ほど",
+      "だけ"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "祖父はすっかり弱ってしまって、今では起き上がることさえできない。",
+    "translation": "Ông tôi đã yếu đi hẳn, bây giờ ngay cả việc ngồi dậy cũng không làm được.",
+    "explanation": "[総合問題 III] Mẫu 「N＋さえ〜ない」 nhấn mạnh mức độ cực đoan bằng một ví dụ cơ bản nhất (ngay cả... cũng không). Loại 2 「こそ」 (chính là), 3 「ほど」 (đến mức), 4 「だけ」 (chỉ)."
+  },
+  {
+    "id": 2642,
+    "level": "N3",
+    "group_id": 11,
+    "test_num": 37,
+    "question_number": 15,
+    "question": "何も知らない（　）、横からへんなことを言わないでください。",
+    "options": [
+      "としても",
+      "わりに",
+      "くせに",
+      "ように"
+    ],
+    "correct_option": 3,
+    "completed_sentence": "何も知らないくせに、横からへんなことを言わないでください。",
+    "translation": "Chẳng biết gì cả mà đừng có đứng ngoài nói mấy lời kỳ quặc chứ.",
+    "explanation": "[総合問題 III] Mẫu 「Thể thông thường＋くせに」 mang nghĩa 'mặc dù... thế mà' kèm sắc thái chê trách, bực bội với đối phương. Loại 1 「としても」 (dù giả sử), 2 「わりに」 (so với - không mang ý trách móc với câu mệnh lệnh), 4 「ように」 (để/như)."
+  },
+  {
+    "id": 2643,
+    "level": "N3",
+    "group_id": 1,
+    "test_num": 37,
+    "question_number": 16,
+    "question": "真っ赤な顔をしているところを見ると、あの子は熱が（　）。",
+    "options": [
+      "ないわけではない",
+      "上がる一方だ",
+      "あるということだ",
+      "あるにちがいない"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "真っ赤な顔をしているところを見ると、あの子は熱があるにちがいない。",
+    "translation": "Nhìn bộ dạng mặt đỏ bừng thế kia thì chắc chắn đứa bé ấy bị sốt rồi.",
+    "explanation": "[総合問題 III] Mẫu 「〜ところを見ると、〜にちがいない」 diễn tả phán đoán chắc chắn dựa trên dấu hiệu quan sát thấy rõ ràng (nhìn vào... thì chắc chắn là...). Loại 1 (không phải là không có - quá dè dặt), 2 (cứ tăng mãi - không suy ra từ 1 lần nhìn), 3 (nghe nói là - truyền đạt thông tin)."
+  },
+  {
+    "id": 2644,
+    "level": "N3",
+    "group_id": 16,
+    "test_num": 37,
+    "question_number": 17,
+    "question": "このまま地球の温暖化が進むと、海面が何メートルも高く（　）。",
+    "options": [
+      "なるはずがない",
+      "なるおそれがある",
+      "ならないはずだ",
+      "ならないおそれがある"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "このまま地球の温暖化が進むと、海面が何メートルも高くなるおそれがある。",
+    "translation": "Nếu sự nóng lên toàn cầu cứ tiếp diễn như thế này thì mực nước biển có nguy cơ dâng cao thêm nhiều mét.",
+    "explanation": "[総合問題 III] Mẫu 「Vる＋おそれがある」 dùng trong văn viết/tin tức để cảnh báo nguy cơ xảy ra chuyện xấu (có nguy cơ...). Các đáp án 1, 3, 4 đều mang nghĩa phủ định (không dâng cao) nên sai logic."
+  },
+  {
+    "id": 2645,
+    "level": "N3",
+    "group_id": 16,
+    "test_num": 37,
+    "question_number": 18,
+    "question": "このホテルのドアは、閉めると自動的にカギがかかる（　）。",
+    "options": [
+      "ことにしている",
+      "ことになっている",
+      "ようにしている",
+      "ようになっている"
+    ],
+    "correct_option": 4,
+    "completed_sentence": "このホテルのドアは、閉めると自動的にカギがかかるようになっている。",
+    "translation": "Cửa của khách sạn này được thiết kế để hễ đóng lại là tự động khóa.",
+    "explanation": "[総合問題 III] Mẫu 「Vる＋ようになっている」 diễn tả cơ chế hoạt động, cấu tạo hoặc thiết kế của máy móc/thiết bị. Loại 1 và 3 diễn tả thói quen chủ đích của người; loại 2 「ことになっている」 diễn tả quy định/kế hoạch do con người đặt ra."
+  },
+  {
+    "id": 2646,
+    "level": "N3",
+    "group_id": 4,
+    "test_num": 37,
+    "question_number": 19,
+    "question": "長期予報によると、今年の夏は暑いだろう（　）。",
+    "options": [
+      "ということだ",
+      "そうだ",
+      "とのわけだ",
+      "と聞いた"
+    ],
+    "correct_option": 1,
+    "completed_sentence": "長期予報によると、今年の夏は暑いだろうということだ。",
+    "translation": "Theo dự báo dài hạn thì nghe nói mùa hè năm nay có lẽ sẽ nóng.",
+    "explanation": "[総合問題 III] Mẫu 「〜によると、〜ということだ」 dùng để truyền đạt thông tin nghe/đọc được từ nguồn nào đó. Đặc biệt 「ということだ」 có thể đi sau 「だろう」 (còn 2 「そうだ」 truyền đạt không thể đi sau 「だろう」). Loại 3 sai cấu trúc, 4 「と聞いた」 không đi tự nhiên với 「長期予報によると」."
+  },
+  {
+    "id": 2647,
+    "level": "N3",
+    "group_id": 19,
+    "test_num": 37,
+    "question_number": 20,
+    "question": "（　）ことは最後までちゃんと言ってください。",
+    "options": [
+      "言い過ぎた",
+      "言いかけた",
+      "言っちゃった",
+      "言わされた"
+    ],
+    "correct_option": 2,
+    "completed_sentence": "言いかけたことは最後までちゃんと言ってください。",
+    "translation": "Điều bạn đang nói dở thì hãy nói cho đàng hoàng đến hết đi.",
+    "explanation": "[総合問題 III] Mẫu 「Vます＋かける」 diễn tả hành động mới làm được một nửa rồi bỏ dở (nói dở chừng: 言いかけた), khớp hoàn toàn với 「最後までちゃんと言ってください」. Loại 1 (nói quá lời), 3 (lỡ nói mất), 4 (bị bắt nói)."
   }
 ]

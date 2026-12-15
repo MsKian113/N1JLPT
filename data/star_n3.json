@@ -6238,5 +6238,509 @@
     "full_sentence": "新入社員に重要な契約書類を作成させてみたら、意外に正確だった。",
     "meaning": "Thử giao cho nhân viên mới soạn thảo hồ sơ hợp đồng quan trọng thì thấy làm chính xác đến bất ngờ.",
     "explanation": "Mẫu: Vさせて＋みたら（thử bắt/yêu cầu ai làm gì → kết quả） | BẢN CHẤT: 「させてみる\" = thể sai khiến ＋ てみる (thử cho ai làm gì xem sao); 「〜たら\" nối điều kiện–kết quả. TẠI SAO CHỌN: Thể sai khiến 「作成させて\" phải dính liền với 「みたら\" — vị trí ★. MẸO: Trong dạng điền sao, 「させて\" và 「みたら\" luôn đi cặp dính nhau; tân ngữ 「契約書類を\" đứng trước cả cụm."
+  },
+  {
+    "id": 2301,
+    "level": "N3",
+    "part": 11,
+    "prefix": "皆様から",
+    "suffix": "は、貧しい子どもたちのために使わせていただきます。",
+    "choices": [
+      "福祉団体",
+      "お金",
+      "を通じて",
+      "いただいた"
+    ],
+    "order": [
+      0,
+      2,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "皆様から福祉団体を通じていただいたお金は、貧しい子どもたちのために使わせていただきます。",
+    "meaning": "Số tiền mà chúng tôi nhận được từ quý vị thông qua tổ chức phúc lợi sẽ được xin phép sử dụng vì các em nhỏ có hoàn cảnh khó khăn.",
+    "explanation": "[Mimikara 総合問題 I] Cụm 「Nを通じて」 (thông qua N) ghép thành 「福祉団体を通じて」, bổ nghĩa cho 「いただいたお金」 (số tiền nhận được): 福祉団体(a) → を通じて(c) → いただいた(d)★ → お金(b)."
+  },
+  {
+    "id": 2302,
+    "level": "N3",
+    "part": 11,
+    "prefix": "待ち合わせの時間に",
+    "suffix": "決まっているじゃないか。",
+    "choices": [
+      "彼女が",
+      "行ったら",
+      "怒るに",
+      "遅れて"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "待ち合わせの時間に遅れて行ったら彼女が怒るに決まっているじゃないか。",
+    "meaning": "Nếu đến trễ giờ hẹn thì chắc chắn là cô ấy sẽ nổi giận còn gì nữa.",
+    "explanation": "[Mimikara 総合問題 I] Cấu trúc 「V辞書形＋に決まっている」 (chắc chắn là ~): 「待ち合わせの時間に遅れて行ったら」 (nếu đến trễ giờ hẹn) + 「彼女が怒るに決まっている」: 遅れて(d) → 行ったら(b) → 彼女が(a)★ → 怒るに(c)."
+  },
+  {
+    "id": 2303,
+    "level": "N3",
+    "part": 11,
+    "prefix": "以前は、",
+    "suffix": "増えていくと、だれもが思っていた。",
+    "choices": [
+      "働く",
+      "収入が",
+      "ほど",
+      "働けば"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "以前は、働けば働くほど収入が増えていくと、だれもが思っていた。",
+    "meaning": "Trước đây, ai cũng nghĩ rằng càng làm việc thì thu nhập sẽ càng tăng lên.",
+    "explanation": "[Mimikara 総合問題 I] Cấu trúc 「Vば＋V辞書形＋ほど」 (càng ~ càng ~): 働けば(d) → 働く(a) → ほど(c)★ → 収入が(b)."
+  },
+  {
+    "id": 2304,
+    "level": "N3",
+    "part": 11,
+    "prefix": "小林さんは旅行が好きで、",
+    "suffix": "行ったことがあるそうだ。",
+    "choices": [
+      "有名な観光地",
+      "南極や砂漠",
+      "へも",
+      "はもちろん"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 2,
+    "answer": 4,
+    "full_sentence": "小林さんは旅行が好きで、有名な観光地はもちろん南極や砂漠へも行ったことがあるそうだ。",
+    "meaning": "Nghe nói anh/chị Kobayashi thích du lịch nên những điểm du lịch nổi tiếng thì đương nhiên rồi, thậm chí cả Nam Cực hay sa mạc cũng đã từng đi.",
+    "explanation": "[Mimikara 総合問題 I] Cấu trúc 「AはもちろんBも」 (A thì đương nhiên rồi, đến cả B cũng ~): 有名な観光地(a) → はもちろん(d)★ → 南極や砂漠(b) → へも(c)."
+  },
+  {
+    "id": 2305,
+    "level": "N3",
+    "part": 11,
+    "prefix": "ただ今、この番組",
+    "suffix": "ご要望を募集しております。",
+    "choices": [
+      "皆様がたの",
+      "に対する",
+      "ご意見や",
+      "視聴者の"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "ただ今、この番組に対する視聴者の皆様がたのご意見やご要望を募集しております。",
+    "meaning": "Hiện tại, chúng tôi đang tiếp nhận ý kiến và nguyện vọng của quý vị khán giả đối với chương trình này.",
+    "explanation": "[Mimikara 総合問題 I] 「この番組に対する」 (đối với chương trình này) + cụm cố định 「視聴者の皆様がたの」 (của quý vị khán giả) + 「ご意見やご要望」: に対する(b) → 視聴者の(d) → 皆様がたの(a)★ → ご意見や(c)."
+  },
+  {
+    "id": 2306,
+    "level": "N3",
+    "part": 11,
+    "prefix": "東京へ",
+    "suffix": "と思っていた美術館へ行った。",
+    "choices": [
+      "行きたい",
+      "出張した",
+      "ついでに",
+      "前から"
+    ],
+    "order": [
+      1,
+      2,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "東京へ出張したついでに前から行きたいと思っていた美術館へ行った。",
+    "meaning": "Nhân tiện đi công tác ở Tokyo, tôi đã ghé thăm bảo tàng mỹ thuật mà tôi muốn đi từ lâu.",
+    "explanation": "[Mimikara 総合問題 I] Cấu trúc 「Vた＋ついでに」 (nhân tiện làm gì thì làm luôn việc khác): 出張した(b) → ついでに(c) → 前から(d)★ → 行きたい(a)."
+  },
+  {
+    "id": 2307,
+    "level": "N3",
+    "part": 11,
+    "prefix": "対戦する相手",
+    "suffix": "必要がある。",
+    "choices": [
+      "どんな方法で",
+      "戦うのか",
+      "によって",
+      "考える"
+    ],
+    "order": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "対戦する相手によってどんな方法で戦うのか考える必要がある。",
+    "meaning": "Cần phải suy nghĩ xem sẽ thi đấu bằng phương pháp nào tùy thuộc vào đối thủ thi đấu.",
+    "explanation": "[Mimikara 総合問題 I] Cấu trúc 「Nによって」 (tùy thuộc vào N) + mệnh đề nghi vấn 「どんな方法で戦うのか」 + 「考える必要がある」: によって(c) → どんな方法で(a) → 戦うのか(b)★ → 考える(d)."
+  },
+  {
+    "id": 2308,
+    "level": "N3",
+    "part": 12,
+    "prefix": "その電子レンジ、まだ",
+    "suffix": "私にください。",
+    "choices": [
+      "くらいなら",
+      "使え",
+      "捨てる",
+      "そうだから"
+    ],
+    "order": [
+      1,
+      3,
+      2,
+      0
+    ],
+    "star": 4,
+    "answer": 1,
+    "full_sentence": "その電子レンジ、まだ使えそうだから捨てるくらいなら私にください。",
+    "meaning": "Cái lò vi sóng đó trông vẫn còn dùng được, nên nếu định vứt đi thì hãy cho tôi đi.",
+    "explanation": "[Mimikara 総合問題 II] Cấu trúc 「Vます＋そうだ」 (trông có vẻ còn dùng được: 使えそうだから) + 「Vる＋くらいなら」 (nếu định vứt đi thì thà...). Thứ tự: 使え → そうだから → 捨てる → くらいなら(★). Đáp án là a (1): くらいなら."
+  },
+  {
+    "id": 2309,
+    "level": "N3",
+    "part": 12,
+    "prefix": "Aチームに",
+    "suffix": "、それはBチームだろう。",
+    "choices": [
+      "チームが",
+      "としたら",
+      "ある",
+      "勝つ"
+    ],
+    "order": [
+      3,
+      0,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "Aチームに勝つチームがあるとしたら、それはBチームだろう。",
+    "meaning": "Nếu giả sử có đội nào thắng được đội A, thì đó chắc hẳn là đội B.",
+    "explanation": "[Mimikara 総合問題 II] Cấu trúc mệnh đề định ngữ 「Aチームに勝つチーム」 (đội thắng đội A) + 「がある」 + 「としたら」 (nếu giả sử). Thứ tự: 勝つ → チームが → ある(★) → としたら. Đáp án là c (3): ある."
+  },
+  {
+    "id": 2310,
+    "level": "N3",
+    "part": 12,
+    "prefix": "旅行中はとなりの奥さんに頼んで、",
+    "suffix": "いる。",
+    "choices": [
+      "もらって",
+      "えさを",
+      "ねこに",
+      "やって"
+    ],
+    "order": [
+      2,
+      1,
+      3,
+      0
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "旅行中はとなりの奥さんに頼んで、ねこにえさをやってもらっている。",
+    "meaning": "Trong lúc đi du lịch, tôi nhờ cô hàng xóm cho mèo ăn giúp.",
+    "explanation": "[Mimikara 総合問題 II] Cấu trúc 「ねこにえさをやる」 (cho mèo ăn) kết hợp với 「Vて＋もらっている」 (đang nhờ làm giúp). Thứ tự: ねこに → えさを → やって(★) → もらって. Đáp án là d (4): やって."
+  },
+  {
+    "id": 2311,
+    "level": "N3",
+    "part": 12,
+    "prefix": "みんなでドライブに行くことになった。車は村山さんが",
+    "suffix": "。",
+    "choices": [
+      "きて",
+      "くれる",
+      "そうだ",
+      "かりて"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "みんなでドライブに行くことになった。車は村山さんがかりてきてくれるそうだ。",
+    "meaning": "Mọi người đã quyết định cùng nhau đi lái xe dạo chơi. Nghe nói anh Murayama sẽ đi mượn xe mang đến giúp.",
+    "explanation": "[Mimikara 総合問題 II] Cấu trúc 「かりてくる」 (đi mượn rồi mang đến) + 「Vて＋くれる」 (làm giúp cho chúng tôi) + 「そうだ」 (nghe nói là). Thứ tự: かりて → きて → くれる(★) → そうだ. Đáp án là b (2): くれる."
+  },
+  {
+    "id": 2312,
+    "level": "N3",
+    "part": 12,
+    "prefix": "一度ぐらい",
+    "suffix": "ですよ。",
+    "choices": [
+      "失敗した",
+      "がっかりする",
+      "ことはない",
+      "からといって"
+    ],
+    "order": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "一度ぐらい失敗したからといってがっかりすることはないですよ。",
+    "meaning": "Chỉ vì thất bại khoảng một lần thì cũng không cần phải thất vọng đâu.",
+    "explanation": "[Mimikara 総合問題 II] Cấu trúc 「Vた＋からといって」 (chỉ vì... không có nghĩa là) + 「Vる＋ことはない」 (không cần thiết phải...). Thứ tự: 失敗した → からといって → がっかりする(★) → ことはない. Đáp án là b (2): がっかりする."
+  },
+  {
+    "id": 2313,
+    "level": "N3",
+    "part": 12,
+    "prefix": "親の仕事のつごう",
+    "suffix": "かわいそうだ。",
+    "choices": [
+      "転校させるのは",
+      "何度も",
+      "とはいっても",
+      "子どもを"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "star": 4,
+    "answer": 1,
+    "full_sentence": "親の仕事のつごうとはいっても子どもを何度も転校させるのはかわいそうだ。",
+    "meaning": "Dẫu nói là vì hoàn cảnh công việc của cha mẹ, nhưng bắt đứa trẻ chuyển trường nhiều lần thì thật tội nghiệp.",
+    "explanation": "[Mimikara 総合問題 II] Cấu trúc 「N＋とはいっても」 (dẫu nói là...) + 「子どもを何度も転校させるのはかわいそうだ」 (việc bắt con chuyển trường nhiều lần thì thật tội). Thứ tự: とはいっても → 子どもを → 何度も → 転校させるのは(★). Đáp án là a (1): 転校させるのは."
+  },
+  {
+    "id": 2314,
+    "level": "N3",
+    "part": 12,
+    "prefix": "言いたいことがありすぎて、メールには",
+    "suffix": "。",
+    "choices": [
+      "きれ",
+      "そうも",
+      "ない",
+      "書き"
+    ],
+    "order": [
+      3,
+      0,
+      1,
+      2
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "言いたいことがありすぎて、メールには書ききれそうもない。",
+    "meaning": "Có quá nhiều điều muốn nói nên có vẻ không thể viết hết vào trong email được.",
+    "explanation": "[Mimikara 総合問題 II] Cấu trúc 「Vます＋きれる」 (có thể làm hết: 書ききれる) + 「Vます＋そうもない」 (có vẻ không thể nào: 書ききれそうもない). Thứ tự: 書き → きれ → そうも(★) → ない. Đáp án là b (2): そうも."
+  },
+  {
+    "id": 2315,
+    "level": "N3",
+    "part": 13,
+    "prefix": "外国へ行く",
+    "suffix": "行ったほうがいいですよ。",
+    "choices": [
+      "あいさつのことば",
+      "なら",
+      "覚えて",
+      "ぐらい"
+    ],
+    "order": [
+      1,
+      0,
+      3,
+      2
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "外国へ行くならあいさつのことばぐらい覚えて行ったほうがいいですよ。",
+    "meaning": "Nếu đi nước ngoài thì ít nhất bạn cũng nên nhớ vài câu chào hỏi rồi hãy đi đấy.",
+    "explanation": "[Mimikara 総合問題 III] Cấu trúc 「Vる＋なら」 (nếu định...) + 「N＋ぐらい」 (ít nhất ở mức tối thiểu là...) + 「覚えて行ったほうがいい」 (nên nhớ trước rồi đi). Thứ tự: なら → あいさつのことば → ぐらい(★) → 覚えて. Đáp án là d (4): ぐらい."
+  },
+  {
+    "id": 2316,
+    "level": "N3",
+    "part": 13,
+    "prefix": "基礎をしっかり",
+    "suffix": "、高度な内容を学ぶのは難しい。",
+    "choices": [
+      "つけて",
+      "でないと",
+      "身に",
+      "から"
+    ],
+    "order": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "star": 3,
+    "answer": 4,
+    "full_sentence": "基礎をしっかり身につけてからでないと、高度な内容を学ぶのは難しい。",
+    "meaning": "Nếu không phải sau khi đã nắm vững kiến thức cơ bản thì rất khó để học các nội dung nâng cao.",
+    "explanation": "[Mimikara 総合問題 III] Cụm động từ 「身につける」 (nắm vững, tiếp thu) + mẫu 「Vて＋からでないと」 (nếu không làm xong V trước thì không thể...). Thứ tự: 身に → つけて → から(★) → でないと. Đáp án là d (4): から."
+  },
+  {
+    "id": 2317,
+    "level": "N3",
+    "part": 13,
+    "prefix": "あのレストランでは、",
+    "suffix": "、息子が料理を作っている。",
+    "choices": [
+      "父親に",
+      "かわって",
+      "不自由になった",
+      "手が"
+    ],
+    "order": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "あのレストランでは、手が不自由になった父親にかわって、息子が料理を作っている。",
+    "meaning": "Ở nhà hàng đó, người con trai đang nấu ăn thay cho người cha bị bất tiện ở tay.",
+    "explanation": "[Mimikara 総合問題 III] Mệnh đề định ngữ 「手が不自由になった」 bổ nghĩa cho 「父親」, kết hợp với mẫu 「N＋にかわって」 (thay mặt/thay thế cho). Thứ tự: 手が → 不自由になった → 父親に(★) → かわって. Đáp án là a (1): 父親に."
+  },
+  {
+    "id": 2318,
+    "level": "N3",
+    "part": 13,
+    "prefix": "5時間もかけて書いたレポートを、",
+    "suffix": "。",
+    "choices": [
+      "ところ",
+      "もう少しで",
+      "だった",
+      "忘れる"
+    ],
+    "order": [
+      1,
+      3,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "5時間もかけて書いたレポートを、もう少しで忘れるところだった。",
+    "meaning": "Bản báo cáo mất tận 5 tiếng để viết, suýt chút nữa tôi đã quên mất.",
+    "explanation": "[Mimikara 総合問題 III] Mẫu 「もう少しで＋Vる＋ところだった」 (suýt chút nữa thì đã...). Thứ tự: もう少しで → 忘れる → ところ(★) → だった. Đáp án là a (1): ところ."
+  },
+  {
+    "id": 2319,
+    "level": "N3",
+    "part": 13,
+    "prefix": "あんなことを",
+    "suffix": "のに。",
+    "choices": [
+      "おこらせる",
+      "かれを",
+      "ことはなかった",
+      "言わなければ"
+    ],
+    "order": [
+      3,
+      1,
+      0,
+      2
+    ],
+    "star": 3,
+    "answer": 1,
+    "full_sentence": "あんなことを言わなければかれをおこらせることはなかったのに。",
+    "meaning": "Giá mà không nói điều như thế thì đã chẳng khiến anh ấy tức giận rồi.",
+    "explanation": "[Mimikara 総合問題 III] Cấu trúc giả định trái thực tế 「あんなことを言わなければ」 + 「かれをおこらせる」 (khiến anh ấy giận) + 「ことはなかったのに」 (đã không đến nỗi... thế mà). Thứ tự: 言わなければ → かれを → おこらせる(★) → ことはなかった. Đáp án là a (1): おこらせる."
+  },
+  {
+    "id": 2320,
+    "level": "N3",
+    "part": 13,
+    "prefix": "これは重いから、あとで",
+    "suffix": "と思います。",
+    "choices": [
+      "みんなに",
+      "運ぼう",
+      "もらって",
+      "手伝って"
+    ],
+    "order": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "star": 3,
+    "answer": 3,
+    "full_sentence": "これは重いから、あとでみんなに手伝ってもらって運ぼうと思います。",
+    "meaning": "Cái này nặng nên tôi định lát nữa sẽ nhờ mọi người giúp đỡ rồi khiêng đi.",
+    "explanation": "[Mimikara 総合問題 III] Cấu trúc 「みんなに手伝ってもらって」 (nhờ mọi người giúp đỡ rồi) + 「運ぼうと思います」 (định sẽ khiêng đi). Thứ tự: みんなに → 手伝って → もらって(★) → 運ぼう. Đáp án là c (3): もらって."
+  },
+  {
+    "id": 2321,
+    "level": "N3",
+    "part": 13,
+    "prefix": "手伝うと約束した",
+    "suffix": "だろう。",
+    "choices": [
+      "いかない",
+      "わけには",
+      "からには",
+      "手伝わない"
+    ],
+    "order": [
+      2,
+      3,
+      1,
+      0
+    ],
+    "star": 3,
+    "answer": 2,
+    "full_sentence": "手伝うと約束したからには手伝わないわけにはいかないだろう。",
+    "meaning": "Một khi đã hứa sẽ giúp đỡ rồi thì chắc là không thể không giúp được đâu.",
+    "explanation": "[Mimikara 総合問題 III] Cấu trúc 「Vた＋からには」 (một khi đã...) kết hợp với 「Vない＋わけにはいかない」 (không thể không...). Thứ tự: からには → 手伝わない → わけには(★) → いかない. Đáp án là b (2): わけには."
   }
 ]

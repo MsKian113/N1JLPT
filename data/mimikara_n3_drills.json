@@ -1,0 +1,3002 @@
+[
+  {
+    "id": 5001,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 1,
+    "question": "中村さんとは9時に駅で会うこと（　）なっている。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "を",
+      "に",
+      "が",
+      "×"
+    ],
+    "completed_sentence": "中村さんとは9時に駅で会うことになっている。",
+    "pattern": "～ことになっている",
+    "translation": "Tôi có hẹn gặp anh Nakamura ở nhà ga lúc 9 giờ.",
+    "explanation": "Mẫu câu 「Vる＋ことになっている」 diễn tả lịch trình, kế hoạch hoặc quy định đã được sắp đặt sẵn nên điền trợ từ 「に」."
+  },
+  {
+    "id": 5002,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 2,
+    "question": "朝は電車が込んでいて、乗れないこと（　）ある。",
+    "hint_word": "",
+    "answer": "も",
+    "choices": [
+      "に",
+      "を",
+      "も",
+      "で"
+    ],
+    "completed_sentence": "朝は電車が込んでいて、乗れないこともある。",
+    "pattern": "Vる/Vない＋こともある",
+    "translation": "Buổi sáng tàu đông nên cũng có lúc không lên được.",
+    "explanation": "Mẫu câu 「Vる/Vない＋こともある」 diễn tả một việc không thường xuyên nhưng cũng có lúc xảy ra."
+  },
+  {
+    "id": 5003,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 3,
+    "question": "私は赤やピンク（　）ような、明るい色が好きだ。",
+    "hint_word": "",
+    "answer": "の",
+    "choices": [
+      "の",
+      "に",
+      "を",
+      "×"
+    ],
+    "completed_sentence": "私は赤やピンクのような、明るい色が好きだ。",
+    "pattern": "N＋のような＋N",
+    "translation": "Tôi thích những màu sắc tươi sáng như màu đỏ hay màu hồng.",
+    "explanation": "Khi danh từ đứng trước 「ような」 để nêu ví dụ minh họa, bắt buộc phải nối bằng trợ từ 「の」 (N＋のような)."
+  },
+  {
+    "id": 5004,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 4,
+    "question": "私も早くリンさん（　）みたいに、日本語が上手になりたい。",
+    "hint_word": "",
+    "answer": "×",
+    "choices": [
+      "の",
+      "に",
+      "と",
+      "×"
+    ],
+    "completed_sentence": "私も早くリンさんみたいに、日本語が上手になりたい。",
+    "pattern": "N＋みたいに",
+    "translation": "Tôi cũng muốn sớm giỏi tiếng Nhật như bạn Lin.",
+    "explanation": "Khác với 「のような」, cấu trúc 「みたい」 kết hợp trực tiếp với danh từ không cần trợ từ 「の」 nên điền 「×」."
+  },
+  {
+    "id": 5005,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 5,
+    "question": "就職したんだから、もっと社会人（　）らしくしなさい。",
+    "hint_word": "",
+    "answer": "×",
+    "choices": [
+      "の",
+      "×",
+      "に",
+      "と"
+    ],
+    "completed_sentence": "就職したんだから、もっと社会人らしくしなさい。",
+    "pattern": "N＋らしい",
+    "translation": "Vì đã đi làm rồi nên hãy cư xử ra dáng người đi làm hơn đi.",
+    "explanation": "「らしい」 (đúng chất, ra dáng) nối trực tiếp ngay sau danh từ không có trợ từ đi kèm nên điền 「×」."
+  },
+  {
+    "id": 5006,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 6,
+    "question": "けがをして手が使えないので、姉（　）ごはん（　）食べさせてもらった。",
+    "hint_word": "",
+    "answer": "に / を",
+    "choices": [
+      "を / に",
+      "に / を",
+      "が / を",
+      "に / が"
+    ],
+    "completed_sentence": "けがをして手が使えないので、姉にごはんを食べさせてもらった。",
+    "pattern": "N（人）に＋Nを＋Vさせてもらう",
+    "translation": "Vì bị thương không dùng tay được nên tôi đã nhờ chị gái đút cơm cho ăn.",
+    "explanation": "Người thực hiện hành động giúp mình đi với 「に」 (姉に), còn tân ngữ của động từ 「食べる」 đi với 「を」 (ごはんを)."
+  },
+  {
+    "id": 5007,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 7,
+    "question": "親（　）は長生きしてもらいたいと思う。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "が",
+      "を",
+      "に",
+      "で"
+    ],
+    "completed_sentence": "親には長生きしてもらいたいと思う。",
+    "pattern": "N（人）に＋Vてもらいたい",
+    "translation": "Tôi mong bố mẹ sẽ sống thật lâu.",
+    "explanation": "Cấu trúc 「N（人）に＋Vてもらいたい」 (mong ai đó làm gì) dùng trợ từ 「に」 cho đối tượng được kỳ vọng (親には)."
+  },
+  {
+    "id": 5008,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 8,
+    "question": "田中さんは鈴木さん（　）1時間待たせてしまった。",
+    "hint_word": "",
+    "answer": "を",
+    "choices": [
+      "に",
+      "が",
+      "で",
+      "を"
+    ],
+    "completed_sentence": "田中さんは鈴木さんを1時間待たせてしまった。",
+    "pattern": "N（人）を＋待たせる",
+    "translation": "Anh Tanaka đã lỡ để anh Suzuki phải đợi tận 1 tiếng đồng hồ.",
+    "explanation": "Với động từ sai khiến 「待たせる」 (để ai phải chờ) không có tân ngữ trực tiếp khác, người bị bắt đợi đi với trợ từ 「を」."
+  },
+  {
+    "id": 5009,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 9,
+    "question": "消費税率のアップ（　）加え、来月からは公共料金も値上がりするそうだ。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "に",
+      "を",
+      "で",
+      "と"
+    ],
+    "completed_sentence": "消費税率のアップに加え、来月からは公共料金も値上がりするそうだ。",
+    "pattern": "N＋に加え（て）",
+    "translation": "Nghe nói ngoài việc tăng thuế tiêu dùng, từ tháng sau các loại phí dịch vụ công cộng cũng sẽ tăng giá.",
+    "explanation": "Cấu trúc cố định 「N＋に加え（て）」 mang nghĩa 'thêm vào đó / không chỉ ~ mà còn ~', dùng trợ từ 「に」."
+  },
+  {
+    "id": 5010,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 10,
+    "question": "両親と卒業後の進路（　）ついて話し合った。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "を",
+      "で",
+      "に",
+      "と"
+    ],
+    "completed_sentence": "両親と卒業後の進路について話し合った。",
+    "pattern": "N＋について",
+    "translation": "Tôi đã bàn bạc với bố mẹ về định hướng sau khi tốt nghiệp.",
+    "explanation": "Cấu trúc cố định 「N＋について」 mang nghĩa 'về (chủ đề, vấn đề gì)', luôn dùng trợ từ 「に」."
+  },
+  {
+    "id": 5011,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 11,
+    "question": "私のせい（　）試合に負けてしまった。",
+    "hint_word": "",
+    "answer": "で",
+    "choices": [
+      "に",
+      "で",
+      "が",
+      "を"
+    ],
+    "completed_sentence": "私のせいで試合に負けてしまった。",
+    "pattern": "～せいで",
+    "translation": "Tại lỗi của tôi mà đội đã thua trận đấu.",
+    "explanation": "Cấu trúc 「～せいで」 diễn tả nguyên nhân dẫn đến kết quả xấu (tại vì ~), đi với trợ từ 「で」."
+  },
+  {
+    "id": 5012,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 12,
+    "question": "「すみません、申し込み手続き（　）関してお伺いしたいのですが」",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "を",
+      "で",
+      "と",
+      "に"
+    ],
+    "completed_sentence": "「すみません、申し込み手続きに関してお伺いしたいのですが」",
+    "pattern": "N＋に関して",
+    "translation": "Xin lỗi, tôi muốn hỏi một chút liên quan đến thủ tục đăng ký ạ.",
+    "explanation": "Cấu trúc trang trọng 「N＋に関して」 (liên quan đến ~) luôn đi với trợ từ 「に」."
+  },
+  {
+    "id": 5013,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 13,
+    "question": "バーゲンセール（　）たび（　）、ついいらないものも買ってしまう。",
+    "hint_word": "",
+    "answer": "の / に",
+    "choices": [
+      "の / で",
+      "の / に",
+      "に / で",
+      "× / に"
+    ],
+    "completed_sentence": "バーゲンセールのたびに、ついいらないものも買ってしまう。",
+    "pattern": "N＋のたびに",
+    "translation": "Cứ mỗi lần có đợt giảm giá là tôi lại lỡ mua cả những thứ không cần thiết.",
+    "explanation": "Khi danh từ đứng trước 「たびに」 (mỗi lần ~), phải dùng dạng 「N＋の＋たびに」."
+  },
+  {
+    "id": 5014,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 14,
+    "question": "このあたりでは4月（　）5月（　）かけて、いろいろな花が咲く。",
+    "hint_word": "",
+    "answer": "から / に",
+    "choices": [
+      "から / まで",
+      "に / まで",
+      "から / に",
+      "で / に"
+    ],
+    "completed_sentence": "このあたりでは4月から5月にかけて、いろいろな花が咲く。",
+    "pattern": "～から～にかけて",
+    "translation": "Ở quanh khu này, từ tháng 4 kéo dài đến tháng 5 có đủ các loại hoa nở.",
+    "explanation": "Mẫu câu 「AからBにかけて」 diễn tả một khoảng thời gian hoặc phạm vi không gian kéo dài từ A đến B."
+  },
+  {
+    "id": 5015,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 15,
+    "question": "田中君の部屋はほこり（　）だらけだ。",
+    "hint_word": "",
+    "answer": "×",
+    "choices": [
+      "の",
+      "で",
+      "に",
+      "×"
+    ],
+    "completed_sentence": "田中君の部屋はほこりだらけだ。",
+    "pattern": "N＋だらけ",
+    "translation": "Phòng của cậu Tanaka toàn là bụi bẩn.",
+    "explanation": "Hậu tố 「だらけ」 (đầy, toàn những thứ không tốt) gắn trực tiếp ngay sau danh từ không có trợ từ nên điền 「×」."
+  },
+  {
+    "id": 5016,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 16,
+    "question": "先生のアドバイス（　）おかげ（　）、希望する大学に合格できた。",
+    "hint_word": "",
+    "answer": "の / で",
+    "choices": [
+      "の / で",
+      "の / に",
+      "× / で",
+      "に / で"
+    ],
+    "completed_sentence": "先生のアドバイスのおかげで、希望する大学に合格できた。",
+    "pattern": "N＋のおかげで",
+    "translation": "Nhờ có lời khuyên của thầy mà tôi đã đỗ vào trường đại học nguyện vọng.",
+    "explanation": "Mẫu câu diễn tả nguyên nhân mang lại kết quả tốt đẹp đi với danh từ có dạng cố định 「N＋の＋おかげで」."
+  },
+  {
+    "id": 5017,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 17,
+    "question": "私は話すの（　）比べて書く力が弱いんです。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "を",
+      "に",
+      "で",
+      "と"
+    ],
+    "completed_sentence": "私は話すのに比べて書く力が弱いんです。",
+    "pattern": "～に比べて",
+    "translation": "So với kỹ năng nói thì năng lực viết của tôi yếu hơn.",
+    "explanation": "Cấu trúc so sánh 「～に比べて」 (so với ~) luôn sử dụng trợ từ 「に」."
+  },
+  {
+    "id": 5018,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 18,
+    "question": "このチームは主将の中村選手（　）中心（　）よくまとまっている。",
+    "hint_word": "",
+    "answer": "を / に",
+    "choices": [
+      "に / で",
+      "の / に",
+      "を / に",
+      "を / で"
+    ],
+    "completed_sentence": "このチームは主将の中村選手を中心によくまとまっている。",
+    "pattern": "N＋を中心に",
+    "translation": "Đội này rất đoàn kết xung quanh hạt nhân là đội trưởng Nakamura.",
+    "explanation": "Cấu trúc cố định 「N＋を中心に」 mang nghĩa 'lấy N làm trung tâm / xoay quanh N'."
+  },
+  {
+    "id": 5019,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 19,
+    "question": "あの先生はどんな質問（　）対しても、ていねいに答えてくれる。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "を",
+      "で",
+      "と",
+      "に"
+    ],
+    "completed_sentence": "あの先生はどんな質問に対しても、ていねいに答えてくれる。",
+    "pattern": "N＋に対して（も）",
+    "translation": "Thầy giáo đó dù đối với câu hỏi nào cũng trả lời rất tận tình.",
+    "explanation": "Cấu trúc 「N＋に対して」 (đối với N) luôn dùng trợ từ 「に」 đứng trước 「対して」."
+  },
+  {
+    "id": 5020,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 20,
+    "question": "あの動物園にはパンダ（　）はじめ、珍しい動物がたくさんいる。",
+    "hint_word": "",
+    "answer": "を",
+    "choices": [
+      "を",
+      "に",
+      "で",
+      "が"
+    ],
+    "completed_sentence": "あの動物園にはパンダをはじめ、珍しい動物がたくさんいる。",
+    "pattern": "N＋をはじめ",
+    "translation": "Ở sở thú kia có rất nhiều loài động vật quý hiếm, tiêu biểu là gấu trúc.",
+    "explanation": "Cấu trúc nêu ví dụ đại diện 「N＋をはじめ（として）」 luôn sử dụng trợ từ 「を」."
+  },
+  {
+    "id": 5021,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 21,
+    "question": "近代工業はヨーロッパ（　）おいて誕生した。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "で",
+      "に",
+      "を",
+      "から"
+    ],
+    "completed_sentence": "近代工業はヨーロッパにおいて誕生した。",
+    "pattern": "N＋において",
+    "translation": "Nền công nghiệp hiện đại đã ra đời tại châu Âu.",
+    "explanation": "Cấu trúc văn viết 「N＋において」 (tại, ở — tương đương 「で」) luôn đi với trợ từ 「に」."
+  },
+  {
+    "id": 5022,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 22,
+    "question": "今度の台風（　）よる被害は1億円に上る。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "で",
+      "を",
+      "に",
+      "が"
+    ],
+    "completed_sentence": "今度の台風による被害は1億円に上る。",
+    "pattern": "N＋による＋N",
+    "translation": "Thiệt hại do cơn bão lần này gây ra lên tới 100 triệu yên.",
+    "explanation": "Cấu trúc chỉ nguyên nhân bổ nghĩa cho danh từ 「N＋による＋N」 (do N gây ra) luôn dùng trợ từ 「に」."
+  },
+  {
+    "id": 5023,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 23,
+    "question": "国立競技場では2週間（　）わたって熱戦が繰り広げられた。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "を",
+      "で",
+      "から",
+      "に"
+    ],
+    "completed_sentence": "国立競技場では2週間にわたって熱戦が繰り広げられた。",
+    "pattern": "N＋にわたって",
+    "translation": "Tại sân vận động Quốc gia, những trận tranh tài nảy lửa đã diễn ra suốt 2 tuần liền.",
+    "explanation": "Cấu trúc 「N＋にわたって」 (trải dài suốt một khoảng thời gian/phạm vi) luôn dùng trợ từ 「に」."
+  },
+  {
+    "id": 5024,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 24,
+    "question": "10万円は私（　）とっては大金だ。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "に",
+      "を",
+      "で",
+      "が"
+    ],
+    "completed_sentence": "10万円は私にとっては大金だ。",
+    "pattern": "N＋にとって（は）",
+    "translation": "10 vạn yên đối với tôi là một số tiền rất lớn.",
+    "explanation": "Cấu trúc nêu lập trường đánh giá 「N＋にとって（は）」 (đối với N mà nói) luôn dùng trợ từ 「に」."
+  },
+  {
+    "id": 5025,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "particle",
+    "q_num": 25,
+    "question": "文化や法律は国（　）よって違う。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "で",
+      "に",
+      "を",
+      "と"
+    ],
+    "completed_sentence": "文化や法律は国によって違う。",
+    "pattern": "N＋によって",
+    "translation": "Văn hóa và pháp luật khác nhau tùy theo từng quốc gia.",
+    "explanation": "Cấu trúc 「N＋によって」 diễn tả sự khác biệt tùy theo từng đối tượng (tùy vào N), luôn dùng trợ từ 「に」."
+  },
+  {
+    "id": 5026,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 1,
+    "question": "食事はたいてい自分で作るが、たまには外食（　　　）こともある。",
+    "hint_word": "する",
+    "answer": "する",
+    "choices": [
+      "した",
+      "する",
+      "して",
+      "しない"
+    ],
+    "completed_sentence": "食事はたいてい自分で作るが、たまには外食することもある。",
+    "pattern": "Vる＋こともある",
+    "translation": "Bữa ăn thường thì tôi tự nấu, nhưng thỉnh thoảng cũng có lúc ăn ngoài.",
+    "explanation": "Mẫu 「Vる＋こともある」 (thỉnh thoảng cũng có lúc làm gì) nối với động từ thể từ điển 「する」."
+  },
+  {
+    "id": 5027,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 2,
+    "question": "法律では、20歳未満は酒を飲んではいけないことに（　　　）。",
+    "hint_word": "なる",
+    "answer": "なっている",
+    "choices": [
+      "なった",
+      "なる",
+      "なっている",
+      "なって"
+    ],
+    "completed_sentence": "法律では、20歳未満は酒を飲んではいけないことになっている。",
+    "pattern": "～ことになっている",
+    "translation": "Theo pháp luật, người dưới 20 tuổi bị quy định là không được uống rượu.",
+    "explanation": "Diễn tả một quy định, luật lệ đang có hiệu lực dùng dạng tiếp diễn 「ことになっている」."
+  },
+  {
+    "id": 5028,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 3,
+    "question": "私も早くタンさんのように上手に（　　　）ようになりたい。",
+    "hint_word": "話す",
+    "answer": "話せる",
+    "choices": [
+      "話せる",
+      "話す",
+      "話した",
+      "話している"
+    ],
+    "completed_sentence": "私も早くタンさんのように上手に話せるようになりたい。",
+    "pattern": "V可能＋ようになる",
+    "translation": "Tôi cũng muốn sớm trở nên có thể nói giỏi như anh Tan.",
+    "explanation": "「～ようになる」 diễn tả sự thay đổi về năng lực (trở nên có thể làm gì), nên chia động từ 「話す」 sang thể khả năng 「話せる」."
+  },
+  {
+    "id": 5029,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 4,
+    "question": "「健康のために、何か注意していることはありますか」「ええ、よく寝て、よく食べるように（　　　）」",
+    "hint_word": "する",
+    "answer": "しています",
+    "choices": [
+      "します",
+      "しました",
+      "した",
+      "しています"
+    ],
+    "completed_sentence": "「健康のために、何か注意していることはありますか」「ええ、よく寝て、よく食べるようにしています」",
+    "pattern": "～ようにしている",
+    "translation": "«Vì sức khỏe, bạn có đang chú ý điều gì không?» «Vâng, tôi đang cố gắng ngủ đủ và ăn uống đầy đủ ạ.»",
+    "explanation": "Câu hỏi dùng thể lịch sự và hỏi thói quen đang duy trì (「注意している」), nên trả lời bằng 「～ようにしています」."
+  },
+  {
+    "id": 5030,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 5,
+    "question": "まだ2月だが、きょうは春の（　　　）暖かさだった。",
+    "hint_word": "よう",
+    "answer": "ような",
+    "choices": [
+      "ように",
+      "ような",
+      "ようだ",
+      "ようで"
+    ],
+    "completed_sentence": "まだ2月だが、きょうは春のような暖かさだった。",
+    "pattern": "N＋のような＋N",
+    "translation": "Mới là tháng 2 thôi nhưng hôm nay ấm áp cứ như mùa xuân vậy.",
+    "explanation": "「よう」 là danh từ tính từ đuôi な, khi đứng trước bổ nghĩa cho danh từ 「暖かさ」 phải chia thành 「ような」."
+  },
+  {
+    "id": 5031,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 6,
+    "question": "彼（　　　）遊んでばかりいると、試験に落ちますよ。",
+    "hint_word": "みたい",
+    "answer": "みたいに",
+    "choices": [
+      "みたいな",
+      "みたいだ",
+      "みたいに",
+      "みたいで"
+    ],
+    "completed_sentence": "彼みたいに遊んでばかりいると、試験に落ちますよ。",
+    "pattern": "N＋みたいに＋V",
+    "translation": "Nếu cứ mải chơi suốt giống như anh ấy thì sẽ trượt kỳ thi đấy.",
+    "explanation": "Khi 「みたい」 bổ nghĩa cho động từ phía sau (「遊んでばかりいる」), phải chia ở dạng phó từ 「みたいに」."
+  },
+  {
+    "id": 5032,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 7,
+    "question": "そのセーターの色、春（　　　）すてきですね。",
+    "hint_word": "らしい",
+    "answer": "らしくて",
+    "choices": [
+      "らしくて",
+      "らしい",
+      "らしかった",
+      "らしいで"
+    ],
+    "completed_sentence": "そのセーターの色、春らしくてすてきですね。",
+    "pattern": "N＋らしい（て形）",
+    "translation": "Màu chiếc áo len đó trông rất đậm chất mùa xuân và thật đẹp nhỉ.",
+    "explanation": "「らしい」 chia giống tính từ đuôi い; để nối với tính từ 「すてきですね」 phía sau, chuyển sang thể て là 「らしくて」."
+  },
+  {
+    "id": 5033,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 8,
+    "question": "メールを（　　　）つもりだったが、届いていなかった。",
+    "hint_word": "送る",
+    "answer": "送った",
+    "choices": [
+      "送る",
+      "送って",
+      "送った",
+      "送らない"
+    ],
+    "completed_sentence": "メールを送ったつもりだったが、届いていなかった。",
+    "pattern": "Vた＋つもりだ",
+    "translation": "Tôi cứ đinh ninh là mình đã gửi email rồi, nhưng hóa ra lại chưa tới.",
+    "explanation": "Mẫu 「Vた＋つもりだ」 diễn tả cảm giác chủ quan tưởng rằng đã làm xong việc gì (khác với thực tế), nên dùng 「送った」."
+  },
+  {
+    "id": 5034,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 9,
+    "question": "友だちを怒らせてしまった。あんなこと、（　　　）ばよかった。",
+    "hint_word": "言う",
+    "answer": "言わなけれ",
+    "choices": [
+      "言え",
+      "言わなけれ",
+      "言わなかっ",
+      "言いなけれ"
+    ],
+    "completed_sentence": "友だちを怒らせてしまった。あんなこと、言わなければよかった。",
+    "pattern": "Vなければよかった",
+    "translation": "Tôi lỡ làm bạn mình nổi giận mất rồi. Giá mà tôi đừng nói những lời như thế thì tốt biết mấy.",
+    "explanation": "Hối hận vì đã lỡ nói dùng thể điều kiện phủ định 「言わなければよかった」; vì đã có sẵn 「ば」 nên điền 「言わなけれ」."
+  },
+  {
+    "id": 5035,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 10,
+    "question": "子どもが習いたいというので、ピアノを（　　　）ことにした。",
+    "hint_word": "習う",
+    "answer": "習わせる",
+    "choices": [
+      "習う",
+      "習える",
+      "習われる",
+      "習わせる"
+    ],
+    "completed_sentence": "子どもが習いたいというので、ピアノを習わせることにした。",
+    "pattern": "Vさせる（sai khiến cho phép）",
+    "translation": "Vì con nói muốn học nên tôi đã quyết định cho con đi học piano.",
+    "explanation": "Bố mẹ cho phép con học (không phải bố mẹ tự học) nên chia 「習う」 sang thể sai khiến 「習わせる」."
+  },
+  {
+    "id": 5036,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 11,
+    "question": "点数があと5点（　　　）たら、合格できたのに。",
+    "hint_word": "高い",
+    "answer": "高かっ",
+    "choices": [
+      "高かっ",
+      "高く",
+      "高けれ",
+      "高い"
+    ],
+    "completed_sentence": "点数があと5点高かったら、合格できたのに。",
+    "pattern": "Aいかったら～のに",
+    "translation": "Giá mà điểm số cao thêm 5 điểm nữa thôi thì đã đỗ rồi.",
+    "explanation": "Thể điều kiện 「～たら」 của tính từ đuôi い 「高い」 là 「高かったら」; trước 「たら」 điền 「高かっ」."
+  },
+  {
+    "id": 5037,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 12,
+    "question": "もっと英語が（　　　）たらよかったのだが。",
+    "hint_word": "じょうず",
+    "answer": "じょうずだっ",
+    "choices": [
+      "じょうずなっ",
+      "じょうずかっ",
+      "じょうずだっ",
+      "じょうずでっ"
+    ],
+    "completed_sentence": "もっと英語がじょうずだったらよかったのだが。",
+    "pattern": "Aなだったらよかった",
+    "translation": "Giá mà tôi giỏi tiếng Anh hơn nữa thì hay biết mấy.",
+    "explanation": "Thể điều kiện 「～たら」 của tính từ đuôi な 「じょうず」 là 「じょうずだったら」; trước 「たら」 điền 「じょうずだっ」."
+  },
+  {
+    "id": 5038,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 13,
+    "question": "もう少し（　　　）ば、もっといい記録が出ただろう。",
+    "hint_word": "すずしい",
+    "answer": "すずしけれ",
+    "choices": [
+      "すずしかっ",
+      "すずしけれ",
+      "すずしいれ",
+      "すずしくれ"
+    ],
+    "completed_sentence": "もう少しすずしければ、もっといい記録が出ただろう。",
+    "pattern": "Aいければ～だろう",
+    "translation": "Nếu trời mát mẻ hơn một chút thì chắc đã đạt được thành tích tốt hơn rồi.",
+    "explanation": "Thể điều kiện 「～ば」 của tính từ đuôi い 「すずしい」 là 「すずしければ」; trước 「ば」 điền 「すずしけれ」."
+  },
+  {
+    "id": 5039,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 14,
+    "question": "すみません、ここ空いていたら、荷物を（　　　）もらえますか。",
+    "hint_word": "置く",
+    "answer": "置かせて",
+    "choices": [
+      "置いて",
+      "置かれて",
+      "置かされて",
+      "置かせて"
+    ],
+    "completed_sentence": "すみません、ここ空いていたら、荷物を置かせてもらえますか。",
+    "pattern": "Vさせてもらえますか",
+    "translation": "Xin lỗi, nếu chỗ này còn trống thì cho tôi đặt hành lý ở đây được không ạ?",
+    "explanation": "Xin phép bản thân được làm gì dùng mẫu sai khiến 「Vさせてもらえますか」 → 「置く」 thành 「置かせて」."
+  },
+  {
+    "id": 5040,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 15,
+    "question": "外国語だと、なかなか（　　　）どおりに話すことができない。",
+    "hint_word": "思う",
+    "answer": "思い",
+    "choices": [
+      "思う",
+      "思い",
+      "思った",
+      "思って"
+    ],
+    "completed_sentence": "外国語だと、なかなか思いどおりに話すことができない。",
+    "pattern": "N（Vます形）＋どおりに",
+    "translation": "Nếu là ngoại ngữ thì thật khó có thể nói đúng như ý mình muốn.",
+    "explanation": "Phía sau là 「どおりに」 (có biến âm 「ど」) nên phía trước phải là dạng danh từ hóa (bỏ ます) 「思い」 tạo thành cụm 「思いどおりに」 (nếu dùng 「思う」 thì sau phải là 「とおりに」)."
+  },
+  {
+    "id": 5041,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 16,
+    "question": "暗く（　　　）うちに山を下りましょう。",
+    "hint_word": "なる",
+    "answer": "ならない",
+    "choices": [
+      "なる",
+      "なった",
+      "ならない",
+      "なっている"
+    ],
+    "completed_sentence": "暗くならないうちに山を下りましょう。",
+    "pattern": "Vない＋うちに",
+    "translation": "Chúng ta hãy xuống núi nhân lúc trời chưa tối đi.",
+    "explanation": "Mẫu 「Vない＋うちに」 diễn tả việc làm gì trước khi trạng thái xấu xảy ra (trước khi trời tối) → dùng 「ならない」."
+  },
+  {
+    "id": 5042,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 17,
+    "question": "きのうはテレビを（　　　）うちに寝てしまった。",
+    "hint_word": "見る",
+    "answer": "見ている",
+    "choices": [
+      "見ている",
+      "見た",
+      "見ない",
+      "見て"
+    ],
+    "completed_sentence": "きのうはテレビを見ているうちに寝てしまった。",
+    "pattern": "Vている＋うちに",
+    "translation": "Hôm qua tôi đã lỡ ngủ quên trong lúc đang xem tivi.",
+    "explanation": "Mẫu 「Vている＋うちに」 diễn tả một việc tự nhiên xảy ra trong khi đang thực hiện hành động khác → dùng 「見ている」."
+  },
+  {
+    "id": 5043,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 18,
+    "question": "辞書を（　　　）たびに新しい発見がある。",
+    "hint_word": "ひく",
+    "answer": "ひく",
+    "choices": [
+      "ひいた",
+      "ひいて",
+      "ひく",
+      "ひいている"
+    ],
+    "completed_sentence": "辞書をひくたびに新しい発見がある。",
+    "pattern": "Vる＋たびに",
+    "translation": "Mỗi lần tra từ điển tôi lại có thêm phát hiện mới.",
+    "explanation": "Mẫu câu 「Vる＋たびに」 (mỗi lần làm gì lại có kết quả lặp lại) luôn đi với động từ thể từ điển 「ひく」."
+  },
+  {
+    "id": 5044,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 19,
+    "question": "たとえ少々（　　　）も質のいいものが買いたい。",
+    "hint_word": "高い",
+    "answer": "高くて",
+    "choices": [
+      "高く",
+      "高くて",
+      "高かった",
+      "高ければ"
+    ],
+    "completed_sentence": "たとえ少々高くても質のいいものが買いたい。",
+    "pattern": "たとえ～ても",
+    "translation": "Dù có hơi đắt một chút đi nữa thì tôi vẫn muốn mua đồ có chất lượng tốt.",
+    "explanation": "Cấu trúc giả định nhượng bộ 「たとえ～ても」 với tính từ đuôi い 「高い」 là 「高くても」; trước 「も」 điền 「高くて」."
+  },
+  {
+    "id": 5045,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 20,
+    "question": "あいつに（　　　）くらいなら、死んだほうがましだ。",
+    "hint_word": "あやまる",
+    "answer": "あやまる",
+    "choices": [
+      "あやまった",
+      "あやまって",
+      "あやまらない",
+      "あやまる"
+    ],
+    "completed_sentence": "あいつにあやまるくらいなら、死んだほうがましだ。",
+    "pattern": "Vる＋くらいなら",
+    "translation": "Thà chết còn hơn là phải đi xin lỗi thằng đó.",
+    "explanation": "Cấu trúc 「Vる＋くらいなら」 (nếu phải làm V thì thà ~ còn hơn) nối trực tiếp với động từ thể từ điển 「あやまる」."
+  },
+  {
+    "id": 5046,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 21,
+    "question": "試験の成績に（　　　）クラスを決めます。",
+    "hint_word": "よって",
+    "answer": "よって",
+    "choices": [
+      "よる",
+      "よって",
+      "よった",
+      "よれば"
+    ],
+    "completed_sentence": "試験の成績によってクラスを決めます。",
+    "pattern": "N＋によって＋V",
+    "translation": "Chúng tôi sẽ phân lớp dựa theo thành tích bài thi.",
+    "explanation": "Cụm từ bổ nghĩa cho động từ 「クラスを決めます」 (căn cứ vào thành tích để quyết định lớp) nên giữ nguyên dạng 「よって」."
+  },
+  {
+    "id": 5047,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 22,
+    "question": "卒業式は○○ホールに（　　　）行われる。",
+    "hint_word": "おいて",
+    "answer": "おいて",
+    "choices": [
+      "おける",
+      "おいた",
+      "おいて",
+      "おけ"
+    ],
+    "completed_sentence": "卒業式は○○ホールにおいて行われる。",
+    "pattern": "N＋において＋V",
+    "translation": "Lễ tốt nghiệp sẽ được tổ chức tại hội trường ○○.",
+    "explanation": "Cụm từ bổ nghĩa cho động từ 「行われる」 (được tổ chức tại đâu) nên giữ nguyên dạng 「おいて」."
+  },
+  {
+    "id": 5048,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 23,
+    "question": "長引く不況で、国民の政府に（　　　）不満が高まっている。",
+    "hint_word": "対して",
+    "answer": "対する",
+    "choices": [
+      "対する",
+      "対して",
+      "対し",
+      "対した"
+    ],
+    "completed_sentence": "長引く不況で、国民の政府に対する不満が高まっている。",
+    "pattern": "N＋に対する＋N",
+    "translation": "Do tình trạng suy thoái kéo dài, sự bất mãn của người dân đối với chính phủ đang ngày càng tăng cao.",
+    "explanation": "Phía sau là danh từ 「不満」 nên phải chia 「対して」 thành dạng bổ nghĩa cho danh từ là 「対する」."
+  },
+  {
+    "id": 5049,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 24,
+    "question": "明治時代に（　　　）学校教育について研究したい。",
+    "hint_word": "おいて",
+    "answer": "おける",
+    "choices": [
+      "おいて",
+      "おける",
+      "おいての",
+      "おいた"
+    ],
+    "completed_sentence": "明治時代における学校教育について研究したい。",
+    "pattern": "N＋における＋N",
+    "translation": "Tôi muốn nghiên cứu về nền giáo dục học đường trong thời kỳ Minh Trị.",
+    "explanation": "Phía sau là danh từ 「学校教育」 nên phải biến đổi 「において」 thành dạng bổ nghĩa cho danh từ 「における」."
+  },
+  {
+    "id": 5050,
+    "level": "N3",
+    "test_set": "まとめテスト 1 (Bài 1–38)",
+    "kind": "conjugation",
+    "q_num": 25,
+    "question": "今度の台風に（　　　）被害は1億円に上る。",
+    "hint_word": "よって",
+    "answer": "よる",
+    "choices": [
+      "よって",
+      "よった",
+      "よっては",
+      "よる"
+    ],
+    "completed_sentence": "今度の台風による被害は1億円に上る。",
+    "pattern": "N＋による＋N",
+    "translation": "Thiệt hại do cơn bão lần này gây ra lên tới 100 triệu yên.",
+    "explanation": "Phía sau là danh từ 「被害」 nên phải biến đổi 「によって」 thành dạng bổ nghĩa cho danh từ 「による」."
+  },
+  {
+    "id": 5051,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 1,
+    "question": "試験が近づく（　）つれて、だんだん心配になってきた。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "を",
+      "に",
+      "で",
+      "×"
+    ],
+    "completed_sentence": "試験が近づくにつれて、だんだん心配になってきた。",
+    "pattern": "～につれて",
+    "translation": "Càng đến gần kỳ thi, tôi lại càng trở nên lo lắng.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `Vる / N + につれて` diễn tả sự biến đổi song song (càng... càng...), luôn đi với trợ từ `に`."
+  },
+  {
+    "id": 5052,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 2,
+    "question": "あなたにとって仕事（　）は何でしょうか。",
+    "hint_word": "",
+    "answer": "と",
+    "choices": [
+      "に",
+      "で",
+      "と",
+      "を"
+    ],
+    "completed_sentence": "あなたにとって仕事とは何でしょうか。",
+    "pattern": "～とは",
+    "translation": "Đối với bạn, công việc là gì?",
+    "explanation": "💡 Vì sao chọn: Mẫu `N + とは` dùng để nêu định nghĩa hoặc hỏi bản chất, ý nghĩa của một khái niệm."
+  },
+  {
+    "id": 5053,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 3,
+    "question": "夜になっても電気がつかない。きっと、出かけている（　）違いない。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "に",
+      "と",
+      "の",
+      "×"
+    ],
+    "completed_sentence": "夜になっても電気がつかない。きっと、出かけているに違いない。",
+    "pattern": "～に違いない",
+    "translation": "Đã tối rồi mà đèn vẫn không bật. Chắc chắn là họ đang đi ra ngoài rồi.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu `～に違いない` biểu thị sự phán đoán chắc chắn cao, luôn dùng trợ từ `に`."
+  },
+  {
+    "id": 5054,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 4,
+    "question": "かさを持っていなかったので、ぬれて帰る（　）なかった。",
+    "hint_word": "",
+    "answer": "しか",
+    "choices": [
+      "まで",
+      "ほど",
+      "×",
+      "しか"
+    ],
+    "completed_sentence": "かさを持っていなかったので、ぬれて帰るしかなかった。",
+    "pattern": "～しかない",
+    "translation": "Vì không mang theo ô nên tôi đành phải dầm mưa đi về.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `Vる + しかない` mang nghĩa \"đành phải..., không còn cách nào khác ngoài...\", dùng trợ từ 2 chữ `しか` đi với `ない`."
+  },
+  {
+    "id": 5055,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 5,
+    "question": "おふろに入っている（　）最中に電話がかかってきた。",
+    "hint_word": "",
+    "answer": "×",
+    "choices": [
+      "の",
+      "×",
+      "に",
+      "で"
+    ],
+    "completed_sentence": "おふろに入っている最中に電話がかかってきた。",
+    "pattern": "～最中に",
+    "translation": "Đúng lúc tôi đang tắm thì có điện thoại gọi đến.",
+    "explanation": "💡 Vì sao chọn: Với danh từ dùng `N + の最中に`, nhưng với động từ đang diễn ra thì nối trực tiếp `Vている + 最中に`, không cần trợ từ (`×`)."
+  },
+  {
+    "id": 5056,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 6,
+    "question": "契約書をよく読んで（　）でなければ、サインをしてはいけない。",
+    "hint_word": "",
+    "answer": "から",
+    "choices": [
+      "から",
+      "まで",
+      "より",
+      "×"
+    ],
+    "completed_sentence": "契約書をよく読んでからでなければ、サインをしてはいけない。",
+    "pattern": "～てからでなければ…ない",
+    "translation": "Nếu không đọc kỹ hợp đồng trước thì không được ký tên.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `Vて + からでなければ…ない` diễn tả điều kiện tiên quyết (chỉ sau khi làm A rồi mới có thể/được làm B), dùng trợ từ `から`."
+  },
+  {
+    "id": 5057,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 7,
+    "question": "台風が近づく（　）したがって、風雨はますます強まるでしょう。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "と",
+      "を",
+      "に",
+      "で"
+    ],
+    "completed_sentence": "台風が近づくにしたがって、風雨はますます強まるでしょう。",
+    "pattern": "～にしたがって",
+    "translation": "Theo đà cơn bão tiến lại gần, mưa gió có lẽ sẽ ngày càng mạnh lên.",
+    "explanation": "💡 Vì sao chọn: Mẫu `Vる / N + にしたがって` (càng... càng..., theo sự biến đổi của...) luôn đi với trợ từ `に`."
+  },
+  {
+    "id": 5058,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 8,
+    "question": "このあたりは昔は海だった（　）いうことだ。",
+    "hint_word": "",
+    "answer": "と",
+    "choices": [
+      "に",
+      "の",
+      "×",
+      "と"
+    ],
+    "completed_sentence": "このあたりは昔は海だったということだ。",
+    "pattern": "～ということだ",
+    "translation": "Nghe nói vùng này ngày xưa từng là biển.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc truyền đạt thông tin nghe được `Thể thông thường + ということだ` luôn đi với trợ từ trích dẫn `と`."
+  },
+  {
+    "id": 5059,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 9,
+    "question": "8時に出れば間に合うから、そんなに急ぐこと（　）ありませんよ。",
+    "hint_word": "",
+    "answer": "は",
+    "choices": [
+      "が",
+      "は",
+      "を",
+      "に"
+    ],
+    "completed_sentence": "8時に出れば間に合うから、そんなに急ぐことはありませんよ。",
+    "pattern": "～ことはない",
+    "translation": "8 giờ xuất phát là kịp rồi nên bạn không cần phải vội như vậy đâu.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `Vる + ことはない` (không cần thiết phải...) sử dụng trợ từ `は`."
+  },
+  {
+    "id": 5060,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 10,
+    "question": "なっとうは、食べないこと（　）ないが、あまり好きではない。",
+    "hint_word": "",
+    "answer": "は",
+    "choices": [
+      "は",
+      "が",
+      "を",
+      "×"
+    ],
+    "completed_sentence": "なっとうは、食べないことはないが、あまり好きではない。",
+    "pattern": "～ないことはない",
+    "translation": "Natto thì không phải là tôi không ăn, nhưng tôi không thích lắm.",
+    "explanation": "💡 Vì sao chọn: Mẫu phủ định kép `～ないことはない` (không phải là không...) dùng trợ từ `は` để thừa nhận nhẹ một phần."
+  },
+  {
+    "id": 5061,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 11,
+    "question": "あんなまずい店、二度と行くもの（　）。",
+    "hint_word": "",
+    "answer": "か",
+    "choices": [
+      "ね",
+      "よ",
+      "か",
+      "×"
+    ],
+    "completed_sentence": "あんなまずい店、二度と行くものか。",
+    "pattern": "～ものか",
+    "translation": "Cái quán dở tệ như thế, đời nào tôi quay lại lần thứ hai!",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `Vる + ものか` biểu thị ý phủ định mạnh mẽ (tuyệt đối không bao giờ...), kết thúc bằng trợ từ `か`."
+  },
+  {
+    "id": 5062,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 12,
+    "question": "将来のことを考えれ（　）考える（　）不安になる。",
+    "hint_word": "",
+    "answer": "ば / ほど",
+    "choices": [
+      "と / ほど",
+      "ば / ほど",
+      "ば / くらい",
+      "たら / だけ"
+    ],
+    "completed_sentence": "将来のことを考えれば考えるほど不安になる。",
+    "pattern": "～ば～ほど",
+    "translation": "Càng nghĩ về tương lai thì tôi càng trở nên bất an.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu tăng tiến `Vば + Vる + ほど` (càng... càng...) gồm trợ từ `ば` ở vế trước và `ほど` ở vế sau."
+  },
+  {
+    "id": 5063,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 13,
+    "question": "ピストルの音（　）ともに選手たちは一斉にスタートした。",
+    "hint_word": "",
+    "answer": "と",
+    "choices": [
+      "に",
+      "を",
+      "で",
+      "と"
+    ],
+    "completed_sentence": "ピストルの音とともに選手たちは一斉にスタートした。",
+    "pattern": "～とともに",
+    "translation": "Cùng với tiếng súng hiệu, các vận động viên đồng loạt xuất phát.",
+    "explanation": "💡 Vì sao chọn: Mẫu `N + とともに` (đồng thời với..., cùng lúc với...) luôn đi với trợ từ `と`."
+  },
+  {
+    "id": 5064,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 14,
+    "question": "子どもはいろいろな経験（　）通して成長していく。",
+    "hint_word": "",
+    "answer": "を",
+    "choices": [
+      "を",
+      "に",
+      "で",
+      "から"
+    ],
+    "completed_sentence": "子どもはいろいろな経験を通して成長していく。",
+    "pattern": "～を通して",
+    "translation": "Trẻ em trưởng thành thông qua nhiều trải nghiệm khác nhau.",
+    "explanation": "💡 Vì sao chọn: Mẫu `N + を通して` (thông qua N làm phương tiện/cầu nối) dùng trợ từ `を`."
+  },
+  {
+    "id": 5065,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 15,
+    "question": "公共料金の値上げ（　）ともなって、物価が上昇した。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "を",
+      "と",
+      "に",
+      "で"
+    ],
+    "completed_sentence": "公共料金の値上げにともなって、物価が上昇した。",
+    "pattern": "～にともなって",
+    "translation": "Kéo theo việc tăng giá dịch vụ công cộng, vật giá cũng đã tăng lên.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `N + にともなって` diễn tả biến đổi kéo theo (cùng với sự thay đổi A thì B cũng thay đổi), đi với trợ từ `に`."
+  },
+  {
+    "id": 5066,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 16,
+    "question": "やると決めた（　）には最後までがんばりなさい。",
+    "hint_word": "",
+    "answer": "から",
+    "choices": [
+      "より",
+      "から",
+      "まで",
+      "ほど"
+    ],
+    "completed_sentence": "やると決めたからには最後までがんばりなさい。",
+    "pattern": "～からには",
+    "translation": "Một khi đã quyết định làm thì hãy cố gắng đến cùng.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `Thể thông thường + からには` (một khi đã... thì đương nhiên phải...) dùng trợ từ `から` trước `には`."
+  },
+  {
+    "id": 5067,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 17,
+    "question": "くもり（　）がちの天気が続いて、洗濯物がかわかない。",
+    "hint_word": "",
+    "answer": "×",
+    "choices": [
+      "に",
+      "の",
+      "が",
+      "×"
+    ],
+    "completed_sentence": "くもりがちの天気が続いて、洗濯物がかわかない。",
+    "pattern": "～がち",
+    "translation": "Thời tiết hay âm u kéo dài mãi nên quần áo giặt không khô nổi.",
+    "explanation": "💡 Vì sao chọn: Hậu tố `がち` (hay bị..., có xu hướng...) gắn trực tiếp vào danh từ hoặc `Vます`, không cần trợ từ (`×`)."
+  },
+  {
+    "id": 5068,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 18,
+    "question": "留学するなら、言葉（　）もとより、文化や習慣（　）学んでほしい。",
+    "hint_word": "",
+    "answer": "は / も",
+    "choices": [
+      "が / も",
+      "は / を",
+      "は / も",
+      "も / は"
+    ],
+    "completed_sentence": "留学するなら、言葉はもとより、文化や習慣も学んでほしい。",
+    "pattern": "～はもとより～も",
+    "translation": "Nếu đi du học thì ngôn ngữ là đương nhiên rồi, tôi mong bạn học cả văn hóa và phong tục tập quán nữa.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc cố định `AはもとよりBも` (A thì khỏi phải nói, đến cả B cũng...)."
+  },
+  {
+    "id": 5069,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 19,
+    "question": "この工場ではおもにアメリカ（　）向けの車を作っている。",
+    "hint_word": "",
+    "answer": "×",
+    "choices": [
+      "×",
+      "の",
+      "に",
+      "へ"
+    ],
+    "completed_sentence": "この工場ではおもにアメリカ向けの車を作っている。",
+    "pattern": "～向け",
+    "translation": "Nhà máy này chủ yếu sản xuất ô tô dành cho thị trường Mỹ.",
+    "explanation": "💡 Vì sao chọn: Hậu tố `向け` (hướng tới, dành riêng cho đối tượng N) gắn trực tiếp sau danh từ (`アメリカ向け`), không cần trợ từ (`×`)."
+  },
+  {
+    "id": 5070,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 20,
+    "question": "京都には四季（　）通じて多くの観光客が訪れる。",
+    "hint_word": "",
+    "answer": "を",
+    "choices": [
+      "に",
+      "で",
+      "を",
+      "×"
+    ],
+    "completed_sentence": "京都には四季を通じて多くの観光客が訪れる。",
+    "pattern": "～を通じて",
+    "translation": "Suốt cả bốn mùa, có rất nhiều khách du lịch đến thăm Kyoto.",
+    "explanation": "💡 Vì sao chọn: Mẫu `N (thời gian) + を通じて` (xuyên suốt cả khoảng thời gian N) đi với trợ từ `を`."
+  },
+  {
+    "id": 5071,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 21,
+    "question": "このところ忙しくて寝不足（　）ぎみだ。",
+    "hint_word": "",
+    "answer": "×",
+    "choices": [
+      "の",
+      "×",
+      "に",
+      "が"
+    ],
+    "completed_sentence": "このところ忙しくて寝不足ぎみだ。",
+    "pattern": "～ぎみ",
+    "translation": "Dạo gần đây bận rộn quá nên tôi hơi bị thiếu ngủ.",
+    "explanation": "💡 Vì sao chọn: Hậu tố `ぎみ` (hơi có cảm giác/dấu hiệu...) gắn trực tiếp sau danh từ hoặc `Vます` (`寝不足ぎみ`), không cần trợ từ (`×`)."
+  },
+  {
+    "id": 5072,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 22,
+    "question": "用事で都心へ出たついで（　）美術館をのぞいてみた。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "で",
+      "を",
+      "×",
+      "に"
+    ],
+    "completed_sentence": "用事で都心へ出たついでに美術館をのぞいてみた。",
+    "pattern": "～ついでに",
+    "translation": "Nhân tiện có việc ra trung tâm thành phố, tôi đã ghé vào xem thử bảo tàng mỹ thuật.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `Vた / Vる / Nの + ついでに` (nhân tiện làm A thì làm luôn B) luôn đi với trợ từ `に`."
+  },
+  {
+    "id": 5073,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 23,
+    "question": "あなた（　）ほかに、こんなことを頼める人はいません。",
+    "hint_word": "",
+    "answer": "の",
+    "choices": [
+      "の",
+      "に",
+      "を",
+      "×"
+    ],
+    "completed_sentence": "あなたのほかに、こんなことを頼める人はいません。",
+    "pattern": "～のほかに",
+    "translation": "Ngoài bạn ra thì không có ai để tôi có thể nhờ chuyện như thế này cả.",
+    "explanation": "💡 Vì sao chọn: Danh từ đi trước `ほかに` cần có trợ từ sở hữu/nối danh từ `の` (`N + のほかに`: ngoài N ra)."
+  },
+  {
+    "id": 5074,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 24,
+    "question": "彼女は子ども好きだから、幼稚園の先生（　）向いていると思う。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "を",
+      "で",
+      "に",
+      "×"
+    ],
+    "completed_sentence": "彼女は子ども好きだから、幼稚園の先生に向いていると思う。",
+    "pattern": "～に向いている",
+    "translation": "Cô ấy thích trẻ con nên tôi nghĩ cô ấy hợp làm giáo viên mẫu giáo.",
+    "explanation": "💡 Vì sao chọn: Động từ `向いている` (phù hợp với...) đi với trợ từ `に` (`N + に向いている`)."
+  },
+  {
+    "id": 5075,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "particle",
+    "q_num": 25,
+    "question": "この仕事は危険（　）伴う。",
+    "hint_word": "",
+    "answer": "を",
+    "choices": [
+      "に",
+      "を",
+      "と",
+      "が"
+    ],
+    "completed_sentence": "この仕事は危険を伴う。",
+    "pattern": "～を伴う",
+    "translation": "Công việc này đi kèm với sự nguy hiểm.",
+    "explanation": "💡 Vì sao chọn: Khi diễn tả \"A đi kèm với (tân ngữ) B\", động từ `伴う` dùng trợ từ `を` (`危険を伴う`)."
+  },
+  {
+    "id": 5076,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 1,
+    "question": "鈴木さんがまだ来ない。遅れるような人ではないから、きっと何か＿＿＿＿にちがいない。",
+    "hint_word": "ある",
+    "answer": "あった",
+    "choices": [
+      "あって",
+      "あった",
+      "あり",
+      "あろう"
+    ],
+    "completed_sentence": "鈴木さんがまだ来ない。遅れるような人ではないから、きっと何かあったにちがいない。",
+    "pattern": "～に違いない",
+    "translation": "Anh Suzuki vẫn chưa tới. Anh ấy không phải người hay đi trễ nên chắc chắn đã có chuyện gì đó xảy ra rồi.",
+    "explanation": "💡 Vì sao chọn: `～にちがいない` nối với thể thông thường; theo ngữ cảnh anh Suzuki đã trễ nên dùng quá khứ `あった` (đã xảy ra chuyện gì đó)."
+  },
+  {
+    "id": 5077,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 2,
+    "question": "ボタンを＿＿＿＿とたんに画面の文字が消えてしまった。",
+    "hint_word": "押す",
+    "answer": "押した",
+    "choices": [
+      "押す",
+      "押して",
+      "押した",
+      "押せば"
+    ],
+    "completed_sentence": "ボタンを押したとたんに画面の文字が消えてしまった。",
+    "pattern": "～たとたんに",
+    "translation": "Vừa mới ấn nút một cái là chữ trên màn hình biến mất tiêu.",
+    "explanation": "💡 Vì sao chọn: Mẫu `Vた + とたんに` (vừa mới làm A xong thì lập tức xảy ra B) bắt buộc dùng thể quá khứ `Vた` → `押した`."
+  },
+  {
+    "id": 5078,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 3,
+    "question": "試験が＿＿＿＿につれて、だんだん心配になってきた。",
+    "hint_word": "近づく",
+    "answer": "近づく",
+    "choices": [
+      "近づく",
+      "近づいた",
+      "近づいて",
+      "近づき"
+    ],
+    "completed_sentence": "試験が近づくにつれて、だんだん心配になってきた。",
+    "pattern": "～につれて",
+    "translation": "Càng đến gần kỳ thi, tôi lại càng trở nên lo lắng.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `Vる + につれて` nối với động từ ở thể từ điển (`近づく`)."
+  },
+  {
+    "id": 5079,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 4,
+    "question": "その件については、今＿＿＿＿最中だ。",
+    "hint_word": "話し合う",
+    "answer": "話し合っている",
+    "choices": [
+      "話し合う",
+      "話し合った",
+      "話し合い",
+      "話し合っている"
+    ],
+    "completed_sentence": "その件については、今話し合っている最中だ。",
+    "pattern": "～最中だ",
+    "translation": "Về vấn đề đó, hiện giờ chúng tôi đang trong lúc thảo luận.",
+    "explanation": "💡 Vì sao chọn: `～最中だ` (đang giữa chừng làm gì) đi với động từ chia ở thể tiếp diễn `Vている` → `話し合っている`."
+  },
+  {
+    "id": 5080,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 5,
+    "question": "実物を＿＿＿＿からでないと、買うかどうか決められない。",
+    "hint_word": "見る",
+    "answer": "見て",
+    "choices": [
+      "見る",
+      "見て",
+      "見た",
+      "見ない"
+    ],
+    "completed_sentence": "実物を見てからでないと、買うかどうか決められない。",
+    "pattern": "～てからでないと…ない",
+    "translation": "Nếu chưa xem tận mắt đồ thật thì tôi không thể quyết định có mua hay không.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `Vて + からでないと…ない` luôn nối với thể `て` → `見て`."
+  },
+  {
+    "id": 5081,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 6,
+    "question": "ごみは＿＿＿＿一方だ。",
+    "hint_word": "ふえる",
+    "answer": "ふえる",
+    "choices": [
+      "ふえて",
+      "ふえた",
+      "ふえる",
+      "ふえ"
+    ],
+    "completed_sentence": "ごみはふえる一方だ。",
+    "pattern": "～一方だ",
+    "translation": "Rác thải ngày càng tăng lên không ngừng.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `Vる + 一方だ` (ngày càng... theo một chiều) nối với thể từ điển → `ふえる`."
+  },
+  {
+    "id": 5082,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 7,
+    "question": "よい成績を取るためには、いっしょうけんめい勉強＿＿＿＿しかない。",
+    "hint_word": "する",
+    "answer": "する",
+    "choices": [
+      "する",
+      "して",
+      "した",
+      "しない"
+    ],
+    "completed_sentence": "よい成績を取るためには、いっしょうけんめい勉強するしかない。",
+    "pattern": "～しかない",
+    "translation": "Để đạt được thành tích tốt thì không còn cách nào khác ngoài việc học hành chăm chỉ.",
+    "explanation": "💡 Vì sao chọn: Mẫu `Vる + しかない` (chỉ còn cách...) nối với động từ thể từ điển → `する`."
+  },
+  {
+    "id": 5083,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 8,
+    "question": "この薬を＿＿＿＿以来、体の調子がとてもいいんです。",
+    "hint_word": "飲みはじめる",
+    "answer": "飲みはじめて",
+    "choices": [
+      "飲みはじめる",
+      "飲みはじめた",
+      "飲みはじめ",
+      "飲みはじめて"
+    ],
+    "completed_sentence": "この薬を飲みはじめて以来、体の調子がとてもいいんです。",
+    "pattern": "～て以来",
+    "translation": "Từ sau khi bắt đầu uống loại thuốc này, tình trạng cơ thể tôi rất tốt.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `Vて + 以来` (kể từ sau khi làm V đến nay) yêu cầu động từ chia sang thể `て` → `飲みはじめて`."
+  },
+  {
+    "id": 5084,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 9,
+    "question": "北半球では、北へ＿＿＿＿にしたがって寒くなる。",
+    "hint_word": "行く",
+    "answer": "行く",
+    "choices": [
+      "行った",
+      "行く",
+      "行って",
+      "行けば"
+    ],
+    "completed_sentence": "北半球では、北へ行くにしたがって寒くなる。",
+    "pattern": "～にしたがって",
+    "translation": "Ở Bắc bán cầu, càng đi về phía bắc thì trời càng lạnh.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `Vる + にしたがって` đi với động từ thể từ điển → `行く`."
+  },
+  {
+    "id": 5085,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 10,
+    "question": "まだ時間はあるから、＿＿＿＿ことはありません。",
+    "hint_word": "急ぐ",
+    "answer": "急ぐ",
+    "choices": [
+      "急いだ",
+      "急いで",
+      "急ぐ",
+      "急がない"
+    ],
+    "completed_sentence": "まだ時間はあるから、急ぐことはありません。",
+    "pattern": "～ことはない",
+    "translation": "Vẫn còn thời gian nên không cần phải vội đâu.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `Vる + ことはない` (không cần thiết phải...) nối với thể từ điển → `急ぐ`."
+  },
+  {
+    "id": 5086,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 11,
+    "question": "「このテレビ、修理＿＿＿＿ことはないですが、新しいのを買ったほうが安いですよ」",
+    "hint_word": "できる",
+    "answer": "できない",
+    "choices": [
+      "できない",
+      "できる",
+      "できた",
+      "できて"
+    ],
+    "completed_sentence": "「このテレビ、修理できないことはないですが、新しいのを買ったほうが安いですよ」",
+    "pattern": "～ないことはない",
+    "translation": "\"Chiếc TV này không phải là không sửa được, nhưng mua cái mới thì rẻ hơn đấy ạ.\"",
+    "explanation": "💡 Vì sao chọn: Mẫu phủ định kép `Vない + ことはない` (không phải là không thể...) yêu cầu chia động từ sang thể `ない` → `できない`."
+  },
+  {
+    "id": 5087,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 12,
+    "question": "＿＿＿＿ものか！　今度は絶対勝つぞ！",
+    "hint_word": "負ける",
+    "answer": "負ける",
+    "choices": [
+      "負けた",
+      "負けて",
+      "負けない",
+      "負ける"
+    ],
+    "completed_sentence": "負けるものか！　今度は絶対勝つぞ！",
+    "pattern": "～ものか",
+    "translation": "Đời nào chịu thua! Lần này nhất định phải thắng!",
+    "explanation": "💡 Vì sao chọn: Mẫu `Vる + ものか` (đời nào lại...) dùng thể từ điển → `負ける`."
+  },
+  {
+    "id": 5088,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 13,
+    "question": "「何で食べないの？」「だって、＿＿＿＿んだもん」",
+    "hint_word": "きらい",
+    "answer": "きらいな",
+    "choices": [
+      "きらい",
+      "きらいな",
+      "きらいだ",
+      "きらいの"
+    ],
+    "completed_sentence": "「何で食べないの？」「だって、きらいなんだもん」",
+    "pattern": "～もん（もの）",
+    "translation": "\"Sao con không ăn thế?\" \"Tại vì con ghét món đó mà!\"",
+    "explanation": "💡 Vì sao chọn: `きらい` là tính từ đuôi な, khi đứng trước `んだもん` phải thêm `な` → `きらいな`."
+  },
+  {
+    "id": 5089,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 14,
+    "question": "＿＿＿＿ところ、意外な事実がわかった。",
+    "hint_word": "調べてみる",
+    "answer": "調べてみた",
+    "choices": [
+      "調べてみる",
+      "調べてみて",
+      "調べてみた",
+      "調べてみれば"
+    ],
+    "completed_sentence": "調べてみたところ、意外な事実がわかった。",
+    "pattern": "～たところ",
+    "translation": "Khi tôi thử điều tra xem sao thì phát hiện ra một sự thật bất ngờ.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `Vた + ところ` diễn tả sau khi thực hiện V thì nhận được kết quả/phát hiện bất ngờ → chia sang thể `た`: `調べてみた`."
+  },
+  {
+    "id": 5090,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 15,
+    "question": "家を＿＿＿＿としたところに電話がかかってきた。",
+    "hint_word": "出る",
+    "answer": "出よう",
+    "choices": [
+      "出よう",
+      "出る",
+      "出た",
+      "出て"
+    ],
+    "completed_sentence": "家を出ようとしたところに電話がかかってきた。",
+    "pattern": "～としたところに",
+    "translation": "Đúng lúc tôi vừa định bước ra khỏi nhà thì có điện thoại gọi đến.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `V(thể ý chí) + とする` (định làm gì) dùng thể ý chí của `出る` là `出よう`."
+  },
+  {
+    "id": 5091,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 16,
+    "question": "もう少しで家にさいふを＿＿＿＿ところだった。",
+    "hint_word": "忘れる",
+    "answer": "忘れる",
+    "choices": [
+      "忘れた",
+      "忘れて",
+      "忘れ",
+      "忘れる"
+    ],
+    "completed_sentence": "もう少しで家にさいふを忘れるところだった。",
+    "pattern": "～ところだった",
+    "translation": "Suýt chút nữa thì tôi để quên ví ở nhà rồi.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `もう少しで + Vる + ところだった` (suýt chút nữa thì đã...) đi với động từ thể từ điển → `忘れる`."
+  },
+  {
+    "id": 5092,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 17,
+    "question": "返事は＿＿＿＿ば＿＿＿＿ほどいいです。",
+    "hint_word": "早い／早い",
+    "answer": "早けれ / 早い",
+    "choices": [
+      "早い / 早い",
+      "早けれ / 早い",
+      "早け / 早い",
+      "早けれ / 早くて"
+    ],
+    "completed_sentence": "返事は早ければ早いほどいいです。",
+    "pattern": "～ば～ほど",
+    "translation": "Câu trả lời càng sớm thì càng tốt.",
+    "explanation": "💡 Vì sao chọn: Với tính từ đuôi い, cấu trúc `～ば～ほど` chia thành `い → ければ` ở vế đầu và giữ nguyên thể từ điển trước `ほど` → `早けれ / 早い`."
+  },
+  {
+    "id": 5093,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 18,
+    "question": "行くと＿＿＿＿からには、その約束は守らなければならない。",
+    "hint_word": "言う",
+    "answer": "言った",
+    "choices": [
+      "言う",
+      "言って",
+      "言った",
+      "言えば"
+    ],
+    "completed_sentence": "行くと言ったからには、その約束は守らなければならない。",
+    "pattern": "～からには",
+    "translation": "Một khi đã nói là sẽ đi thì phải giữ lời hứa đó.",
+    "explanation": "💡 Vì sao chọn: `～からには` nối với thể thông thường; hành động \"đã nói\" xảy ra trước đó nên chia ở quá khứ `言った`."
+  },
+  {
+    "id": 5094,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 19,
+    "question": "夫は＿＿＿＿顔で帰ってきた。",
+    "hint_word": "疲れる＋切る",
+    "answer": "疲れ切った",
+    "choices": [
+      "疲れ切る",
+      "疲れ切って",
+      "疲れる切った",
+      "疲れ切った"
+    ],
+    "completed_sentence": "夫は疲れ切った顔で帰ってきた。",
+    "pattern": "～切る",
+    "translation": "Chồng tôi trở về nhà với khuôn mặt mệt lử.",
+    "explanation": "💡 Vì sao chọn: `Vます + 切る` → `疲れ切る` (mệt kiệt sức). Để bổ nghĩa cho danh từ `顔` chỉ trạng thái đã hoàn toàn kiệt sức, chia về thể `た` → `疲れ切った`."
+  },
+  {
+    "id": 5095,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 20,
+    "question": "この時計はちょっと＿＿＿＿ぎみだ。",
+    "hint_word": "遅れる",
+    "answer": "遅れ",
+    "choices": [
+      "遅れ",
+      "遅れる",
+      "遅れた",
+      "遅れて"
+    ],
+    "completed_sentence": "この時計はちょっと遅れぎみだ。",
+    "pattern": "～ぎみ",
+    "translation": "Chiếc đồng hồ này có vẻ hơi chạy chậm một chút.",
+    "explanation": "💡 Vì sao chọn: Mẫu `Vます(bỏ ます) + ぎみだ` nên động từ `遅れる` bỏ `る` thành `遅れ` (`遅れぎみだ`)."
+  },
+  {
+    "id": 5096,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 21,
+    "question": "「また遊んでたのね」「＿＿＿＿なんかいないよ」",
+    "hint_word": "遊ぶ",
+    "answer": "遊んで",
+    "choices": [
+      "遊ぶ",
+      "遊んで",
+      "遊んだ",
+      "遊び"
+    ],
+    "completed_sentence": "「また遊んでたのね」「遊んでなんかいないよ」",
+    "pattern": "～なんか",
+    "translation": "\"Lại mải chơi nữa rồi hả?\" \"Con có chơi đâu nào!\"",
+    "explanation": "💡 Vì sao chọn: Chèn `なんか` vào giữa `Vて + いる` để phủ định mạnh (từ `遊んでいない` → `遊んでなんかいない`), nên động từ chia thể `て` là `遊んで`."
+  },
+  {
+    "id": 5097,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 22,
+    "question": "私は子どものころから＿＿＿＿っぽい性格だった。",
+    "hint_word": "あきる",
+    "answer": "あき",
+    "choices": [
+      "あきる",
+      "あきた",
+      "あき",
+      "あきて"
+    ],
+    "completed_sentence": "私は子どものころからあきっぽい性格だった。",
+    "pattern": "～っぽい",
+    "translation": "Từ hồi nhỏ tôi đã có tính cách cả thèm chóng chán rồi.",
+    "explanation": "💡 Vì sao chọn: `Vます(bỏ ます) + っぽい` biểu thị tính chất dễ bị/thường có xu hướng → `あきる` chuyển thành `あき` (`あきっぽい`)."
+  },
+  {
+    "id": 5098,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 23,
+    "question": "山頂に＿＿＿＿にともなって、空気が薄くなってきた。",
+    "hint_word": "近づく",
+    "answer": "近づく",
+    "choices": [
+      "近づいて",
+      "近づいた",
+      "近づき",
+      "近づく"
+    ],
+    "completed_sentence": "山頂に近づくにともなって、空気が薄くなってきた。",
+    "pattern": "～にともなって",
+    "translation": "Càng tiến gần lên đỉnh núi, không khí càng trở nên loãng hơn.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc `Vる + にともなって` nối với động từ ở thể từ điển → `近づく`."
+  },
+  {
+    "id": 5099,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 24,
+    "question": "この素材は＿＿＿＿とともに色がきれいなことが特長です。",
+    "hint_word": "じょうぶ",
+    "answer": "じょうぶである",
+    "choices": [
+      "じょうぶである",
+      "じょうぶな",
+      "じょうぶだ",
+      "じょうぶの"
+    ],
+    "completed_sentence": "この素材はじょうぶであるとともに色がきれいなことが特長です。",
+    "pattern": "～とともに",
+    "translation": "Chất liệu này có đặc trưng là vừa bền chắc vừa có màu sắc đẹp.",
+    "explanation": "💡 Vì sao chọn: Khi diễn tả đồng thời hai tính chất song song với tính từ đuôi な, `～とともに` nối theo dạng `Tính từ な + である + とともに` → `じょうぶである`."
+  },
+  {
+    "id": 5100,
+    "level": "N3",
+    "test_set": "まとめテスト 2 (Bài 39–75)",
+    "kind": "conjugation",
+    "q_num": 25,
+    "question": "＿＿＿＿彼女にプロポーズした。",
+    "hint_word": "思い切る",
+    "answer": "思い切って",
+    "choices": [
+      "思い切る",
+      "思い切った",
+      "思い切って",
+      "思い切り"
+    ],
+    "completed_sentence": "思い切って彼女にプロポーズした。",
+    "pattern": "思い切って",
+    "translation": "Tôi đã lấy hết can đảm cầu hôn cô ấy.",
+    "explanation": "💡 Vì sao chọn: Phó từ cố định `思い切って` (lấy hết can đảm, quyết tâm dứt khoát làm gì) là dạng chia thể `て` của `思い切る`."
+  },
+  {
+    "id": 5101,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 1,
+    "question": "相手はプロなんだから、強い（　）決まっている。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "を",
+      "に",
+      "と",
+      "×"
+    ],
+    "completed_sentence": "相手はプロなんだから、強いに決まっている。",
+    "pattern": "～に決まっている",
+    "translation": "Vì đối thủ là dân chuyên nghiệp nên chắc chắn là mạnh rồi.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「～に決まっている」 diễn tả sự khẳng định chắc chắn theo suy luận chủ quan của người nói ('chắc chắn là...'). Trợ từ cố định đi trước 決まっている là 「に」."
+  },
+  {
+    "id": 5102,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 2,
+    "question": "「きょうの打ち合わせは何時からだっ（　）」",
+    "hint_word": "",
+    "answer": "け",
+    "choices": [
+      "か",
+      "ね",
+      "け",
+      "よ"
+    ],
+    "completed_sentence": "「きょうの打ち合わせは何時からだっけ」",
+    "pattern": "～っけ",
+    "translation": "\"Cuộc họp hôm nay bắt đầu từ mấy giờ nhỉ?\"",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「～っけ」 (thể quá khứ だっ＋け) dùng để hỏi xác nhận lại điều mình đã từng biết nhưng nhất thời quên mất ('...nhỉ?')."
+  },
+  {
+    "id": 5103,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 3,
+    "question": "とても悲しそうだったので、なぐさめよう（　）なかった。",
+    "hint_word": "",
+    "answer": "が",
+    "choices": [
+      "が",
+      "に",
+      "を",
+      "では"
+    ],
+    "completed_sentence": "とても悲しそうだったので、なぐさめようがなかった。",
+    "pattern": "～ようがない",
+    "translation": "Vì trông người đó buồn quá nên tôi chẳng biết an ủi thế nào cả.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「V-ます＋ようがない」 mang nghĩa 'không có cách nào để làm V được'. Trợ từ đi giữa よう và ない là 「が」."
+  },
+  {
+    "id": 5104,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 4,
+    "question": "あのまじめな佐藤さんがそんな悪いことをするはず（　）ない。",
+    "hint_word": "",
+    "answer": "が",
+    "choices": [
+      "に",
+      "では",
+      "には",
+      "が"
+    ],
+    "completed_sentence": "あのまじめな佐藤さんがそんな悪いことをするはずがない。",
+    "pattern": "～はずがない",
+    "translation": "Anh Sato nghiêm túc như thế không đời nào lại làm chuyện xấu như vậy được.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「～はずがない」 phủ định mạnh mẽ dựa trên căn cứ rõ ràng ('không thể nào / không đời nào có chuyện...'). Trợ từ đi kèm là 「が」."
+  },
+  {
+    "id": 5105,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 5,
+    "question": "日本へ来れば、日本語なんかすぐに話せるようになると思っていた。こんなはず（　）なかった。",
+    "hint_word": "",
+    "answer": "では",
+    "choices": [
+      "が",
+      "では",
+      "には",
+      "とは"
+    ],
+    "completed_sentence": "日本へ来れば、日本語なんかすぐに話せるようになると思っていた。こんなはずではなかった。",
+    "pattern": "～はずではない",
+    "translation": "Tôi cứ tưởng sang Nhật là sẽ nói được tiếng Nhật ngay. Lẽ ra không phải như thế này.",
+    "explanation": "💡 Vì sao chọn: Cụm 「こんなはずではなかった」 diễn tả sự hụt hẫng khi thực tế khác hẳn với dự tính ban đầu ('lẽ ra không phải thế này'). Điền 「では」 (2 chữ)."
+  },
+  {
+    "id": 5106,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 6,
+    "question": "外国語は必修だから、取らないわけ（　）いかない。",
+    "hint_word": "",
+    "answer": "には",
+    "choices": [
+      "が",
+      "では",
+      "には",
+      "とは"
+    ],
+    "completed_sentence": "外国語は必修だから、取らないわけにはいかない。",
+    "pattern": "～ないわけにはいかない",
+    "translation": "Vì ngoại ngữ là môn bắt buộc nên không thể không đăng ký học được.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「～ないわけにはいかない」 diễn tả việc buộc phải làm do hoàn cảnh hoặc quy định ('không thể không làm'). Trợ từ cố định là 「には」."
+  },
+  {
+    "id": 5107,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 7,
+    "question": "日本人が皆、日本文化にくわしいわけ（　）ない。",
+    "hint_word": "",
+    "answer": "では",
+    "choices": [
+      "では",
+      "が",
+      "には",
+      "とは"
+    ],
+    "completed_sentence": "日本人が皆、日本文化にくわしいわけではない。",
+    "pattern": "～わけではない",
+    "translation": "Không phải tất cả người Nhật đều am hiểu về văn hóa Nhật Bản.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「～わけではない」 dùng để phủ định một phần (đặc biệt hay đi với 皆 / すべて), mang nghĩa 'không hẳn là / không phải cứ... là...'. Điền 「では」."
+  },
+  {
+    "id": 5108,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 8,
+    "question": "バター（　）かわり（　）マーガリンを使ってケーキを焼いた。",
+    "hint_word": "",
+    "answer": "の / に",
+    "choices": [
+      "を / に",
+      "の / で",
+      "の / に",
+      "に / を"
+    ],
+    "completed_sentence": "バターのかわりにマーガリンを使ってケーキを焼いた。",
+    "pattern": "～のかわりに",
+    "translation": "Tôi đã dùng bơ thực vật thay cho bơ để nướng bánh ngọt.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「Nのかわりに」 mang nghĩa 'thay cho N'. Danh từ バター nối với かわり bằng 「の」, và sau かわり là 「に」."
+  },
+  {
+    "id": 5109,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 9,
+    "question": "今年（　）検定試験に合格したい。（×は）",
+    "hint_word": "",
+    "answer": "こそ",
+    "choices": [
+      "さえ",
+      "だけ",
+      "ばかり",
+      "こそ"
+    ],
+    "completed_sentence": "今年こそ検定試験に合格したい。",
+    "pattern": "～こそ",
+    "translation": "Chính năm nay nhất định tôi muốn thi đỗ kỳ thi năng lực.",
+    "explanation": "💡 Vì sao chọn: Trợ từ nhấn mạnh 「～こそ」 thể hiện quyết tâm mạnh mẽ ('chính năm nay / nhất định lần này'). Đề bài loại trừ 「は」 nên 「こそ」 là đáp án chuẩn xác."
+  },
+  {
+    "id": 5110,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 10,
+    "question": "この映画は実際にあった事件（　）基づいて作られた。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "を",
+      "に",
+      "で",
+      "と"
+    ],
+    "completed_sentence": "この映画は実際にあった事件に基づいて作られた。",
+    "pattern": "～に基づいて",
+    "translation": "Bộ phim này được làm dựa trên một vụ việc có thật.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「Nに基づいて」 ('dựa trên / căn cứ vào N') luôn đi với trợ từ 「に」 (khác với ～をもとに dùng 「を」)."
+  },
+  {
+    "id": 5111,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 11,
+    "question": "応募者数は当初の見込み（　）反し、非常に多かった。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "に",
+      "を",
+      "と",
+      "へ"
+    ],
+    "completed_sentence": "応募者数は当初の見込みに反し、非常に多かった。",
+    "pattern": "～に反し（て）",
+    "translation": "Trái với dự tính ban đầu, số lượng người ứng tuyển rất đông.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「Nに反し（て）」 mang nghĩa 'trái ngược với N (dự đoán, kỳ vọng...)'. Trợ từ đi trước 反し luôn là 「に」."
+  },
+  {
+    "id": 5112,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 12,
+    "question": "こんなに難しい問題が、小学生にできるわけ（　）ない。",
+    "hint_word": "",
+    "answer": "が",
+    "choices": [
+      "では",
+      "には",
+      "が",
+      "とは"
+    ],
+    "completed_sentence": "こんなに難しい問題が、小学生にできるわけがない。",
+    "pattern": "～わけがない",
+    "translation": "Bài toán khó thế này thì học sinh tiểu học không đời nào làm được.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「～わけがない」 diễn tả sự phủ định hoàn toàn theo lẽ thường ('không đời nào / làm sao có chuyện...'). Trợ từ cần điền là 「が」."
+  },
+  {
+    "id": 5113,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 13,
+    "question": "試験の結果（　）もと（　）合否が決められる。",
+    "hint_word": "",
+    "answer": "を / に",
+    "choices": [
+      "に / で",
+      "の / に",
+      "を / で",
+      "を / に"
+    ],
+    "completed_sentence": "試験の結果をもとに合否が決められる。",
+    "pattern": "～をもとに",
+    "translation": "Kết quả đỗ trượt được quyết định dựa trên kết quả bài thi.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「Nをもとに（して）」 mang nghĩa 'lấy N làm cơ sở / dựa trên N'. Cấu trúc cố định dùng cặp trợ từ 「を」 và 「に」."
+  },
+  {
+    "id": 5114,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 14,
+    "question": "寒い（　）といって、家にばかりいるのは良くない。",
+    "hint_word": "",
+    "answer": "から",
+    "choices": [
+      "から",
+      "ので",
+      "のに",
+      "ほど"
+    ],
+    "completed_sentence": "寒いからといって、家にばかりいるのは良くない。",
+    "pattern": "～からといって",
+    "translation": "Không phải cứ lấy cớ trời lạnh mà suốt ngày ở lì trong nhà là tốt đâu.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「～からといって」 ('không phải cứ vì... mà...') biểu thị lý do không đủ để dẫn đến hành động hay kết luận ở vế sau. Điền 「から」."
+  },
+  {
+    "id": 5115,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 15,
+    "question": "あのレストランは値段（　）わり（　）おいしくて量も多い。",
+    "hint_word": "",
+    "answer": "の / に",
+    "choices": [
+      "の / に",
+      "を / に",
+      "の / で",
+      "に / は"
+    ],
+    "completed_sentence": "あのレストランは値段のわりにおいしくて量も多い。",
+    "pattern": "～のわりに",
+    "translation": "Nhà hàng đó ngon và nhiều đồ ăn hơn so với mức giá.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「Nのわりに（は）」 mang nghĩa 'tuy... nhưng lại... (vượt ngoài dự đoán so với tiêu chuẩn N)'. Danh từ 値段 đi với 「の」 và sau わり là 「に」."
+  },
+  {
+    "id": 5116,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 16,
+    "question": "入院中の母（　）代わって姉が家事をしている。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "を",
+      "の",
+      "に",
+      "と"
+    ],
+    "completed_sentence": "入院中の母に代わって姉が家事をしている。",
+    "pattern": "～に代わって",
+    "translation": "Chị gái tôi đang làm việc nhà thay cho mẹ đang nằm viện.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「Nに代わって」 ('thay mặt cho / thay thế vị trí của N') luôn đi với trợ từ 「に」."
+  },
+  {
+    "id": 5117,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 17,
+    "question": "お父様が入院なさった（　）。おかげんはいかがですか。",
+    "hint_word": "",
+    "answer": "とか",
+    "choices": [
+      "こそ",
+      "とか",
+      "さえ",
+      "だけ"
+    ],
+    "completed_sentence": "お父様が入院なさったとか。おかげんはいかがですか。",
+    "pattern": "～とか",
+    "translation": "Nghe nói bố anh/chị nhập viện ạ. Sức khỏe của bác thế nào rồi ạ?",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「～とか」 đứng cuối câu diễn tả thông tin nghe truyền lại chưa chắc chắn hoàn toàn ('nghe nói là...'). Dùng rất tự nhiên khi hỏi thăm lịch sự."
+  },
+  {
+    "id": 5118,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 18,
+    "question": "食べたい（　）食べていいですよ。",
+    "hint_word": "",
+    "answer": "だけ",
+    "choices": [
+      "こそ",
+      "さえ",
+      "とか",
+      "だけ"
+    ],
+    "completed_sentence": "食べたいだけ食べていいですよ。",
+    "pattern": "～だけ",
+    "translation": "Bạn cứ ăn thỏa thích bao nhiêu tùy muốn nhé.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「～だけ」 đi sau tính từ/động từ chỉ mức độ mong muốn hoặc khả năng (食べたいだけ, 好きなだけ) mang nghĩa 'bao nhiêu tùy thích / hết mức có thể'."
+  },
+  {
+    "id": 5119,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 19,
+    "question": "この問題は成績優秀な山田さんで（　）できなかったそうだ。",
+    "hint_word": "",
+    "answer": "さえ",
+    "choices": [
+      "さえ",
+      "こそ",
+      "だけ",
+      "とか"
+    ],
+    "completed_sentence": "この問題は成績優秀な山田さんでさえできなかったそうだ。",
+    "pattern": "～でさえ",
+    "translation": "Nghe nói bài toán này ngay cả anh Yamada học giỏi xuất sắc cũng không làm được.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「Nでさえ」 nêu ví dụ cực đoan để nhấn mạnh ('ngay cả N mà cũng...'). Điền 「さえ」 sau 「で」."
+  },
+  {
+    "id": 5120,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 20,
+    "question": "母の誕生日に、心（　）こめて編んだセーターを贈った。",
+    "hint_word": "",
+    "answer": "を",
+    "choices": [
+      "に",
+      "で",
+      "を",
+      "が"
+    ],
+    "completed_sentence": "母の誕生日に、心をこめて編んだセーターを贈った。",
+    "pattern": "～をこめて",
+    "translation": "Vào ngày sinh nhật mẹ, tôi đã tặng chiếc áo len được đan bằng cả tấm lòng.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「Nをこめて」 ('gửi gắm / chứa đựng tình cảm N vào...') luôn đi với trợ từ 「を」 (心をこめて)."
+  },
+  {
+    "id": 5121,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 21,
+    "question": "最近の若者は体は大きいくせ（　）、体力はないようだ。",
+    "hint_word": "",
+    "answer": "に",
+    "choices": [
+      "を",
+      "に",
+      "で",
+      "と"
+    ],
+    "completed_sentence": "最近の若者は体は大きいくせに、体力はないようだ。",
+    "pattern": "～くせに",
+    "translation": "Giới trẻ gần đây tuy thân hình to lớn nhưng hình như lại không có thể lực.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「～くせに」 mang sắc thái chê trách, mỉa mai sự trái ngược ('tuy... thế mà lại...'). Trợ từ đi sau くせ là 「に」."
+  },
+  {
+    "id": 5122,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 22,
+    "question": "土日は無理だ（　）すると、平日の夜に集まるしかないだろう。",
+    "hint_word": "",
+    "answer": "と",
+    "choices": [
+      "に",
+      "で",
+      "を",
+      "と"
+    ],
+    "completed_sentence": "土日は無理だとすると、平日の夜に集まるしかないだろう。",
+    "pattern": "～とすると",
+    "translation": "Nếu giả sử thứ Bảy, Chủ nhật không được thì chắc chỉ còn cách tụ tập vào buổi tối ngày thường thôi.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu giả định 「～とすると」 ('nếu giả sử là... thì...') dùng trợ từ 「と」 trước すると."
+  },
+  {
+    "id": 5123,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 23,
+    "question": "留学（　）きっかけに、自国の文化について考えるようになった。",
+    "hint_word": "",
+    "answer": "を",
+    "choices": [
+      "を",
+      "に",
+      "で",
+      "の"
+    ],
+    "completed_sentence": "留学をきっかけに、自国の文化について考えるようになった。",
+    "pattern": "～をきっかけに",
+    "translation": "Nhân dịp đi du học, tôi đã bắt đầu suy nghĩ về văn hóa nước mình.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「Nをきっかけに」 ('nhân cơ hội / lấy N làm bước ngoặt') luôn dùng trợ từ 「を」 trước きっかけに."
+  },
+  {
+    "id": 5124,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 24,
+    "question": "お降り（　）際は足元にご注意ください。",
+    "hint_word": "",
+    "answer": "の",
+    "choices": [
+      "に",
+      "の",
+      "を",
+      "×"
+    ],
+    "completed_sentence": "お降りの際は足元にご注意ください。",
+    "pattern": "～際に",
+    "translation": "Khi xuống tàu/xe, xin quý khách vui lòng chú ý dưới chân.",
+    "explanation": "💡 Vì sao chọn: 「お降り」 là danh từ kính ngữ (お＋V-ます), nên khi nối với danh từ 「際」 ('khi / lúc') phải dùng trợ từ 「の」 (Nの際は)."
+  },
+  {
+    "id": 5125,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "particle",
+    "q_num": 25,
+    "question": "この薬は副作用（　）恐れがあるので、注意しなければならない。",
+    "hint_word": "",
+    "answer": "の",
+    "choices": [
+      "が",
+      "を",
+      "に",
+      "の"
+    ],
+    "completed_sentence": "この薬は副作用の恐れがあるので、注意しなければならない。",
+    "pattern": "～恐れがある",
+    "translation": "Thuốc này có nguy cơ gây tác dụng phụ nên phải cẩn thận.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「V-る / Nの＋恐れがある」 mang nghĩa 'có nguy cơ / e rằng sẽ...'. Vì 副作用 là danh từ nên nối bằng 「の」."
+  },
+  {
+    "id": 5126,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 1,
+    "question": "そんなことを言えば、父が反対＿＿＿＿に決まっている。",
+    "hint_word": "する",
+    "answer": "する",
+    "choices": [
+      "して",
+      "する",
+      "し",
+      "しよう"
+    ],
+    "completed_sentence": "そんなことを言えば、父が反対するに決まっている。",
+    "pattern": "～に決まっている",
+    "translation": "Nếu nói điều như thế thì bố chắc chắn sẽ phản đối.",
+    "explanation": "💡 Vì sao chọn: Mẫu 「～に決まっている」 đi với thể thông thường (普通形). Ở đây giả định việc sẽ xảy ra (言えば) nên dùng thể từ điển 「する」."
+  },
+  {
+    "id": 5127,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 2,
+    "question": "「えっ、私、そんなこと＿＿＿＿っけ」",
+    "hint_word": "言う",
+    "answer": "言った",
+    "choices": [
+      "言う",
+      "言って",
+      "言った",
+      "言おう"
+    ],
+    "completed_sentence": "「えっ、私、そんなこと言ったっけ」",
+    "pattern": "～っけ",
+    "translation": "\"Ơ, mình từng nói chuyện như thế rồi à?\"",
+    "explanation": "💡 Vì sao chọn: 「～っけ」 đi với thể quá khứ thông thường (V-た) khi người nói cố nhớ lại xem việc trong quá khứ có xảy ra hay không → 「言ったっけ」."
+  },
+  {
+    "id": 5128,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 3,
+    "question": "かぜを＿＿＿＿ように気をつけてください。",
+    "hint_word": "ひく",
+    "answer": "ひかない",
+    "choices": [
+      "ひかない",
+      "ひく",
+      "ひいた",
+      "ひいて"
+    ],
+    "completed_sentence": "かぜをひかないように気をつけてください。",
+    "pattern": "～ないように",
+    "translation": "Hãy cẩn thận để đừng bị cảm nhé.",
+    "explanation": "💡 Vì sao chọn: Để chỉ mục đích phòng tránh ('để không bị cảm'), dùng thể phủ định 「V-ない＋ように」 → 「ひかないように」."
+  },
+  {
+    "id": 5129,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 4,
+    "question": "電話番号を知らないので、連絡の＿＿＿＿ようがない。",
+    "hint_word": "とる",
+    "answer": "とり",
+    "choices": [
+      "とる",
+      "とって",
+      "とった",
+      "とり"
+    ],
+    "completed_sentence": "電話番号を知らないので、連絡のとりようがない。",
+    "pattern": "～ようがない",
+    "translation": "Vì không biết số điện thoại nên không có cách nào liên lạc được.",
+    "explanation": "💡 Vì sao chọn: Mẫu 「～ようがない」 ('không có cách nào làm V') chia động từ sang thể ます bỏ ます (V-ます stem): とる → 「とり」."
+  },
+  {
+    "id": 5130,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 5,
+    "question": "「ひまそうですね」「＿＿＿＿わけないでしょ」",
+    "hint_word": "ひま",
+    "answer": "ひまな",
+    "choices": [
+      "ひまだ",
+      "ひまな",
+      "ひまの",
+      "ひまに"
+    ],
+    "completed_sentence": "「ひまそうですね」「ひまなわけないでしょ」",
+    "pattern": "～わけがない",
+    "translation": "\"Trông có vẻ rảnh rỗi nhỉ\" \"Làm gì có chuyện rảnh rỗi chứ!\"",
+    "explanation": "💡 Vì sao chọn: Trước danh từ わけ trong 「～わけ（が）ない」, tính từ đuôi な phải dùng dạng bổ nghĩa danh từ 「な」 → 「ひまな」."
+  },
+  {
+    "id": 5131,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 6,
+    "question": "行くと約束したのだから、＿＿＿＿わけにはいかないだろう。",
+    "hint_word": "行く",
+    "answer": "行かない",
+    "choices": [
+      "行く",
+      "行った",
+      "行かない",
+      "行って"
+    ],
+    "completed_sentence": "行くと約束したのだから、行かないわけにはいかないだろう。",
+    "pattern": "～ないわけにはいかない",
+    "translation": "Vì đã hứa là sẽ đi rồi nên chắc là không thể không đi được.",
+    "explanation": "💡 Vì sao chọn: Theo ngữ cảnh 'đã hứa sẽ đi → không thể không đi', phải dùng cấu trúc 「V-ない＋わけにはいかない」 → 「行かない」."
+  },
+  {
+    "id": 5132,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 7,
+    "question": "さいふがない。家を出るとき、バッグに＿＿＿＿はずなのに。",
+    "hint_word": "入れる",
+    "answer": "入れた",
+    "choices": [
+      "入れた",
+      "入れる",
+      "入れて",
+      "入れない"
+    ],
+    "completed_sentence": "さいふがない。家を出るとき、バッグに入れたはずなのに。",
+    "pattern": "～はずだ",
+    "translation": "Không thấy ví đâu cả. Rõ ràng lúc ra khỏi nhà mình đã bỏ vào túi rồi mà.",
+    "explanation": "💡 Vì sao chọn: Cấu trúc 「V-た＋はずなのに」 diễn tả sự việc theo trí nhớ là đã làm rồi nhưng thực tế lại không phải vậy → 「入れた」."
+  },
+  {
+    "id": 5133,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 8,
+    "question": "現金で＿＿＿＿かわり、少し安くしてください。",
+    "hint_word": "はらう",
+    "answer": "はらう",
+    "choices": [
+      "はらって",
+      "はらい",
+      "はらう",
+      "はらおう"
+    ],
+    "completed_sentence": "現金ではらうかわり、少し安くしてください。",
+    "pattern": "～かわり（に）",
+    "translation": "Đổi lại việc tôi trả bằng tiền mặt, hãy giảm giá một chút cho tôi nhé.",
+    "explanation": "💡 Vì sao chọn: Mẫu 「V-る＋かわり（に）」 mang nghĩa trao đổi điều kiện ('đổi lại việc làm V'). Động từ giữ ở thể từ điển 「はらう」."
+  },
+  {
+    "id": 5134,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 9,
+    "question": "引退した中田選手に＿＿＿＿選手を見つけるのは難しいだろう。",
+    "hint_word": "かわる",
+    "answer": "かわる",
+    "choices": [
+      "かわって",
+      "かわり",
+      "かわった",
+      "かわる"
+    ],
+    "completed_sentence": "引退した中田選手にかわる選手を見つけるのは難しいだろう。",
+    "pattern": "～にかわる",
+    "translation": "Chắc sẽ khó tìm được cầu thủ thay thế cho cầu thủ Nakata đã giải nghệ.",
+    "explanation": "💡 Vì sao chọn: Khi 「～にかわって」 đứng trước bổ nghĩa trực tiếp cho danh từ (選手), ta chia thành 「～にかわる＋N」 → 「かわる」."
+  },
+  {
+    "id": 5135,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 10,
+    "question": "言葉は実際に＿＿＿＿こそ身に付くのだ。",
+    "hint_word": "使ってみる",
+    "answer": "使ってみて",
+    "choices": [
+      "使ってみて",
+      "使ってみる",
+      "使ってみた",
+      "使ってみれば"
+    ],
+    "completed_sentence": "言葉は実際に使ってみてこそ身に付くのだ。",
+    "pattern": "～てこそ",
+    "translation": "Ngôn ngữ chỉ khi thực sự dùng thử mới có thể thấm nhuần được.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「V-て＋こそ」 nhấn mạnh điều kiện tiên quyết ('chính vì/chỉ khi làm V thì mới...'). Chia 使ってみる sang thể て → 「使ってみて」."
+  },
+  {
+    "id": 5136,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 11,
+    "question": "＿＿＿＿からといって勉強しないでいると、困るのは自分だ",
+    "hint_word": "いや",
+    "answer": "いやだ",
+    "choices": [
+      "いやな",
+      "いやだ",
+      "いやの",
+      "いやで"
+    ],
+    "completed_sentence": "いやだからといって勉強しないでいると、困るのは自分だ",
+    "pattern": "～からといって",
+    "translation": "Nếu cứ lấy cớ là ghét mà không học thì người gặp rắc rối chính là bản thân mình.",
+    "explanation": "💡 Vì sao chọn: Mẫu 「～からといって」 nối với thể thông thường; tính từ đuôi な (いや) phải giữ 「だ」 trước から → 「いやだ」."
+  },
+  {
+    "id": 5137,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 12,
+    "question": "一人暮らしは＿＿＿＿半面、寂しさも感じる。",
+    "hint_word": "自由",
+    "answer": "自由な",
+    "choices": [
+      "自由の",
+      "自由だ",
+      "自由な",
+      "自由に"
+    ],
+    "completed_sentence": "一人暮らしは自由な半面、寂しさも感じる。",
+    "pattern": "～半面",
+    "translation": "Sống một mình một mặt thì tự do, nhưng mặt khác cũng cảm thấy cô đơn.",
+    "explanation": "💡 Vì sao chọn: Trước danh từ 「半面」, tính từ đuôi な (自由) chia dạng bổ nghĩa danh từ thêm 「な」 → 「自由な」."
+  },
+  {
+    "id": 5138,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 13,
+    "question": "家族に＿＿＿＿たまらない。",
+    "hint_word": "会いたい",
+    "answer": "会いたくて",
+    "choices": [
+      "会いたい",
+      "会いたく",
+      "会いたかった",
+      "会いたくて"
+    ],
+    "completed_sentence": "家族に会いたくてたまらない。",
+    "pattern": "～てたまらない",
+    "translation": "Tôi muốn gặp gia đình đến không chịu nổi.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「～てたまらない」 ('...đến không chịu nổi'). Tính từ đuôi い / thể たい bỏ い thêm くて → 「会いたくて」."
+  },
+  {
+    "id": 5139,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 14,
+    "question": "この歌を聞くと、子どものころのことが＿＿＿＿。",
+    "hint_word": "思い出す",
+    "answer": "思い出される",
+    "choices": [
+      "思い出される",
+      "思い出す",
+      "思い出させる",
+      "思い出した"
+    ],
+    "completed_sentence": "この歌を聞くと、子どものころのことが思い出される。",
+    "pattern": "～れる／られる（自発）",
+    "translation": "Mỗi khi nghe bài hát này, những chuyện hồi nhỏ lại tự nhiên ùa về trong tâm trí.",
+    "explanation": "💡 Vì sao chọn: Thể tự phát 「～れる／られる」 (đi với trợ từ が) diễn tả cảm xúc hay ký ức tự nhiên nảy sinh không do chủ ý. 思い出す (nhóm I) → 「思い出される」."
+  },
+  {
+    "id": 5140,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 15,
+    "question": "駅で人身事故が＿＿＿＿とかで電車が止まり、遅刻してしまった。",
+    "hint_word": "ある",
+    "answer": "あった",
+    "choices": [
+      "あって",
+      "あった",
+      "あり",
+      "あろう"
+    ],
+    "completed_sentence": "駅で人身事故があったとかで電車が止まり、遅刻してしまった。",
+    "pattern": "～とかで",
+    "translation": "Nghe nói ở nhà ga có tai nạn đường sắt nên tàu dừng lại, khiến tôi bị trễ.",
+    "explanation": "💡 Vì sao chọn: Mẫu 「～とかで」 đưa ra nguyên nhân nghe truyền lại không rõ ràng. Tai nạn đã xảy ra khiến tàu dừng nên chia quá khứ thể thông thường 「あった」."
+  },
+  {
+    "id": 5141,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 16,
+    "question": "試験が終わったら、＿＿＿＿だけ遊びたい。",
+    "hint_word": "好き",
+    "answer": "好きな",
+    "choices": [
+      "好きだ",
+      "好きの",
+      "好きな",
+      "好きに"
+    ],
+    "completed_sentence": "試験が終わったら、好きなだけ遊びたい。",
+    "pattern": "～だけ",
+    "translation": "Sau khi thi xong, tôi muốn chơi thỏa thích bao nhiêu tùy muốn.",
+    "explanation": "💡 Vì sao chọn: Cụm cố định 「好きなだけ」 ('bao nhiêu tùy thích'). Tính từ đuôi な (好き) nối với だけ bằng 「な」 → 「好きな」."
+  },
+  {
+    "id": 5142,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 17,
+    "question": "父は最近＿＿＿＿ばかりいる。",
+    "hint_word": "おこる",
+    "answer": "おこって",
+    "choices": [
+      "おこる",
+      "おこった",
+      "おこり",
+      "おこって"
+    ],
+    "completed_sentence": "父は最近おこってばかりいる。",
+    "pattern": "～てばかりいる",
+    "translation": "Gần đây bố tôi lúc nào cũng chỉ toàn cáu gắt.",
+    "explanation": "💡 Vì sao chọn: Mẫu 「V-てばかりいる」 diễn tả hành động cứ lặp đi lặp lại với sắc thái phàn nàn ('suốt ngày chỉ toàn...'). おこる chia thể て → 「おこって」."
+  },
+  {
+    "id": 5143,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 18,
+    "question": "彼女は何か＿＿＿＿かけたが、すぐに口を閉じてしまった。",
+    "hint_word": "言う",
+    "answer": "言い",
+    "choices": [
+      "言い",
+      "言って",
+      "言う",
+      "言った"
+    ],
+    "completed_sentence": "彼女は何か言いかけたが、すぐに口を閉じてしまった。",
+    "pattern": "～かける",
+    "translation": "Cô ấy định nói điều gì đó nhưng lại lập tức im bặt.",
+    "explanation": "💡 Vì sao chọn: Mẫu 「V-ます＋かける」 diễn tả hành động mới bắt đầu hoặc sắp làm thì dừng lại giữa chừng. 言う bỏ ます → 「言い」."
+  },
+  {
+    "id": 5144,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 19,
+    "question": "お見舞いに＿＿＿＿としたら、何時ごろがいいだろうか。",
+    "hint_word": "行く",
+    "answer": "行く",
+    "choices": [
+      "行って",
+      "行く",
+      "行き",
+      "行こう"
+    ],
+    "completed_sentence": "お見舞いに行くとしたら、何時ごろがいいだろうか。",
+    "pattern": "～としたら",
+    "translation": "Nếu đi thăm bệnh thì khoảng mấy giờ là hợp lý nhỉ?",
+    "explanation": "💡 Vì sao chọn: Mẫu giả định 「～としたら」 nối với thể thông thường (普通形). Ở đây giả định hành động sắp làm nên dùng thể từ điển 「行く」."
+  },
+  {
+    "id": 5145,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 20,
+    "question": "彼女は＿＿＿＿わりにじょうぶで力も強い。",
+    "hint_word": "やせる",
+    "answer": "やせている",
+    "choices": [
+      "やせて",
+      "やせ",
+      "やせている",
+      "やせよう"
+    ],
+    "completed_sentence": "彼女はやせているわりにじょうぶで力も強い。",
+    "pattern": "～わりに（は）",
+    "translation": "Cô ấy tuy gầy nhưng lại khỏe mạnh và có sức khỏe tốt.",
+    "explanation": "💡 Vì sao chọn: 「やせる」 là động từ biến đổi trạng thái; để diễn tả trạng thái hiện tại 'đang gầy' trước わりに, dùng thể tiếp diễn 「やせている」."
+  },
+  {
+    "id": 5146,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 21,
+    "question": "今年はだめだったが、来年は必ず合格＿＿＿＿みせる。",
+    "hint_word": "する",
+    "answer": "して",
+    "choices": [
+      "する",
+      "し",
+      "した",
+      "して"
+    ],
+    "completed_sentence": "今年はだめだったが、来年は必ず合格してみせる。",
+    "pattern": "～てみせる",
+    "translation": "Năm nay hỏng rồi, nhưng năm sau tôi nhất định sẽ đỗ cho mà xem.",
+    "explanation": "💡 Vì sao chọn: Mẫu câu 「V-てみせる」 thể hiện ý chí quyết tâm mạnh mẽ sẽ làm được điều gì đó ('nhất định sẽ... cho thấy'). する chia thể て → 「して」."
+  },
+  {
+    "id": 5147,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 22,
+    "question": "母は歌が＿＿＿＿くせにカラオケが大好きだ。",
+    "hint_word": "へた",
+    "answer": "へたな",
+    "choices": [
+      "へたな",
+      "へただ",
+      "へたの",
+      "へたに"
+    ],
+    "completed_sentence": "母は歌がへたなくせにカラオケが大好きだ。",
+    "pattern": "～くせに",
+    "translation": "Mẹ tôi hát dở thế mà lại rất thích đi karaoke.",
+    "explanation": "💡 Vì sao chọn: Trước 「くせに」, tính từ đuôi な (へた) chia sang dạng bổ nghĩa danh từ thêm 「な」 → 「へたな」."
+  },
+  {
+    "id": 5148,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 23,
+    "question": "この仕事はぜひやってみたい。もし失敗＿＿＿＿としても、後悔はしないつもりだ。",
+    "hint_word": "する",
+    "answer": "した",
+    "choices": [
+      "して",
+      "した",
+      "し",
+      "しない"
+    ],
+    "completed_sentence": "この仕事はぜひやってみたい。もし失敗したとしても、後悔はしないつもりだ。",
+    "pattern": "～としても",
+    "translation": "Công việc này tôi rất muốn thử sức. Cho dù giả sử có thất bại đi nữa, tôi cũng định sẽ không hối hận.",
+    "explanation": "💡 Vì sao chọn: Mẫu 「～としても」 ('cho dù giả sử...') đi với thể thông thường; khi giả định kết quả thất bại đã xảy ra (もし失敗したとしても), dùng thể quá khứ 「した」."
+  },
+  {
+    "id": 5149,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 24,
+    "question": "外国人登録を＿＿＿＿際に必要な書類を教えてください。",
+    "hint_word": "する",
+    "answer": "する",
+    "choices": [
+      "して",
+      "し",
+      "する",
+      "しよう"
+    ],
+    "completed_sentence": "外国人登録をする際に必要な書類を教えてください。",
+    "pattern": "～際に",
+    "translation": "Xin hãy cho tôi biết những giấy tờ cần thiết khi làm thủ tục đăng ký người nước ngoài.",
+    "explanation": "💡 Vì sao chọn: Mẫu 「V-る / V-た / Nの＋際に」 ('khi / vào dịp...'). Vì việc đăng ký chưa diễn ra (cần chuẩn bị giấy tờ khi đi làm) nên dùng thể từ điển 「する」."
+  },
+  {
+    "id": 5150,
+    "level": "N3",
+    "test_set": "まとめテスト 3 (Bài 76–110)",
+    "kind": "conjugation",
+    "q_num": 25,
+    "question": "この大雨が降り続くと、洪水に＿＿＿＿恐れがある。",
+    "hint_word": "なる",
+    "answer": "なる",
+    "choices": [
+      "なって",
+      "なり",
+      "なった",
+      "なる"
+    ],
+    "completed_sentence": "この大雨が降り続くと、洪水になる恐れがある。",
+    "pattern": "～恐れがある",
+    "translation": "Nếu cơn mưa lớn này tiếp tục rơi thì có nguy cơ xảy ra lũ lụt.",
+    "explanation": "💡 Vì sao chọn: Mẫu 「V-る＋恐れがある」 ('có nguy cơ xảy ra điều xấu') luôn dùng động từ thể từ điển → 「なる」."
+  }
+]

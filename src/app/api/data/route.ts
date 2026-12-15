@@ -23,6 +23,7 @@ export async function GET() {
     readingPassages: base.readingPassages,
     tapReadings: base.tapReadings,
     vocabQuiz: base.vocabQuiz,
+    mimikaraDrills: base.mimikaraDrills,
   };
   return NextResponse.json(payload, { headers: CACHE_HEADERS });
 }

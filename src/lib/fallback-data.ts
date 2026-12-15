@@ -3,6 +3,7 @@ import path from "node:path";
 import type {
   GrammarPoint,
   GrammarQuizItem,
+  MimikaraDrillItem,
   ReadingPassage,
   StarQuestionItem,
   TapReadingPassage,
@@ -15,6 +16,13 @@ function readJsonFile<T>(filename: string): T {
   return JSON.parse(raw) as T;
 }
 
+function readOptionalJsonFile<T>(filename: string, fallback: T): T {
+  const filePath = path.join(process.cwd(), "data", filename);
+  if (!fs.existsSync(filePath)) return fallback;
+  const raw = fs.readFileSync(filePath, "utf-8");
+  return JSON.parse(raw) as T;
+}
+
 let cachedFallback: {
   starQuestions: StarQuestionItem[];
   grammarPoints: GrammarPoint[];
@@ -22,6 +30,7 @@ let cachedFallback: {
   readingPassages: ReadingPassage[];
   tapReadings: TapReadingPassage[];
   vocabQuiz: VocabQuizItem[];
+  mimikaraDrills: MimikaraDrillItem[];
 } | null = null;
 
 export function loadFallbackData() {
@@ -82,6 +91,10 @@ export function loadFallbackData() {
       ...v,
       level: "N3" as const,
     }));
+    const mimikaraDrills = readOptionalJsonFile<MimikaraDrillItem[]>(
+      "mimikara_n3_drills.json",
+      []
+    );
 
     cachedFallback = {
       starQuestions: [...sN1, ...sN2, ...sN3],
@@ -90,6 +103,7 @@ export function loadFallbackData() {
       readingPassages: readJsonFile<ReadingPassage[]>("grammar_n1_reading.json"),
       tapReadings: readJsonFile<TapReadingPassage[]>("tap_reading.json"),
       vocabQuiz: [...vN1, ...vN2, ...vN3],
+      mimikaraDrills,
     };
   }
   return cachedFallback;

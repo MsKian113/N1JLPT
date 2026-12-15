@@ -168,6 +168,22 @@ export interface DokkaiPassage {
   questions: DokkaiQuestion[];
 }
 
+export interface MimikaraDrillItem {
+  id: number;
+  level: "N3" | "N2" | "N1";
+  test_set: string;
+  kind: "particle" | "conjugation";
+  q_num: number;
+  question: string;
+  hint_word?: string;
+  answer: string;
+  choices: string[];
+  completed_sentence: string;
+  pattern: string;
+  translation: string;
+  explanation: string;
+}
+
 export interface AppDataPayload {
   storageMode: "neon" | "json_fallback";
   starQuestions: StarQuestionItem[];
@@ -176,4 +192,5 @@ export interface AppDataPayload {
   readingPassages: ReadingPassage[];
   tapReadings: TapReadingPassage[];
   vocabQuiz: VocabQuizItem[];
+  mimikaraDrills?: MimikaraDrillItem[];
 }

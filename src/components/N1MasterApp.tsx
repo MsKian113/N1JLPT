@@ -63,10 +63,19 @@ import AiTranslateButton from "./AiTranslateButton";
 import RubyText from "./RubyText";
 import MaziiDictModal from "./MaziiDictModal";
 import { GrammarQuizStepHint, GrammarQuizStrategyGuide } from "./GrammarQuizStrategyGuide";
+import MimikaraDrillView from "./MimikaraDrillView";
 
 type PillarKey = "overview" | "learn" | "practice" | "review";
 type LearnSubKey = "flashcard" | "browse";
-type PracticeMode = "hub" | "star" | "vocab" | "reading" | "quiz" | "tap_reading" | "dokkai";
+type PracticeMode =
+  | "hub"
+  | "star"
+  | "vocab"
+  | "reading"
+  | "quiz"
+  | "tap_reading"
+  | "dokkai"
+  | "mimikara";
 
 const MONDAI_NAMES: Record<"N1" | "N2" | "N3", Record<number, string>> = {
   N1: {
@@ -889,11 +898,16 @@ export default function N1MasterApp() {
 
   const loadPracticeBackground = async () => {
     try {
-      const pRes = await fetch("/api/data/practice?v=20260417", { cache: "force-cache" });
+      const pRes = await fetch("/api/data/practice?v=20260418", { cache: "force-cache" });
       if (!pRes.ok) return;
       const pJson = (await pRes.json()) as Pick<
         AppDataPayload,
-        "starQuestions" | "grammarQuiz" | "readingPassages" | "tapReadings" | "vocabQuiz"
+        | "starQuestions"
+        | "grammarQuiz"
+        | "readingPassages"
+        | "tapReadings"
+        | "vocabQuiz"
+        | "mimikaraDrills"
       >;
       setData((prev) =>
         prev
@@ -904,6 +918,7 @@ export default function N1MasterApp() {
               readingPassages: pJson.readingPassages || [],
               tapReadings: pJson.tapReadings || [],
               vocabQuiz: pJson.vocabQuiz || [],
+              mimikaraDrills: pJson.mimikaraDrills || [],
             }
           : prev
       );
@@ -917,7 +932,7 @@ export default function N1MasterApp() {
     setLoading(true);
     setError(null);
     try {
-      const coreRes = await fetch("/api/data/core?v=20260417", { cache: "force-cache" });
+      const coreRes = await fetch("/api/data/core?v=20260418", { cache: "force-cache" });
       if (!coreRes.ok) throw new Error("Không tải được dữ liệu từ API");
       const coreJson = (await coreRes.json()) as Pick<
         AppDataPayload,
@@ -931,6 +946,7 @@ export default function N1MasterApp() {
         readingPassages: [],
         tapReadings: [],
         vocabQuiz: [],
+        mimikaraDrills: [],
       };
 
       const localOverrides: Record<number, Partial<GrammarPoint>> = {};
@@ -1830,6 +1846,32 @@ export default function N1MasterApp() {
                         </h3>
                       </div>
 
+                      {/* Mimikara Oboeru N3: Luyện Cấu trúc & Tiếp nối (Điền trợ từ + Chia thể) */}
+                      <div className="rounded-2xl bg-gradient-to-r from-[#004646] to-[#0b6660] text-white p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3.5 shadow-xs">
+                        <div className="space-y-1">
+                          <div className="flex flex-wrap items-center gap-2">
+                            <span className="px-2.5 py-0.5 rounded-full text-[11px] font-extrabold bg-[#27c4b5] text-[#003838]">
+                              MỚI · Mimikara N3
+                            </span>
+                            <span className="text-xs font-bold text-[#99f6e4]">
+                              {(data.mimikaraDrills?.length ?? 0)} câu · Điền trợ từ &amp; Chia thể cấu trúc
+                            </span>
+                          </div>
+                          <h4 className="text-base font-extrabold">
+                            Luyện Cấu trúc &amp; Tiếp nối Ngữ pháp N3 (まとめテスト 1–3)
+                          </h4>
+                          <p className="text-xs text-white/85 leading-relaxed">
+                            Chuyên trị lỗi &ldquo;hiểu nghĩa nhưng không biết chọn đáp án&rdquo;: luyện điền trợ từ (の / に / を / ×) và chia đúng thể từ theo mẫu Mimikara Oboeru N3.
+                          </p>
+                        </div>
+                        <button
+                          onClick={() => setPracticeMode("mimikara")}
+                          className="px-4 py-2.5 rounded-xl text-xs font-extrabold bg-[#27c4b5] hover:bg-[#1fb3a4] text-[#003838] cursor-pointer transition shrink-0 whitespace-nowrap"
+                        >
+                          Luyện Cấu trúc N3 →
+                        </button>
+                      </div>
+
                       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                         {/* Mondai 2.1: 文の文法 1 — Trắc Nghiệm Ngữ Pháp */}
                         <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] p-5 flex flex-col justify-between gap-4 transition shadow-xs">
@@ -1844,12 +1886,12 @@ export default function N1MasterApp() {
                             </div>
                             <h4 className="text-base font-extrabold">Chọn Ngữ Pháp Đúng</h4>
                             <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
-                              Điền mẫu ngữ pháp vào chỗ trống: N1 (130 câu · 13 nhóm) &amp; N2 (110 câu). Kèm dịch câu &amp; giải thích.
+                              Điền mẫu ngữ pháp vào chỗ trống: N3 (50 Đề + Mimikara + Kính ngữ), N2 (110 câu), N1 (130 câu). Kèm gợi ý 3 bước &amp; giải thích.
                             </p>
                           </div>
                           <div className="space-y-2">
                             <div className="flex items-center justify-between text-xs">
-                              <span className="text-[#667279]">N1 · N2</span>
+                              <span className="text-[#667279]">N3 · N2 · N1</span>
                               <span className="font-bold text-[#ed3838]">{wrongGrammar.size} câu sai</span>
                             </div>
                             <div className="flex gap-2">
@@ -1891,7 +1933,7 @@ export default function N1MasterApp() {
                             </div>
                             <h4 className="text-base font-extrabold">Điền Sao ★ (Sắp xếp câu)</h4>
                             <p className="text-xs text-[#667279] dark:text-slate-400 leading-relaxed">
-                              Sắp xếp 4 mảnh ghép tìm vị trí ★: N1 (320), N2 (240), N3 (260). Kèm giải thích Mẫu &amp; Bản chất.
+                              Sắp xếp 4 mảnh ghép tìm vị trí ★: N3 (gồm cả Mimikara 総合問題), N2 (240), N1 (320). Kèm giải thích Mẫu &amp; Bản chất.
                             </p>
                           </div>
                           <div className="space-y-2">
@@ -2033,6 +2075,14 @@ export default function N1MasterApp() {
                     {/* PRACTICE MODE E: ĐỌC DỊCH CHẠM HIỆN NGHĨA */}
                     {practiceMode === "tap_reading" && (
                       <TapReadingView passages={data.tapReadings || []} />
+                    )}
+
+                    {/* PRACTICE MODE G: LUYỆN CẤU TRÚC & TIẾP NỐI MIMIKARA N3 */}
+                    {practiceMode === "mimikara" && (
+                      <MimikaraDrillView
+                        drills={data.mimikaraDrills || []}
+                        onRecordAction={() => recordStudyActivity()}
+                      />
                     )}
 
                     {/* PRACTICE MODE A: ĐIỀN SAO (N3 · N2 · N1) */}
