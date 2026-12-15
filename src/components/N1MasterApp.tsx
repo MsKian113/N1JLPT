@@ -62,6 +62,7 @@ import {
 import AiTranslateButton from "./AiTranslateButton";
 import RubyText from "./RubyText";
 import MaziiDictModal from "./MaziiDictModal";
+import { GrammarQuizStepHint, GrammarQuizStrategyGuide } from "./GrammarQuizStrategyGuide";
 
 type PillarKey = "overview" | "learn" | "practice" | "review";
 type LearnSubKey = "flashcard" | "browse";
@@ -190,13 +191,14 @@ export default function N1MasterApp() {
   const [starSlots, setStarSlots] = useState<(number | null)[]>([null, null, null, null]);
   const [starChecked, setStarChecked] = useState(false);
 
-  // Grammar quiz (N1: 130, N2: 110) state
-  const [qLevel, setQLevel] = useState<"N1" | "N2">("N1");
+  // Grammar quiz (N3: 420, N2: 110, N1: 130) state
+  const [qLevel, setQLevel] = useState<"N1" | "N2" | "N3">("N3");
   const [qGroup, setQGroup] = useState<number>(0);
   const [qOnlyWrong, setQOnlyWrong] = useState(false);
   const [qOrder, setQOrder] = useState<number[]>([]);
   const [qIndex, setQIndex] = useState(0);
   const [qSelected, setQSelected] = useState<number | null>(null);
+  const [qEliminated, setQEliminated] = useState<Set<number>>(new Set());
 
   // Reading (5) state
   const [rIndex, setRIndex] = useState(0);
@@ -1213,6 +1215,7 @@ export default function N1MasterApp() {
     setQOrder(pool.map((x) => x.id));
     setQIndex(0);
     setQSelected(null);
+    setQEliminated(new Set());
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [data, qLevel, qGroup, qOnlyWrong]);
 
@@ -1598,7 +1601,7 @@ export default function N1MasterApp() {
                         onToggleMastered={toggleMastered}
                         onPracticeGroup={(groupId) => {
                           setActiveGrammarId(null);
-                          setQLevel(activeLv === "N2" ? "N2" : "N1");
+                          setQLevel(activeLv === "N3" ? "N3" : activeLv === "N2" ? "N2" : "N1");
                           setQGroup(groupId);
                           setQOnlyWrong(false);
                           setPillar("practice");
@@ -2325,13 +2328,15 @@ export default function N1MasterApp() {
                       </div>
                     )}
 
-                    {/* PRACTICE MODE B: TRẮC NGHIỆM NGỮ PHÁP (N1 + N2) */}
+                    {/* PRACTICE MODE B: TRẮC NGHIỆM NGỮ PHÁP (N3 + N2 + N1) */}
                     {practiceMode === "quiz" && (
                       <div className="space-y-4">
+                        <GrammarQuizStrategyGuide />
+
                         <div className="flex flex-wrap gap-2 items-center justify-between bg-white dark:bg-[#111c20] p-3 rounded-2xl border border-[#d9e3e4] dark:border-slate-800">
                           <div className="flex flex-wrap gap-2 items-center">
                             <div className="inline-flex rounded-lg p-0.5 bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-800">
-                              {(["N2", "N1"] as const).map((lv) => (
+                              {(["N3", "N2", "N1"] as const).map((lv) => (
                                 <button
                                   key={lv}
                                   onClick={() => {
@@ -2376,6 +2381,7 @@ export default function N1MasterApp() {
                               setQOrder((prev) => shuffleArray(prev));
                               setQIndex(0);
                               setQSelected(null);
+                              setQEliminated(new Set());
                             }}
                             className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-[#f7f4ed] dark:bg-slate-800 cursor-pointer"
                           >
@@ -2407,13 +2413,26 @@ export default function N1MasterApp() {
                               />
                             </div>
 
+                            {qSelected === null && (
+                              <GrammarQuizStepHint
+                                question={currentGrammarQuiz.question}
+                                options={currentGrammarQuiz.options}
+                                questionKey={currentGrammarQuiz.id}
+                              />
+                            )}
+
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                               {currentGrammarQuiz.options.map((opt, idx) => {
                                 const optNum = idx + 1;
                                 const isPicked = qSelected === optNum;
                                 const isCorrectOpt = currentGrammarQuiz.correct_option === optNum;
+                                const isElim = qSelected === null && qEliminated.has(optNum);
                                 let style =
                                   "border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] bg-[#f8fbfa] dark:bg-[#0b1215]";
+                                if (isElim) {
+                                  style =
+                                    "border-dashed border-[#d9e3e4] dark:border-slate-800 bg-slate-50/70 dark:bg-slate-900/40 opacity-50";
+                                }
                                 if (qSelected !== null) {
                                   if (isCorrectOpt) {
                                     style =
@@ -2424,20 +2443,42 @@ export default function N1MasterApp() {
                                   }
                                 }
                                 return (
-                                  <button
-                                    key={idx}
-                                    disabled={qSelected !== null}
-                                    onClick={() => {
-                                      setQSelected(optNum);
-                                      recordAnswer("grammar_mcq", currentGrammarQuiz.id, isCorrectOpt);
-                                    }}
-                                    className={`p-3.5 rounded-xl border text-left font-jp-sans text-base font-medium transition flex items-center gap-2.5 cursor-pointer disabled:cursor-default ${style}`}
-                                  >
-                                    <span className="w-6 h-6 rounded-full bg-white dark:bg-slate-900 border border-[#d9e3e4] dark:border-slate-700 flex items-center justify-center text-xs font-bold shrink-0">
-                                      {optNum}
-                                    </span>
-                                    <span>{opt}</span>
-                                  </button>
+                                  <div key={idx} className="flex items-stretch gap-1.5">
+                                    <button
+                                      disabled={qSelected !== null}
+                                      onClick={() => {
+                                        setQSelected(optNum);
+                                        recordAnswer("grammar_mcq", currentGrammarQuiz.id, isCorrectOpt);
+                                      }}
+                                      className={`flex-1 p-3.5 rounded-xl border text-left font-jp-sans text-base font-medium transition flex items-center gap-2.5 cursor-pointer disabled:cursor-default ${style}`}
+                                    >
+                                      <span className="w-6 h-6 rounded-full bg-white dark:bg-slate-900 border border-[#d9e3e4] dark:border-slate-700 flex items-center justify-center text-xs font-bold shrink-0">
+                                        {optNum}
+                                      </span>
+                                      <span className={isElim ? "line-through" : ""}>{opt}</span>
+                                    </button>
+                                    {qSelected === null && (
+                                      <button
+                                        type="button"
+                                        onClick={() => {
+                                          setQEliminated((prev) => {
+                                            const next = new Set(prev);
+                                            if (next.has(optNum)) next.delete(optNum);
+                                            else next.add(optNum);
+                                            return next;
+                                          });
+                                        }}
+                                        title={isElim ? "Bỏ gạch loại" : "Gạch loại đáp án này"}
+                                        className={`px-2.5 rounded-xl border text-xs font-extrabold transition cursor-pointer shrink-0 ${
+                                          isElim
+                                            ? "border-rose-300 bg-rose-50 text-rose-600 dark:border-rose-800 dark:bg-rose-950/40 dark:text-rose-300"
+                                            : "border-[#d9e3e4] dark:border-slate-800 bg-[#f8fbfa] dark:bg-[#0b1215] text-slate-400 hover:text-rose-600 hover:border-rose-300"
+                                        }`}
+                                      >
+                                        ✕
+                                      </button>
+                                    )}
+                                  </div>
                                 );
                               })}
                             </div>
@@ -2448,7 +2489,7 @@ export default function N1MasterApp() {
                                   onClick={() => setQSelected(0)}
                                   className="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-800 cursor-pointer"
                                 >
-                                  💡 Xem hướng dẫn giải
+                                  💡 Xem đáp án &amp; giải thích
                                 </button>
                               )}
                               <AiTranslateButton
@@ -2516,6 +2557,7 @@ export default function N1MasterApp() {
                                 onClick={() => {
                                   setQIndex((i) => Math.max(0, i - 1));
                                   setQSelected(null);
+                                  setQEliminated(new Set());
                                 }}
                                 className="px-4 py-2 rounded-xl text-xs font-semibold border border-[#d9e3e4] dark:border-slate-800 disabled:opacity-40 cursor-pointer"
                               >
@@ -2526,6 +2568,7 @@ export default function N1MasterApp() {
                                 onClick={() => {
                                   setQIndex((i) => Math.min(qOrder.length - 1, i + 1));
                                   setQSelected(null);
+                                  setQEliminated(new Set());
                                 }}
                                 className="px-4 py-2 rounded-xl text-xs font-bold bg-[#004646] text-white hover:bg-[#003838] disabled:opacity-40 cursor-pointer"
                               >
