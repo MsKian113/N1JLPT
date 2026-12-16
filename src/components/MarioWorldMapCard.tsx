@@ -17,7 +17,12 @@ import {
   Star,
   Swords,
 } from "lucide-react";
-import type { GrammarPoint, GrammarQuizItem, StarQuestionItem } from "@/lib/types";
+import type {
+  GrammarPoint,
+  GrammarQuizItem,
+  MimikaraDrillItem,
+  StarQuestionItem,
+} from "@/lib/types";
 import { getLocalDateKey, type SrsCardState, type SrsRating } from "@/lib/srs";
 import {
   STRICT_BOSS_ROUND_MIN,
@@ -60,6 +65,7 @@ interface Props {
   grammarPoints: GrammarPoint[];
   grammarQuiz: GrammarQuizItem[];
   starQuestions: StarQuestionItem[];
+  mimikaraDrills?: MimikaraDrillItem[];
   srsMap: Record<number, SrsCardState>;
   masteredGrammar: Set<number>;
   strictState: StrictGameState;
@@ -434,6 +440,7 @@ export default function MarioWorldMapCard({
   grammarPoints,
   grammarQuiz,
   starQuestions,
+  mimikaraDrills = [],
   srsMap,
   strictState,
   streak,
@@ -651,6 +658,7 @@ export default function MarioWorldMapCard({
         allGrammarPoints={grammarPoints}
         allGrammarQuiz={grammarQuiz}
         allStarQuestions={starQuestions}
+        mimikaraDrills={mimikaraDrills}
         srsMap={srsMap}
         onRateSrs={onRateSrs}
         onEditGrammar={onEditGrammar}

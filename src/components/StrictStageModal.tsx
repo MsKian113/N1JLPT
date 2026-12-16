@@ -17,7 +17,12 @@ import {
   X,
   XCircle,
 } from "lucide-react";
-import type { GrammarPoint, GrammarQuizItem, StarQuestionItem } from "@/lib/types";
+import type {
+  GrammarPoint,
+  GrammarQuizItem,
+  MimikaraDrillItem,
+  StarQuestionItem,
+} from "@/lib/types";
 import type { SrsCardState, SrsRating } from "@/lib/srs";
 import GrammarFlashcardSRS from "./GrammarFlashcardSRS";
 import { GrammarQuizStepHint, GrammarQuizStrategyGuide } from "./GrammarQuizStrategyGuide";
@@ -42,6 +47,7 @@ interface Props {
   allGrammarPoints: GrammarPoint[];
   allGrammarQuiz: GrammarQuizItem[];
   allStarQuestions: StarQuestionItem[];
+  mimikaraDrills?: MimikaraDrillItem[];
   srsMap: Record<number, SrsCardState>;
   onRateSrs: (grammarId: number, rating: SrsRating) => void;
   onEditGrammar?: (grammar: GrammarPoint) => void;
@@ -80,6 +86,7 @@ export default function StrictStageModal({
   allGrammarPoints,
   allGrammarQuiz,
   allStarQuestions,
+  mimikaraDrills = [],
   srsMap,
   onRateSrs,
   onEditGrammar,
@@ -171,6 +178,11 @@ export default function StrictStageModal({
     [allGrammarQuiz, level]
   );
 
+  const levelMimikaraDrills = useMemo(
+    () => mimikaraDrills.filter((d) => (d.level || "N3") === level),
+    [mimikaraDrills, level]
+  );
+
   const clearedGroupIdsList = useMemo(() => {
     const ids: number[] = [];
     Object.entries(strictState.stages).forEach(([k, st]) => {
@@ -189,7 +201,7 @@ export default function StrictStageModal({
 
   // ==================== QUIZ (MCQ) STATE ====================
   const [quizSeed, setQuizSeed] = useState(0);
-  const stageQuizCount = Math.min(10, Math.max(5, targetPoints.length));
+  const stageQuizCount = 10;
   const quizQuestions: StrictGrammarQuestion[] = useMemo(() => {
     void quizSeed;
     if (targetPoints.length === 0 && levelGrammarQuiz.length === 0) return [];
@@ -201,7 +213,8 @@ export default function StrictStageModal({
       cnt,
       levelGrammarQuiz,
       targetGroupIdsList,
-      clearedGroupIdsList
+      clearedGroupIdsList,
+      levelMimikaraDrills
     );
   }, [
     targetPoints,
@@ -213,6 +226,7 @@ export default function StrictStageModal({
     levelGrammarQuiz,
     targetGroupIdsList,
     clearedGroupIdsList,
+    levelMimikaraDrills,
   ]);
 
   const [qIdx, setQIdx] = useState(0);
@@ -323,10 +337,14 @@ export default function StrictStageModal({
     const cur = starQuestions[sIdx]?.item;
     if (!cur || sPicked.length !== 4 || sChecked) return;
     setSChecked(true);
-    // Check both exact order OR correct choice placed at ★ position (star is 1-indexed)
+    // cur.star is 1-indexed (1..4); cur.answer is 1-indexed (1..4); sPicked & cur.order are 0-indexed (0..3)
     const starPos = Math.max(0, (cur.star || 3) - 1);
+    const correctStarChoiceIdx =
+      cur.order && cur.order[starPos] != null
+        ? cur.order[starPos]
+        : Math.max(0, (cur.answer || 1) - 1);
     const pickedAtStar = sPicked[starPos];
-    const ok = pickedAtStar === cur.answer;
+    const ok = pickedAtStar === correctStarChoiceIdx;
     if (ok) {
       setSScore((prev) => prev + 1);
     } else {
@@ -589,7 +607,11 @@ export default function StrictStageModal({
     }
 
     const starPos = Math.max(0, (cur.star || 3) - 1);
-    const isCorrect = sChecked && sPicked[starPos] === cur.answer;
+    const correctStarChoiceIdx =
+      cur.order && cur.order[starPos] != null
+        ? cur.order[starPos]
+        : Math.max(0, (cur.answer || 1) - 1);
+    const isCorrect = sChecked && sPicked[starPos] === correctStarChoiceIdx;
 
     return (
       <div className="space-y-4">
@@ -626,6 +648,8 @@ export default function StrictStageModal({
             {[0, 1, 2, 3].map((slot) => {
               const pickedChoiceIdx = sPicked[slot];
               const isStarSlot = slot === starPos;
+              const slotOk = sChecked && cur.order && pickedChoiceIdx === cur.order[slot];
+              const slotBad = sChecked && cur.order && pickedChoiceIdx !== cur.order[slot];
               return (
                 <button
                   key={slot}
@@ -635,7 +659,11 @@ export default function StrictStageModal({
                     if (pickedChoiceIdx != null) handleToggleStarPiece(pickedChoiceIdx);
                   }}
                   className={`inline-flex items-center justify-center min-w-[68px] px-2.5 py-1 rounded-lg border-2 text-sm font-extrabold transition ${
-                    isStarSlot
+                    slotOk
+                      ? "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-900 dark:text-emerald-200"
+                      : slotBad
+                      ? "border-rose-400 bg-rose-50 dark:bg-rose-950/50 text-rose-800 dark:text-rose-200"
+                      : isStarSlot
                       ? "border-amber-500 bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-200"
                       : "border-slate-300 dark:border-slate-600 bg-white dark:bg-[#0b1215] text-slate-800 dark:text-slate-100"
                   }`}
@@ -714,14 +742,14 @@ export default function StrictStageModal({
                 <>
                   <CheckCircle2 className="w-4 h-4 text-emerald-600" />
                   <span className="text-emerald-700 dark:text-emerald-300">
-                    Chính xác! (★ = {cur.choices[cur.answer]})
+                    Chính xác! (★ = {correctStarChoiceIdx + 1}. {cur.choices[correctStarChoiceIdx]})
                   </span>
                 </>
               ) : (
                 <>
                   <XCircle className="w-4 h-4 text-rose-600" />
                   <span className="text-rose-700 dark:text-rose-300">
-                    Chưa đúng — Vị trí ★ là: {cur.choices[cur.answer]}
+                    Chưa đúng — Vị trí ★ là: {correctStarChoiceIdx + 1}. {cur.choices[correctStarChoiceIdx]}
                   </span>
                 </>
               )}
@@ -801,7 +829,11 @@ export default function StrictStageModal({
           <div className="text-xs font-extrabold text-slate-600 dark:text-slate-300">
             ★ Câu Giải Sao vừa sai ({reviewStarItems.length} câu)
           </div>
-          {reviewStarItems.map((s) => (
+          {reviewStarItems.map((s) => {
+            const sp = Math.max(0, (s.star || 3) - 1);
+            const ansIdx =
+              s.order && s.order[sp] != null ? s.order[sp] : Math.max(0, (s.answer || 1) - 1);
+            return (
             <div
               key={s.id}
               className="rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#0b1215] p-3 text-xs space-y-1"
@@ -810,14 +842,15 @@ export default function StrictStageModal({
                 <RubyText text={s.full_sentence || ""} />
               </div>
               <div className="text-amber-700 dark:text-amber-300 font-bold">
-                Đáp án ★: {s.choices[s.answer]}
+                Đáp án ★: {ansIdx + 1}. {s.choices[ansIdx]}
               </div>
               {s.meaning && <div className="text-slate-600 dark:text-slate-300">→ {s.meaning}</div>}
               {s.explanation && (
                 <div className="text-slate-500 dark:text-slate-400">{s.explanation}</div>
               )}
             </div>
-          ))}
+            );
+          })}
         </div>
       )}
 

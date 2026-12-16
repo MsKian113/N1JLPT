@@ -1,4 +1,9 @@
-import type { GrammarPoint, GrammarQuizItem, StarQuestionItem } from "./types";
+import type {
+  GrammarPoint,
+  GrammarQuizItem,
+  MimikaraDrillItem,
+  StarQuestionItem,
+} from "./types";
 
 export type JlptLevel = "N3" | "N2" | "N1";
 
@@ -393,13 +398,167 @@ function shuffle<T>(arr: T[]): T[] {
   return copy;
 }
 
-/** Extract clean Japanese core keyword from grammar pattern like "～うちに" -> "うちに" */
+const GENERIC_SHORT_STEMS = new Set([
+  "ない",
+  "こと",
+  "もの",
+  "する",
+  "なる",
+  "ある",
+  "いる",
+  "よう",
+  "から",
+  "まで",
+  "って",
+  "でも",
+  "ため",
+  "わけ",
+  "だけ",
+]);
+
+/** Extract clean primary Japanese keyword from grammar pattern like "～うちに" -> "うちに" */
 export function cleanPatternCore(pattern: string): string {
   return pattern
     .replace(/[～〜~]/g, "")
     .replace(/（.*?）|\(.*?\)/g, "")
     .split(/[／/・、]/)[0]
     .trim();
+}
+
+const KANJI_KANA_ALIASES: [string, string][] = [
+  ["間", "あいだ"],
+  ["最中", "さいちゅう"],
+  ["代わり", "かわり"],
+  ["限", "かぎ"],
+  ["構", "かま"],
+  ["違", "ちが"],
+  ["訳", "わけ"],
+  ["所", "ところ"],
+  ["通", "とお"],
+  ["度", "たび"],
+  ["程", "ほど"],
+  ["位", "くらい"],
+  ["途端", "とたん"],
+  ["次第", "しだい"],
+];
+
+/** Extract ALL valid Japanese stems from multi-variant patterns like "～とおりだ／～とおり(に)／～どおり(に)" */
+export function extractPatternStems(pattern: string): string[] {
+  const rawParts = (pattern || "").split(/[／/]+/);
+  const stems = new Set<string>();
+
+  for (const part of rawParts) {
+    // 1. Strip parenthetical notes completely
+    const noNote = part.replace(/（[^）]*）|\([^)]*\)/g, "");
+    for (const sub of noNote.split(/[…・、,]+/)) {
+      const c = sub.replace(/[～〜~\s]/g, "").trim();
+      if (c.length >= 2) stems.add(c);
+      for (const suf of ["だ", "です", "である"]) {
+        if (c.endsWith(suf) && c.length - suf.length >= 2) {
+          stems.add(c.slice(0, -suf.length));
+        }
+      }
+    }
+    // 2. Keep short optional kana like (に), (の), (さ)
+    const keepShortOpt = part
+      .replace(/（[^）]{4,}）|\([^)]{4,}\)/g, "")
+      .replace(/[（()）]/g, "");
+    for (const sub of keepShortOpt.split(/[…・、,]+/)) {
+      const c = sub.replace(/[～〜~\s]/g, "").trim();
+      if (c.length >= 2) stems.add(c);
+    }
+  }
+
+  // 3. Add Hiragana/Kanji equivalents (e.g., 間に -> あいだに, とたん -> 途端)
+  for (const existing of Array.from(stems)) {
+    for (const [kanji, kana] of KANJI_KANA_ALIASES) {
+      if (existing.includes(kanji)) {
+        const alt = existing.replaceAll(kanji, kana);
+        if (alt.length >= 2) stems.add(alt);
+      } else if (existing.includes(kana)) {
+        const alt = existing.replaceAll(kana, kanji);
+        if (alt.length >= 2) stems.add(alt);
+      }
+    }
+  }
+
+  return Array.from(stems).sort((a, b) => b.length - a.length);
+}
+
+/**
+ * Strictly checks whether a book GrammarQuizItem's ACTUAL TESTED ANSWER (never a distractor mention in explanation!)
+ * tests the given GrammarPoint `g`.
+ */
+function quizMatchesGrammarPoint(q: GrammarQuizItem, g: GrammarPoint): boolean {
+  const pat = g.pattern || "";
+  const correctIdx = Math.max(0, Math.min(3, (q.correct_option || 1) - 1));
+  const ans = (q.options[correctIdx] || "").trim();
+  const full = q.completed_sentence || q.question || "";
+
+  // Special handling for Keigo patterns (N3 Group 9)
+  if (/(?:尊敬語|謙譲語|丁寧語)/.test(pat)) {
+    return q.group_id === 9;
+  }
+
+  // Paired patterns requiring context co-occurrence so we never confuse e.g. "(～ば)～ほど…" with "2500枚ほど"
+  if (pat.includes("ば") && pat.includes("ほど")) {
+    return ans.includes("ほど") && /(?:ば|なら|れば|ければ|若い|高い|多い|早い|考える)/.test(full);
+  }
+  if (pat.includes("くらい…はない") || pat.includes("ほど…はない")) {
+    return (ans.includes("くらい") || ans.includes("ぐらい") || ans.includes("ほど")) && /ない/.test(full);
+  }
+  if (pat.includes("から…にかけて")) {
+    return ans.includes("かけて") && full.includes("から");
+  }
+
+  // Extract +/- 5 char window around the blank in q.question
+  const blankMatch = (q.question || "").match(/[（(]\s*[　\s＿_]*[）)]/);
+  const around =
+    blankMatch && blankMatch.index !== undefined
+      ? (q.question || "").slice(Math.max(0, blankMatch.index - 5), blankMatch.index) +
+        ans +
+        (q.question || "").slice(
+          blankMatch.index + blankMatch[0].length,
+          blankMatch.index + blankMatch[0].length + 5
+        )
+      : ans;
+
+  const stems = extractPatternStems(pat);
+  for (const s of stems) {
+    if (GENERIC_SHORT_STEMS.has(s)) {
+      if (ans === s) return true;
+      continue;
+    }
+    if (ans.includes(s)) return true;
+    if (
+      s.length >= 3 &&
+      around.includes(s) &&
+      Array.from(s).some((ch) => !/[はがをにでともへ]/.test(ch) && ans.includes(ch))
+    ) {
+      return true;
+    }
+  }
+  return false;
+}
+
+/** Checks whether a MimikaraDrillItem tests the given GrammarPoint `g`. */
+function drillMatchesGrammarPoint(dr: MimikaraDrillItem, g: GrammarPoint): boolean {
+  const pat = g.pattern || "";
+  const dpat = (dr.pattern || "").replace(/[～〜~\s（）()・]/g, "");
+  if (!dpat) return false;
+
+  if (pat.includes("ば") && pat.includes("ほど")) {
+    return dpat.includes("ば") && dpat.includes("ほど");
+  }
+  const stems = extractPatternStems(pat);
+  for (const s of stems) {
+    if (GENERIC_SHORT_STEMS.has(s)) {
+      if (dpat === s) return true;
+      continue;
+    }
+    if (dpat.includes(s)) return true;
+  }
+  return false;
 }
 
 function makeGrammarQuestion(
@@ -412,15 +571,25 @@ function makeGrammarQuestion(
     allPool.filter((x) => x.id !== g.id && x.pattern !== g.pattern)
   ).slice(0, 3);
 
-  const core = cleanPatternCore(g.pattern);
-  const matchingEx = (g.examples || []).find(
-    (ex) => core.length >= 2 && ex.jp.includes(core)
-  );
+  // Try ALL stems of g.pattern against ALL examples so cloze fill-in-the-blank works even for ～間／～間に, ～とおり(に), etc.
+  const stems = extractPatternStems(g.pattern);
+  if (g.pattern.includes("間")) stems.push("間に", "間");
 
-  const useCloze = Boolean(matchingEx) && idx % 2 === 0;
+  let matchingEx: { jp: string; vi: string } | undefined;
+  let matchedStem = "";
+  for (const ex of g.examples || []) {
+    for (const s of stems) {
+      if (s.length >= 1 && ex.jp.includes(s)) {
+        matchingEx = ex;
+        matchedStem = s;
+        break;
+      }
+    }
+    if (matchingEx) break;
+  }
 
-  if (useCloze && matchingEx) {
-    const masked = matchingEx.jp.replace(core, "（　　　）");
+  if (matchingEx && matchedStem) {
+    const masked = matchingEx.jp.replace(matchedStem, "（　　　）");
     const optionObjs = shuffle([
       { label: g.pattern, ok: true },
       ...distractors.map((d) => ({ label: d.pattern, ok: false })),
@@ -431,13 +600,12 @@ function makeGrammarQuestion(
       isReview,
       promptType: "cloze",
       promptMain: masked,
-      promptSub: matchingEx.vi,
       choices: optionObjs.map((o) => o.label),
       correctIndex: optionObjs.findIndex((o) => o.ok),
       pattern: g.pattern,
       meaning: g.meaning,
       structure: g.structure || "",
-      explanation: g.explanation || undefined,
+      explanation: g.explanation || g.core || undefined,
       exampleJp: matchingEx.jp,
       exampleVi: matchingEx.vi,
     };
@@ -460,7 +628,7 @@ function makeGrammarQuestion(
     pattern: g.pattern,
     meaning: g.meaning,
     structure: g.structure || "",
-    explanation: g.explanation || undefined,
+    explanation: g.explanation || g.core || undefined,
     exampleJp: ex0?.jp,
     exampleVi: ex0?.vi,
   };
@@ -468,41 +636,65 @@ function makeGrammarQuestion(
 
 function makeBookQuizQuestion(
   q: GrammarQuizItem,
-  isReview: boolean
+  isReview: boolean,
+  matchedGrammar?: GrammarPoint
 ): StrictGrammarQuestion {
   const correctIdx = Math.max(0, Math.min(3, (q.correct_option || 1) - 1));
   const correctText = q.options[correctIdx] || "";
   return {
     id: `bq-${q.id}`,
-    grammarId: q.id,
+    grammarId: matchedGrammar ? matchedGrammar.id : q.id,
     isReview,
     promptType: "book_mcq",
     promptMain: q.question,
     choices: q.options,
     correctIndex: correctIdx,
-    pattern: correctText,
-    meaning: q.translation || "",
-    structure: "",
+    pattern: matchedGrammar ? matchedGrammar.pattern : correctText,
+    meaning: q.translation || matchedGrammar?.meaning || "",
+    structure: matchedGrammar?.structure || "",
     explanation: q.explanation || "",
     exampleJp: q.completed_sentence || q.question,
     exampleVi: q.translation || "",
   };
 }
 
-function quizMatchesPoints(q: GrammarQuizItem, cores: string[]): boolean {
-  if (cores.length === 0) return false;
-  const correctIdx = Math.max(0, Math.min(3, (q.correct_option || 1) - 1));
-  const ansText = q.options[correctIdx] || "";
-  const expText = q.explanation || "";
-  return cores.some((c) => ansText.includes(c) || expText.includes(c));
+function makeDrillQuizQuestion(
+  dr: MimikaraDrillItem,
+  isReview: boolean,
+  matchedGrammar?: GrammarPoint
+): StrictGrammarQuestion {
+  const correctIdx = Math.max(
+    0,
+    dr.choices.findIndex((c) => c.trim() === dr.answer.trim())
+  );
+  return {
+    id: `md-${dr.id}`,
+    grammarId: matchedGrammar ? matchedGrammar.id : dr.id,
+    isReview,
+    promptType: "book_mcq",
+    promptMain: dr.question,
+    promptSub: dr.hint_word ? `Chia thể từ gợi ý: （${dr.hint_word}）` : undefined,
+    choices: dr.choices,
+    correctIndex: correctIdx,
+    pattern: matchedGrammar ? matchedGrammar.pattern : dr.pattern,
+    meaning: dr.translation || matchedGrammar?.meaning || "",
+    structure: matchedGrammar?.structure || dr.pattern,
+    explanation: `[Mimikara ${dr.test_set}] ${dr.explanation}`,
+    exampleJp: dr.completed_sentence,
+    exampleVi: dr.translation,
+  };
 }
 
 /**
- * Generate grammar MCQ test:
- * 1) Strictly selects real book GrammarQuizItem questions whose tested answer/explanation matches
- *    the exact grammar patterns in targetPoints (~70%) or previously cleared reviewPoints (~30%).
- * 2) Fills remaining slots with cloze/meaning questions from targetPoints & reviewPoints
- *    so 100% of questions only test grammar the user has actually studied.
+ * Generate a textbook-balanced 10-question grammar test:
+ * - Distributes questions EVENLY (round-robin) across EVERY grammar point in `targetPoints`
+ *   so every pattern just studied in the stage is tested (no pattern hogging 4-5 slots, zero off-topic questions).
+ * - For each grammar point:
+ *   1) Prefer curated real book MCQ (`grammar_*_quiz.json`) whose ACTUAL tested answer matches that exact pattern
+ *      (for N2/N1, exact `group_id` matches are prioritized first).
+ *   2) Otherwise pull a real Mimikara structure drill (`mimikara_n3_drills.json`) matching that exact pattern.
+ *   3) Otherwise create a fill-in-the-blank cloze from that pattern's real textbook example sentence.
+ * - Reserves up to 20% (2/10) for spaced review of previously cleared stages when `reviewPoints` is non-empty.
  */
 export function generateGrammarQuiz(
   targetPoints: GrammarPoint[],
@@ -511,73 +703,96 @@ export function generateGrammarQuiz(
   count: number,
   levelQuizItems: GrammarQuizItem[] = [],
   targetGroupIds: number[] = [],
-  clearedGroupIds: number[] = []
+  clearedGroupIds: number[] = [],
+  mimikaraDrills: MimikaraDrillItem[] = []
 ): StrictGrammarQuestion[] {
-  void targetGroupIds;
   void clearedGroupIds;
+  if (targetPoints.length === 0) return [];
+
   const results: StrictGrammarQuestion[] = [];
   const usedQuizIds = new Set<number>();
+  const usedDrillIds = new Set<number>();
+  const targetGroupSet = new Set(targetGroupIds);
+  const pool = allLevelPoints.length >= 4 ? allLevelPoints : targetPoints;
 
-  const targetCores = targetPoints
-    .map((g) => cleanPatternCore(g.pattern))
-    .filter((c) => c.length >= 2);
-  const reviewCores = reviewPoints
-    .map((g) => cleanPatternCore(g.pattern))
-    .filter((c) => c.length >= 2);
+  const shuffledBookQs = shuffle(levelQuizItems);
+  const shuffledDrills = shuffle(mimikaraDrills);
 
-  if (levelQuizItems.length > 0 && targetCores.length > 0) {
-    const stageBookQs = shuffle(
-      levelQuizItems.filter((q) => quizMatchesPoints(q, targetCores))
+  const pickOneForPoint = (
+    g: GrammarPoint,
+    isReview: boolean,
+    fallbackIdx: number
+  ): StrictGrammarQuestion => {
+    // 1a. Exact group_id + pattern match in book MCQs (ideal for N2/N1 10-per-group & N3 Keigo)
+    const exactGroupMatch = shuffledBookQs.find(
+      (q) =>
+        !usedQuizIds.has(q.id) &&
+        q.group_id === g.group_id &&
+        quizMatchesGrammarPoint(q, g)
     );
-    const reviewBookQs =
-      reviewCores.length > 0
-        ? shuffle(
-            levelQuizItems.filter(
-              (q) => !quizMatchesPoints(q, targetCores) && quizMatchesPoints(q, reviewCores)
-            )
-          )
-        : [];
-
-    const reviewQuota =
-      reviewBookQs.length > 0 ? Math.min(Math.floor(count * 0.3), reviewBookQs.length) : 0;
-    const targetQuota = Math.max(1, count - reviewQuota);
-
-    for (const q of stageBookQs.slice(0, targetQuota)) {
-      results.push(makeBookQuizQuestion(q, false));
-      usedQuizIds.add(q.id);
+    if (exactGroupMatch) {
+      usedQuizIds.add(exactGroupMatch.id);
+      return makeBookQuizQuestion(exactGroupMatch, isReview, g);
     }
-    for (const q of reviewBookQs.slice(0, reviewQuota)) {
-      if (results.length >= count) break;
-      if (usedQuizIds.has(q.id)) continue;
-      results.push(makeBookQuizQuestion(q, true));
-      usedQuizIds.add(q.id);
+
+    // 1b. Strict tested-answer match across entire level's book MCQs
+    const strictBookMatch = shuffledBookQs.find(
+      (q) => !usedQuizIds.has(q.id) && quizMatchesGrammarPoint(q, g)
+    );
+    if (strictBookMatch) {
+      usedQuizIds.add(strictBookMatch.id);
+      return makeBookQuizQuestion(strictBookMatch, isReview, g);
     }
-  }
 
-  // Fill any remaining slots with cloze/meaning questions from targetPoints & reviewPoints
-  const remaining = count - results.length;
-  if (remaining > 0 && targetPoints.length > 0) {
-    const pool = allLevelPoints.length >= 4 ? allLevelPoints : targetPoints;
-    const reviewQuota =
-      reviewPoints.length > 0 ? Math.min(Math.floor(remaining * 0.3), reviewPoints.length) : 0;
-    const targetQuota = Math.max(1, remaining - reviewQuota);
+    // 2. Real Mimikara N3 structure drill matching this exact pattern
+    const drillMatch = shuffledDrills.find(
+      (dr) => !usedDrillIds.has(dr.id) && drillMatchesGrammarPoint(dr, g)
+    );
+    if (drillMatch) {
+      usedDrillIds.add(drillMatch.id);
+      return makeDrillQuizQuestion(drillMatch, isReview, g);
+    }
 
-    const chosenTargets: { g: GrammarPoint; isReview: boolean }[] = [];
-    const shuffledTargets = shuffle(targetPoints);
-    while (chosenTargets.length < targetQuota && shuffledTargets.length > 0) {
-      for (const g of shuffledTargets) {
-        if (chosenTargets.length >= targetQuota) break;
-        chosenTargets.push({ g, isReview: false });
+    // 3. Curated N2/N1 fallback by group_id (only when level is N2/N1 where quiz items are 1-to-1 per group)
+    if (g.level === "N2" || g.level === "N1") {
+      const groupBookFallback = shuffledBookQs.find(
+        (q) => !usedQuizIds.has(q.id) && q.group_id === g.group_id && targetGroupSet.has(q.group_id)
+      );
+      if (groupBookFallback) {
+        usedQuizIds.add(groupBookFallback.id);
+        return makeBookQuizQuestion(groupBookFallback, isReview, g);
       }
     }
-    const chosenReviews = shuffle(reviewPoints)
-      .slice(0, reviewQuota)
-      .map((g) => ({ g, isReview: true }));
 
-    const combined = shuffle([...chosenTargets, ...chosenReviews]).slice(0, remaining);
-    combined.forEach((item, idx) => {
-      results.push(makeGrammarQuestion(item.g, pool, item.isReview, idx));
-    });
+    // 4. Real textbook example cloze for THIS exact grammar point
+    return makeGrammarQuestion(g, pool, isReview, fallbackIdx);
+  };
+
+  // Reserve up to 20% (e.g., 2 of 10) for spaced repetition from previously cleared stages
+  const reviewQuota =
+    reviewPoints.length > 0 ? Math.min(Math.floor(count * 0.2), reviewPoints.length) : 0;
+  const targetQuota = Math.max(1, count - reviewQuota);
+
+  // Round-robin evenly across ALL targetPoints so every studied pattern gets covered before any repeats!
+  const orderedTargets = shuffle(targetPoints);
+  let fallbackCounter = 0;
+  while (results.length < targetQuota) {
+    let addedInPass = 0;
+    for (const g of orderedTargets) {
+      if (results.length >= targetQuota) break;
+      results.push(pickOneForPoint(g, false, fallbackCounter++));
+      addedInPass++;
+    }
+    if (addedInPass === 0) break;
+  }
+
+  // Add spaced-repetition review questions from previously cleared stages
+  if (reviewQuota > 0) {
+    const pickedReviews = shuffle(reviewPoints).slice(0, reviewQuota);
+    for (const rg of pickedReviews) {
+      if (results.length >= count) break;
+      results.push(pickOneForPoint(rg, true, fallbackCounter++));
+    }
   }
 
   return shuffle(results).slice(0, count);
@@ -585,7 +800,7 @@ export function generateGrammarQuiz(
 
 /**
  * Pick Star (Giải Sao ★) questions prioritizing:
- * 1) Star questions matching grammar patterns in targetPoints (via explanation / full_sentence)
+ * 1) Star questions matching grammar patterns in targetPoints (via all pattern stems)
  * 2) Missed Star questions from wrongBank (spaced repetition)
  * 3) Same-level Star questions
  */
@@ -597,9 +812,13 @@ export function generateStarPractice(
 ): { item: StarQuestionItem; isReview: boolean }[] {
   if (levelStars.length === 0) return [];
 
-  const cores = targetPoints
-    .map((g) => cleanPatternCore(g.pattern))
-    .filter((c) => c.length >= 2);
+  const stems = Array.from(
+    new Set(
+      targetPoints.flatMap((g) =>
+        extractPatternStems(g.pattern).filter((s) => !GENERIC_SHORT_STEMS.has(s))
+      )
+    )
+  );
 
   const matched: StarQuestionItem[] = [];
   const wrongPool: StarQuestionItem[] = [];
@@ -608,7 +827,7 @@ export function generateStarPractice(
 
   for (const s of levelStars) {
     const hay = `${s.explanation || ""} ${s.full_sentence || ""}`;
-    const hitsPattern = cores.some((c) => hay.includes(c));
+    const hitsPattern = stems.some((c) => hay.includes(c));
     if (hitsPattern) {
       matched.push(s);
     } else if (wrongSet.has(s.id)) {

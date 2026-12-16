@@ -1476,6 +1476,7 @@ export default function N1MasterApp() {
             grammarPoints={data?.grammarPoints ?? []}
             grammarQuiz={data?.grammarQuiz ?? []}
             starQuestions={data?.starQuestions ?? []}
+            mimikaraDrills={data?.mimikaraDrills ?? []}
             srsMap={srsMap}
             masteredGrammar={masteredGrammar}
             strictState={strictState}
