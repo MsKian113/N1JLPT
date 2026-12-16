@@ -437,6 +437,10 @@ export default function StrictStageModal({
             question={cur.promptMain}
             options={cur.choices}
             questionKey={`${cur.id}-${qIdx}`}
+            allGrammar={allGrammarPoints}
+            promptType={cur.promptType}
+            structure={cur.structure}
+            exampleJp={cur.exampleJp}
           />
         )}
 

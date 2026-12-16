@@ -113,13 +113,33 @@ interface StepHintProps {
   question: string;
   options: string[];
   questionKey: string | number;
+  allGrammar?: import("@/lib/types").GrammarPoint[];
+  promptType?: "meaning" | "cloze" | "book_mcq";
+  structure?: string;
+  exampleJp?: string;
 }
 
-export function GrammarQuizStepHint({ question, options, questionKey }: StepHintProps) {
+export function GrammarQuizStepHint({
+  question,
+  options,
+  questionKey,
+  allGrammar = [],
+  promptType,
+  structure,
+  exampleJp,
+}: StepHintProps) {
   const [openKey, setOpenKey] = useState<string | number | null>(null);
   const isOpen = openKey === questionKey;
 
-  const hint = useMemo(() => buildGrammarStepHint(question, options), [question, options]);
+  const hint = useMemo(
+    () =>
+      buildGrammarStepHint(question, options, allGrammar, {
+        promptType,
+        structure,
+        exampleJp,
+      }),
+    [question, options, allGrammar, promptType, structure, exampleJp]
+  );
 
   return (
     <div className="space-y-2">
@@ -129,61 +149,127 @@ export function GrammarQuizStepHint({ question, options, questionKey }: StepHint
         className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-extrabold bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-800/70 hover:bg-amber-100/70 dark:hover:bg-amber-900/40 transition cursor-pointer"
       >
         <Lightbulb className="w-3.5 h-3.5 shrink-0" />
-        <span>{isOpen ? "Ẩn gợi ý 3 bước" : "Gợi ý 3 bước (không lộ đáp án)"}</span>
+        <span>
+          {isOpen
+            ? "Ẩn gợi ý"
+            : hint.mode === "meaning"
+            ? "Gợi ý ngữ cảnh (không lộ đáp án)"
+            : "Gợi ý 3 bước cho câu này"}
+        </span>
       </button>
 
       {isOpen && (
-        <div className="rounded-xl bg-amber-50/80 dark:bg-amber-950/25 border border-amber-200 dark:border-amber-800/60 p-3 space-y-2 text-xs">
-          {hint.hasBlank && (
-            <div className="flex flex-wrap items-center gap-1.5 text-[11.5px] font-jp bg-white/80 dark:bg-[#0f171a] px-2.5 py-1.5 rounded-lg border border-amber-200/60 dark:border-slate-700">
-              <span className="text-slate-600 dark:text-slate-300">{hint.beforeSnippet}</span>
-              <span className="px-1.5 py-0.5 rounded bg-teal-100 dark:bg-teal-900/60 text-[#004646] dark:text-[#27c4b5] font-extrabold">
-                ( ？ )
-              </span>
-              <span className="font-semibold text-slate-900 dark:text-white">{hint.afterSnippet}</span>
-            </div>
-          )}
-
-          <div className="space-y-1.5 leading-relaxed text-slate-700 dark:text-slate-200">
-            <div>
-              <span className="font-extrabold text-[#004646] dark:text-[#27c4b5]">
-                ① Tiếp nối sát (　):{" "}
-              </span>
-              {hint.connectionClue}
-            </div>
-
-            <div>
-              <span className="font-extrabold text-[#004646] dark:text-[#27c4b5]">
-                ② Nhìn vế sau:{" "}
-              </span>
-              {hint.afterClue}
-            </div>
-
-            <div>
-              <span className="font-extrabold text-[#004646] dark:text-[#27c4b5]">
-                ③ Từ khóa tín hiệu:{" "}
-              </span>
-              {hint.keywords.length > 0 ? (
-                <span className="inline-flex flex-wrap gap-1 align-middle">
-                  {hint.keywords.map((kw) => (
-                    <span
-                      key={kw.word}
-                      className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-white dark:bg-slate-800 border border-amber-300 dark:border-amber-700 text-[11px]"
-                    >
-                      <strong className="font-jp text-rose-700 dark:text-rose-300">{kw.word}</strong>
-                      <span>= {kw.clue}</span>
-                    </span>
-                  ))}
+        <div className="rounded-xl bg-amber-50/85 dark:bg-amber-950/25 border border-amber-200 dark:border-amber-800/60 p-3 space-y-2.5 text-xs">
+          {hint.mode === "meaning" ? (
+            <div className="space-y-2 leading-relaxed text-slate-700 dark:text-slate-200">
+              <div>
+                <span className="font-extrabold text-[#004646] dark:text-[#27c4b5]">
+                  ① Cấu trúc:{" "}
                 </span>
-              ) : (
-                <span>Không có phó từ cố định — tập trung vào quan hệ giữa vế trước &amp; kết quả vế sau.</span>
+                <span className="font-jp font-semibold">{hint.connectionClue}</span>
+              </div>
+              {hint.patternExampleJp && (
+                <div className="p-2.5 rounded-lg bg-white/85 dark:bg-[#0f171a] border border-amber-200/70 dark:border-slate-700 space-y-1">
+                  <div className="text-[11px] font-extrabold text-[#004646] dark:text-[#27c4b5]">
+                    ② Tự đoán nghĩa qua câu ví dụ:
+                  </div>
+                  <div className="font-jp text-sm font-semibold text-slate-900 dark:text-white">
+                    {hint.patternExampleJp}
+                  </div>
+                </div>
               )}
+              <div className="text-[11.5px] font-semibold text-amber-900 dark:text-amber-200">
+                → <span className="font-extrabold">Loại đáp án:</span> {hint.eliminationTip}
+              </div>
             </div>
+          ) : (
+            <>
+              {(hint.beforeSnippet || hint.afterSnippet) && (
+                <div className="flex flex-wrap items-center gap-1.5 text-[11.5px] font-jp bg-white/85 dark:bg-[#0f171a] px-2.5 py-1.5 rounded-lg border border-amber-200/60 dark:border-slate-700">
+                  {hint.beforeSnippet && (
+                    <span className="text-slate-600 dark:text-slate-300">{hint.beforeSnippet}</span>
+                  )}
+                  <span className="px-1.5 py-0.5 rounded bg-teal-100 dark:bg-teal-900/60 text-[#004646] dark:text-[#27c4b5] font-extrabold">
+                    ( ？ )
+                  </span>
+                  {hint.afterSnippet && (
+                    <span className="font-semibold text-slate-900 dark:text-white">
+                      {hint.afterSnippet}
+                    </span>
+                  )}
+                </div>
+              )}
 
-            <div className="pt-0.5 text-[11.5px] font-semibold text-amber-900 dark:text-amber-200">
-              → <span className="font-extrabold">Loại đáp án:</span> {hint.eliminationTip}
-            </div>
-          </div>
+              <div className="space-y-2 leading-relaxed text-slate-700 dark:text-slate-200">
+                <div>
+                  <span className="font-extrabold text-[#004646] dark:text-[#27c4b5]">
+                    ① Soi tiếp nối:{" "}
+                  </span>
+                  {hint.connectionClue}
+                </div>
+
+                <div>
+                  <span className="font-extrabold text-[#004646] dark:text-[#27c4b5]">
+                    ② Nhìn vế sau:{" "}
+                  </span>
+                  {hint.afterClue}
+                </div>
+
+                {hint.keywords.length > 0 && (
+                  <div className="space-y-1">
+                    <span className="font-extrabold text-[#004646] dark:text-[#27c4b5]">
+                      ③ Từ khóa trong câu:{" "}
+                    </span>
+                    <span className="inline-flex flex-wrap gap-1 align-middle">
+                      {hint.keywords.map((kw) => (
+                        <span
+                          key={kw.word}
+                          className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-white dark:bg-slate-800 border border-amber-300 dark:border-amber-700 text-[11px]"
+                        >
+                          <strong className="font-jp text-rose-700 dark:text-rose-300">
+                            {kw.word}
+                          </strong>
+                          <span>= {kw.clue}</span>
+                        </span>
+                      ))}
+                    </span>
+                  </div>
+                )}
+
+                {hint.optionHints.length > 0 && (
+                  <div className="space-y-1.5 pt-0.5">
+                    <div className="text-[11px] font-extrabold text-[#004646] dark:text-[#27c4b5]">
+                      {hint.keywords.length > 0 ? "④" : "③"} So nhanh tiếp nối các lựa chọn (tự đối chiếu &amp; gạch ✕):
+                    </div>
+                    <div className="grid grid-cols-1 gap-1">
+                      {hint.optionHints.map((oh) => (
+                        <div
+                          key={oh.option}
+                          className="px-2.5 py-1.5 rounded-lg bg-white/85 dark:bg-[#0f171a] border border-amber-200/70 dark:border-slate-700 text-[11.5px]"
+                        >
+                          <span className="font-jp font-extrabold text-[#004646] dark:text-[#27c4b5]">
+                            {oh.option}
+                          </span>
+                          {oh.connection && oh.connection !== oh.option && (
+                            <span className="ml-1.5 font-jp-sans text-[10.5px] px-1.5 py-0.2 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                              {oh.connection}
+                            </span>
+                          )}
+                          {oh.role && (
+                            <span className="text-slate-600 dark:text-slate-300"> — {oh.role}</span>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                <div className="pt-0.5 text-[11.5px] font-semibold text-amber-900 dark:text-amber-200">
+                  → <span className="font-extrabold">Cách chốt:</span> {hint.eliminationTip}
+                </div>
+              </div>
+            </>
+          )}
         </div>
       )}
     </div>

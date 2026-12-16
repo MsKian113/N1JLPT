@@ -2468,6 +2468,8 @@ export default function N1MasterApp() {
                                 question={currentGrammarQuiz.question}
                                 options={currentGrammarQuiz.options}
                                 questionKey={currentGrammarQuiz.id}
+                                allGrammar={data.grammarPoints}
+                                promptType="book_mcq"
                               />
                             )}
 
