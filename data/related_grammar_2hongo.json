@@ -5579,7 +5579,23 @@
     "level": "N3",
     "name": "〜はずがない",
     "source": "https://www.2hongo.com/en/grammar/hazu-ga-nai?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜っこない",
+        "source": "https://www.2hongo.com/en/grammar/kkonai?from=grammar"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけがない",
+        "source": "https://www.2hongo.com/en/grammar/wake-ga-nai?from=grammar"
+      },
+      {
+        "level": "N4",
+        "name": "〜はずだ",
+        "source": "https://www.2hongo.com/en/grammar/hazu-da?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
@@ -5624,7 +5640,13 @@
     "level": "N3",
     "name": "〜一方だ",
     "source": "https://www.2hongo.com/en/grammar/ippou-da?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜一方で",
+        "source": "https://www.2hongo.com/en/grammar/ippou-de?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
@@ -5642,43 +5664,115 @@
     "level": "N3",
     "name": "〜からこそ",
     "source": "https://www.2hongo.com/en/grammar/kara-koso?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜あっての",
+        "source": "https://www.2hongo.com/en/grammar/atte-no?from=grammar"
+      },
+      {
+        "level": "N5",
+        "name": "〜から",
+        "source": "https://www.2hongo.com/en/grammar/kara"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜から〜にかけて",
     "source": "https://www.2hongo.com/en/grammar/kara-ni-kakete?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜から",
+        "source": "https://www.2hongo.com/en/grammar/kara"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜からには",
     "source": "https://www.2hongo.com/en/grammar/kara-ni-wa?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "手前",
+        "source": "https://www.2hongo.com/en/grammar/temae?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜以上",
+        "source": "https://www.2hongo.com/en/grammar/ijou?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜上は",
+        "source": "https://www.2hongo.com/en/grammar/ue-wa?from=grammar"
+      },
+      {
+        "level": "N5",
+        "name": "〜から",
+        "source": "https://www.2hongo.com/en/grammar/kara"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜かわりに",
     "source": "https://www.2hongo.com/en/grammar/kawarini?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜反面",
+        "source": "https://www.2hongo.com/en/grammar/hanmen?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜結果",
     "source": "https://www.2hongo.com/en/grammar/kekka?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜あげく",
+        "source": "https://www.2hongo.com/en/grammar/ageku?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜末に",
+        "source": "https://www.2hongo.com/en/grammar/sue-ni?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜きっかけで",
     "source": "https://www.2hongo.com/en/grammar/kikkake?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜を契機に",
+        "source": "https://www.2hongo.com/en/grammar/wo-keiki-ni?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜きる",
     "source": "https://www.2hongo.com/en/grammar/kiru?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜ぬく",
+        "source": "https://www.2hongo.com/en/grammar/nuku?from=grammar"
+      },
+      {
+        "level": "N4",
+        "name": "〜始める/〜終わる",
+        "source": "https://www.2hongo.com/en/grammar/hajimeru-owaru?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
@@ -5690,31 +5784,76 @@
     "level": "N3",
     "name": "〜こと",
     "source": "https://www.2hongo.com/en/grammar/koto?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜ことだ",
+        "source": "https://www.2hongo.com/en/grammar/koto-da?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜ことになっている",
     "source": "https://www.2hongo.com/en/grammar/koto-ni-natteiru?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ことになる",
+        "source": "https://www.2hongo.com/en/grammar/koto-ni-naru?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜ことはない",
     "source": "https://www.2hongo.com/en/grammar/koto-wa-nai?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜にはあたらない",
+        "source": "https://www.2hongo.com/en/grammar/ni-wa-ataranai?from=grammar"
+      },
+      {
+        "level": "N3",
+        "name": "〜べき",
+        "source": "https://www.2hongo.com/en/grammar/beki-da?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜ことから",
     "source": "https://www.2hongo.com/en/grammar/koto-kara?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜ゆえに",
+        "source": "https://www.2hongo.com/en/grammar/yue-ni?from=grammar"
+      },
+      {
+        "level": "N4",
+        "name": "〜ので",
+        "source": "https://www.2hongo.com/en/grammar/node?from=grammar"
+      },
+      {
+        "level": "N5",
+        "name": "〜から",
+        "source": "https://www.2hongo.com/en/grammar/kara"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜こそ",
     "source": "https://www.2hongo.com/en/grammar/koso?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜あっての",
+        "source": "https://www.2hongo.com/en/grammar/atte-no?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
@@ -5726,97 +5865,323 @@
     "level": "N3",
     "name": "もしも〜たら",
     "source": "https://www.2hongo.com/en/grammar/moshimo-tara?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜ものなら",
+        "source": "https://www.2hongo.com/en/grammar/mono-nara?from=grammar"
+      },
+      {
+        "level": "N4",
+        "name": "〜と",
+        "source": "https://www.2hongo.com/en/grammar/to?from=grammar"
+      },
+      {
+        "level": "N4",
+        "name": "〜なら",
+        "source": "https://www.2hongo.com/en/grammar/nara?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜に限る",
     "source": "https://www.2hongo.com/en/grammar/ni-kagiru?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜に限ったことではない",
+        "source": "https://www.2hongo.com/en/grammar/ni-kagitta-koto-dewa-nai?from=grammar"
+      },
+      {
+        "level": "N1",
+        "name": "〜をおいて",
+        "source": "https://www.2hongo.com/en/grammar/wo-oite?from=grammar"
+      },
+      {
+        "level": "N1",
+        "name": "〜を限りに",
+        "source": "https://www.2hongo.com/en/grammar/wo-kagiri-ni?from=grammar"
+      },
+      {
+        "level": "N1",
+        "name": "〜限りだ",
+        "source": "https://www.2hongo.com/en/grammar/kagiri-da?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜に越したことはない",
+        "source": "https://www.2hongo.com/en/grammar/ni-koshita-koto-wa-nai?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限って",
+        "source": "https://www.2hongo.com/en/grammar/ni-kagitte?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限らず",
+        "source": "https://www.2hongo.com/en/grammar/ni-kagirazu?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜限り",
+        "source": "https://www.2hongo.com/en/grammar/kagiri?from=grammar"
+      },
+      {
+        "level": "N4",
+        "name": "〜ほうがいい",
+        "source": "https://www.2hongo.com/en/grammar/hou-ga-ii?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜にかけては",
     "source": "https://www.2hongo.com/en/grammar/ni-kakete-wa?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜にかかっては",
+        "source": "https://www.2hongo.com/en/grammar/ni-kakatte-wa?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜に関して/〜に関する",
     "source": "https://www.2hongo.com/en/grammar/ni-kanshite?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜に際して",
+        "source": "https://www.2hongo.com/en/grammar/ni-saishite?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜をめぐって",
+        "source": "https://www.2hongo.com/en/grammar/wo-megutte?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜に決まっている",
     "source": "https://www.2hongo.com/en/grammar/ni-kimatte-iru?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜に相違ない",
+        "source": "https://www.2hongo.com/en/grammar/ni-soui-nai?from=grammar"
+      },
+      {
+        "level": "N4",
+        "name": "〜はずだ",
+        "source": "https://www.2hongo.com/en/grammar/hazu-da?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜に比べて",
     "source": "https://www.2hongo.com/en/grammar/ni-kurabete?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜にもまして",
+        "source": "https://www.2hongo.com/en/grammar/ni-mo-mashite?from=grammar"
+      },
+      {
+        "level": "N1",
+        "name": "〜より",
+        "source": "https://www.2hongo.com/en/grammar/yori?from=grammar"
+      },
+      {
+        "level": "N5",
+        "name": "〜より",
+        "source": "https://www.2hongo.com/en/grammar/yori"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜において",
     "source": "https://www.2hongo.com/en/grammar/ni-oite?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜にあって",
+        "source": "https://www.2hongo.com/en/grammar/ni-atte?from=grammar"
+      },
+      {
+        "level": "N1",
+        "name": "〜をもって",
+        "source": "https://www.2hongo.com/en/grammar/wo-motte?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜にしたがって",
     "source": "https://www.2hongo.com/en/grammar/ni-shitagatte?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜に則って",
+        "source": "https://www.2hongo.com/en/grammar/ni-nottotte?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜にともなって",
+        "source": "https://www.2hongo.com/en/grammar/ni-tomonatte?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜に沿って",
+        "source": "https://www.2hongo.com/en/grammar/ni-sotte?from=grammar"
+      },
+      {
+        "level": "N3",
+        "name": "〜ば〜ほど",
+        "source": "https://www.2hongo.com/en/grammar/ba-hodo?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜に対して",
     "source": "https://www.2hongo.com/en/grammar/ni-taishite?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜にひきかえ",
+        "source": "https://www.2hongo.com/en/grammar/ni-hikikae?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜に応えて",
+        "source": "https://www.2hongo.com/en/grammar/ni-kotaete?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜につき",
     "source": "https://www.2hongo.com/en/grammar/ni-tsuki?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ごとに",
+        "source": "https://www.2hongo.com/en/grammar/goto-ni?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜について",
     "source": "https://www.2hongo.com/en/grammar/ni-tsuite?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜をめぐって",
+        "source": "https://www.2hongo.com/en/grammar/wo-megutte?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜のに",
     "source": "https://www.2hongo.com/en/grammar/noni?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜ものを",
+        "source": "https://www.2hongo.com/en/grammar/mono-wo?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜につれて",
     "source": "https://www.2hongo.com/en/grammar/ni-tsurete?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜にともなって",
+        "source": "https://www.2hongo.com/en/grammar/ni-tomonatte?from=grammar"
+      },
+      {
+        "level": "N3",
+        "name": "〜ば〜ほど",
+        "source": "https://www.2hongo.com/en/grammar/ba-hodo?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜にとって",
     "source": "https://www.2hongo.com/en/grammar/ni-totte?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "にしたら",
+        "source": "https://www.2hongo.com/en/grammar/ni-shitara?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "にしては",
+        "source": "https://www.2hongo.com/en/grammar/ni-shite-wa?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜には",
     "source": "https://www.2hongo.com/en/grammar/ni-wa?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ために",
+        "source": "https://www.2hongo.com/en/grammar/tame-ni?from=grammar"
+      },
+      {
+        "level": "N4",
+        "name": "〜ために",
+        "source": "https://www.2hongo.com/en/grammar/tame-ni?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜によって",
     "source": "https://www.2hongo.com/en/grammar/ni-yotte?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜ようによって",
+        "source": "https://www.2hongo.com/en/grammar/you-ni-yotte-wa?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜次第だ",
+        "source": "https://www.2hongo.com/en/grammar/shidai-da?from=grammar"
+      },
+      {
+        "level": "N3",
+        "name": "〜せいで",
+        "source": "https://www.2hongo.com/en/grammar/sei-de?from=grammar"
+      },
+      {
+        "level": "N3",
+        "name": "〜ために",
+        "source": "https://www.2hongo.com/en/grammar/tame-ni?from=grammar"
+      },
+      {
+        "level": "N4",
+        "name": "〜ために",
+        "source": "https://www.2hongo.com/en/grammar/tame-ni?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
@@ -5828,13 +6193,45 @@
     "level": "N3",
     "name": "〜に違いない",
     "source": "https://www.2hongo.com/en/grammar/ni-chigai-nai?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜ことだろう",
+        "source": "https://www.2hongo.com/en/grammar/koto-darou?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜に相違ない",
+        "source": "https://www.2hongo.com/en/grammar/ni-soui-nai?from=grammar"
+      },
+      {
+        "level": "N4",
+        "name": "〜かもしれない",
+        "source": "https://www.2hongo.com/en/grammar/kamo-shirenai?from=grammar"
+      },
+      {
+        "level": "N4",
+        "name": "〜はずだ",
+        "source": "https://www.2hongo.com/en/grammar/hazu-da?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜に反して/に反する",
     "source": "https://www.2hongo.com/en/grammar/ni-hanshite?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜にひきかえ",
+        "source": "https://www.2hongo.com/en/grammar/ni-hikikae?from=grammar"
+      },
+      {
+        "level": "N3",
+        "name": "〜わりに",
+        "source": "https://www.2hongo.com/en/grammar/wari-ni?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
@@ -5846,7 +6243,13 @@
     "level": "N3",
     "name": "〜おかげで",
     "source": "https://www.2hongo.com/en/grammar/okagede?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜せいで",
+        "source": "https://www.2hongo.com/en/grammar/sei-de?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
@@ -5869,7 +6272,23 @@
     "level": "N3",
     "name": "〜おそれがある",
     "source": "https://www.2hongo.com/en/grammar/osore-ga-aru?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜きらいがある",
+        "source": "https://www.2hongo.com/en/grammar/kirai-ga-aru?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜かねない",
+        "source": "https://www.2hongo.com/en/grammar/kane-nai?from=grammar"
+      },
+      {
+        "level": "N4",
+        "name": "〜かもしれない",
+        "source": "https://www.2hongo.com/en/grammar/kamo-shirenai?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
@@ -5881,13 +6300,40 @@
     "level": "N3",
     "name": "〜さえ",
     "source": "https://www.2hongo.com/en/grammar/sae?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜すら",
+        "source": "https://www.2hongo.com/en/grammar/sura?from=grammar"
+      },
+      {
+        "level": "N1",
+        "name": "〜だに",
+        "source": "https://www.2hongo.com/en/grammar/dani?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜際",
     "source": "https://www.2hongo.com/en/grammar/sai?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜に際して",
+        "source": "https://www.2hongo.com/en/grammar/ni-saishite?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜次第",
+        "source": "https://www.2hongo.com/en/grammar/shidai?from=grammar"
+      },
+      {
+        "level": "N3",
+        "name": "〜最中に",
+        "source": "https://www.2hongo.com/en/grammar/saichuu?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
@@ -6169,13 +6615,35 @@
     "level": "N3",
     "name": "〜てほしい",
     "source": "https://www.2hongo.com/en/grammar/te-hoshii?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜ものなら",
+        "source": "https://www.2hongo.com/en/grammar/mono-nara?from=grammar"
+      },
+      {
+        "level": "N5",
+        "name": "〜が欲しい",
+        "source": "https://www.2hongo.com/en/grammar/ga-hoshii"
+      },
+      {
+        "level": "N5",
+        "name": "〜たい",
+        "source": "https://www.2hongo.com/en/grammar/tai"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜といえば",
     "source": "https://www.2hongo.com/en/grammar/to-ieba?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜ときたら",
+        "source": "https://www.2hongo.com/en/grammar/to-kitara?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
@@ -6291,55 +6759,214 @@
     "level": "N3",
     "name": "〜として",
     "source": "https://www.2hongo.com/en/grammar/to-shite?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜としたら",
+        "source": "https://www.2hongo.com/en/grammar/to-shitara?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜としても",
     "source": "https://www.2hongo.com/en/grammar/to-shite-mo?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜なりとも",
+        "source": "https://www.2hongo.com/en/grammar/nari-tomo?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜にしても",
+        "source": "https://www.2hongo.com/en/grammar/ni-shite-mo?from=grammar"
+      },
+      {
+        "level": "N3",
+        "name": "〜としたら",
+        "source": "https://www.2hongo.com/en/grammar/to-shitara?from=grammar"
+      },
+      {
+        "level": "N4",
+        "name": "〜ても",
+        "source": "https://www.2hongo.com/en/grammar/te-mo?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜とともに",
     "source": "https://www.2hongo.com/en/grammar/to-tomo-ni?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜と相まって",
+        "source": "https://www.2hongo.com/en/grammar/to-aimatte?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜か〜ないかのうちに",
+        "source": "https://www.2hongo.com/en/grammar/ka-nai-ka-no-uchi-ni?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜にともなって",
+        "source": "https://www.2hongo.com/en/grammar/ni-tomonatte?from=grammar"
+      },
+      {
+        "level": "N3",
+        "name": "〜ば〜ほど",
+        "source": "https://www.2hongo.com/en/grammar/ba-hodo?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜とは限らない",
     "source": "https://www.2hongo.com/en/grammar/to-wa-kagira-nai?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜というものではない",
+        "source": "https://www.2hongo.com/en/grammar/to-iu-mono-dewa-nai?from=grammar"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけではない",
+        "source": "https://www.2hongo.com/en/grammar/wake-dewa-nai?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜途中",
     "source": "https://www.2hongo.com/en/grammar/tochu?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜つつ",
+        "source": "https://www.2hongo.com/en/grammar/tsutsu?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜とか〜とか",
     "source": "https://www.2hongo.com/en/grammar/toka-toka?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜だの〜だの",
+        "source": "https://www.2hongo.com/en/grammar/dano-dano?from=grammar"
+      },
+      {
+        "level": "N1",
+        "name": "〜なり〜なり",
+        "source": "https://www.2hongo.com/en/grammar/nari-nari?from=grammar"
+      },
+      {
+        "level": "N1",
+        "name": "〜のやら",
+        "source": "https://www.2hongo.com/en/grammar/no-yara?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜とか",
+        "source": "https://www.2hongo.com/en/grammar/toka?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜やら〜やら",
+        "source": "https://www.2hongo.com/en/grammar/yara-yara?from=grammar"
+      },
+      {
+        "level": "N5",
+        "name": "〜たり〜たり",
+        "source": "https://www.2hongo.com/en/grammar/tari-tari"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜とおりに",
     "source": "https://www.2hongo.com/en/grammar/toori-ni?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜まま",
+        "source": "https://www.2hongo.com/en/grammar/mama?from=grammar"
+      },
+      {
+        "level": "N4",
+        "name": "〜まま",
+        "source": "https://www.2hongo.com/en/grammar/mama?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜たとたん",
     "source": "https://www.2hongo.com/en/grammar/ta-totan?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜が早いか",
+        "source": "https://www.2hongo.com/en/grammar/ga-hayai-ka?from=grammar"
+      },
+      {
+        "level": "N1",
+        "name": "〜たら最後",
+        "source": "https://www.2hongo.com/en/grammar/tara-saigo?from=grammar"
+      },
+      {
+        "level": "N1",
+        "name": "〜た弾みに",
+        "source": "https://www.2hongo.com/en/grammar/ta-hazumi-ni?from=grammar"
+      },
+      {
+        "level": "N1",
+        "name": "〜なり",
+        "source": "https://www.2hongo.com/en/grammar/nari?from=grammar"
+      },
+      {
+        "level": "N1",
+        "name": "〜や否や",
+        "source": "https://www.2hongo.com/en/grammar/ya-ina-ya?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜か〜ないかのうちに",
+        "source": "https://www.2hongo.com/en/grammar/ka-nai-ka-no-uchi-ni?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜かと思うと",
+        "source": "https://www.2hongo.com/en/grammar/ka-to-omou-to?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜ついでに",
     "source": "https://www.2hongo.com/en/grammar/tsuide-ni?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜かたがた",
+        "source": "https://www.2hongo.com/en/grammar/katagata?from=grammar"
+      },
+      {
+        "level": "N1",
+        "name": "〜がてら",
+        "source": "https://www.2hongo.com/en/grammar/gatera?from=grammar"
+      },
+      {
+        "level": "N1",
+        "name": "〜を兼ねて",
+        "source": "https://www.2hongo.com/en/grammar/wo-kanete?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
@@ -6351,25 +6978,104 @@
     "level": "N3",
     "name": "〜うちに",
     "source": "https://www.2hongo.com/en/grammar/uchi-ni?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜最中に",
+        "source": "https://www.2hongo.com/en/grammar/saichuu?from=grammar"
+      },
+      {
+        "level": "N4",
+        "name": "〜間に",
+        "source": "https://www.2hongo.com/en/grammar/aida-ni?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜上に",
     "source": "https://www.2hongo.com/en/grammar/ue-ni?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜に加えて",
+        "source": "https://www.2hongo.com/en/grammar/ni-kuwaete?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりか",
+        "source": "https://www.2hongo.com/en/grammar/bakari-ka?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜上",
+        "source": "https://www.2hongo.com/en/grammar/jou?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜は別として",
     "source": "https://www.2hongo.com/en/grammar/wa-betsu-to-shite?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜はさておき",
+        "source": "https://www.2hongo.com/en/grammar/wa-sate-oki?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜はともかく",
+        "source": "https://www.2hongo.com/en/grammar/wa-tomokaku?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜はまだしも",
+        "source": "https://www.2hongo.com/en/grammar/wa-madashimo?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜を除いて",
+        "source": "https://www.2hongo.com/en/grammar/wo-nozoite?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜を抜きにして",
+        "source": "https://www.2hongo.com/en/grammar/wo-nuki-ni-shite?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
     "name": "〜はもちろん",
     "source": "https://www.2hongo.com/en/grammar/wa-mochiron?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜もさることながら",
+        "source": "https://www.2hongo.com/en/grammar/mo-saru-koto-nagara?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりか",
+        "source": "https://www.2hongo.com/en/grammar/bakari-ka?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜はともかく",
+        "source": "https://www.2hongo.com/en/grammar/wa-tomokaku?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜はもとより",
+        "source": "https://www.2hongo.com/en/grammar/wa-motoyori?from=grammar"
+      },
+      {
+        "level": "N2",
+        "name": "〜をはじめ",
+        "source": "https://www.2hongo.com/en/grammar/wo-hajime?from=grammar"
+      }
+    ]
   },
   {
     "level": "N3",
@@ -6691,7 +7397,13 @@
     "level": "N4",
     "name": "〜でしょう",
     "source": "https://www.2hongo.com/en/grammar/deshou?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜かもしれない",
+        "source": "https://www.2hongo.com/en/grammar/kamo-shirenai?from=grammar"
+      }
+    ]
   },
   {
     "level": "N4",
@@ -7424,7 +8136,13 @@
     "level": "N4",
     "name": "〜ている",
     "source": "https://www.2hongo.com/en/grammar/te-iru?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜てある",
+        "source": "https://www.2hongo.com/en/grammar/te-aru?from=grammar"
+      }
+    ]
   },
   {
     "level": "N4",
@@ -7704,7 +8422,13 @@
     "level": "N4",
     "name": "〜やすい/〜にくい",
     "source": "https://www.2hongo.com/en/grammar/yasui-nikui?from=grammar",
-    "related": []
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜がたい",
+        "source": "https://www.2hongo.com/en/grammar/gatai?from=grammar"
+      }
+    ]
   },
   {
     "level": "N4",
