@@ -933,7 +933,7 @@ export default function N1MasterApp() {
     setLoading(true);
     setError(null);
     try {
-      const coreRes = await fetch("/api/data/core?v=20260418", { cache: "force-cache" });
+      const coreRes = await fetch("/api/data/core?v=20260419", { cache: "force-cache" });
       if (!coreRes.ok) throw new Error("Không tải được dữ liệu từ API");
       const coreJson = (await coreRes.json()) as Pick<
         AppDataPayload,

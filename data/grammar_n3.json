@@ -2447,23 +2447,66 @@
     "level": "N3",
     "group_id": 18,
     "group_name": "Phó từ",
-    "pattern": "全く／少しも／そんなに／そう／たいして／決して／めったに～ない",
-    "meaning": "Hoàn toàn không / Không ... lắm / Tuyệt đối không / Hiếm khi",
+    "pattern": "全く／少しも／そんなに／そう／大して／決して／めったに／必ずしも／さっぱり／ちっとも／それほど／ろくに／とうてい～ない",
+    "meaning": "Hoàn toàn không / Chút nào cũng không / Không... lắm / Tuyệt đối không / Hiếm khi / Chưa hẳn là...",
     "core": "Nhóm phó từ hô ứng bắt buộc đi với thể phủ định 「～ない」 để phân biệt mức độ phủ định.",
-    "structure": "全く・少しも (0%) / そんなに・たいして (không đến mức) / 決して (tuyệt đối) / めったに (hiếm khi) ＋ ～ない",
+    "structure": "Phó từ phủ định + Vない／Aくない／Naではない／Nではない\nDạng khẳng định: 大した + N (lớn, đáng kể) / 大したことはない (không có gì to tát)",
     "explanation": "「全く / 少しも」: hoàn toàn không chút nào; 「そんなに / そう / たいして」: không ... đến mức đó/không đáng kể; 「決して」: tuyệt đối không (ý chí/khẳng định mạnh); 「めったに」: rất hiếm khi.",
     "examples": [
       {
-        "jp": "彼の説明を聞いても、全く理解できなかった。",
-        "vi": "Dù nghe anh ấy giải thích nhưng tôi hoàn toàn không hiểu gì cả."
+        "jp": "母は英語が全く分からない。",
+        "vi": "Mẹ tôi hoàn toàn chẳng biết tiếng Anh."
       },
       {
-        "jp": "この辺りはめったに雪が降らない。",
-        "vi": "Khu vực này rất hiếm khi có tuyết rơi."
+        "jp": "この町は10年前と少しも変わっていない。",
+        "vi": "Thị trấn này chẳng thay đổi chút nào so với 10 năm trước."
+      },
+      {
+        "jp": "このことは決して人には言わないでください。",
+        "vi": "Chuyện này tuyệt đối đừng nói với người khác."
+      },
+      {
+        "jp": "私はめったに外で外食しない。",
+        "vi": "Tôi hiếm khi ăn ngoài."
+      },
+      {
+        "jp": "値段が高いものが必ずしもいいとは限らない。",
+        "vi": "Những cái đắt tiền chưa hẳn là đã tốt."
+      },
+      {
+        "jp": "大した問題ではない。",
+        "vi": "Không phải vấn đề to tát."
       }
     ],
     "comparison": "⇄ 決して vs めったに: 「決して～ない」 là tuyệt đối không (thường là quyết tâm); 「めったに～ない」 là tần suất cực thấp (hiếm khi).",
-    "notes": "Rất hay ra trong bài điền từ (Mondai 1-2) kiểm tra cặp hô ứng phó từ + phủ định."
+    "notes": "Các phó từ cố định đi với dạng phủ định: 全く・少しも・さっぱり・ちっとも (hoàn toàn không), そんなに・そう・それほど・たいして (không... lắm), 決して (tuyệt đối đừng/không), めったに (hiếm khi), 必ずしも～とは限らない (chưa hẳn đã), ろくに (không ra hồn), とうてい (hoàn toàn không thể), 何もそんなに～ことはない (đâu cần phải...)."
+  },
+  {
+    "id": 2144,
+    "level": "N3",
+    "group_id": 18,
+    "group_name": "Phó từ",
+    "pattern": "なかなか（～ない／＋dạng khẳng định）",
+    "meaning": "① なかなか～ない: Mãi mà không... / ② なかなか + khẳng định: Khá là, hơn mình nghĩ",
+    "core": "Phó từ cố định 2 nghĩa: đi với phủ định diễn tả mãi không đạt được; đi với khẳng định (tính từ) khen ngợi mức độ vượt mong đợi.",
+    "structure": "なかなか + Vない (mãi mà không)\nなかなか + Aい／Aな (khá là, hơn mình nghĩ)",
+    "explanation": "Khi đi cùng thể phủ định (～ない), 「なかなか」 diễn tả sự việc không diễn ra dễ dàng như mong đợi (mãi mà không...). Khi đi cùng tính từ ở thể khẳng định, 「なかなか」 mang nghĩa khen ngợi khách quan (khá mạnh, khá đẹp, khá khó).",
+    "examples": [
+      {
+        "jp": "なかなか解けない。",
+        "vi": "Mãi chẳng giải được."
+      },
+      {
+        "jp": "タクシーがなかなかつかまらない。",
+        "vi": "Mãi chẳng bắt được taxi."
+      },
+      {
+        "jp": "なかなか強い。／なかなか美しい。／なかなか難しい。",
+        "vi": "Khá mạnh. / Khá đẹp. / Khá khó (hoặc khó hơn mình nghĩ)."
+      }
+    ],
+    "comparison": "⇄ 全く～ない: 「全く～ない」 phủ định 100%; 「なかなか～ない」 là mãi vẫn chưa được (vẫn đang cố hoặc đang chờ).",
+    "notes": "Không dùng 「なかなか + tính từ khẳng định」 để khen trực tiếp người bề trên (dễ mang sắc thái đánh giá từ trên xuống)."
   },
   {
     "id": 2107,
@@ -2539,19 +2582,19 @@
     "level": "N3",
     "group_id": 18,
     "group_name": "Phó từ",
-    "pattern": "もしかしたら／もしかすると（かもしれない）",
+    "pattern": "もしかしたら／もしかすると（～かもしれない／～のではないか／～のではないだろうか）",
     "meaning": "Biết đâu ... / Có thể ...",
     "core": "Phỏng đoán một khả năng có xác suất thấp nhưng vẫn có thể xảy ra (thường hô ứng với かもしれない).",
-    "structure": "もしかしたら / もしかすると ＋ ～かもしれない",
+    "structure": "もしかしたら／もしかすると + ～かもしれない／～のではないか／～のではないだろうか",
     "explanation": "Thể hiện sự suy đoán dè dặt rằng 'biết đâu chừng...'.",
     "examples": [
       {
-        "jp": "もしかしたら、明日は雨が降るかもしれない。",
-        "vi": "Biết đâu ngày mai trời có thể sẽ mưa."
+        "jp": "もしかしたら今晩は雪になるかもしれない。",
+        "vi": "Có lẽ tối nay sẽ có tuyết rơi."
       },
       {
-        "jp": "もしかすると、彼はもう帰ってしまったかもしれない。",
-        "vi": "Có thể anh ấy đã về mất rồi cũng nên."
+        "jp": "もしかすると山田さんはうそをついているのではないか。",
+        "vi": "Tôi nghĩ biết đâu/có lẽ Yamada đang nói dối."
       }
     ],
     "comparison": "⇄ たぶん / おそらく: 「たぶん / おそらく」 xác suất cao (70–80%); 「もしかしたら」 xác suất thấp hơn (có khả năng nhỏ).",
@@ -2562,19 +2605,23 @@
     "level": "N3",
     "group_id": 18,
     "group_name": "Phó từ",
-    "pattern": "おそらく（～だろう／～と思う）",
+    "pattern": "おそらく（～だろう／～と思う／～のではないか／～のではないだろうか）",
     "meaning": "Có lẽ ...",
     "core": "Phỏng đoán với độ chắc chắn khá cao (khoảng 70–80%), mang sắc thái trang trọng hơn たぶん.",
-    "structure": "おそらく ＋ ～だろう / ～でしょう / ～と思う",
+    "structure": "おそらく + ～だろう／～と思う／～のではないか／～のではないだろうか",
     "explanation": "Dùng trong cả văn viết và lời nói lịch sự khi suy đoán điều gì đó nhiều khả năng là đúng.",
     "examples": [
       {
-        "jp": "この様子だと、おそらく試合は中止になるだろう。",
-        "vi": "Với tình hình này thì có lẽ trận đấu sẽ bị hủy."
+        "jp": "この仕事はおそらく今日中にできないだろう。",
+        "vi": "Công việc này có lẽ không thể xong trong hôm nay được."
       },
       {
-        "jp": "おそらく彼は時間どおりに来ると思います。",
-        "vi": "Tôi nghĩ có lẽ anh ấy sẽ đến đúng giờ."
+        "jp": "これはおそらく1000年ぐらいまえの皿だと思う。",
+        "vi": "Cái này tôi nghĩ có lẽ là đĩa từ khoảng 1000 năm trước."
+      },
+      {
+        "jp": "おそらく日本人のほとんどがこの歌を知っているのではないだろうか。",
+        "vi": "Tôi nghĩ có lẽ hầu hết người Nhật đều biết bài hát này."
       }
     ],
     "comparison": "⇄ たぶん: Ý nghĩa gần như nhau nhưng 「おそらく」 cứng và trang trọng hơn 「たぶん」.",
@@ -2627,6 +2674,37 @@
     "notes": "Chỉ đi với động từ mang tính khoảnh khắc (降り出す, 泣き出す, 倒れる, 落ちる...) + 「そうだ」."
   },
   {
+    "id": 2145,
+    "level": "N3",
+    "group_id": 18,
+    "group_name": "Phó từ",
+    "pattern": "どうしても（～ない／～たい／～かかる）",
+    "meaning": "① Làm cách nào cũng không / Kiểu gì cũng... / ② Nhất định muốn / Quyết tâm mạnh mẽ (～たい／～たくない)",
+    "core": "Phó từ nhấn mạnh sự bất khả kháng (dù thử mọi cách) hoặc ý chí, nguyện vọng mãnh liệt.",
+    "structure": "どうしても + Vない (làm cách nào cũng không)\nどうしても + Vたい／Vたくない (nhất định muốn / không muốn)\nどうしても + số lượng + かかる (kiểu gì cũng mất...)",
+    "explanation": "「どうしても」 dùng trong hai tình huống chính: (1) Dù cố gắng thế nào kết quả vẫn không đổi (không thể hiểu nổi, kiểu gì cũng mất 1 tiếng); (2) Thể hiện ý quyết tâm, nguyện vọng mạnh mẽ.",
+    "examples": [
+      {
+        "jp": "どうしても納得できない。",
+        "vi": "Làm cách nào cũng không thể hiểu nổi."
+      },
+      {
+        "jp": "駅まではどうしても一時間はかかる。",
+        "vi": "Ra đến ga kiểu gì cũng mất 1 tiếng."
+      },
+      {
+        "jp": "どうしても成功させたい。",
+        "vi": "Nhất định muốn làm mọi cách để thành công."
+      },
+      {
+        "jp": "どうしても負けたくない。",
+        "vi": "Nhất định không muốn thua."
+      }
+    ],
+    "comparison": "⇄ ぜひ: 「ぜひ」 lịch sự, dùng khi mời mọc/mong muốn; 「どうしても」 nhấn mạnh cảm xúc mãnh liệt hoặc bắt buộc không còn cách khác.",
+    "notes": "Rất hay đi với 「～ない」「～たい」「～たくない」「～なければならない」 trong đề thi JLPT."
+  },
+  {
     "id": 2114,
     "level": "N3",
     "group_id": 18,
@@ -2650,6 +2728,48 @@
     "notes": "Hô ứng chuẩn đề thi N3: 「まるで ～ ようだ / みたいだ」."
   },
   {
+    "id": 2146,
+    "level": "N3",
+    "group_id": 18,
+    "group_name": "Phó từ",
+    "pattern": "あたかも（～のように）",
+    "meaning": "Như thể... (ví von trang trọng)",
+    "core": "Phó từ văn viết đi kèm 「～のように／～かのように」 để so sánh ví von một cách sống động.",
+    "structure": "あたかも + Nのように／V・Aかのように",
+    "explanation": "「あたかも」 tương đương với 「まるで」 nhưng mang sắc thái trang trọng, văn viết hơn. Thường kết hợp cố định với 「～のように」「～かのように」 ở cuối mệnh đề.",
+    "examples": [
+      {
+        "jp": "遠い昔の事があたかも昨日の事のように思い出される。",
+        "vi": "Nhớ lại câu chuyện từ thời xưa cứ như thể chuyện mới ngày hôm qua vậy."
+      }
+    ],
+    "comparison": "⇄ まるで: 「まるで」 dùng phổ biến trong hội thoại; 「あたかも」 mang sắc thái văn viết, trang trọng hơn.",
+    "notes": "Thấy 「あたかも」 ở đầu vế câu trong bài điền ngữ pháp, tìm ngay 「～のように」「～かのように」 ở vế sau."
+  },
+  {
+    "id": 2147,
+    "level": "N3",
+    "group_id": 18,
+    "group_name": "Phó từ",
+    "pattern": "いったい／果たして（～だろうか／～のか）",
+    "meaning": "Rốt cục / Liệu... (nhấn mạnh câu nghi vấn)",
+    "core": "Phó từ cố định đi với câu hỏi (～のか／～だろうか) để nhấn mạnh sự thắc mắc, nghi ngờ hoặc lo lắng.",
+    "structure": "一体（いったい） + từ để hỏi + ～のか／～だろうか\n果たして（はたして） + ～だろうか／～か",
+    "explanation": "「一体」 nhấn mạnh câu hỏi với sắc thái ngạc nhiên, sốt ruột hoặc khó hiểu (rốt cục là gì?). 「果たして」 dùng khi nghi ngờ, băn khoăn không biết sự việc có đúng như dự đoán hay không (liệu có thật không?).",
+    "examples": [
+      {
+        "jp": "一体君は何を考えているのか。",
+        "vi": "Rốt cục cậu đang suy nghĩ cái gì?"
+      },
+      {
+        "jp": "果たして私の予想は当たるだろうか。",
+        "vi": "Liệu dự đoán của tôi có đúng không?"
+      }
+    ],
+    "comparison": "⇄ まさか: 「まさか」 nhấn mạnh sự khó tin (chẳng lẽ nào); 「一体・果たして」 nhấn mạnh câu hỏi nghi vấn (rốt cục / liệu).",
+    "notes": "Cuối câu gần như luôn là dạng nghi vấn 「～か」「～のか」「～だろうか」."
+  },
+  {
     "id": 2115,
     "level": "N3",
     "group_id": 18,
@@ -2671,6 +2791,29 @@
     ],
     "comparison": "⇄ 必ず: 「必ず」 là sự chắc chắn khách quan (chắc chắn 100%); 「ぜひ」 luôn đi với mong muốn/mời mọc, KHÔNG dùng cho phủ định hay dự đoán khách quan.",
     "notes": "Không nói 「×ぜひ雨が降る」 hay 「×ぜひ行かない」."
+  },
+  {
+    "id": 2148,
+    "level": "N3",
+    "group_id": 18,
+    "group_name": "Phó từ",
+    "pattern": "つい（～てしまった／ついさっき）",
+    "meaning": "① Lỡ... (hành động trong vô thức) / ② Vừa mới, ngay sát (nhấn mạnh cự ly, thời gian cực gần)",
+    "core": "Phó từ 2 nghĩa: lỡ làm gì đó ngoài ý muốn (đi với ～てしまった) hoặc nhấn mạnh khoảng thời gian/khoảng cách cực gần.",
+    "structure": "つい + Vてしまった (lỡ làm trong vô thức)\nつい + さっき／こないだ／そこ (vừa mới / ngay sát đây)",
+    "explanation": "① Diễn tả hành động xảy ra trong vô thức, lỡ tay/lỡ quên dù không cố ý (thường đi với 「～てしまった」). ② Đi với từ chỉ thời gian, cự ly để nhấn mạnh \"cực gần\" (vừa mới lúc nãy, ngay sát kia).",
+    "examples": [
+      {
+        "jp": "つい忘れてしまった。",
+        "vi": "Lỡ quên."
+      },
+      {
+        "jp": "ついさっき電話があった。",
+        "vi": "Vừa mới có điện thoại lúc nãy."
+      }
+    ],
+    "comparison": "⇄ うっかり: 「うっかり」 nhấn mạnh sự bất cẩn/đãng trí; 「つい」 nhấn mạnh hành động tự nhiên bật ra trong vô thức hoặc cự ly/thời gian cực gần.",
+    "notes": "Không dùng 「つい」 với hành động có chủ đích hoặc ý chí."
   },
   {
     "id": 2116,
@@ -2700,19 +2843,23 @@
     "level": "N3",
     "group_id": 18,
     "group_name": "Phó từ",
-    "pattern": "もしも／万一（～ば／～たら／～なら／～場合は／～ても）",
-    "meaning": "Nếu ... / Lỡ như ...",
+    "pattern": "もしも／万一／万が一（～ば／～たら／～なら／～場合は／～ても／～でも）",
+    "meaning": "Nếu chẳng may / Trong trường hợp / Nếu... thì / Cho dù chẳng may...",
     "core": "Nhấn mạnh giả định: 「もしも」 (nếu như), 「万一」 (vạn nhất / lỡ có chuyện xấu 1 phần vạn xảy ra).",
-    "structure": "もしも / 万一 ＋ ～ば / ～たら / ～なら / ～場合は / ～ても",
+    "structure": "もしも／万一／万が一 + ～ば／～たら／～なら／～場合は／～ても／～でも",
     "explanation": "「もしも」 nhấn mạnh hơn 「もし」. 「万一」 chỉ dùng cho tình huống bất trắc, rủi ro rất hiếm khi xảy ra nhưng vẫn cần đề phòng (cháy nổ, tai nạn, trễ giờ).",
     "examples": [
       {
-        "jp": "万一、地震が起きた場合は、机の下に隠れてください。",
-        "vi": "Nếu lỡ xảy ra động đất, xin hãy trốn xuống dưới gầm bàn."
+        "jp": "もしも熱が下がらなければ、この薬を飲む。",
+        "vi": "Nếu mà sốt không hạ thì uống thuốc này."
       },
       {
-        "jp": "もしも時間が戻せるなら、もう一度やり直したい。",
-        "vi": "Nếu như có thể quay ngược thời gian, tôi muốn làm lại một lần nữa."
+        "jp": "万一問題がある場合は、相談してください。",
+        "vi": "Nếu chẳng may có vấn đề gì thì hãy trao đổi với tôi."
+      },
+      {
+        "jp": "万が一大雨でも、試合は行います。",
+        "vi": "Cho dù chẳng may có mưa to thì trận đấu vẫn diễn ra."
       }
     ],
     "comparison": "⇄ もし vs 万一: 「万一」 luôn đi với tình huống XẤU/BẤT NGỜ cần phòng ngừa (không dùng cho việc vui như ×万一宝くじに当たったら).",
@@ -2746,19 +2893,23 @@
     "level": "N3",
     "group_id": 18,
     "group_name": "Phó từ",
-    "pattern": "せっかく（～のに／～ても／～のだから）",
-    "meaning": "Mất công ... / Khó khăn lắm mới ...",
+    "pattern": "せっかく（～のに／～ても／～でも／～のだから）",
+    "meaning": "① Mặc dù đã mất công... vậy mà (～のに／～ても／～でも) / ② Vì đằng nào cũng mất công... nên (～のだから)",
     "core": "Nhấn mạnh một cơ hội quý giá hoặc công sức đã bỏ ra (kèm sự tiếc nuối nếu bỏ lỡ, hoặc khuyến khích tận dụng).",
-    "structure": "せっかく ＋ ～のに (tiếc nuối) / ～のだから (tận dụng) / ～ても (uổng công)",
+    "structure": "せっかく + ～のに／～ても／～でも／～のだから",
     "explanation": "Khi đi với 「のに / ても」 bày tỏ sự tiếc nuối vì uổng công; khi đi với 「のだから / なら」 khuyên hãy tận dụng cơ hội hiếm có đó.",
     "examples": [
       {
-        "jp": "せっかく作ったのに、誰も食べてくれなかった。",
-        "vi": "Mất công nấu như thế mà chẳng ai ăn cho cả."
+        "jp": "せっかく宿題をやったのに、家に忘れてきた。",
+        "vi": "Mặc dù đã mất công làm bài tập rồi vậy mà lại để quên ở nhà."
       },
       {
-        "jp": "せっかく沖縄まで来たのだから、きれいな海を見よう。",
-        "vi": "Khó khăn lắm mới đến tận Okinawa rồi nên hãy đi ngắm biển đẹp thôi."
+        "jp": "せっかく料理を作っても、食べてもらえない。",
+        "vi": "Dù mất công nấu rồi nhưng không ai ăn cho."
+      },
+      {
+        "jp": "せっかく温泉に来たのだから、のんびりしたい。",
+        "vi": "Vì đằng nào cũng đã mất công đến suối nước nóng rồi nên muốn thoải mái thong thả."
       }
     ],
     "comparison": "⇄ わざわざ: 「わざわざ」 nhấn mạnh 'cất công làm việc không bắt buộc'; 「せっかく」 nhấn mạnh 'giá trị của cơ hội/công sức, đừng để phí'.",
@@ -2769,19 +2920,27 @@
     "level": "N3",
     "group_id": 18,
     "group_name": "Phó từ",
-    "pattern": "ただ（～だけ）",
-    "meaning": "Chỉ ...",
+    "pattern": "ただ～だけ／ただし／もっとも／ただで",
+    "meaning": "① ただ～だけ／しかない: Chỉ... / ② ただし・もっとも: Tuy nhiên / ③ ただで: Miễn phí",
     "core": "Nhấn mạnh sự giới hạn tuyệt đối: chỉ duy nhất một việc/một điều đó thôi, không có gì khác.",
-    "structure": "ただ ＋ ～だけ(だ) / ～のみ",
+    "structure": "ただ + N／V + だけ／しかない\nVăn câu 1。ただし／もっとも、Văn câu 2\nただで + V (miễn phí)",
     "explanation": "Đi cặp với 「だけ」 để tăng cường sắc thái 'chỉ đơn thuần là... mà thôi'.",
     "examples": [
       {
-        "jp": "驚いて、ただ黙って見ているだけだった。",
-        "vi": "Vì quá ngạc nhiên nên tôi chỉ im lặng đứng nhìn mà thôi."
+        "jp": "私の願いはただ一つだけだ。",
+        "vi": "Tôi chỉ có một ước nguyện duy nhất."
       },
       {
-        "jp": "ただ自分の仕事を真面目にやっているだけです。",
-        "vi": "Tôi chỉ làm công việc của mình một cách nghiêm túc thôi."
+        "jp": "今はただ無事を祈るしかない。",
+        "vi": "Bây giờ chỉ còn cách cầu mong cho bình an vô sự thôi."
+      },
+      {
+        "jp": "品質はいいと思う。ただ、少し高すぎる。",
+        "vi": "Chất lượng sản phẩm tôi nghĩ là tốt. Tuy nhiên, hơi đắt quá."
+      },
+      {
+        "jp": "機械をただで使わせる。",
+        "vi": "Cho dùng máy miễn phí."
       }
     ],
     "comparison": "⇄ だけ: Thêm 「ただ」 ở trước làm rõ sắc thái 'chỉ duy nhất thế, chẳng có gì thêm'.",
