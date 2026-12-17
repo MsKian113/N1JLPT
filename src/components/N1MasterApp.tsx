@@ -198,6 +198,7 @@ export default function N1MasterApp() {
   const [starOrder, setStarOrder] = useState<number[]>([]);
   const [starIndex, setStarIndex] = useState(0);
   const [starSlots, setStarSlots] = useState<(number | null)[]>([null, null, null, null]);
+  const [starActiveSlot, setStarActiveSlot] = useState<number | null>(0);
   const [starChecked, setStarChecked] = useState(false);
 
   // Grammar quiz (N3: 420, N2: 110, N1: 130) state
@@ -2186,13 +2187,24 @@ export default function N1MasterApp() {
                           </div>
                         ) : (
                           <div className="p-5 sm:p-6 rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 space-y-5">
-                            <div className="flex items-center justify-between text-xs text-[#667279]">
+                            <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#667279]">
                               <span>
                                 {currentStar.level || "N1"} · Câu {starIndex + 1} / {starOrder.length} · Mã #{currentStar.id % 1000 || currentStar.id} (Phần {currentStar.part})
                               </span>
-                              <span className="px-2.5 py-0.5 rounded-full bg-[#ffebeb] dark:bg-[#3a1618] text-[#ed3838] font-bold">
-                                Tìm mảnh ở vị trí ★
-                              </span>
+                              <div className="flex items-center gap-1.5">
+                                {!starChecked && starActiveSlot !== null && (
+                                  <span className="px-2 py-0.5 rounded-full bg-teal-100 dark:bg-teal-900/50 text-teal-800 dark:text-teal-200 font-bold">
+                                    Đang chọn: {starActiveSlot === currentStar.star - 1 ? "ô ★" : `ô #${starActiveSlot + 1}`}
+                                  </span>
+                                )}
+                                <span className="px-2.5 py-0.5 rounded-full bg-[#ffebeb] dark:bg-[#3a1618] text-[#ed3838] font-bold">
+                                  Tìm mảnh ở vị trí ★
+                                </span>
+                              </div>
+                            </div>
+
+                            <div className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
+                              Chạm bất kỳ ô nào (#1–#4 hoặc ★) rồi chọn mảnh ghép — có thể ghép ô #2–#3 hoặc #4 trước tùy ý:
                             </div>
 
                             <div className="font-jp text-lg sm:text-xl leading-loose flex flex-wrap items-center gap-2">
@@ -2200,29 +2212,60 @@ export default function N1MasterApp() {
                               {[0, 1, 2, 3].map((slotIdx) => {
                                 const isStarSlot = slotIdx === currentStar.star - 1;
                                 const choiceIdx = starSlots[slotIdx];
+                                const isActive = !starChecked && starActiveSlot === slotIdx;
+                                const slotOk =
+                                  starChecked &&
+                                  choiceIdx !== null &&
+                                  currentStar.order &&
+                                  choiceIdx === currentStar.order[slotIdx];
+                                const slotBad =
+                                  starChecked &&
+                                  choiceIdx !== null &&
+                                  currentStar.order &&
+                                  choiceIdx !== currentStar.order[slotIdx];
                                 return (
                                   <button
                                     key={slotIdx}
+                                    type="button"
                                     disabled={starChecked}
                                     onClick={() => {
-                                      if (choiceIdx === null) return;
-                                      setStarSlots((prev) => {
-                                        const next = [...prev];
-                                        next[slotIdx] = null;
-                                        return next;
-                                      });
+                                      if (choiceIdx !== null) {
+                                        setStarSlots((prev) => {
+                                          const next = [...prev];
+                                          next[slotIdx] = null;
+                                          return next;
+                                        });
+                                        setStarActiveSlot(slotIdx);
+                                      } else {
+                                        setStarActiveSlot(slotIdx);
+                                      }
                                     }}
-                                    className={`min-w-[84px] px-3 py-1.5 rounded-xl border-2 text-sm font-bold transition cursor-pointer ${
-                                      isStarSlot
-                                        ? "border-[#ed3838] bg-[#ffebeb] dark:bg-[#3a1618] text-[#ed3838] dark:text-[#ff8585]"
-                                        : "border-[#d9e3e4] dark:border-slate-700 bg-[#f7f4ed] dark:bg-slate-900"
+                                    className={`inline-flex items-center justify-center gap-1 min-w-[84px] px-3 py-1.5 rounded-xl border-2 text-sm font-bold transition cursor-pointer ${
+                                      slotOk
+                                        ? "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-900 dark:text-emerald-200"
+                                        : slotBad
+                                          ? "border-rose-400 bg-rose-50 dark:bg-rose-950/50 text-rose-800 dark:text-rose-200"
+                                          : isActive
+                                            ? isStarSlot
+                                              ? "border-[#ed3838] ring-2 ring-[#ed3838]/60 bg-[#ffe0e0] dark:bg-[#4a1a1d] text-[#ed3838] dark:text-[#ff8585] scale-[1.03]"
+                                              : "border-[#27c4b5] ring-2 ring-[#27c4b5]/60 bg-[#e6f7f5] dark:bg-[#0d3b37] text-[#004646] dark:text-[#7ef2e6] scale-[1.03]"
+                                            : isStarSlot
+                                              ? "border-[#ed3838] bg-[#ffebeb] dark:bg-[#3a1618] text-[#ed3838] dark:text-[#ff8585]"
+                                              : "border-[#d9e3e4] dark:border-slate-700 bg-[#f7f4ed] dark:bg-slate-900 hover:border-[#27c4b5]"
                                     }`}
                                   >
-                                    {choiceIdx !== null
-                                      ? currentStar.choices[choiceIdx]
-                                      : isStarSlot
-                                        ? "★"
-                                        : "___"}
+                                    <span
+                                      className={`text-[10px] font-black ${
+                                        isStarSlot
+                                          ? "text-[#ed3838] dark:text-[#ff8585]"
+                                          : "text-slate-400 dark:text-slate-500"
+                                      }`}
+                                    >
+                                      {isStarSlot ? "★" : `#${slotIdx + 1}`}
+                                    </span>
+                                    <span>
+                                      {choiceIdx !== null ? currentStar.choices[choiceIdx] : "___"}
+                                    </span>
                                   </button>
                                 );
                               })}
@@ -2231,27 +2274,65 @@ export default function N1MasterApp() {
 
                             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
                               {currentStar.choices.map((ch, idx) => {
-                                const used = starSlots.includes(idx);
+                                const chosenPos = starSlots.indexOf(idx);
+                                const used = chosenPos !== -1;
+                                const nextEmptyAfter = (arr: (number | null)[], from: number) => {
+                                  for (let off = 1; off <= 4; off++) {
+                                    const k = (from + off) % 4;
+                                    if (arr[k] === null) return k;
+                                  }
+                                  return null;
+                                };
                                 return (
                                   <button
                                     key={idx}
-                                    disabled={used || starChecked}
+                                    type="button"
+                                    disabled={starChecked}
                                     onClick={() => {
-                                      const emptyIdx = starSlots.findIndex((x) => x === null);
-                                      if (emptyIdx === -1) return;
-                                      setStarSlots((prev) => {
-                                        const next = [...prev];
-                                        next[emptyIdx] = idx;
-                                        return next;
-                                      });
+                                      if (used) {
+                                        if (
+                                          starActiveSlot !== null &&
+                                          starActiveSlot !== chosenPos &&
+                                          starSlots[starActiveSlot] === null
+                                        ) {
+                                          const target = starActiveSlot;
+                                          const next = [...starSlots];
+                                          next[chosenPos] = null;
+                                          next[target] = idx;
+                                          setStarSlots(next);
+                                          setStarActiveSlot(nextEmptyAfter(next, target));
+                                        } else {
+                                          const next = [...starSlots];
+                                          next[chosenPos] = null;
+                                          setStarSlots(next);
+                                          setStarActiveSlot(chosenPos);
+                                        }
+                                        return;
+                                      }
+                                      const target =
+                                        starActiveSlot !== null && starSlots[starActiveSlot] === null
+                                          ? starActiveSlot
+                                          : starSlots.findIndex((x) => x === null);
+                                      if (target === -1) return;
+                                      const next = [...starSlots];
+                                      next[target] = idx;
+                                      setStarSlots(next);
+                                      setStarActiveSlot(nextEmptyAfter(next, target));
                                     }}
-                                    className={`p-3 rounded-xl border font-jp-sans text-sm font-semibold transition cursor-pointer ${
+                                    className={`p-3 rounded-xl border font-jp-sans text-sm font-semibold transition cursor-pointer flex items-center justify-between gap-2 ${
                                       used
-                                        ? "opacity-35 border-[#d9e3e4] dark:border-slate-800"
+                                        ? "border-[#27c4b5] bg-[#e6f7f5]/70 dark:bg-[#0d3b37]/60 text-[#004646] dark:text-[#7ef2e6]"
                                         : "border-[#d9e3e4] dark:border-slate-800 hover:border-[#27c4b5] bg-[#f8fbfa] dark:bg-[#0b1215]"
                                     }`}
                                   >
-                                    {idx + 1}. {ch}
+                                    <span>
+                                      {idx + 1}. {ch}
+                                    </span>
+                                    {used && (
+                                      <span className="px-1.5 py-0.5 rounded bg-[#004646] text-white text-[10px] font-black">
+                                        {chosenPos === currentStar.star - 1 ? "★" : `#${chosenPos + 1}`}
+                                      </span>
+                                    )}
                                   </button>
                                 );
                               })}
@@ -2272,6 +2353,7 @@ export default function N1MasterApp() {
                               <button
                                 onClick={() => {
                                   setStarSlots([null, null, null, null]);
+                                  setStarActiveSlot(0);
                                   setStarChecked(false);
                                 }}
                                 className="px-3 py-2 rounded-xl text-xs font-semibold border border-[#d9e3e4] dark:border-slate-700 cursor-pointer inline-flex items-center gap-1 whitespace-nowrap"
@@ -2356,6 +2438,7 @@ export default function N1MasterApp() {
                                 onClick={() => {
                                   setStarIndex((i) => Math.max(0, i - 1));
                                   setStarSlots([null, null, null, null]);
+                                  setStarActiveSlot(0);
                                   setStarChecked(false);
                                 }}
                                 className="px-4 py-2 rounded-xl text-xs font-semibold border border-[#d9e3e4] dark:border-slate-800 disabled:opacity-40 cursor-pointer"
@@ -2367,6 +2450,7 @@ export default function N1MasterApp() {
                                 onClick={() => {
                                   setStarIndex((i) => Math.min(starOrder.length - 1, i + 1));
                                   setStarSlots([null, null, null, null]);
+                                  setStarActiveSlot(0);
                                   setStarChecked(false);
                                 }}
                                 className="px-4 py-2 rounded-xl text-xs font-bold bg-[#004646] text-white hover:bg-[#003838] disabled:opacity-40 cursor-pointer"

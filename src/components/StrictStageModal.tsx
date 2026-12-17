@@ -264,16 +264,26 @@ export default function StrictStageModal({
   }, [targetPoints, levelStars, wrongStarIds, starCount, starSeed]);
 
   const [sIdx, setSIdx] = useState(0);
-  const [sPicked, setSPicked] = useState<number[]>([]);
+  const [sSlots, setSSlots] = useState<(number | null)[]>([null, null, null, null]);
+  const [sActiveSlot, setSActiveSlot] = useState<number | null>(0);
   const [sChecked, setSChecked] = useState(false);
   const [sScore, setSScore] = useState(0);
   const [sWrongIds, setSWrongIds] = useState<number[]>([]);
   const [sFinished, setSFinished] = useState(false);
 
+  const findNextEmptySlot = (slots: (number | null)[], afterSlot: number): number | null => {
+    for (let offset = 1; offset <= 4; offset++) {
+      const idx = (afterSlot + offset) % 4;
+      if (slots[idx] === null) return idx;
+    }
+    return null;
+  };
+
   const resetStar = () => {
     setStarSeed((s) => s + 1);
     setSIdx(0);
-    setSPicked([]);
+    setSSlots([null, null, null, null]);
+    setSActiveSlot(0);
     setSChecked(false);
     setSScore(0);
     setSWrongIds([]);
@@ -322,28 +332,66 @@ export default function StrictStageModal({
     }
   };
 
+  const handleClickStarSlot = (slotIdx: number) => {
+    if (sChecked) return;
+    if (sSlots[slotIdx] !== null) {
+      // Clear occupied slot and focus it so user can immediately drop another piece here
+      setSSlots((prev) => {
+        const next = [...prev];
+        next[slotIdx] = null;
+        return next;
+      });
+      setSActiveSlot(slotIdx);
+    } else {
+      setSActiveSlot(slotIdx);
+    }
+  };
+
   const handleToggleStarPiece = (choiceIdx: number) => {
     if (sChecked) return;
-    setSPicked((prev) => {
-      if (prev.includes(choiceIdx)) {
-        return prev.filter((x) => x !== choiceIdx);
+    const existingSlot = sSlots.indexOf(choiceIdx);
+    if (existingSlot !== -1) {
+      // If user explicitly focused a different empty slot, move this piece there
+      if (sActiveSlot !== null && sActiveSlot !== existingSlot && sSlots[sActiveSlot] === null) {
+        const target = sActiveSlot;
+        const next = [...sSlots];
+        next[existingSlot] = null;
+        next[target] = choiceIdx;
+        setSSlots(next);
+        setSActiveSlot(findNextEmptySlot(next, target));
+      } else {
+        // Otherwise remove it from its slot and focus that slot
+        const next = [...sSlots];
+        next[existingSlot] = null;
+        setSSlots(next);
+        setSActiveSlot(existingSlot);
       }
-      if (prev.length >= 4) return prev;
-      return [...prev, choiceIdx];
-    });
+      return;
+    }
+
+    const target =
+      sActiveSlot !== null && sSlots[sActiveSlot] === null
+        ? sActiveSlot
+        : sSlots.findIndex((x) => x === null);
+    if (target === -1) return;
+    const next = [...sSlots];
+    next[target] = choiceIdx;
+    setSSlots(next);
+    setSActiveSlot(findNextEmptySlot(next, target));
   };
 
   const handleCheckStar = () => {
     const cur = starQuestions[sIdx]?.item;
-    if (!cur || sPicked.length !== 4 || sChecked) return;
-    setSChecked(true);
-    // cur.star is 1-indexed (1..4); cur.answer is 1-indexed (1..4); sPicked & cur.order are 0-indexed (0..3)
+    if (!cur || sChecked) return;
+    // cur.star is 1-indexed (1..4); cur.answer is 1-indexed (1..4); sSlots & cur.order are 0-indexed (0..3)
     const starPos = Math.max(0, (cur.star || 3) - 1);
+    const pickedAtStar = sSlots[starPos];
+    if (pickedAtStar === null) return;
+    setSChecked(true);
     const correctStarChoiceIdx =
       cur.order && cur.order[starPos] != null
         ? cur.order[starPos]
         : Math.max(0, (cur.answer || 1) - 1);
-    const pickedAtStar = sPicked[starPos];
     const ok = pickedAtStar === correctStarChoiceIdx;
     if (ok) {
       setSScore((prev) => prev + 1);
@@ -356,7 +404,8 @@ export default function StrictStageModal({
   const handleNextStar = () => {
     if (sIdx + 1 < starQuestions.length) {
       setSIdx((i) => i + 1);
-      setSPicked([]);
+      setSSlots([null, null, null, null]);
+      setSActiveSlot(0);
       setSChecked(false);
     } else {
       setSFinished(true);
@@ -611,7 +660,8 @@ export default function StrictStageModal({
       cur.order && cur.order[starPos] != null
         ? cur.order[starPos]
         : Math.max(0, (cur.answer || 1) - 1);
-    const isCorrect = sChecked && sPicked[starPos] === correctStarChoiceIdx;
+    const isCorrect = sChecked && sSlots[starPos] === correctStarChoiceIdx;
+    const anyFilled = sSlots.some((x) => x !== null);
 
     return (
       <div className="space-y-4">
@@ -638,41 +688,71 @@ export default function StrictStageModal({
           />
         </div>
 
-        {/* Sentence with 4 slots & ★ */}
+        {/* Sentence with 4 independent slots & ★ */}
         <div className="rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-700 p-4 space-y-3">
-          <div className="text-[11px] font-extrabold uppercase tracking-wide text-amber-700 dark:text-amber-300">
-            Chạm 4 mảnh theo đúng thứ tự câu (chú ý vị trí ★):
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="text-[11px] font-extrabold text-amber-700 dark:text-amber-300">
+              Chạm bất kỳ ô nào (#1–#4 hoặc ★) rồi chọn mảnh ghép — ghép ô nào trước cũng được:
+            </div>
+            {!sChecked && sActiveSlot !== null && (
+              <span className="px-2 py-0.5 rounded-full bg-teal-100 dark:bg-teal-900/50 text-teal-800 dark:text-teal-200 text-[10.5px] font-extrabold whitespace-nowrap">
+                Đang chọn: {sActiveSlot === starPos ? "ô ★" : `ô #${sActiveSlot + 1}`}
+              </span>
+            )}
           </div>
           <div className="text-base font-bold text-slate-900 dark:text-white leading-loose flex flex-wrap items-center gap-1.5">
             {cur.prefix && <RubyText text={cur.prefix} />}
             {[0, 1, 2, 3].map((slot) => {
-              const pickedChoiceIdx = sPicked[slot];
+              const pickedChoiceIdx = sSlots[slot];
               const isStarSlot = slot === starPos;
-              const slotOk = sChecked && cur.order && pickedChoiceIdx === cur.order[slot];
-              const slotBad = sChecked && cur.order && pickedChoiceIdx !== cur.order[slot];
+              const isActive = !sChecked && sActiveSlot === slot;
+              const slotOk =
+                sChecked &&
+                pickedChoiceIdx !== null &&
+                cur.order &&
+                pickedChoiceIdx === cur.order[slot];
+              const slotBad =
+                sChecked &&
+                pickedChoiceIdx !== null &&
+                cur.order &&
+                pickedChoiceIdx !== cur.order[slot];
               return (
                 <button
                   key={slot}
                   type="button"
-                  disabled={sChecked || pickedChoiceIdx == null}
-                  onClick={() => {
-                    if (pickedChoiceIdx != null) handleToggleStarPiece(pickedChoiceIdx);
-                  }}
-                  className={`inline-flex items-center justify-center min-w-[68px] px-2.5 py-1 rounded-lg border-2 text-sm font-extrabold transition ${
+                  disabled={sChecked}
+                  onClick={() => handleClickStarSlot(slot)}
+                  title={
+                    pickedChoiceIdx !== null
+                      ? "Chạm để bỏ mảnh này và chọn lại"
+                      : `Chạm để điền vào ${isStarSlot ? "ô ★" : `ô #${slot + 1}`}`
+                  }
+                  className={`inline-flex items-center justify-center gap-1 min-w-[74px] px-2.5 py-1 rounded-lg border-2 text-sm font-extrabold transition cursor-pointer ${
                     slotOk
                       ? "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-900 dark:text-emerald-200"
                       : slotBad
                       ? "border-rose-400 bg-rose-50 dark:bg-rose-950/50 text-rose-800 dark:text-rose-200"
+                      : isActive
+                      ? isStarSlot
+                        ? "border-amber-500 ring-2 ring-amber-400/70 bg-amber-100/90 dark:bg-amber-900/50 text-amber-950 dark:text-amber-100 scale-[1.03]"
+                        : "border-teal-500 ring-2 ring-teal-400/70 bg-teal-50 dark:bg-teal-950/60 text-teal-900 dark:text-teal-100 scale-[1.03]"
                       : isStarSlot
-                      ? "border-amber-500 bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-200"
-                      : "border-slate-300 dark:border-slate-600 bg-white dark:bg-[#0b1215] text-slate-800 dark:text-slate-100"
+                      ? "border-amber-500 bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-200 hover:bg-amber-100/70"
+                      : "border-slate-300 dark:border-slate-600 bg-white dark:bg-[#0b1215] text-slate-800 dark:text-slate-100 hover:border-teal-400"
                   }`}
                 >
-                  {pickedChoiceIdx != null
-                    ? cur.choices[pickedChoiceIdx]
-                    : isStarSlot
-                    ? "★"
-                    : "___"}
+                  <span
+                    className={`text-[10px] font-black ${
+                      isStarSlot
+                        ? "text-amber-600 dark:text-amber-300"
+                        : "text-slate-400 dark:text-slate-500"
+                    }`}
+                  >
+                    {isStarSlot ? "★" : `#${slot + 1}`}
+                  </span>
+                  <span>
+                    {pickedChoiceIdx !== null ? cur.choices[pickedChoiceIdx] : "___"}
+                  </span>
                 </button>
               );
             })}
@@ -683,7 +763,7 @@ export default function StrictStageModal({
         {/* 4 Choice chips */}
         <div className="grid grid-cols-2 gap-2">
           {cur.choices.map((ch, idx) => {
-            const chosenPos = sPicked.indexOf(idx);
+            const chosenPos = sSlots.indexOf(idx);
             const used = chosenPos !== -1;
             return (
               <button
@@ -714,8 +794,11 @@ export default function StrictStageModal({
           <div className="flex items-center justify-between gap-2 pt-1">
             <button
               type="button"
-              onClick={() => setSPicked([])}
-              disabled={sPicked.length === 0}
+              onClick={() => {
+                setSSlots([null, null, null, null]);
+                setSActiveSlot(0);
+              }}
+              disabled={!anyFilled}
               className="px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-500 disabled:opacity-40 cursor-pointer"
             >
               Xếp lại
@@ -723,7 +806,7 @@ export default function StrictStageModal({
             <button
               type="button"
               onClick={handleCheckStar}
-              disabled={sPicked.length !== 4}
+              disabled={sSlots[starPos] === null}
               className="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 disabled:opacity-40 text-slate-950 text-xs font-extrabold cursor-pointer"
             >
               Kiểm tra vị trí ★
