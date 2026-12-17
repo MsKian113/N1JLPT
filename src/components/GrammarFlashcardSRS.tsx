@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useMemo, useState } from "react";
-import { BookOpen, ChevronDown, Layers, Lightbulb, Pencil, RotateCcw, Shuffle } from "lucide-react";
+import { BookOpen, ChevronDown, ExternalLink, Layers, Lightbulb, Pencil, RotateCcw, Shuffle } from "lucide-react";
 import type { GrammarPoint } from "@/lib/types";
 import {
   formatDurationVi,
@@ -10,7 +10,7 @@ import {
   type SrsCardState,
   type SrsRating,
 } from "@/lib/srs";
-import { findCrossLevelRelatedGrammar } from "@/lib/related-grammar";
+import { findCrossLevelRelatedGrammar, findGrammar2hongoSource } from "@/lib/related-grammar";
 import RubyText from "./RubyText";
 
 export type { SrsCardState };
@@ -109,6 +109,11 @@ export default function GrammarFlashcardSRS({
   const crossLevelRelated = useMemo(() => {
     if (!currentCard || allGrammar.length === 0) return [];
     return findCrossLevelRelatedGrammar(currentCard, allGrammar);
+  }, [currentCard, allGrammar]);
+
+  const current2hongoSource = useMemo(() => {
+    if (!currentCard || allGrammar.length === 0) return undefined;
+    return findGrammar2hongoSource(currentCard, allGrammar);
   }, [currentCard, allGrammar]);
 
   useEffect(() => {
@@ -542,7 +547,7 @@ export default function GrammarFlashcardSRS({
                   )}
 
                   {/* Tier 4: Học gộp mẫu cùng nghĩa từ file JSON đã cung cấp (N1 → N5) */}
-                  {crossLevelRelated.length > 0 && (
+                  {(crossLevelRelated.length > 0 || current2hongoSource) && (
                     <div
                       onClick={(e) => e.stopPropagation()}
                       className="rounded-xl bg-[#f1f5f9] dark:bg-[#0b151a] border border-[#cbd5e1] dark:border-slate-700/80 px-3 py-2.5 space-y-2"
@@ -552,7 +557,23 @@ export default function GrammarFlashcardSRS({
                           <Layers className="w-3.5 h-3.5" />
                           Học gộp mẫu cùng nghĩa (N1 → N5)
                         </span>
-                        <span className="text-[10px] font-bold text-slate-400">Chạm để mở rộng</span>
+                        <div className="flex items-center gap-2">
+                          {current2hongoSource && (
+                            <a
+                              href={current2hongoSource}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              onClick={(e) => e.stopPropagation()}
+                              className="inline-flex items-center gap-0.5 text-[10px] font-bold normal-case tracking-normal text-sky-600 dark:text-sky-400 hover:underline"
+                              title="Mở trang gốc trên 2hongo để đối chiếu"
+                            >
+                              2hongo <ExternalLink className="w-3 h-3" />
+                            </a>
+                          )}
+                          {crossLevelRelated.some((x) => !!x.grammar) && (
+                            <span className="text-[10px] font-bold text-slate-400">Chạm để mở rộng</span>
+                          )}
+                        </div>
                       </div>
                       <div className="space-y-1.5">
                         {crossLevelRelated.map((item) => {
@@ -575,14 +596,28 @@ export default function GrammarFlashcardSRS({
                             return (
                               <div
                                 key={item.key}
-                                className="rounded-lg bg-white/80 dark:bg-[#111c20]/80 border border-[#e2e8f0] dark:border-slate-700/60 px-2.5 py-2 flex items-center gap-1.5 flex-wrap"
+                                className="rounded-lg bg-white/80 dark:bg-[#111c20]/80 border border-[#e2e8f0] dark:border-slate-700/60 px-2.5 py-2 flex items-center justify-between gap-2"
                               >
-                                <span className={`px-1.5 py-0.5 rounded text-[10px] font-extrabold shrink-0 ${badgeCls}`}>
-                                  {lv}
-                                </span>
-                                <span className="font-jp font-extrabold text-xs sm:text-sm text-slate-700 dark:text-slate-200">
-                                  {item.pattern}
-                                </span>
+                                <div className="min-w-0 flex items-center gap-1.5 flex-wrap">
+                                  <span className={`px-1.5 py-0.5 rounded text-[10px] font-extrabold shrink-0 ${badgeCls}`}>
+                                    {lv}
+                                  </span>
+                                  <span className="font-jp font-extrabold text-xs sm:text-sm text-slate-700 dark:text-slate-200">
+                                    {item.pattern}
+                                  </span>
+                                </div>
+                                {item.source && (
+                                  <a
+                                    href={item.source}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    onClick={(e) => e.stopPropagation()}
+                                    className="inline-flex items-center gap-0.5 text-[10px] font-bold text-sky-600 dark:text-sky-400 hover:underline shrink-0"
+                                    title="Mở trên 2hongo"
+                                  >
+                                    2hongo <ExternalLink className="w-3 h-3" />
+                                  </a>
+                                )}
                               </div>
                             );
                           }
@@ -592,28 +627,42 @@ export default function GrammarFlashcardSRS({
                               key={item.key}
                               className="rounded-lg bg-white dark:bg-[#111c20] border border-[#e2e8f0] dark:border-slate-700/70 overflow-hidden"
                             >
-                              <button
-                                type="button"
-                                onClick={() => setExpandedRelId(isExp ? null : rel.id)}
-                                className="w-full px-2.5 py-2 flex items-center justify-between gap-2 text-left cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800/60 transition"
-                              >
-                                <div className="min-w-0 flex items-center gap-1.5 flex-wrap">
-                                  <span className={`px-1.5 py-0.5 rounded text-[10px] font-extrabold shrink-0 ${badgeCls}`}>
-                                    {lv}
-                                  </span>
-                                  <span className="font-jp font-extrabold text-xs sm:text-sm text-[#004646] dark:text-[#27c4b5]">
-                                    {rel.pattern}
-                                  </span>
-                                  <span className="text-[11px] text-slate-600 dark:text-slate-300 truncate max-w-[200px] sm:max-w-[300px]">
-                                    — {rel.meaning}
-                                  </span>
-                                </div>
-                                <ChevronDown
-                                  className={`w-3.5 h-3.5 text-slate-400 shrink-0 transition-transform ${
-                                    isExp ? "rotate-180" : ""
-                                  }`}
-                                />
-                              </button>
+                              <div className="flex items-center justify-between gap-1 hover:bg-slate-50 dark:hover:bg-slate-800/60 transition">
+                                <button
+                                  type="button"
+                                  onClick={() => setExpandedRelId(isExp ? null : rel.id)}
+                                  className="flex-1 min-w-0 px-2.5 py-2 flex items-center justify-between gap-2 text-left cursor-pointer"
+                                >
+                                  <div className="min-w-0 flex items-center gap-1.5 flex-wrap">
+                                    <span className={`px-1.5 py-0.5 rounded text-[10px] font-extrabold shrink-0 ${badgeCls}`}>
+                                      {lv}
+                                    </span>
+                                    <span className="font-jp font-extrabold text-xs sm:text-sm text-[#004646] dark:text-[#27c4b5]">
+                                      {rel.pattern}
+                                    </span>
+                                    <span className="text-[11px] text-slate-600 dark:text-slate-300 truncate max-w-[180px] sm:max-w-[260px]">
+                                      — {rel.meaning}
+                                    </span>
+                                  </div>
+                                  <ChevronDown
+                                    className={`w-3.5 h-3.5 text-slate-400 shrink-0 transition-transform ${
+                                      isExp ? "rotate-180" : ""
+                                    }`}
+                                  />
+                                </button>
+                                {item.source && (
+                                  <a
+                                    href={item.source}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    onClick={(e) => e.stopPropagation()}
+                                    className="pr-2.5 py-2 inline-flex items-center gap-0.5 text-[10px] font-bold text-sky-600 dark:text-sky-400 hover:underline shrink-0"
+                                    title="Mở trên 2hongo để đối chiếu"
+                                  >
+                                    <ExternalLink className="w-3.5 h-3.5" />
+                                  </a>
+                                )}
+                              </div>
                               {isExp && (
                                 <div className="px-3 pb-2.5 pt-1 border-t border-slate-100 dark:border-slate-800 space-y-1.5 text-xs">
                                   <p className="font-semibold text-slate-800 dark:text-slate-100">

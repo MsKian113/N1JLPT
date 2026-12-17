@@ -6,12 +6,14 @@ export interface RelatedGrammarMatch {
   level: string;
   pattern: string;
   grammar?: GrammarPoint;
+  source?: string;
 }
 
 interface Raw2hongoEntry {
   level: string;
   name: string;
-  related: { level: string; name: string }[];
+  source?: string;
+  related: { level: string; name: string; source?: string }[];
 }
 
 const CURATED_2HONGO: Raw2hongoEntry[] = raw2hongoRelated as Raw2hongoEntry[];
@@ -100,9 +102,14 @@ function buildStrictMatchKeys(pattern: string): Set<string> {
   return keys;
 }
 
-const curatedResultCache = new WeakMap<GrammarPoint[], Map<number, RelatedGrammarMatch[]>>();
+interface CuratedLookupData {
+  relatedByDbId: Map<number, RelatedGrammarMatch[]>;
+  sourceByDbId: Map<number, string>;
+}
 
-function buildCuratedLookup(allGrammar: GrammarPoint[]): Map<number, RelatedGrammarMatch[]> {
+const curatedResultCache = new WeakMap<GrammarPoint[], CuratedLookupData>();
+
+function buildCuratedLookup(allGrammar: GrammarPoint[]): CuratedLookupData {
   const cached = curatedResultCache.get(allGrammar);
   if (cached) return cached;
 
@@ -142,6 +149,8 @@ function buildCuratedLookup(allGrammar: GrammarPoint[]): Map<number, RelatedGram
 
   // Map dbId -> deduplicated map of related items (strictly from the 5 uploaded JSON files)
   const perDbId = new Map<number, Map<string, RelatedGrammarMatch>>();
+  const sourceByDbId = new Map<number, string>();
+
   const addRelated = (srcId: number, item: RelatedGrammarMatch) => {
     if (item.grammar && item.grammar.id === srcId) return;
     let bucket = perDbId.get(srcId);
@@ -150,14 +159,25 @@ function buildCuratedLookup(allGrammar: GrammarPoint[]): Map<number, RelatedGram
       perDbId.set(srcId, bucket);
     }
     const dedupKey = item.grammar ? `db:${item.grammar.id}` : `raw:${item.level}:${item.pattern}`;
-    if (!bucket.has(dedupKey)) {
+    const existing = bucket.get(dedupKey);
+    if (!existing) {
       bucket.set(dedupKey, item);
+    } else if (!existing.source && item.source) {
+      existing.source = item.source;
     }
   };
 
   for (const entry of CURATED_2HONGO) {
     const srcPoints = resolveDbPoints(entry.level, entry.name);
     if (srcPoints.length === 0) continue;
+
+    if (entry.source) {
+      for (const src of srcPoints) {
+        if (!sourceByDbId.has(src.id) || src.level === entry.level) {
+          sourceByDbId.set(src.id, entry.source);
+        }
+      }
+    }
 
     for (const rel of entry.related) {
       const dstPoints = resolveDbPoints(rel.level, rel.name);
@@ -170,6 +190,7 @@ function buildCuratedLookup(allGrammar: GrammarPoint[]): Map<number, RelatedGram
               level: dst.level || rel.level,
               pattern: dst.pattern,
               grammar: dst,
+              source: rel.source,
             });
           }
         }
@@ -180,24 +201,26 @@ function buildCuratedLookup(allGrammar: GrammarPoint[]): Map<number, RelatedGram
             key: `raw:${rel.level}:${rel.name}`,
             level: rel.level,
             pattern: rel.name,
+            source: rel.source,
           });
         }
       }
     }
   }
 
-  const finalMap = new Map<number, RelatedGrammarMatch[]>();
+  const relatedByDbId = new Map<number, RelatedGrammarMatch[]>();
   for (const [id, bucket] of perDbId.entries()) {
     const list = Array.from(bucket.values()).sort(
       (a, b) =>
         (LEVEL_RANK[a.level] || 9) - (LEVEL_RANK[b.level] || 9) ||
         a.pattern.localeCompare(b.pattern, "ja")
     );
-    finalMap.set(id, list);
+    relatedByDbId.set(id, list);
   }
 
-  curatedResultCache.set(allGrammar, finalMap);
-  return finalMap;
+  const result: CuratedLookupData = { relatedByDbId, sourceByDbId };
+  curatedResultCache.set(allGrammar, result);
+  return result;
 }
 
 /**
@@ -211,7 +234,17 @@ export function findCrossLevelRelatedGrammar(
   maxCount?: number
 ): RelatedGrammarMatch[] {
   if (!target || allGrammar.length === 0) return [];
-  const lookup = buildCuratedLookup(allGrammar);
-  const list = lookup.get(target.id) || [];
+  const { relatedByDbId } = buildCuratedLookup(allGrammar);
+  const list = relatedByDbId.get(target.id) || [];
   return typeof maxCount === "number" ? list.slice(0, maxCount) : list;
+}
+
+/** Returns the exact 2hongo source URL for a grammar point from the user-provided JSON files, if available. */
+export function findGrammar2hongoSource(
+  target: GrammarPoint,
+  allGrammar: GrammarPoint[]
+): string | undefined {
+  if (!target || allGrammar.length === 0) return undefined;
+  const { sourceByDbId } = buildCuratedLookup(allGrammar);
+  return sourceByDbId.get(target.id);
 }

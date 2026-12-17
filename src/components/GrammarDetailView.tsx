@@ -6,13 +6,14 @@ import {
   ArrowRight,
   CheckCircle2,
   Copy,
+  ExternalLink,
   GraduationCap,
   Layers,
   Pencil,
   XCircle,
 } from "lucide-react";
 import type { GrammarPoint, GrammarQuizItem } from "@/lib/types";
-import { findCrossLevelRelatedGrammar } from "@/lib/related-grammar";
+import { findCrossLevelRelatedGrammar, findGrammar2hongoSource } from "@/lib/related-grammar";
 import RubyText from "./RubyText";
 
 interface Props {
@@ -48,6 +49,11 @@ export default function GrammarDetailView({
   const [microPicked, setMicroPicked] = useState<number | null>(null);
   const crossLevelRelated = useMemo(
     () => findCrossLevelRelatedGrammar(grammar, allGrammar),
+    [grammar, allGrammar]
+  );
+
+  const current2hongoSource = useMemo(
+    () => findGrammar2hongoSource(grammar, allGrammar),
     [grammar, allGrammar]
   );
 
@@ -223,17 +229,31 @@ export default function GrammarDetailView({
           )}
 
           {/* Học gộp mẫu cùng nghĩa từ file JSON đã cung cấp (N1 → N5) */}
-          {crossLevelRelated.length > 0 && (
+          {(crossLevelRelated.length > 0 || current2hongoSource) && (
             <section className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 p-5 space-y-3">
-              <div className="flex items-center justify-between gap-2">
+              <div className="flex items-center justify-between gap-2 flex-wrap">
                 <h3 className="inline-flex items-center gap-1.5 text-sm font-extrabold uppercase tracking-wide text-[#004646] dark:text-[#27c4b5]">
                   <Layers className="w-4 h-4" />
                   Học gộp mẫu cùng nghĩa (N1 → N5)
                 </h3>
-                <span className="text-[11px] font-bold text-slate-400">
-                  {crossLevelRelated.length} mẫu
-                </span>
+                <div className="flex items-center gap-2.5">
+                  {current2hongoSource && (
+                    <a
+                      href={current2hongoSource}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-xs font-bold text-sky-600 dark:text-sky-400 hover:underline"
+                      title="Mở trang gốc trên 2hongo để đối chiếu"
+                    >
+                      Check 2hongo <ExternalLink className="w-3.5 h-3.5" />
+                    </a>
+                  )}
+                  <span className="text-[11px] font-bold text-slate-400">
+                    {crossLevelRelated.length} mẫu
+                  </span>
+                </div>
               </div>
+              {crossLevelRelated.length > 0 && (
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                 {crossLevelRelated.map((item) => {
                   const lv = item.level;
@@ -251,19 +271,40 @@ export default function GrammarDetailView({
 
                   if (rel) {
                     return (
-                      <button
+                      <div
                         key={item.key}
-                        type="button"
                         onClick={() => onSelectGrammar(rel.id)}
+                        role="button"
+                        tabIndex={0}
+                        onKeyDown={(e) => {
+                          if (e.key === "Enter" || e.key === " ") {
+                            e.preventDefault();
+                            onSelectGrammar(rel.id);
+                          }
+                        }}
                         className="text-left p-3.5 rounded-xl bg-[#f8fbfa] dark:bg-[#152227] border border-[#d9e3e4] dark:border-slate-700/80 hover:border-[#27c4b5] transition cursor-pointer space-y-1.5"
                       >
                         <div className="flex items-center justify-between gap-2">
                           <span className="font-jp font-extrabold text-base text-[#004646] dark:text-[#27c4b5] leading-snug">
                             {rel.pattern}
                           </span>
-                          <span className={`px-2 py-0.5 rounded-full text-[10px] font-extrabold shrink-0 ${badgeCls}`}>
-                            {lv}
-                          </span>
+                          <div className="flex items-center gap-1.5 shrink-0">
+                            {item.source && (
+                              <a
+                                href={item.source}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                onClick={(e) => e.stopPropagation()}
+                                className="inline-flex items-center gap-0.5 text-[10px] font-bold text-sky-600 dark:text-sky-400 hover:underline"
+                                title="Mở trên 2hongo"
+                              >
+                                2hongo <ExternalLink className="w-3 h-3" />
+                              </a>
+                            )}
+                            <span className={`px-2 py-0.5 rounded-full text-[10px] font-extrabold ${badgeCls}`}>
+                              {lv}
+                            </span>
+                          </div>
                         </div>
                         <p className="text-xs font-semibold text-slate-700 dark:text-slate-200 line-clamp-2">
                           {rel.meaning}
@@ -273,7 +314,7 @@ export default function GrammarDetailView({
                             {rel.structure.split("\n")[0]}
                           </p>
                         )}
-                      </button>
+                      </div>
                     );
                   }
 
@@ -286,14 +327,28 @@ export default function GrammarDetailView({
                         <span className="font-jp font-extrabold text-base text-slate-800 dark:text-slate-100 leading-snug">
                           {item.pattern}
                         </span>
-                        <span className={`px-2 py-0.5 rounded-full text-[10px] font-extrabold shrink-0 ${badgeCls}`}>
-                          {lv}
-                        </span>
+                        <div className="flex items-center gap-1.5 shrink-0">
+                          {item.source && (
+                            <a
+                              href={item.source}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-0.5 text-[10px] font-bold text-sky-600 dark:text-sky-400 hover:underline"
+                              title="Mở trên 2hongo"
+                            >
+                              2hongo <ExternalLink className="w-3 h-3" />
+                            </a>
+                          )}
+                          <span className={`px-2 py-0.5 rounded-full text-[10px] font-extrabold ${badgeCls}`}>
+                            {lv}
+                          </span>
+                        </div>
                       </div>
                     </div>
                   );
                 })}
               </div>
+              )}
             </section>
           )}
 
