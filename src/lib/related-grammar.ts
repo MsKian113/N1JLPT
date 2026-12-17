@@ -119,103 +119,89 @@ function buildCuratedLookup(allGrammar: GrammarPoint[]): CuratedLookupData {
     keys: buildStrictMatchKeys(g.pattern),
   }));
 
-  const resolveDbPoints = (level: string, name: string): GrammarPoint[] => {
-    const nv = buildStrictMatchKeys(name);
-    if (nv.size === 0) return [];
-    const exactLv: GrammarPoint[] = [];
-    for (const item of dbWithKeys) {
-      if (item.level !== level) continue;
-      for (const k of nv) {
-        if (item.keys.has(k)) {
-          exactLv.push(item.g);
-          break;
-        }
-      }
-    }
-    if (exactLv.length > 0) return exactLv;
+  const jsonWithKeys = CURATED_2HONGO.map((entry) => ({
+    entry,
+    keys: buildStrictMatchKeys(entry.name),
+  }));
 
-    // Fallback when JSON and DB assign different JLPT levels to the same pattern (e.g. ～間に N4 vs N3)
-    const anyLv: GrammarPoint[] = [];
-    for (const item of dbWithKeys) {
-      for (const k of nv) {
-        if (item.keys.has(k)) {
-          anyLv.push(item.g);
-          break;
-        }
-      }
+  const keysOverlap = (a: Set<string>, b: Set<string>): boolean => {
+    for (const k of a) {
+      if (b.has(k)) return true;
     }
-    return anyLv;
+    return false;
   };
 
-  // Map dbId -> deduplicated map of related items (strictly from the 5 uploaded JSON files)
-  const perDbId = new Map<number, Map<string, RelatedGrammarMatch>>();
+  /** Resolve a related (level, name) item to an existing DB GrammarPoint (for meaning/examples), preferring same level. */
+  const resolveRelatedInDb = (
+    level: string,
+    name: string,
+    excludeId: number
+  ): GrammarPoint | undefined => {
+    const nv = buildStrictMatchKeys(name);
+    if (nv.size === 0) return undefined;
+    // 1. Exact level match in DB
+    for (const item of dbWithKeys) {
+      if (item.g.id === excludeId || item.level !== level) continue;
+      if (keysOverlap(nv, item.keys)) return item.g;
+    }
+    // 2. Fallback: pattern exists in DB under another level (e.g. JSON says N4 ～間に, DB has N3 ～間／～間に)
+    for (const item of dbWithKeys) {
+      if (item.g.id === excludeId) continue;
+      if (keysOverlap(nv, item.keys)) return item.g;
+    }
+    return undefined;
+  };
+
+  const relatedByDbId = new Map<number, RelatedGrammarMatch[]>();
   const sourceByDbId = new Map<number, string>();
 
-  const addRelated = (srcId: number, item: RelatedGrammarMatch) => {
-    if (item.grammar && item.grammar.id === srcId) return;
-    let bucket = perDbId.get(srcId);
-    if (!bucket) {
-      bucket = new Map<string, RelatedGrammarMatch>();
-      perDbId.set(srcId, bucket);
-    }
-    const dedupKey = item.grammar ? `db:${item.grammar.id}` : `raw:${item.level}:${item.pattern}`;
-    const existing = bucket.get(dedupKey);
-    if (!existing) {
-      bucket.set(dedupKey, item);
-    } else if (!existing.source && item.source) {
-      existing.source = item.source;
-    }
-  };
+  // Flashcard-first: for each existing flashcard GrammarPoint, look up its own level's JSON first
+  for (const { g, level, keys } of dbWithKeys) {
+    if (keys.size === 0) continue;
 
-  for (const entry of CURATED_2HONGO) {
-    const srcPoints = resolveDbPoints(entry.level, entry.name);
-    if (srcPoints.length === 0) continue;
+    // 1. Search strictly in the SAME JLPT level's JSON first (e.g. N3 card -> N3 JSON)
+    let matchedEntries = jsonWithKeys.filter(
+      (j) => j.entry.level === level && keysOverlap(keys, j.keys)
+    );
 
-    if (entry.source) {
-      for (const src of srcPoints) {
-        if (!sourceByDbId.has(src.id) || src.level === entry.level) {
-          sourceByDbId.set(src.id, entry.source);
-        }
-      }
+    // 2. If not present in same-level JSON (e.g. Mimikara N3 has N4 patterns like ～ところだ / ～間に),
+    //    fall back to other levels' JSON
+    if (matchedEntries.length === 0) {
+      matchedEntries = jsonWithKeys.filter((j) => keysOverlap(keys, j.keys));
     }
 
-    for (const rel of entry.related) {
-      const dstPoints = resolveDbPoints(rel.level, rel.name);
-      if (dstPoints.length > 0) {
-        for (const src of srcPoints) {
-          for (const dst of dstPoints) {
-            if (dst.id === src.id) continue;
-            addRelated(src.id, {
-              key: `db:${dst.id}`,
-              level: dst.level || rel.level,
-              pattern: dst.pattern,
-              grammar: dst,
-              source: rel.source,
-            });
-          }
-        }
-      } else {
-        // Keep N4 / N5 (or unmapped) items strictly as listed in the JSON, without inventing meaning/examples
-        for (const src of srcPoints) {
-          addRelated(src.id, {
-            key: `raw:${rel.level}:${rel.name}`,
+    if (matchedEntries.length === 0) continue;
+
+    // Pick the primary source URL (prefer exact level match with non-empty source)
+    const primarySource = matchedEntries.find((m) => m.entry.source)?.entry.source;
+    if (primarySource) {
+      sourceByDbId.set(g.id, primarySource);
+    }
+
+    // Collect EVERY related item listed in the matched JSON entry/entries (deduplicated, never dropping JSON items)
+    const bucket = new Map<string, RelatedGrammarMatch>();
+    for (const { entry } of matchedEntries) {
+      for (const rel of entry.related) {
+        const dbMatch = resolveRelatedInDb(rel.level, rel.name, g.id);
+        const dedupKey = `${rel.level}:${rel.name}`;
+        if (!bucket.has(dedupKey)) {
+          bucket.set(dedupKey, {
+            key: dbMatch ? `db:${dbMatch.id}:${dedupKey}` : `raw:${dedupKey}`,
             level: rel.level,
-            pattern: rel.name,
+            pattern: dbMatch ? dbMatch.pattern : rel.name,
+            grammar: dbMatch,
             source: rel.source,
           });
         }
       }
     }
-  }
 
-  const relatedByDbId = new Map<number, RelatedGrammarMatch[]>();
-  for (const [id, bucket] of perDbId.entries()) {
     const list = Array.from(bucket.values()).sort(
       (a, b) =>
         (LEVEL_RANK[a.level] || 9) - (LEVEL_RANK[b.level] || 9) ||
         a.pattern.localeCompare(b.pattern, "ja")
     );
-    relatedByDbId.set(id, list);
+    relatedByDbId.set(g.id, list);
   }
 
   const result: CuratedLookupData = { relatedByDbId, sourceByDbId };
@@ -225,8 +211,8 @@ function buildCuratedLookup(allGrammar: GrammarPoint[]): CuratedLookupData {
 
 /**
  * Returns related grammar points STRICTLY from the user-provided N5–N1 JSON files,
- * enriched with meaning & examples from existing N3/N2/N1 DB when available,
- * sorted strictly from N1 → N5.
+ * matched starting from the flashcard's own JLPT level first, enriched with meaning &
+ * examples from existing N3/N2/N1 DB when available, sorted strictly from N1 → N5.
  */
 export function findCrossLevelRelatedGrammar(
   target: GrammarPoint,
