@@ -239,12 +239,21 @@ export function findCooccurringAdverbs(grammar: GrammarPoint): FixedAdverbPairin
     const matched = item.matchStems.some((rawStem) => {
       const st = norm(rawStem);
       if (!st) return false;
-      // Avoid 1-char false positives like "ば" matching inside "ばかり" or "たとえば"
-      if (st.length === 1) {
+      // Avoid 1-char false positives like "ば" matching inside "でなければ" or "ばかり"
+      if (st === "ば") {
+        return parts.some((p) => p === "ば" || (p.endsWith("ば") && !p.includes("なければ") && !p.includes("ねば")));
+      }
+      if (st === "なら") {
+        return parts.some((p) => p === "なら" || p === "のなら" || p.endsWith("さえなら"));
+      }
+      if (st === "たら" || st === "ても" || st === "でも") {
         return parts.some((p) => p === st || p.endsWith(st));
       }
-      if (st === "ても" || st === "でも" || st === "たら" || st === "なら") {
-        return parts.some((p) => p === st || p.endsWith(st));
+      if (st === "ことか") {
+        return parts.some((p) => p.endsWith("ことか") && !p.includes("ことから"));
+      }
+      if (st === "ことはない") {
+        return parts.some((p) => p === "ことはない" || (p.endsWith("ことはない") && !p.includes("ないことはない")));
       }
       if (st === "だけ") {
         return parts.some((p) => p === "だけ" || p === "だけだ" || p === "だけで");
