@@ -1,0 +1,7690 @@
+[
+  {
+    "level": "N5",
+    "name": "〜が",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜けど"
+      },
+      {
+        "level": "N4",
+        "name": "〜のに"
+      },
+      {
+        "level": "N2",
+        "name": "〜ものの"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜がいちばん",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜より"
+      },
+      {
+        "level": "N3",
+        "name": "〜ほど〜は〜ない"
+      },
+      {
+        "level": "N1",
+        "name": "〜きっての"
+      },
+      {
+        "level": "N1",
+        "name": "〜より"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜から",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜てから"
+      },
+      {
+        "level": "N4",
+        "name": "〜ので"
+      },
+      {
+        "level": "N3",
+        "name": "〜から〜にかけて"
+      },
+      {
+        "level": "N3",
+        "name": "〜からこそ"
+      },
+      {
+        "level": "N3",
+        "name": "〜からには"
+      },
+      {
+        "level": "N3",
+        "name": "〜ことから"
+      },
+      {
+        "level": "N3",
+        "name": "〜せいで"
+      },
+      {
+        "level": "N3",
+        "name": "〜ために"
+      },
+      {
+        "level": "N2",
+        "name": "〜ことだし"
+      },
+      {
+        "level": "N2",
+        "name": "〜もの"
+      },
+      {
+        "level": "N2",
+        "name": "〜ものだから"
+      },
+      {
+        "level": "N1",
+        "name": "〜からある"
+      },
+      {
+        "level": "N1",
+        "name": "〜こととて"
+      },
+      {
+        "level": "N1",
+        "name": "〜ゆえに"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜が欲しい",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜たい"
+      },
+      {
+        "level": "N3",
+        "name": "〜てほしい"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜けど",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜が"
+      },
+      {
+        "level": "N4",
+        "name": "〜のに"
+      },
+      {
+        "level": "N2",
+        "name": "〜ながら"
+      },
+      {
+        "level": "N2",
+        "name": "〜ものの"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜ことができる",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ことがある"
+      },
+      {
+        "level": "N2",
+        "name": "〜得る/〜得ない"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜たい",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜が欲しい"
+      },
+      {
+        "level": "N3",
+        "name": "〜たがる"
+      },
+      {
+        "level": "N3",
+        "name": "〜てほしい"
+      },
+      {
+        "level": "N2",
+        "name": "〜ものなら"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜だけ",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜しかない"
+      },
+      {
+        "level": "N4",
+        "name": "〜ばかり"
+      },
+      {
+        "level": "N3",
+        "name": "〜しかない"
+      },
+      {
+        "level": "N2",
+        "name": "〜にすぎない"
+      },
+      {
+        "level": "N2",
+        "name": "〜のみ"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかり"
+      },
+      {
+        "level": "N1",
+        "name": "〜のみ"
+      },
+      {
+        "level": "N1",
+        "name": "〜までだ"
+      },
+      {
+        "level": "N1",
+        "name": "〜限りだ"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜たり〜たり",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜し〜し"
+      },
+      {
+        "level": "N3",
+        "name": "〜とか〜とか"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜てください",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜てくれる"
+      },
+      {
+        "level": "N4",
+        "name": "〜てもらう"
+      },
+      {
+        "level": "N4",
+        "name": "〜なさい"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜てはいけない",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜なければならない"
+      },
+      {
+        "level": "N2",
+        "name": "〜てはいられない"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜てもいい",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ても"
+      },
+      {
+        "level": "N3",
+        "name": "〜ても構わない"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜と思う",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜という"
+      },
+      {
+        "level": "N3",
+        "name": "〜ということだ"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜ないで",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ずに"
+      },
+      {
+        "level": "N2",
+        "name": "〜ことなく"
+      },
+      {
+        "level": "N2",
+        "name": "〜ないでもない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ないで済む"
+      },
+      {
+        "level": "N1",
+        "name": "〜なしに"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜ながら",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜つつ"
+      },
+      {
+        "level": "N1",
+        "name": "〜かたわら"
+      },
+      {
+        "level": "N1",
+        "name": "〜ながらに/〜ながらの"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜なければならない",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜てはいけない"
+      },
+      {
+        "level": "N4",
+        "name": "〜ほうがいい"
+      },
+      {
+        "level": "N4",
+        "name": "〜必要がある"
+      },
+      {
+        "level": "N3",
+        "name": "〜べき"
+      },
+      {
+        "level": "N1",
+        "name": "〜なくしては"
+      },
+      {
+        "level": "N1",
+        "name": "〜ねばならない"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜より",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜がいちばん"
+      },
+      {
+        "level": "N4",
+        "name": "〜ほど〜ない"
+      },
+      {
+        "level": "N3",
+        "name": "〜というより"
+      },
+      {
+        "level": "N3",
+        "name": "〜に比べて"
+      },
+      {
+        "level": "N1",
+        "name": "〜にもまして"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜後に",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜前に"
+      },
+      {
+        "level": "N4",
+        "name": "〜てから"
+      },
+      {
+        "level": "N4",
+        "name": "〜間に"
+      },
+      {
+        "level": "N2",
+        "name": "〜あげく"
+      },
+      {
+        "level": "N2",
+        "name": "〜上で"
+      },
+      {
+        "level": "N2",
+        "name": "〜末に"
+      },
+      {
+        "level": "N1",
+        "name": "〜てからというもの"
+      }
+    ]
+  },
+  {
+    "level": "N5",
+    "name": "〜前に",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜後に"
+      },
+      {
+        "level": "N4",
+        "name": "〜までに"
+      },
+      {
+        "level": "N2",
+        "name": "〜に先立って"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜かもしれない",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜でしょう"
+      },
+      {
+        "level": "N4",
+        "name": "〜らしい"
+      },
+      {
+        "level": "N3",
+        "name": "〜おそれがある"
+      },
+      {
+        "level": "N3",
+        "name": "〜に違いない"
+      },
+      {
+        "level": "N2",
+        "name": "〜かねない"
+      },
+      {
+        "level": "N2",
+        "name": "〜そうにない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ないとも限らない"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜がる",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜そう"
+      },
+      {
+        "level": "N3",
+        "name": "〜たがる"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ことがある",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜ことができる"
+      },
+      {
+        "level": "N4",
+        "name": "〜たことがある"
+      },
+      {
+        "level": "N2",
+        "name": "〜ものがある"
+      },
+      {
+        "level": "N1",
+        "name": "〜たためしがない"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ことにする",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ことになる"
+      },
+      {
+        "level": "N4",
+        "name": "〜ようにする"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ことになる",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ことにする"
+      },
+      {
+        "level": "N4",
+        "name": "〜ようになる"
+      },
+      {
+        "level": "N4",
+        "name": "〜予定だ"
+      },
+      {
+        "level": "N3",
+        "name": "〜ことになっている"
+      },
+      {
+        "level": "N2",
+        "name": "〜ことになると"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜し〜し",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜たり〜たり"
+      },
+      {
+        "level": "N2",
+        "name": "〜ことだし"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜しかない",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜だけ"
+      },
+      {
+        "level": "N3",
+        "name": "〜だけ"
+      },
+      {
+        "level": "N2",
+        "name": "〜のみ"
+      },
+      {
+        "level": "N1",
+        "name": "〜ならでは"
+      },
+      {
+        "level": "N1",
+        "name": "〜のみ"
+      },
+      {
+        "level": "N1",
+        "name": "〜をおいて"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜そう",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜がる"
+      },
+      {
+        "level": "N4",
+        "name": "〜ところだ"
+      },
+      {
+        "level": "N4",
+        "name": "〜みたい"
+      },
+      {
+        "level": "N4",
+        "name": "〜らしい"
+      },
+      {
+        "level": "N3",
+        "name": "〜ということだ"
+      },
+      {
+        "level": "N3",
+        "name": "〜とのことだ"
+      },
+      {
+        "level": "N2",
+        "name": "〜げ"
+      },
+      {
+        "level": "N2",
+        "name": "〜そうにない"
+      },
+      {
+        "level": "N2",
+        "name": "〜っぽい"
+      },
+      {
+        "level": "N2",
+        "name": "〜とか"
+      },
+      {
+        "level": "N2",
+        "name": "〜ふう"
+      },
+      {
+        "level": "N1",
+        "name": "〜んばかり"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜たことがある",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ことがある"
+      },
+      {
+        "level": "N3",
+        "name": "〜ものだ"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜たばかり",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ところだ"
+      },
+      {
+        "level": "N3",
+        "name": "〜たところ"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ために",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜よう"
+      },
+      {
+        "level": "N3",
+        "name": "〜には"
+      },
+      {
+        "level": "N3",
+        "name": "〜によって"
+      },
+      {
+        "level": "N2",
+        "name": "〜につき"
+      },
+      {
+        "level": "N1",
+        "name": "〜べく"
+      },
+      {
+        "level": "N1",
+        "name": "〜んがために"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜つもりだ",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜はずだ"
+      },
+      {
+        "level": "N4",
+        "name": "〜ようと思う"
+      },
+      {
+        "level": "N4",
+        "name": "〜ようと思っている"
+      },
+      {
+        "level": "N4",
+        "name": "〜予定だ"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜てあげる",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜てくれる"
+      },
+      {
+        "level": "N4",
+        "name": "〜てもらう"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜てある",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ている"
+      },
+      {
+        "level": "N4",
+        "name": "〜ておく"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ていく",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜てくる"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ている",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜てある"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ておく",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜てある"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜てから",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜から"
+      },
+      {
+        "level": "N5",
+        "name": "〜後に"
+      },
+      {
+        "level": "N2",
+        "name": "〜このかた"
+      },
+      {
+        "level": "N2",
+        "name": "〜以来"
+      },
+      {
+        "level": "N2",
+        "name": "〜上で"
+      },
+      {
+        "level": "N1",
+        "name": "〜てからというもの"
+      },
+      {
+        "level": "N1",
+        "name": "〜てはじめて"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜てくる",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ていく"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜てくれる",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜てください"
+      },
+      {
+        "level": "N4",
+        "name": "〜てあげる"
+      },
+      {
+        "level": "N4",
+        "name": "〜てもらう"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜てしまう",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜始める/〜終わる"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜でしょう",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜かもしれない"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜てみる",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜てみせる"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ても",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜てもいい"
+      },
+      {
+        "level": "N4",
+        "name": "〜のに"
+      },
+      {
+        "level": "N3",
+        "name": "〜ても始まらない"
+      },
+      {
+        "level": "N3",
+        "name": "〜としても"
+      },
+      {
+        "level": "N1",
+        "name": "〜ずとも"
+      },
+      {
+        "level": "N1",
+        "name": "〜たところで"
+      },
+      {
+        "level": "N1",
+        "name": "〜ようが"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜てもらう",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜てください"
+      },
+      {
+        "level": "N4",
+        "name": "〜てあげる"
+      },
+      {
+        "level": "N4",
+        "name": "〜てくれる"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜と",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜なら"
+      },
+      {
+        "level": "N3",
+        "name": "〜としたら"
+      },
+      {
+        "level": "N3",
+        "name": "もしも〜たら"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜という",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜と思う"
+      },
+      {
+        "level": "N3",
+        "name": "〜ということだ"
+      },
+      {
+        "level": "N2",
+        "name": "〜とは"
+      },
+      {
+        "level": "N1",
+        "name": "〜というもの"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ところだ",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜そう"
+      },
+      {
+        "level": "N4",
+        "name": "〜たばかり"
+      },
+      {
+        "level": "N3",
+        "name": "〜たところ"
+      },
+      {
+        "level": "N2",
+        "name": "〜つつある"
+      },
+      {
+        "level": "N2",
+        "name": "〜ところだった"
+      },
+      {
+        "level": "N1",
+        "name": "〜ところ"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜なさい",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜てください"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜なら",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜と"
+      },
+      {
+        "level": "N3",
+        "name": "もしも〜たら"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ので",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜から"
+      },
+      {
+        "level": "N3",
+        "name": "〜ことから"
+      },
+      {
+        "level": "N3",
+        "name": "〜ために"
+      },
+      {
+        "level": "N2",
+        "name": "〜ことだし"
+      },
+      {
+        "level": "N2",
+        "name": "〜もの"
+      },
+      {
+        "level": "N2",
+        "name": "〜ものだから"
+      },
+      {
+        "level": "N1",
+        "name": "〜こととて"
+      },
+      {
+        "level": "N1",
+        "name": "〜ゆえに"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜のに",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜が"
+      },
+      {
+        "level": "N5",
+        "name": "〜けど"
+      },
+      {
+        "level": "N4",
+        "name": "〜ても"
+      },
+      {
+        "level": "N2",
+        "name": "〜くせに"
+      },
+      {
+        "level": "N2",
+        "name": "〜ながら"
+      },
+      {
+        "level": "N2",
+        "name": "〜にもかかわらず"
+      },
+      {
+        "level": "N2",
+        "name": "〜ものの"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ばかり",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜だけ"
+      },
+      {
+        "level": "N3",
+        "name": "〜だけ"
+      },
+      {
+        "level": "N3",
+        "name": "〜ばかりでなく"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりか"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりに"
+      },
+      {
+        "level": "N1",
+        "name": "〜んばかり"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜はずだ",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜つもりだ"
+      },
+      {
+        "level": "N3",
+        "name": "〜に違いない"
+      },
+      {
+        "level": "N3",
+        "name": "〜に決まっている"
+      },
+      {
+        "level": "N3",
+        "name": "〜はずがない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ものだ"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ほうがいい",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜なければならない"
+      },
+      {
+        "level": "N4",
+        "name": "〜必要がある"
+      },
+      {
+        "level": "N3",
+        "name": "〜に限る"
+      },
+      {
+        "level": "N3",
+        "name": "〜べき"
+      },
+      {
+        "level": "N2",
+        "name": "〜くらいなら"
+      },
+      {
+        "level": "N2",
+        "name": "〜に越したことはない"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限る"
+      },
+      {
+        "level": "N1",
+        "name": "〜ほうがましだ"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ほど〜ない",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜より"
+      },
+      {
+        "level": "N3",
+        "name": "〜ほど"
+      },
+      {
+        "level": "N3",
+        "name": "〜ほど〜は〜ない"
+      },
+      {
+        "level": "N1",
+        "name": "〜ほどのことではない"
+      },
+      {
+        "level": "N1",
+        "name": "〜より"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜までに",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜前に"
+      },
+      {
+        "level": "N2",
+        "name": "〜てまで"
+      },
+      {
+        "level": "N1",
+        "name": "〜までだ"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜まま",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜とおりに"
+      },
+      {
+        "level": "N2",
+        "name": "〜っぱなし"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜みたい",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜そう"
+      },
+      {
+        "level": "N4",
+        "name": "〜よう"
+      },
+      {
+        "level": "N4",
+        "name": "〜らしい"
+      },
+      {
+        "level": "N2",
+        "name": "〜っぽい"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜やすい/〜にくい",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜がたい"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜よう",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ために"
+      },
+      {
+        "level": "N4",
+        "name": "〜みたい"
+      },
+      {
+        "level": "N4",
+        "name": "〜らしい"
+      },
+      {
+        "level": "N3",
+        "name": "〜ために"
+      },
+      {
+        "level": "N2",
+        "name": "〜かのよう"
+      },
+      {
+        "level": "N2",
+        "name": "〜といった"
+      },
+      {
+        "level": "N2",
+        "name": "〜ふう"
+      },
+      {
+        "level": "N1",
+        "name": "〜ごとき"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ようと思う",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜つもりだ"
+      },
+      {
+        "level": "N4",
+        "name": "〜ようと思っている"
+      },
+      {
+        "level": "N3",
+        "name": "〜ようとする"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ようと思っている",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜つもりだ"
+      },
+      {
+        "level": "N4",
+        "name": "〜ようと思う"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ようにしている",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ようにする"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ようにする",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ことにする"
+      },
+      {
+        "level": "N4",
+        "name": "〜ようにしている"
+      },
+      {
+        "level": "N4",
+        "name": "〜ようになる"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜ようになる",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ことになる"
+      },
+      {
+        "level": "N4",
+        "name": "〜ようにする"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜らしい",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜かもしれない"
+      },
+      {
+        "level": "N4",
+        "name": "〜そう"
+      },
+      {
+        "level": "N4",
+        "name": "〜みたい"
+      },
+      {
+        "level": "N4",
+        "name": "〜よう"
+      },
+      {
+        "level": "N2",
+        "name": "〜っぽい"
+      },
+      {
+        "level": "N2",
+        "name": "〜とか"
+      },
+      {
+        "level": "N2",
+        "name": "〜ぶる"
+      },
+      {
+        "level": "N1",
+        "name": "〜なりに"
+      },
+      {
+        "level": "N1",
+        "name": "〜びる"
+      },
+      {
+        "level": "N1",
+        "name": "〜めく"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜間に",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜後に"
+      },
+      {
+        "level": "N3",
+        "name": "〜うちに"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜始める/〜終わる",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜てしまう"
+      },
+      {
+        "level": "N3",
+        "name": "〜きる"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜必要がある",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜なければならない"
+      },
+      {
+        "level": "N4",
+        "name": "〜ほうがいい"
+      },
+      {
+        "level": "N3",
+        "name": "〜べき"
+      }
+    ]
+  },
+  {
+    "level": "N4",
+    "name": "〜予定だ",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ことになる"
+      },
+      {
+        "level": "N4",
+        "name": "〜つもりだ"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜うちに",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜間に"
+      },
+      {
+        "level": "N3",
+        "name": "〜最中に"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜おかげで",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜せいで"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜おきに",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ごとに"
+      },
+      {
+        "level": "N3",
+        "name": "〜たびに"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜おそれがある",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜かもしれない"
+      },
+      {
+        "level": "N2",
+        "name": "〜かねない"
+      },
+      {
+        "level": "N1",
+        "name": "〜きらいがある"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜がち",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜っぽい"
+      },
+      {
+        "level": "N2",
+        "name": "〜気味"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜から〜にかけて",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜から"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜からこそ",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜から"
+      },
+      {
+        "level": "N1",
+        "name": "〜あっての"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜からには",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜から"
+      },
+      {
+        "level": "N2",
+        "name": "〜以上"
+      },
+      {
+        "level": "N2",
+        "name": "〜上は"
+      },
+      {
+        "level": "N1",
+        "name": "手前"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜かわりに",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜反面"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜きっかけで",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜を契機に"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜きる",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜始める/〜終わる"
+      },
+      {
+        "level": "N2",
+        "name": "〜ぬく"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜こそ",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜あっての"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜こと",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜ことだ"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜ことから",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜から"
+      },
+      {
+        "level": "N4",
+        "name": "〜ので"
+      },
+      {
+        "level": "N1",
+        "name": "〜ゆえに"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜ごとに",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜おきに"
+      },
+      {
+        "level": "N3",
+        "name": "〜たびに"
+      },
+      {
+        "level": "N3",
+        "name": "〜につき"
+      },
+      {
+        "level": "N2",
+        "name": "〜につき"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜ことになっている",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ことになる"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜ことはない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜べき"
+      },
+      {
+        "level": "N1",
+        "name": "〜にはあたらない"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜さえ",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜すら"
+      },
+      {
+        "level": "N1",
+        "name": "〜だに"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜しかない",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜だけ"
+      },
+      {
+        "level": "N2",
+        "name": "〜のみ"
+      },
+      {
+        "level": "N2",
+        "name": "〜ほかない"
+      },
+      {
+        "level": "N1",
+        "name": "〜ならでは"
+      },
+      {
+        "level": "N1",
+        "name": "〜までだ"
+      },
+      {
+        "level": "N1",
+        "name": "〜をおいて"
+      },
+      {
+        "level": "N1",
+        "name": "〜を余儀なくされる"
+      },
+      {
+        "level": "N1",
+        "name": "〜術がない"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜ずに",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜ないで"
+      },
+      {
+        "level": "N2",
+        "name": "〜ことなく"
+      },
+      {
+        "level": "N2",
+        "name": "〜ずじまい"
+      },
+      {
+        "level": "N1",
+        "name": "〜ずとも"
+      },
+      {
+        "level": "N1",
+        "name": "〜なしに"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜せいで",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜から"
+      },
+      {
+        "level": "N3",
+        "name": "〜おかげで"
+      },
+      {
+        "level": "N3",
+        "name": "〜ために"
+      },
+      {
+        "level": "N3",
+        "name": "〜によって"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜たがる",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜たい"
+      },
+      {
+        "level": "N4",
+        "name": "〜がる"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜だけ",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜しかない"
+      },
+      {
+        "level": "N4",
+        "name": "〜ばかり"
+      },
+      {
+        "level": "N3",
+        "name": "〜ば〜ほど"
+      },
+      {
+        "level": "N2",
+        "name": "〜にすぎない"
+      },
+      {
+        "level": "N2",
+        "name": "〜のみ"
+      },
+      {
+        "level": "N2",
+        "name": "〜限り"
+      },
+      {
+        "level": "N1",
+        "name": "〜までだ"
+      },
+      {
+        "level": "N1",
+        "name": "〜限りだ"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜だけでなく",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ばかりでなく"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限らず"
+      },
+      {
+        "level": "N2",
+        "name": "〜のみならず"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりか"
+      },
+      {
+        "level": "N1",
+        "name": "〜にとどまらず"
+      },
+      {
+        "level": "N1",
+        "name": "〜に限ったことではない"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜たところ",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜たばかり"
+      },
+      {
+        "level": "N4",
+        "name": "〜ところだ"
+      },
+      {
+        "level": "N1",
+        "name": "〜ところ"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜たとたん",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜か〜ないかのうちに"
+      },
+      {
+        "level": "N2",
+        "name": "〜かと思うと"
+      },
+      {
+        "level": "N1",
+        "name": "〜が早いか"
+      },
+      {
+        "level": "N1",
+        "name": "〜たら最後"
+      },
+      {
+        "level": "N1",
+        "name": "〜た弾みに"
+      },
+      {
+        "level": "N1",
+        "name": "〜なり"
+      },
+      {
+        "level": "N1",
+        "name": "〜や否や"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜たびに",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜おきに"
+      },
+      {
+        "level": "N3",
+        "name": "〜ごとに"
+      },
+      {
+        "level": "N2",
+        "name": "〜につけて"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜ために",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜から"
+      },
+      {
+        "level": "N4",
+        "name": "〜ので"
+      },
+      {
+        "level": "N4",
+        "name": "〜よう"
+      },
+      {
+        "level": "N3",
+        "name": "〜せいで"
+      },
+      {
+        "level": "N3",
+        "name": "〜には"
+      },
+      {
+        "level": "N3",
+        "name": "〜によって"
+      },
+      {
+        "level": "N2",
+        "name": "〜につき"
+      },
+      {
+        "level": "N1",
+        "name": "〜べく"
+      },
+      {
+        "level": "N1",
+        "name": "〜ゆえに"
+      },
+      {
+        "level": "N1",
+        "name": "〜んがために"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜たら",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜ときたら"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜だらけ",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜ずくめ"
+      },
+      {
+        "level": "N1",
+        "name": "〜まみれ"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜ついでに",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜かたがた"
+      },
+      {
+        "level": "N1",
+        "name": "〜がてら"
+      },
+      {
+        "level": "N1",
+        "name": "〜を兼ねて"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜てしかたがない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜てたまらない"
+      },
+      {
+        "level": "N3",
+        "name": "〜ても始まらない"
+      },
+      {
+        "level": "N2",
+        "name": "〜てならない"
+      },
+      {
+        "level": "N1",
+        "name": "〜てやまない"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜てたまらない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜てしかたがない"
+      },
+      {
+        "level": "N2",
+        "name": "〜てならない"
+      },
+      {
+        "level": "N1",
+        "name": "〜てやまない"
+      },
+      {
+        "level": "N1",
+        "name": "〜を禁じ得ない"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜てほしい",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜が欲しい"
+      },
+      {
+        "level": "N5",
+        "name": "〜たい"
+      },
+      {
+        "level": "N2",
+        "name": "〜ものなら"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜ても構わない",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜てもいい"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜ても始まらない",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ても"
+      },
+      {
+        "level": "N3",
+        "name": "〜てしかたがない"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜て済む",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜ないで済む"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜ということだ",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜と思う"
+      },
+      {
+        "level": "N4",
+        "name": "〜そう"
+      },
+      {
+        "level": "N4",
+        "name": "〜という"
+      },
+      {
+        "level": "N3",
+        "name": "〜とのことだ"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけだ"
+      },
+      {
+        "level": "N2",
+        "name": "〜とか"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜というより",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜より"
+      },
+      {
+        "level": "N1",
+        "name": "〜より"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜といえば",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜ときたら"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜といっても",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜といえども"
+      },
+      {
+        "level": "N1",
+        "name": "〜とはいえ"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜とおりに",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜まま"
+      },
+      {
+        "level": "N2",
+        "name": "〜まま"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜とか〜とか",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜たり〜たり"
+      },
+      {
+        "level": "N2",
+        "name": "〜とか"
+      },
+      {
+        "level": "N2",
+        "name": "〜やら〜やら"
+      },
+      {
+        "level": "N1",
+        "name": "〜だの〜だの"
+      },
+      {
+        "level": "N1",
+        "name": "〜なり〜なり"
+      },
+      {
+        "level": "N1",
+        "name": "〜のやら"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜としたら",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜と"
+      },
+      {
+        "level": "N3",
+        "name": "〜として"
+      },
+      {
+        "level": "N3",
+        "name": "〜としても"
+      },
+      {
+        "level": "N2",
+        "name": "〜となると"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜として",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜としたら"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜としても",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ても"
+      },
+      {
+        "level": "N3",
+        "name": "〜としたら"
+      },
+      {
+        "level": "N2",
+        "name": "〜にしても"
+      },
+      {
+        "level": "N1",
+        "name": "〜なりとも"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜とともに",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ば〜ほど"
+      },
+      {
+        "level": "N2",
+        "name": "〜か〜ないかのうちに"
+      },
+      {
+        "level": "N2",
+        "name": "〜にともなって"
+      },
+      {
+        "level": "N1",
+        "name": "〜と相まって"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜とのことだ",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜そう"
+      },
+      {
+        "level": "N3",
+        "name": "〜ということだ"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜とは限らない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜わけではない"
+      },
+      {
+        "level": "N2",
+        "name": "〜というものではない"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜において",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜にあって"
+      },
+      {
+        "level": "N1",
+        "name": "〜をもって"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜にかけては",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜にかかっては"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜にしたがって",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ば〜ほど"
+      },
+      {
+        "level": "N2",
+        "name": "〜にともなって"
+      },
+      {
+        "level": "N2",
+        "name": "〜に沿って"
+      },
+      {
+        "level": "N1",
+        "name": "〜に則って"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜について",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜をめぐって"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜につき",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ごとに"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜につれて",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ば〜ほど"
+      },
+      {
+        "level": "N2",
+        "name": "〜にともなって"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜にとって",
+    "related": [
+      {
+        "level": "N2",
+        "name": "にしたら"
+      },
+      {
+        "level": "N2",
+        "name": "にしては"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜には",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ために"
+      },
+      {
+        "level": "N3",
+        "name": "〜ために"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜によって",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ために"
+      },
+      {
+        "level": "N3",
+        "name": "〜せいで"
+      },
+      {
+        "level": "N3",
+        "name": "〜ために"
+      },
+      {
+        "level": "N2",
+        "name": "〜次第だ"
+      },
+      {
+        "level": "N1",
+        "name": "〜ようによって"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜に違いない",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜かもしれない"
+      },
+      {
+        "level": "N4",
+        "name": "〜はずだ"
+      },
+      {
+        "level": "N2",
+        "name": "〜ことだろう"
+      },
+      {
+        "level": "N2",
+        "name": "〜に相違ない"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜に関して/〜に関する",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜に際して"
+      },
+      {
+        "level": "N2",
+        "name": "〜をめぐって"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜に決まっている",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜はずだ"
+      },
+      {
+        "level": "N2",
+        "name": "〜に相違ない"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜に限る",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ほうがいい"
+      },
+      {
+        "level": "N2",
+        "name": "〜に越したことはない"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限って"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限らず"
+      },
+      {
+        "level": "N2",
+        "name": "〜限り"
+      },
+      {
+        "level": "N1",
+        "name": "〜に限ったことではない"
+      },
+      {
+        "level": "N1",
+        "name": "〜をおいて"
+      },
+      {
+        "level": "N1",
+        "name": "〜を限りに"
+      },
+      {
+        "level": "N1",
+        "name": "〜限りだ"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜に対して",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜に応えて"
+      },
+      {
+        "level": "N1",
+        "name": "〜にひきかえ"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜に反して/〜に反する",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜反面"
+      },
+      {
+        "level": "N2",
+        "name": "にしては"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜に反して/に反する",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜わりに"
+      },
+      {
+        "level": "N1",
+        "name": "〜にひきかえ"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜に比べて",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜より"
+      },
+      {
+        "level": "N1",
+        "name": "〜にもまして"
+      },
+      {
+        "level": "N1",
+        "name": "〜より"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜のに",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜ものを"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜ば〜ほど",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜だけ"
+      },
+      {
+        "level": "N3",
+        "name": "〜とともに"
+      },
+      {
+        "level": "N3",
+        "name": "〜にしたがって"
+      },
+      {
+        "level": "N3",
+        "name": "〜につれて"
+      },
+      {
+        "level": "N3",
+        "name": "〜ほど"
+      },
+      {
+        "level": "N1",
+        "name": "〜た分だけ"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜ばかりでなく",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ばかり"
+      },
+      {
+        "level": "N3",
+        "name": "〜だけでなく"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限らず"
+      },
+      {
+        "level": "N2",
+        "name": "〜のみならず"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかり"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりか"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりに"
+      },
+      {
+        "level": "N1",
+        "name": "〜んばかり"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜はずがない",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜はずだ"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけがない"
+      },
+      {
+        "level": "N2",
+        "name": "〜っこない"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜はもちろん",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜ばかりか"
+      },
+      {
+        "level": "N2",
+        "name": "〜はともかく"
+      },
+      {
+        "level": "N2",
+        "name": "〜はもとより"
+      },
+      {
+        "level": "N2",
+        "name": "〜をはじめ"
+      },
+      {
+        "level": "N1",
+        "name": "〜もさることながら"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜は別として",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜はさておき"
+      },
+      {
+        "level": "N2",
+        "name": "〜はともかく"
+      },
+      {
+        "level": "N2",
+        "name": "〜はまだしも"
+      },
+      {
+        "level": "N2",
+        "name": "〜を除いて"
+      },
+      {
+        "level": "N2",
+        "name": "〜を抜きにして"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜べき",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜なければならない"
+      },
+      {
+        "level": "N4",
+        "name": "〜ほうがいい"
+      },
+      {
+        "level": "N4",
+        "name": "〜必要がある"
+      },
+      {
+        "level": "N3",
+        "name": "〜ことはない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ことだ"
+      },
+      {
+        "level": "N2",
+        "name": "ものだ"
+      },
+      {
+        "level": "N1",
+        "name": "〜ねばならない"
+      },
+      {
+        "level": "N1",
+        "name": "〜べからず"
+      },
+      {
+        "level": "N1",
+        "name": "〜まじき"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜ほど",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ほど〜ない"
+      },
+      {
+        "level": "N3",
+        "name": "〜ば〜ほど"
+      },
+      {
+        "level": "N2",
+        "name": "〜くらいなら"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜ほど〜は〜ない",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜がいちばん"
+      },
+      {
+        "level": "N4",
+        "name": "〜ほど〜ない"
+      },
+      {
+        "level": "N1",
+        "name": "〜ほどのことではない"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜ものだ",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜たことがある"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜ようがない",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜ようにも〜ない"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜ようとする",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ようと思う"
+      },
+      {
+        "level": "N2",
+        "name": "〜ようとしている"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜わけがない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜はずがない"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけだ"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけではない"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけにはいかない"
+      },
+      {
+        "level": "N2",
+        "name": "〜っこない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ものか"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜わけだ",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ということだ"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけがない"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけではない"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけにはいかない"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜わけではない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜とは限らない"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけがない"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけだ"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけにはいかない"
+      },
+      {
+        "level": "N2",
+        "name": "〜というものではない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ないことはない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ないでもない"
+      },
+      {
+        "level": "N1",
+        "name": "〜ではあるまいし"
+      },
+      {
+        "level": "N1",
+        "name": "〜なくもない"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜わけにはいかない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜わけがない"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけだ"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけではない"
+      },
+      {
+        "level": "N2",
+        "name": "〜どころではない"
+      },
+      {
+        "level": "N2",
+        "name": "〜まい"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜わりに",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜に反して/に反する"
+      },
+      {
+        "level": "N2",
+        "name": "〜くせに"
+      },
+      {
+        "level": "N2",
+        "name": "にしては"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜を込めて",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜をもって"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜を中心に",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜をもとに"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜を通して",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜を経て"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜一方だ",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜一方で"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜結果",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜あげく"
+      },
+      {
+        "level": "N2",
+        "name": "〜末に"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜最中に",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜うちに"
+      },
+      {
+        "level": "N3",
+        "name": "〜際"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜際",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜最中に"
+      },
+      {
+        "level": "N2",
+        "name": "〜に際して"
+      },
+      {
+        "level": "N2",
+        "name": "〜次第"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜上に",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜に加えて"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりか"
+      },
+      {
+        "level": "N2",
+        "name": "〜上"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "〜途中",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜つつ"
+      }
+    ]
+  },
+  {
+    "level": "N3",
+    "name": "もしも〜たら",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜と"
+      },
+      {
+        "level": "N4",
+        "name": "〜なら"
+      },
+      {
+        "level": "N2",
+        "name": "〜ものなら"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜あげく",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜後に"
+      },
+      {
+        "level": "N3",
+        "name": "〜結果"
+      },
+      {
+        "level": "N2",
+        "name": "〜あまり"
+      },
+      {
+        "level": "N2",
+        "name": "〜上で"
+      },
+      {
+        "level": "N2",
+        "name": "〜末に"
+      },
+      {
+        "level": "N2",
+        "name": "あまりの〜に"
+      },
+      {
+        "level": "N1",
+        "name": "〜に至る"
+      },
+      {
+        "level": "N1",
+        "name": "〜始末だ"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜あまり",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜あげく"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりに"
+      },
+      {
+        "level": "N2",
+        "name": "あまりの〜に"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜か〜ないかのうちに",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜たとたん"
+      },
+      {
+        "level": "N3",
+        "name": "〜とともに"
+      },
+      {
+        "level": "N1",
+        "name": "〜なり"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜がたい",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜やすい/〜にくい"
+      },
+      {
+        "level": "N2",
+        "name": "〜たものではない"
+      },
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜かと思うと",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜たとたん"
+      },
+      {
+        "level": "N1",
+        "name": "〜かと思いきや"
+      },
+      {
+        "level": "N1",
+        "name": "〜なり"
+      },
+      {
+        "level": "N1",
+        "name": "〜や否や"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜かねない",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜かもしれない"
+      },
+      {
+        "level": "N3",
+        "name": "〜おそれがある"
+      },
+      {
+        "level": "N2",
+        "name": "〜かねる"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜かねる",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜かねない"
+      },
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜かのよう",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜よう"
+      },
+      {
+        "level": "N1",
+        "name": "〜ごとき"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜からいうと",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜からして"
+      },
+      {
+        "level": "N2",
+        "name": "〜からすると"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜からして",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜からいうと"
+      },
+      {
+        "level": "N2",
+        "name": "〜からすると"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜からすると",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜からいうと"
+      },
+      {
+        "level": "N2",
+        "name": "〜からして"
+      },
+      {
+        "level": "N1",
+        "name": "〜に言わせれば"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜きり",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜以来"
+      },
+      {
+        "level": "N1",
+        "name": "〜たら最後"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜くせに",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜のに"
+      },
+      {
+        "level": "N3",
+        "name": "〜わりに"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜くらいなら",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ほうがいい"
+      },
+      {
+        "level": "N3",
+        "name": "〜ほど"
+      },
+      {
+        "level": "N1",
+        "name": "〜ほうがましだ"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜げ",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜そう"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ことだ",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜こと"
+      },
+      {
+        "level": "N3",
+        "name": "〜べき"
+      },
+      {
+        "level": "N2",
+        "name": "〜ことだろう"
+      },
+      {
+        "level": "N2",
+        "name": "〜のことだから"
+      },
+      {
+        "level": "N2",
+        "name": "ものだ"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ことだし",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜から"
+      },
+      {
+        "level": "N4",
+        "name": "〜し〜し"
+      },
+      {
+        "level": "N4",
+        "name": "〜ので"
+      },
+      {
+        "level": "N2",
+        "name": "〜のことだから"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ことだろう",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜に違いない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ことだ"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ことなく",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜ないで"
+      },
+      {
+        "level": "N3",
+        "name": "〜ずに"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ことになると",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ことになる"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜このかた",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜てから"
+      },
+      {
+        "level": "N2",
+        "name": "〜以来"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ざるを得ない",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜ずにははいられない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ほかない"
+      },
+      {
+        "level": "N1",
+        "name": "〜ずにはおかない"
+      },
+      {
+        "level": "N1",
+        "name": "〜ずにはすまない"
+      },
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      },
+      {
+        "level": "N1",
+        "name": "〜を禁じ得ない"
+      },
+      {
+        "level": "N1",
+        "name": "〜を余儀なくされる"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ずじまい",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ずに"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ずにははいられない",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜ざるを得ない"
+      },
+      {
+        "level": "N2",
+        "name": "〜てはいられない"
+      },
+      {
+        "level": "N1",
+        "name": "〜ずにはおかない"
+      },
+      {
+        "level": "N1",
+        "name": "〜ずにはすまない"
+      },
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜そうにない",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜かもしれない"
+      },
+      {
+        "level": "N4",
+        "name": "〜そう"
+      },
+      {
+        "level": "N2",
+        "name": "〜まい"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜だけあって",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜だけに"
+      },
+      {
+        "level": "N2",
+        "name": "にしては"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜だけに",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜だけあって"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりに"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜だけましだ",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜ほうがましだ"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜たものではない",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜がたい"
+      },
+      {
+        "level": "N2",
+        "name": "〜得る/〜得ない"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜っこない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜はずがない"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけがない"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜つつ",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜ながら"
+      },
+      {
+        "level": "N3",
+        "name": "〜途中"
+      },
+      {
+        "level": "N2",
+        "name": "〜つつある"
+      },
+      {
+        "level": "N1",
+        "name": "〜つ〜つ"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜つつある",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ところだ"
+      },
+      {
+        "level": "N2",
+        "name": "〜つつ"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜っぱなし",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜まま"
+      },
+      {
+        "level": "N2",
+        "name": "〜まま"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜っぽい",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜そう"
+      },
+      {
+        "level": "N4",
+        "name": "〜みたい"
+      },
+      {
+        "level": "N4",
+        "name": "〜らしい"
+      },
+      {
+        "level": "N3",
+        "name": "〜がち"
+      },
+      {
+        "level": "N2",
+        "name": "〜気味"
+      },
+      {
+        "level": "N1",
+        "name": "〜めく"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜てでも",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜てまで"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜てならない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜てしかたがない"
+      },
+      {
+        "level": "N3",
+        "name": "〜てたまらない"
+      },
+      {
+        "level": "N1",
+        "name": "〜てやまない"
+      },
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜てはいられない",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜てはいけない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ずにははいられない"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜てまで",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜までに"
+      },
+      {
+        "level": "N2",
+        "name": "〜てでも"
+      },
+      {
+        "level": "N1",
+        "name": "〜たまでだ"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜てみせる",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜てみる"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜というものではない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜とは限らない"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけではない"
+      },
+      {
+        "level": "N1",
+        "name": "〜というもの"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜といった",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜よう"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜といったら",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜といったらありはしない"
+      },
+      {
+        "level": "N1",
+        "name": "〜ときたら"
+      },
+      {
+        "level": "N1",
+        "name": "〜極まる"
+      },
+      {
+        "level": "N1",
+        "name": "〜限りだ"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜とか",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜そう"
+      },
+      {
+        "level": "N4",
+        "name": "〜らしい"
+      },
+      {
+        "level": "N3",
+        "name": "〜ということだ"
+      },
+      {
+        "level": "N3",
+        "name": "〜とか〜とか"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜どころか",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜どころではない"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限らず"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりか"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ところだった",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ところだ"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜どころではない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜わけにはいかない"
+      },
+      {
+        "level": "N2",
+        "name": "〜どころか"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜となると",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜としたら"
+      },
+      {
+        "level": "N1",
+        "name": "〜とあれば"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜とは",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜という"
+      },
+      {
+        "level": "N2",
+        "name": "〜なんて"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ないことには〜ない",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜ないことはない"
+      },
+      {
+        "level": "N1",
+        "name": "〜なくしては"
+      },
+      {
+        "level": "N1",
+        "name": "〜なくもない"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ないことはない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜わけではない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ないことには〜ない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ないでもない"
+      },
+      {
+        "level": "N1",
+        "name": "〜なくもない"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ないでもない",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜ないで"
+      },
+      {
+        "level": "N3",
+        "name": "〜わけではない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ないことはない"
+      },
+      {
+        "level": "N1",
+        "name": "〜ないまでも"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ないで済む",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜ないで"
+      },
+      {
+        "level": "N3",
+        "name": "〜て済む"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ないとも限らない",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜かもしれない"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ながら",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜けど"
+      },
+      {
+        "level": "N4",
+        "name": "〜のに"
+      },
+      {
+        "level": "N2",
+        "name": "〜ものの"
+      },
+      {
+        "level": "N1",
+        "name": "〜かたわら"
+      },
+      {
+        "level": "N1",
+        "name": "〜ながらに/〜ながらの"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜なんて",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜とは"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜にあたって",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜に際して"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜にしても",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜としても"
+      },
+      {
+        "level": "N2",
+        "name": "〜にしても〜にしても"
+      },
+      {
+        "level": "N1",
+        "name": "〜たところで"
+      },
+      {
+        "level": "N1",
+        "name": "〜といい〜といい"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜にしても〜にしても",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜にしても"
+      },
+      {
+        "level": "N1",
+        "name": "〜かれ〜かれ"
+      },
+      {
+        "level": "N1",
+        "name": "〜であれ〜であれ"
+      },
+      {
+        "level": "N1",
+        "name": "〜といい〜といい"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜にすぎない",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜だけ"
+      },
+      {
+        "level": "N3",
+        "name": "〜だけ"
+      },
+      {
+        "level": "N2",
+        "name": "〜にほかならない"
+      },
+      {
+        "level": "N1",
+        "name": "〜たまでだ"
+      },
+      {
+        "level": "N1",
+        "name": "〜までだ"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜につき",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ために"
+      },
+      {
+        "level": "N3",
+        "name": "〜ごとに"
+      },
+      {
+        "level": "N3",
+        "name": "〜ために"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜につけて",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜たびに"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜にともなって",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜とともに"
+      },
+      {
+        "level": "N3",
+        "name": "〜にしたがって"
+      },
+      {
+        "level": "N3",
+        "name": "〜につれて"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜にほかならない",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜にすぎない"
+      },
+      {
+        "level": "N1",
+        "name": "〜ゆえに"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜にもかかわらず",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜のに"
+      },
+      {
+        "level": "N2",
+        "name": "〜もかまわず"
+      },
+      {
+        "level": "N2",
+        "name": "〜を問わず"
+      },
+      {
+        "level": "N1",
+        "name": "〜いかんにかかわらず"
+      },
+      {
+        "level": "N1",
+        "name": "〜に関わる"
+      },
+      {
+        "level": "N1",
+        "name": "〜をものともせず"
+      },
+      {
+        "level": "N1",
+        "name": "〜をよそに"
+      },
+      {
+        "level": "N1",
+        "name": "〜を押して"
+      },
+      {
+        "level": "N1",
+        "name": "〜を顧みず"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜に越したことはない",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ほうがいい"
+      },
+      {
+        "level": "N3",
+        "name": "〜に限る"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限る"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜に沿って",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜にしたがって"
+      },
+      {
+        "level": "N2",
+        "name": "〜に応えて"
+      },
+      {
+        "level": "N2",
+        "name": "〜に基づいて"
+      },
+      {
+        "level": "N2",
+        "name": "に応じて"
+      },
+      {
+        "level": "N1",
+        "name": "〜に則って"
+      },
+      {
+        "level": "N1",
+        "name": "〜に即して"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜に応えて",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜に対して"
+      },
+      {
+        "level": "N2",
+        "name": "〜に沿って"
+      },
+      {
+        "level": "N2",
+        "name": "に応じて"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜に加えて",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜上に"
+      },
+      {
+        "level": "N1",
+        "name": "〜と相まって"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜に基づいて",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜に沿って"
+      },
+      {
+        "level": "N2",
+        "name": "〜をもとに"
+      },
+      {
+        "level": "N2",
+        "name": "に応じて"
+      },
+      {
+        "level": "N1",
+        "name": "〜に則って"
+      },
+      {
+        "level": "N1",
+        "name": "〜に即して"
+      },
+      {
+        "level": "N1",
+        "name": "〜を踏まえて"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜に限って",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜に限る"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限らず"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限る"
+      },
+      {
+        "level": "N1",
+        "name": "〜に限ったことではない"
+      },
+      {
+        "level": "N1",
+        "name": "〜限りだ"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜に限らず",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜だけでなく"
+      },
+      {
+        "level": "N3",
+        "name": "〜に限る"
+      },
+      {
+        "level": "N3",
+        "name": "〜ばかりでなく"
+      },
+      {
+        "level": "N2",
+        "name": "〜どころか"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限って"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限る"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりか"
+      },
+      {
+        "level": "N2",
+        "name": "〜はもとより"
+      },
+      {
+        "level": "N1",
+        "name": "〜に限ったことではない"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜に限る",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ほうがいい"
+      },
+      {
+        "level": "N2",
+        "name": "〜に越したことはない"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限って"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限らず"
+      },
+      {
+        "level": "N2",
+        "name": "〜限り"
+      },
+      {
+        "level": "N1",
+        "name": "〜に限ったことではない"
+      },
+      {
+        "level": "N1",
+        "name": "〜をおいて"
+      },
+      {
+        "level": "N1",
+        "name": "〜を限りに"
+      },
+      {
+        "level": "N1",
+        "name": "〜限りだ"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜に際して",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜に関して/〜に関する"
+      },
+      {
+        "level": "N3",
+        "name": "〜際"
+      },
+      {
+        "level": "N2",
+        "name": "〜にあたって"
+      },
+      {
+        "level": "N2",
+        "name": "〜を契機に"
+      },
+      {
+        "level": "N2",
+        "name": "〜上で"
+      },
+      {
+        "level": "N2",
+        "name": "〜折に"
+      },
+      {
+        "level": "N1",
+        "name": "〜にあって"
+      },
+      {
+        "level": "N1",
+        "name": "〜をもって"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜に先立って",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜前に"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜に相違ない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜に違いない"
+      },
+      {
+        "level": "N3",
+        "name": "〜に決まっている"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ぬく",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜きる"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜のことだから",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜ことだ"
+      },
+      {
+        "level": "N2",
+        "name": "〜ことだし"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜のみ",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜だけ"
+      },
+      {
+        "level": "N4",
+        "name": "〜しかない"
+      },
+      {
+        "level": "N3",
+        "name": "〜しかない"
+      },
+      {
+        "level": "N3",
+        "name": "〜だけ"
+      },
+      {
+        "level": "N1",
+        "name": "〜ならでは"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜のみならず",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜だけでなく"
+      },
+      {
+        "level": "N3",
+        "name": "〜ばかりでなく"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりか"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ばかり",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜だけ"
+      },
+      {
+        "level": "N3",
+        "name": "〜ばかりでなく"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりか"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりに"
+      },
+      {
+        "level": "N1",
+        "name": "〜んばかり"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ばかりか",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ばかり"
+      },
+      {
+        "level": "N3",
+        "name": "〜だけでなく"
+      },
+      {
+        "level": "N3",
+        "name": "〜ばかりでなく"
+      },
+      {
+        "level": "N3",
+        "name": "〜はもちろん"
+      },
+      {
+        "level": "N3",
+        "name": "〜上に"
+      },
+      {
+        "level": "N2",
+        "name": "〜どころか"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限らず"
+      },
+      {
+        "level": "N2",
+        "name": "〜のみならず"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかり"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりに"
+      },
+      {
+        "level": "N1",
+        "name": "〜にとどまらず"
+      },
+      {
+        "level": "N1",
+        "name": "〜んばかり"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ばかりに",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ばかり"
+      },
+      {
+        "level": "N3",
+        "name": "〜ばかりでなく"
+      },
+      {
+        "level": "N2",
+        "name": "〜あまり"
+      },
+      {
+        "level": "N2",
+        "name": "〜だけに"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかり"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりか"
+      },
+      {
+        "level": "N1",
+        "name": "〜んばかり"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜はさておき",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜は別として"
+      },
+      {
+        "level": "N2",
+        "name": "〜はともかく"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜はともかく",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜はもちろん"
+      },
+      {
+        "level": "N3",
+        "name": "〜は別として"
+      },
+      {
+        "level": "N2",
+        "name": "〜はさておき"
+      },
+      {
+        "level": "N2",
+        "name": "〜はまだしも"
+      },
+      {
+        "level": "N2",
+        "name": "〜はもとより"
+      },
+      {
+        "level": "N2",
+        "name": "〜を問わず"
+      },
+      {
+        "level": "N1",
+        "name": "〜はおろか"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜はまだしも",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜は別として"
+      },
+      {
+        "level": "N2",
+        "name": "〜はともかく"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜はもとより",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜はもちろん"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限らず"
+      },
+      {
+        "level": "N2",
+        "name": "〜はともかく"
+      },
+      {
+        "level": "N2",
+        "name": "〜をはじめ"
+      },
+      {
+        "level": "N1",
+        "name": "〜はおろか"
+      },
+      {
+        "level": "N1",
+        "name": "〜もさることながら"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ふう",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜そう"
+      },
+      {
+        "level": "N4",
+        "name": "〜よう"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ぶる",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜らしい"
+      },
+      {
+        "level": "N1",
+        "name": "〜びる"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ほかない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜しかない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ざるを得ない"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜まい",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜わけにはいかない"
+      },
+      {
+        "level": "N2",
+        "name": "〜そうにない"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜まま",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜とおりに"
+      },
+      {
+        "level": "N2",
+        "name": "〜っぱなし"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜もかまわず",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜にもかかわらず"
+      },
+      {
+        "level": "N2",
+        "name": "〜を問わず"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜もの",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜から"
+      },
+      {
+        "level": "N4",
+        "name": "〜ので"
+      },
+      {
+        "level": "N2",
+        "name": "〜ものだから"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ものか",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜わけがない"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ものがある",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ことがある"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ものだ",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜はずだ"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ものだから",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜から"
+      },
+      {
+        "level": "N4",
+        "name": "〜ので"
+      },
+      {
+        "level": "N2",
+        "name": "〜もの"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ものなら",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜たい"
+      },
+      {
+        "level": "N3",
+        "name": "〜てほしい"
+      },
+      {
+        "level": "N3",
+        "name": "もしも〜たら"
+      },
+      {
+        "level": "N2",
+        "name": "〜ようものなら"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ものの",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜が"
+      },
+      {
+        "level": "N5",
+        "name": "〜けど"
+      },
+      {
+        "level": "N4",
+        "name": "〜のに"
+      },
+      {
+        "level": "N2",
+        "name": "〜ながら"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜やら〜やら",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜とか〜とか"
+      },
+      {
+        "level": "N1",
+        "name": "〜だの〜だの"
+      },
+      {
+        "level": "N1",
+        "name": "〜なり〜なり"
+      },
+      {
+        "level": "N1",
+        "name": "〜のやら"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ようとしている",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ようとする"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜ようものなら",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜ものなら"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜をはじめ",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜はもちろん"
+      },
+      {
+        "level": "N2",
+        "name": "〜はもとより"
+      },
+      {
+        "level": "N1",
+        "name": "〜を皮切りに"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜をめぐって",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜について"
+      },
+      {
+        "level": "N3",
+        "name": "〜に関して/〜に関する"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜をもとに",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜を中心に"
+      },
+      {
+        "level": "N2",
+        "name": "〜に基づいて"
+      },
+      {
+        "level": "N1",
+        "name": "〜に則って"
+      },
+      {
+        "level": "N1",
+        "name": "〜を踏まえて"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜を契機に",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜きっかけで"
+      },
+      {
+        "level": "N2",
+        "name": "〜に際して"
+      },
+      {
+        "level": "N2",
+        "name": "〜折に"
+      },
+      {
+        "level": "N1",
+        "name": "〜を境に"
+      },
+      {
+        "level": "N1",
+        "name": "〜を経て"
+      },
+      {
+        "level": "N1",
+        "name": "〜を踏まえて"
+      },
+      {
+        "level": "N1",
+        "name": "〜を皮切りに"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜を除いて",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜は別として"
+      },
+      {
+        "level": "N2",
+        "name": "〜を抜きにして"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜を抜きにして",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜は別として"
+      },
+      {
+        "level": "N2",
+        "name": "〜を除いて"
+      },
+      {
+        "level": "N1",
+        "name": "〜なしに"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜を問わず",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜にもかかわらず"
+      },
+      {
+        "level": "N2",
+        "name": "〜はともかく"
+      },
+      {
+        "level": "N2",
+        "name": "〜もかまわず"
+      },
+      {
+        "level": "N1",
+        "name": "〜いかんにかかわらず"
+      },
+      {
+        "level": "N1",
+        "name": "〜かれ〜かれ"
+      },
+      {
+        "level": "N1",
+        "name": "〜であれ〜であれ"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜以上",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜からには"
+      },
+      {
+        "level": "N2",
+        "name": "〜上は"
+      },
+      {
+        "level": "N1",
+        "name": "手前"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜以来",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜てから"
+      },
+      {
+        "level": "N2",
+        "name": "〜きり"
+      },
+      {
+        "level": "N2",
+        "name": "〜このかた"
+      },
+      {
+        "level": "N1",
+        "name": "〜てからというもの"
+      },
+      {
+        "level": "N1",
+        "name": "〜てはじめて"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜一方で",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜一方だ"
+      },
+      {
+        "level": "N2",
+        "name": "〜反面"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜気味",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜がち"
+      },
+      {
+        "level": "N2",
+        "name": "〜っぽい"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜限り",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜だけ"
+      },
+      {
+        "level": "N3",
+        "name": "〜に限る"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限る"
+      },
+      {
+        "level": "N1",
+        "name": "〜限りだ"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜次第",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜際"
+      },
+      {
+        "level": "N1",
+        "name": "〜いかんだ"
+      },
+      {
+        "level": "N1",
+        "name": "〜ようによって"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜次第だ",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜によって"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜上",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜上に"
+      },
+      {
+        "level": "N2",
+        "name": "〜上で"
+      },
+      {
+        "level": "N2",
+        "name": "〜上は"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜上で",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜後に"
+      },
+      {
+        "level": "N4",
+        "name": "〜てから"
+      },
+      {
+        "level": "N2",
+        "name": "〜あげく"
+      },
+      {
+        "level": "N2",
+        "name": "〜に際して"
+      },
+      {
+        "level": "N2",
+        "name": "〜上"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜上は",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜からには"
+      },
+      {
+        "level": "N2",
+        "name": "〜以上"
+      },
+      {
+        "level": "N2",
+        "name": "〜上"
+      },
+      {
+        "level": "N1",
+        "name": "手前"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜折に",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜に際して"
+      },
+      {
+        "level": "N2",
+        "name": "〜を契機に"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜得る/〜得ない",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜ことができる"
+      },
+      {
+        "level": "N2",
+        "name": "〜たものではない"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜反面",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜かわりに"
+      },
+      {
+        "level": "N3",
+        "name": "〜に反して/〜に反する"
+      },
+      {
+        "level": "N2",
+        "name": "〜一方で"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "〜末に",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜後に"
+      },
+      {
+        "level": "N3",
+        "name": "〜結果"
+      },
+      {
+        "level": "N2",
+        "name": "〜あげく"
+      },
+      {
+        "level": "N1",
+        "name": "〜始末だ"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "あまりの〜に",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜あげく"
+      },
+      {
+        "level": "N2",
+        "name": "〜あまり"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "にしたら",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜にとって"
+      },
+      {
+        "level": "N2",
+        "name": "にしては"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "にしては",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜にとって"
+      },
+      {
+        "level": "N3",
+        "name": "〜に反して/〜に反する"
+      },
+      {
+        "level": "N3",
+        "name": "〜わりに"
+      },
+      {
+        "level": "N2",
+        "name": "〜だけあって"
+      },
+      {
+        "level": "N2",
+        "name": "にしたら"
+      },
+      {
+        "level": "N1",
+        "name": "〜たるもの"
+      },
+      {
+        "level": "N1",
+        "name": "〜といえども"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "に応じて",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜に沿って"
+      },
+      {
+        "level": "N2",
+        "name": "〜に応えて"
+      },
+      {
+        "level": "N2",
+        "name": "〜に基づいて"
+      }
+    ]
+  },
+  {
+    "level": "N2",
+    "name": "ものだ",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜べき"
+      },
+      {
+        "level": "N2",
+        "name": "〜ことだ"
+      },
+      {
+        "level": "N1",
+        "name": "〜限りだ"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜あっての",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜からこそ"
+      },
+      {
+        "level": "N3",
+        "name": "〜こそ"
+      },
+      {
+        "level": "N1",
+        "name": "〜にあって"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜いかんだ",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜次第"
+      },
+      {
+        "level": "N1",
+        "name": "〜いかんにかかわらず"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜いかんにかかわらず",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜にもかかわらず"
+      },
+      {
+        "level": "N2",
+        "name": "〜を問わず"
+      },
+      {
+        "level": "N1",
+        "name": "〜いかんだ"
+      },
+      {
+        "level": "N1",
+        "name": "〜に関わる"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜かたがた",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ついでに"
+      },
+      {
+        "level": "N1",
+        "name": "〜かたわら"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜かたわら",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜ながら"
+      },
+      {
+        "level": "N2",
+        "name": "〜ながら"
+      },
+      {
+        "level": "N1",
+        "name": "〜かたがた"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜がてら",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ついでに"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜かと思いきや",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜かと思うと"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜からある",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜から"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜かれ〜かれ",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜にしても〜にしても"
+      },
+      {
+        "level": "N2",
+        "name": "〜を問わず"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜が早いか",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜たとたん"
+      },
+      {
+        "level": "N1",
+        "name": "〜なり"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜きっての",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜がいちばん"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜きらいがある",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜おそれがある"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ごとき",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜よう"
+      },
+      {
+        "level": "N2",
+        "name": "〜かのよう"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜こととて",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜から"
+      },
+      {
+        "level": "N4",
+        "name": "〜ので"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜この上ない",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜といったらありはしない"
+      },
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      },
+      {
+        "level": "N1",
+        "name": "〜極まる"
+      },
+      {
+        "level": "N1",
+        "name": "〜限りだ"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ずくめ",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜だらけ"
+      },
+      {
+        "level": "N1",
+        "name": "〜まみれ"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ずとも",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ても"
+      },
+      {
+        "level": "N3",
+        "name": "〜ずに"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ずにはおかない",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜ざるを得ない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ずにははいられない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ずにはすまない",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜ざるを得ない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ずにははいられない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜すら",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜さえ"
+      },
+      {
+        "level": "N1",
+        "name": "〜だに"
+      },
+      {
+        "level": "N1",
+        "name": "〜たりとも"
+      },
+      {
+        "level": "N1",
+        "name": "〜はおろか"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜たためしがない",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ことがある"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜たところで",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ても"
+      },
+      {
+        "level": "N2",
+        "name": "〜にしても"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜だに",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜さえ"
+      },
+      {
+        "level": "N1",
+        "name": "〜すら"
+      },
+      {
+        "level": "N1",
+        "name": "〜たりとも"
+      },
+      {
+        "level": "N1",
+        "name": "〜はおろか"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜だの〜だの",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜とか〜とか"
+      },
+      {
+        "level": "N2",
+        "name": "〜やら〜やら"
+      },
+      {
+        "level": "N1",
+        "name": "〜なり〜なり"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜たまでだ",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜てまで"
+      },
+      {
+        "level": "N2",
+        "name": "〜にすぎない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜たら最後",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜たとたん"
+      },
+      {
+        "level": "N2",
+        "name": "〜きり"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜たりとも",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜すら"
+      },
+      {
+        "level": "N1",
+        "name": "〜だに"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜たるもの",
+    "related": [
+      {
+        "level": "N2",
+        "name": "にしては"
+      },
+      {
+        "level": "N1",
+        "name": "〜ともあろう"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜た弾みに",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜たとたん"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜た分だけ",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ば〜ほど"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜つ〜つ",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜つつ"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜であれ〜であれ",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜にしても〜にしても"
+      },
+      {
+        "level": "N2",
+        "name": "〜を問わず"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜てからというもの",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜後に"
+      },
+      {
+        "level": "N4",
+        "name": "〜てから"
+      },
+      {
+        "level": "N2",
+        "name": "〜以来"
+      },
+      {
+        "level": "N1",
+        "name": "〜てはじめて"
+      },
+      {
+        "level": "N1",
+        "name": "〜というもの"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ではあるまいし",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜わけではない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜てはじめて",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜てから"
+      },
+      {
+        "level": "N2",
+        "name": "〜以来"
+      },
+      {
+        "level": "N1",
+        "name": "〜てからというもの"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜てやまない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜てしかたがない"
+      },
+      {
+        "level": "N3",
+        "name": "〜てたまらない"
+      },
+      {
+        "level": "N2",
+        "name": "〜てならない"
+      },
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      },
+      {
+        "level": "N1",
+        "name": "〜を禁じ得ない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜とあれば",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜となると"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜といい〜といい",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜にしても"
+      },
+      {
+        "level": "N2",
+        "name": "〜にしても〜にしても"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜というもの",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜という"
+      },
+      {
+        "level": "N2",
+        "name": "〜というものではない"
+      },
+      {
+        "level": "N1",
+        "name": "〜てからというもの"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜といえども",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜といっても"
+      },
+      {
+        "level": "N2",
+        "name": "にしては"
+      },
+      {
+        "level": "N1",
+        "name": "〜とはいえ"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜といったらありはしない",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜といったら"
+      },
+      {
+        "level": "N1",
+        "name": "〜この上ない"
+      },
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      },
+      {
+        "level": "N1",
+        "name": "〜極まる"
+      },
+      {
+        "level": "N1",
+        "name": "〜限りだ"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ときたら",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜たら"
+      },
+      {
+        "level": "N3",
+        "name": "〜といえば"
+      },
+      {
+        "level": "N2",
+        "name": "〜といったら"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ところ",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ところだ"
+      },
+      {
+        "level": "N3",
+        "name": "〜たところ"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜とはいえ",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜といっても"
+      },
+      {
+        "level": "N1",
+        "name": "〜といえども"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ともあろう",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜たるもの"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜と相まって",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜とともに"
+      },
+      {
+        "level": "N2",
+        "name": "〜に加えて"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ないまでも",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜ないでもない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ながらに/〜ながらの",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜ながら"
+      },
+      {
+        "level": "N2",
+        "name": "〜ながら"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜なくしては",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜なければならない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ないことには〜ない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜なくもない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜わけではない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ないことには〜ない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ないことはない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜なしに",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜ないで"
+      },
+      {
+        "level": "N3",
+        "name": "〜ずに"
+      },
+      {
+        "level": "N2",
+        "name": "〜を抜きにして"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ならでは",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜しかない"
+      },
+      {
+        "level": "N3",
+        "name": "〜しかない"
+      },
+      {
+        "level": "N2",
+        "name": "〜のみ"
+      },
+      {
+        "level": "N1",
+        "name": "〜のみ"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜なり",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜たとたん"
+      },
+      {
+        "level": "N2",
+        "name": "〜か〜ないかのうちに"
+      },
+      {
+        "level": "N2",
+        "name": "〜かと思うと"
+      },
+      {
+        "level": "N1",
+        "name": "〜が早いか"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜なり〜なり",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜とか〜とか"
+      },
+      {
+        "level": "N2",
+        "name": "〜やら〜やら"
+      },
+      {
+        "level": "N1",
+        "name": "〜だの〜だの"
+      },
+      {
+        "level": "N1",
+        "name": "〜のやら"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜なりとも",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜としても"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜なりに",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜らしい"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜にあって",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜において"
+      },
+      {
+        "level": "N2",
+        "name": "〜に際して"
+      },
+      {
+        "level": "N1",
+        "name": "〜あっての"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜にかかっては",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜にかけては"
+      },
+      {
+        "level": "N1",
+        "name": "〜に関わる"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜にかこつけて",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜にかまけて"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜にかたくない",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜にかまけて",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜にかこつけて"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜にとどまらず",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜だけでなく"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりか"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜にはあたらない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ことはない"
+      },
+      {
+        "level": "N1",
+        "name": "〜には及ばない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜には及ばない",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜にはあたらない"
+      },
+      {
+        "level": "N1",
+        "name": "〜までもない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜にひきかえ",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜に対して"
+      },
+      {
+        "level": "N3",
+        "name": "〜に反して/に反する"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜にもまして",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜より"
+      },
+      {
+        "level": "N3",
+        "name": "〜に比べて"
+      },
+      {
+        "level": "N1",
+        "name": "〜より"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜に堪えない",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜がたい"
+      },
+      {
+        "level": "N2",
+        "name": "〜かねる"
+      },
+      {
+        "level": "N2",
+        "name": "〜ざるを得ない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ずにははいられない"
+      },
+      {
+        "level": "N2",
+        "name": "〜てならない"
+      },
+      {
+        "level": "N1",
+        "name": "〜この上ない"
+      },
+      {
+        "level": "N1",
+        "name": "〜てやまない"
+      },
+      {
+        "level": "N1",
+        "name": "〜といったらありはしない"
+      },
+      {
+        "level": "N1",
+        "name": "〜にかたくない"
+      },
+      {
+        "level": "N1",
+        "name": "〜に堪える"
+      },
+      {
+        "level": "N1",
+        "name": "〜に足る"
+      },
+      {
+        "level": "N1",
+        "name": "〜に値する"
+      },
+      {
+        "level": "N1",
+        "name": "〜に忍びない"
+      },
+      {
+        "level": "N1",
+        "name": "〜の極み"
+      },
+      {
+        "level": "N1",
+        "name": "〜の至り"
+      },
+      {
+        "level": "N1",
+        "name": "〜べくもない"
+      },
+      {
+        "level": "N1",
+        "name": "〜まじき"
+      },
+      {
+        "level": "N1",
+        "name": "〜ようにも〜ない"
+      },
+      {
+        "level": "N1",
+        "name": "〜を禁じ得ない"
+      },
+      {
+        "level": "N1",
+        "name": "〜極まる"
+      },
+      {
+        "level": "N1",
+        "name": "〜限りだ"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜に堪える",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      },
+      {
+        "level": "N1",
+        "name": "〜に足る"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜に関わる",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜にもかかわらず"
+      },
+      {
+        "level": "N1",
+        "name": "〜いかんにかかわらず"
+      },
+      {
+        "level": "N1",
+        "name": "〜にかかっては"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜に言わせれば",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜からすると"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜に限ったことではない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜だけでなく"
+      },
+      {
+        "level": "N3",
+        "name": "〜に限る"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限って"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限らず"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限る"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜に至る",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜あげく"
+      },
+      {
+        "level": "N1",
+        "name": "〜に至るまで"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜に至るまで",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜に至る"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜に則って",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜にしたがって"
+      },
+      {
+        "level": "N2",
+        "name": "〜に沿って"
+      },
+      {
+        "level": "N2",
+        "name": "〜に基づいて"
+      },
+      {
+        "level": "N2",
+        "name": "〜をもとに"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜に即して",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜に沿って"
+      },
+      {
+        "level": "N2",
+        "name": "〜に基づいて"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜に足る",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      },
+      {
+        "level": "N1",
+        "name": "〜に堪える"
+      },
+      {
+        "level": "N1",
+        "name": "〜に値する"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜に値する",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      },
+      {
+        "level": "N1",
+        "name": "〜に足る"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜に忍びない",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ねばならない",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜なければならない"
+      },
+      {
+        "level": "N3",
+        "name": "〜べき"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜のみ",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜だけ"
+      },
+      {
+        "level": "N4",
+        "name": "〜しかない"
+      },
+      {
+        "level": "N1",
+        "name": "〜ならでは"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜のやら",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜とか〜とか"
+      },
+      {
+        "level": "N2",
+        "name": "〜やら〜やら"
+      },
+      {
+        "level": "N1",
+        "name": "〜なり〜なり"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜の極み",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      },
+      {
+        "level": "N1",
+        "name": "〜の至り"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜の至り",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      },
+      {
+        "level": "N1",
+        "name": "〜の極み"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜はおろか",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜はともかく"
+      },
+      {
+        "level": "N2",
+        "name": "〜はもとより"
+      },
+      {
+        "level": "N1",
+        "name": "〜すら"
+      },
+      {
+        "level": "N1",
+        "name": "〜だに"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ばそれまでだ",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜までだ"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜びる",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜らしい"
+      },
+      {
+        "level": "N2",
+        "name": "〜ぶる"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜べからず",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜べき"
+      },
+      {
+        "level": "N1",
+        "name": "〜まじき"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜べく",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ために"
+      },
+      {
+        "level": "N3",
+        "name": "〜ために"
+      },
+      {
+        "level": "N1",
+        "name": "〜べくもない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜べくもない",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      },
+      {
+        "level": "N1",
+        "name": "〜べく"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ほうがましだ",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ほうがいい"
+      },
+      {
+        "level": "N2",
+        "name": "〜くらいなら"
+      },
+      {
+        "level": "N2",
+        "name": "〜だけましだ"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ほどのことではない",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ほど〜ない"
+      },
+      {
+        "level": "N3",
+        "name": "〜ほど〜は〜ない"
+      },
+      {
+        "level": "N1",
+        "name": "〜までもない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜まじき",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜べき"
+      },
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      },
+      {
+        "level": "N1",
+        "name": "〜べからず"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜までだ",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜だけ"
+      },
+      {
+        "level": "N4",
+        "name": "〜までに"
+      },
+      {
+        "level": "N3",
+        "name": "〜しかない"
+      },
+      {
+        "level": "N3",
+        "name": "〜だけ"
+      },
+      {
+        "level": "N2",
+        "name": "〜にすぎない"
+      },
+      {
+        "level": "N1",
+        "name": "〜ばそれまでだ"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜までもない",
+    "related": [
+      {
+        "level": "N1",
+        "name": "〜には及ばない"
+      },
+      {
+        "level": "N1",
+        "name": "〜ほどのことではない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜まみれ",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜だらけ"
+      },
+      {
+        "level": "N1",
+        "name": "〜ずくめ"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜めく",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜らしい"
+      },
+      {
+        "level": "N2",
+        "name": "〜っぽい"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜もさることながら",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜はもちろん"
+      },
+      {
+        "level": "N2",
+        "name": "〜はもとより"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ものを",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜のに"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜や否や",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜たとたん"
+      },
+      {
+        "level": "N2",
+        "name": "〜かと思うと"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ゆえに",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜から"
+      },
+      {
+        "level": "N4",
+        "name": "〜ので"
+      },
+      {
+        "level": "N3",
+        "name": "〜ことから"
+      },
+      {
+        "level": "N3",
+        "name": "〜ために"
+      },
+      {
+        "level": "N2",
+        "name": "〜にほかならない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ようが",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ても"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ようにも〜ない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ようがない"
+      },
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜ようによって",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜によって"
+      },
+      {
+        "level": "N2",
+        "name": "〜次第"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜より",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜がいちばん"
+      },
+      {
+        "level": "N4",
+        "name": "〜ほど〜ない"
+      },
+      {
+        "level": "N3",
+        "name": "〜というより"
+      },
+      {
+        "level": "N3",
+        "name": "〜に比べて"
+      },
+      {
+        "level": "N1",
+        "name": "〜にもまして"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜をおいて",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜しかない"
+      },
+      {
+        "level": "N3",
+        "name": "〜しかない"
+      },
+      {
+        "level": "N3",
+        "name": "〜に限る"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限る"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜をもって",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜において"
+      },
+      {
+        "level": "N3",
+        "name": "〜を込めて"
+      },
+      {
+        "level": "N2",
+        "name": "〜に際して"
+      },
+      {
+        "level": "N1",
+        "name": "〜を限りに"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜をものともせず",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜にもかかわらず"
+      },
+      {
+        "level": "N1",
+        "name": "〜をよそに"
+      },
+      {
+        "level": "N1",
+        "name": "〜を押して"
+      },
+      {
+        "level": "N1",
+        "name": "〜を顧みず"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜をよそに",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜にもかかわらず"
+      },
+      {
+        "level": "N1",
+        "name": "〜をものともせず"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜を押して",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜にもかかわらず"
+      },
+      {
+        "level": "N1",
+        "name": "〜をものともせず"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜を境に",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜を契機に"
+      },
+      {
+        "level": "N1",
+        "name": "〜を皮切りに"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜を禁じ得ない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜てたまらない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ざるを得ない"
+      },
+      {
+        "level": "N1",
+        "name": "〜てやまない"
+      },
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜を経て",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜を通して"
+      },
+      {
+        "level": "N2",
+        "name": "〜を契機に"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜を兼ねて",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜ついでに"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜を限りに",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜に限る"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限る"
+      },
+      {
+        "level": "N1",
+        "name": "〜をもって"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜を顧みず",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜にもかかわらず"
+      },
+      {
+        "level": "N1",
+        "name": "〜をものともせず"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜を踏まえて",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜に基づいて"
+      },
+      {
+        "level": "N2",
+        "name": "〜をもとに"
+      },
+      {
+        "level": "N2",
+        "name": "〜を契機に"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜を皮切りに",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜をはじめ"
+      },
+      {
+        "level": "N2",
+        "name": "〜を契機に"
+      },
+      {
+        "level": "N1",
+        "name": "〜を境に"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜を余儀なくされる",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜しかない"
+      },
+      {
+        "level": "N2",
+        "name": "〜ざるを得ない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜んがために",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜ために"
+      },
+      {
+        "level": "N3",
+        "name": "〜ために"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜んばかり",
+    "related": [
+      {
+        "level": "N4",
+        "name": "〜そう"
+      },
+      {
+        "level": "N4",
+        "name": "〜ばかり"
+      },
+      {
+        "level": "N3",
+        "name": "〜ばかりでなく"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかり"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりか"
+      },
+      {
+        "level": "N2",
+        "name": "〜ばかりに"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜極まる",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜といったら"
+      },
+      {
+        "level": "N1",
+        "name": "〜この上ない"
+      },
+      {
+        "level": "N1",
+        "name": "〜といったらありはしない"
+      },
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      },
+      {
+        "level": "N1",
+        "name": "〜限りだ"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜限りだ",
+    "related": [
+      {
+        "level": "N5",
+        "name": "〜だけ"
+      },
+      {
+        "level": "N3",
+        "name": "〜だけ"
+      },
+      {
+        "level": "N3",
+        "name": "〜に限る"
+      },
+      {
+        "level": "N2",
+        "name": "〜といったら"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限って"
+      },
+      {
+        "level": "N2",
+        "name": "〜に限る"
+      },
+      {
+        "level": "N2",
+        "name": "〜限り"
+      },
+      {
+        "level": "N2",
+        "name": "ものだ"
+      },
+      {
+        "level": "N1",
+        "name": "〜この上ない"
+      },
+      {
+        "level": "N1",
+        "name": "〜といったらありはしない"
+      },
+      {
+        "level": "N1",
+        "name": "〜に堪えない"
+      },
+      {
+        "level": "N1",
+        "name": "〜極まる"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜始末だ",
+    "related": [
+      {
+        "level": "N2",
+        "name": "〜あげく"
+      },
+      {
+        "level": "N2",
+        "name": "〜末に"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "〜術がない",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜しかない"
+      }
+    ]
+  },
+  {
+    "level": "N1",
+    "name": "手前",
+    "related": [
+      {
+        "level": "N3",
+        "name": "〜からには"
+      },
+      {
+        "level": "N2",
+        "name": "〜以上"
+      },
+      {
+        "level": "N2",
+        "name": "〜上は"
+      }
+    ]
+  }
+]

@@ -228,7 +228,7 @@ export default function GrammarDetailView({
               <div className="flex items-center justify-between gap-2">
                 <h3 className="inline-flex items-center gap-1.5 text-sm font-extrabold uppercase tracking-wide text-[#004646] dark:text-[#27c4b5]">
                   <Layers className="w-4 h-4" />
-                  Mẫu gần nghĩa ở cấp độ khác (học gộp)
+                  Học gộp mẫu cùng nghĩa (N3–N2–N1)
                 </h3>
                 <span className="text-[11px] font-bold text-slate-400">
                   {crossLevelRelated.length} mẫu

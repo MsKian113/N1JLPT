@@ -1,9 +1,164 @@
 import type { GrammarPoint } from "./types";
+import raw2hongoRelated from "../../data/related_grammar_2hongo.json";
 
 export interface RelatedGrammarMatch {
   grammar: GrammarPoint;
   reason: string;
   score: number;
+}
+
+interface Raw2hongoEntry {
+  level: string;
+  name: string;
+  related: { level: string; name: string }[];
+}
+
+const CURATED_2HONGO: Raw2hongoEntry[] = raw2hongoRelated as Raw2hongoEntry[];
+
+const KANJI_TO_KANA_MAP: [string, string][] = [
+  ["間", "あいだ"], ["最中", "さいちゅう"], ["代わり", "かわり"], ["限", "かぎ"],
+  ["構", "かま"], ["違", "ちが"], ["訳", "わけ"], ["所", "ところ"], ["通", "とお"],
+  ["度", "たび"], ["程", "ほど"], ["位", "くらい"], ["途端", "とたん"], ["次第", "しだい"],
+  ["末", "すえ"], ["上", "うえ"], ["際", "さい"], ["得", "え"], ["難", "がた"],
+  ["抜", "ぬ"], ["切", "き"], ["果", "は"], ["尽", "つ"], ["極", "きわ"],
+  ["至", "いた"], ["為", "ため"], ["故", "ゆえ"], ["如", "ごと"], ["共", "とも"],
+  ["伴", "ともな"], ["従", "したが"], ["連", "つ"], ["応", "おう"], ["基", "もと"],
+  ["沿", "そ"], ["照", "て"], ["踏", "ふ"], ["込", "こ"], ["巡", "めぐ"],
+  ["対", "たい"], ["関", "かん"], ["向", "む"], ["経", "へ"], ["通じ", "つうじ"],
+  ["通して", "とおして"], ["問わず", "とわず"], ["構わず", "かまわず"], ["限らず", "かぎらず"],
+  ["関わらず", "かかわらず"], ["拘わらず", "かかわらず"], ["顧みず", "かえりみず"],
+  ["禁じ得ない", "きんじえない"], ["相違ない", "そういない"], ["他ならない", "ほかならない"],
+  ["決まっている", "きまっている"], ["過ぎない", "すぎない"], ["及ばない", "およばない"],
+  ["足りない", "たりない"], ["耐えない", "たえない"], ["堪えない", "たえない"],
+  ["余り", "あまり"], ["挙句", "あげく"], ["癖", "くせ"], ["割", "わり"],
+  ["反面", "はんめん"], ["一方", "いっぽう"], ["傍ら", "かたわら"], ["矢先", "やさき"],
+  ["折", "おり"], ["毎", "ごと"], ["置き", "おき"], ["勝ち", "がち"], ["気味", "ぎみ"],
+  ["向き", "むき"], ["向け", "むけ"], ["甲斐", "かい"], ["分", "ぶん"], ["始末", "しまつ"],
+  ["放題", "ほうだい"], ["三昧", "ざんまい"], ["尽くめ", "づくめ"], ["後", "あと"],
+  ["前", "まえ"], ["中", "ちゅう"], ["内", "うち"], ["頃", "ころ"], ["事", "こと"],
+  ["物", "もの"], ["筈", "はず"], ["様", "よう"], ["迄", "まで"], ["乍ら", "ながら"],
+  ["結果", "けっか"], ["理由", "りゆう"], ["場合", "ばあい"], ["以外", "いがい"],
+  ["以上", "いじょう"], ["以下", "いか"], ["以内", "いない"], ["以来", "いらい"],
+  ["以降", "いこう"], ["以前", "いぜん"], ["以後", "いご"],
+];
+
+const TOO_GENERIC_KEYS = new Set([
+  "ない", "こと", "もの", "する", "なる", "ある", "いる", "よう", "から", "まで",
+  "って", "でも", "そう", "のに", "けど", "あと", "まえ", "うち", "だけ", "ほど",
+]);
+
+function stripPatternDecor(s: string): string {
+  return (s || "")
+    .replace(/[～〜~\s・()（）「」『』\[\]【】…＋+]/g, "")
+    .replace(/^[NVイナA]+/, "")
+    .trim();
+}
+
+function toKanaCanonical(s: string): string {
+  let out = s;
+  for (const [k, h] of KANJI_TO_KANA_MAP) {
+    out = out.replaceAll(k, h);
+  }
+  return out;
+}
+
+/** High-precision variant keys for matching 2hongo pattern names to DB GrammarPoints without false positives. */
+function buildStrictMatchKeys(pattern: string): Set<string> {
+  const parts = (pattern || "").split(/[／\/、,]+/);
+  const keys = new Set<string>();
+  for (const rawPart of parts) {
+    const noParen = stripPatternDecor(rawPart.replace(/（[^）]*）|\([^)]*\)/g, ""));
+    const withParen = stripPatternDecor(rawPart);
+    for (const c of [noParen, withParen]) {
+      if (c.length < 2) continue;
+      const kana = toKanaCanonical(c);
+      if (!TOO_GENERIC_KEYS.has(c) || parts.length === 1) {
+        keys.add(c);
+        keys.add(kana);
+      }
+      // Trim copula endings only when remaining stem is >= 3 chars (prevents ところだ -> ところ confusion)
+      for (const cop of ["である", "です", "だ"]) {
+        if (c.endsWith(cop) && c.length - cop.length >= 3) {
+          const cut = c.slice(0, -cop.length);
+          const cutKana = toKanaCanonical(cut);
+          if (!TOO_GENERIC_KEYS.has(cut)) {
+            keys.add(cut);
+            keys.add(cutKana);
+          }
+        }
+      }
+    }
+  }
+  return keys;
+}
+
+const curatedIndexCache = new WeakMap<GrammarPoint[], Map<number, Set<number>>>();
+
+function getCurated2hongoAdjacency(allGrammar: GrammarPoint[]): Map<number, Set<number>> {
+  const cached = curatedIndexCache.get(allGrammar);
+  if (cached) return cached;
+
+  const dbWithKeys = allGrammar.map((g) => ({
+    g,
+    level: g.level || "N1",
+    keys: buildStrictMatchKeys(g.pattern),
+  }));
+
+  const resolveDbIds = (level: string, name: string): number[] => {
+    const nv = buildStrictMatchKeys(name);
+    if (nv.size === 0) return [];
+    // 1. Prefer exact level match
+    const exactLv: number[] = [];
+    for (const item of dbWithKeys) {
+      if (item.level !== level) continue;
+      for (const k of nv) {
+        if (item.keys.has(k)) {
+          exactLv.push(item.g.id);
+          break;
+        }
+      }
+    }
+    if (exactLv.length > 0) return exactLv;
+    // 2. Fallback: pattern exists in our DB under a different JLPT level (e.g., 2hongo N4 ～間に == DB N3 ～間／～間に)
+    const anyLv: number[] = [];
+    for (const item of dbWithKeys) {
+      for (const k of nv) {
+        if (item.keys.has(k)) {
+          anyLv.push(item.g.id);
+          break;
+        }
+      }
+    }
+    return anyLv;
+  };
+
+  const adj = new Map<number, Set<number>>();
+  const addEdge = (a: number, b: number) => {
+    if (a === b) return;
+    let s = adj.get(a);
+    if (!s) {
+      s = new Set<number>();
+      adj.set(a, s);
+    }
+    s.add(b);
+  };
+
+  for (const entry of CURATED_2HONGO) {
+    const srcIds = resolveDbIds(entry.level, entry.name);
+    if (srcIds.length === 0) continue;
+    for (const rel of entry.related) {
+      const dstIds = resolveDbIds(rel.level, rel.name);
+      for (const sId of srcIds) {
+        for (const dId of dstIds) {
+          addEdge(sId, dId);
+          addEdge(dId, sId);
+        }
+      }
+    }
+  }
+
+  curatedIndexCache.set(allGrammar, adj);
+  return adj;
 }
 
 interface SemanticCluster {
@@ -159,7 +314,6 @@ function getClusterIdsForGrammar(g: GrammarPoint): SemanticCluster[] {
     const hit = cluster.stems.some((stem) => {
       const ns = normalizeJp(stem);
       if (!ns) return false;
-      // Avoid short 1-char false positives unless exact
       if (ns.length === 1) return normPat === ns;
       return normPat.includes(ns);
     });
@@ -182,8 +336,10 @@ function extractViTokens(text: string): Set<string> {
 }
 
 /**
- * Finds related / similar-usage grammar points from OTHER JLPT levels (N3 ↔ N2 ↔ N1)
- * so learners can compare & learn multiple levels together.
+ * Finds related / similar-meaning grammar points from existing N3/N2/N1 DB,
+ * prioritizing curated 2hongo N5–N1 relatedGrammar links (resolved to DB entries
+ * so meanings and examples come 100% from existing data), then falling back to
+ * cross-level comparison notes & semantic clusters.
  */
 export function findCrossLevelRelatedGrammar(
   target: GrammarPoint,
@@ -193,6 +349,9 @@ export function findCrossLevelRelatedGrammar(
   if (!target || allGrammar.length === 0) return [];
 
   const targetLevel = target.level || "N1";
+  const curatedAdj = getCurated2hongoAdjacency(allGrammar);
+  const curatedLinkedIds = curatedAdj.get(target.id) || new Set<number>();
+
   const targetClusters = getClusterIdsForGrammar(target);
   const targetClusterIds = new Set(targetClusters.map((c) => c.id));
   const targetCores = extractPatternCores(target.pattern);
@@ -204,13 +363,22 @@ export function findCrossLevelRelatedGrammar(
   for (const cand of allGrammar) {
     if (cand.id === target.id) continue;
     const candLevel = cand.level || "N1";
-    // Strictly focus on OTHER JLPT levels so user learns across N3 <-> N2 <-> N1
-    if (candLevel === targetLevel) continue;
+    const isCurated2hongo = curatedLinkedIds.has(cand.id);
+
+    // Allow same-level matches ONLY when explicitly linked in the curated 2hongo dataset;
+    // otherwise restrict heuristic matches to OTHER JLPT levels.
+    if (!isCurated2hongo && candLevel === targetLevel) continue;
 
     let score = 0;
     let reason = "";
 
-    // 1. Direct mention in comparison notes (strongest signal!)
+    // 0. Curated 2hongo N5–N1 relatedGrammar graph (highest priority!)
+    if (isCurated2hongo) {
+      score += candLevel !== targetLevel ? 26 : 22;
+      reason = candLevel !== targetLevel ? "Cùng nghĩa (liên cấp)" : "Cùng nghĩa (cùng cấp)";
+    }
+
+    // 1. Direct mention in comparison notes
     const candCores = extractPatternCores(cand.pattern);
     const candCompNorm = normalizeJp(cand.comparison || "");
     const targetMentionsCand =
@@ -222,10 +390,10 @@ export function findCrossLevelRelatedGrammar(
 
     if (targetMentionsCand || candMentionsTarget) {
       score += 14;
-      reason = "Dễ nhầm / Đối chiếu trực tiếp";
+      if (!reason) reason = "Dễ nhầm / Đối chiếu trực tiếp";
     }
 
-    // 2. Shared curated cross-level semantic cluster
+    // 2. Shared semantic cluster
     const candClusters = getClusterIdsForGrammar(cand);
     const sharedCluster = candClusters.find((c) => targetClusterIds.has(c.id));
     if (sharedCluster) {
@@ -233,10 +401,14 @@ export function findCrossLevelRelatedGrammar(
       if (!reason) reason = `Cùng nhóm: ${sharedCluster.label}`;
     }
 
-    // 3. Exact or near-exact same pattern form across levels (e.g. ～ばかりでなく N3 vs N2, ～わけにはいかない N3 vs N2)
-    const exactFormOverlap = targetCores.some((tc) =>
-      candCores.some((cc) => tc.length >= 3 && cc.length >= 3 && (tc === cc || tc.includes(cc) || cc.includes(tc)))
-    );
+    // 3. Exact or near-exact same pattern form across levels
+    const exactFormOverlap =
+      candLevel !== targetLevel &&
+      targetCores.some((tc) =>
+        candCores.some(
+          (cc) => tc.length >= 3 && cc.length >= 3 && (tc === cc || tc.includes(cc) || cc.includes(tc))
+        )
+      );
     if (exactFormOverlap) {
       score += 8;
       if (!reason) reason = "Cấu trúc liên thông cấp độ";
@@ -258,24 +430,26 @@ export function findCrossLevelRelatedGrammar(
     }
   }
 
-  // Sort by score descending, and balance across the other 2 JLPT levels
   scored.sort((a, b) => b.score - a.score || a.grammar.id - b.grammar.id);
 
-  // Interleave levels so both other levels (e.g. N2 and N1 when viewing N3) appear in top results
+  // If we already have strong curated 2hongo / comparison / cluster matches, drop noisy score-6 keyword filler
+  const hasStrongMatches = scored.some((m) => m.score >= 10);
+  const candidates = hasStrongMatches ? scored.filter((m) => m.score >= 10) : scored;
+
+  // Interleave levels so N3 / N2 / N1 appear balanced in top results while keeping curated 2hongo links on top
   const byLevel = new Map<string, RelatedGrammarMatch[]>();
-  for (const m of scored) {
+  for (const m of candidates) {
     const lv = m.grammar.level || "N1";
     const arr = byLevel.get(lv) || [];
     arr.push(m);
     byLevel.set(lv, arr);
   }
 
-  const levelKeys = Array.from(byLevel.keys()).sort(); // e.g. ["N1", "N2"]
+  const levelKeys = ["N3", "N2", "N1"].filter((lv) => byLevel.has(lv));
   const balanced: RelatedGrammarMatch[] = [];
   const usedIds = new Set<number>();
 
-  // First take top 2 from each other level if high score, then fill remaining by score
-  for (let round = 0; round < 3 && balanced.length < maxCount; round++) {
+  for (let round = 0; round < maxCount && balanced.length < maxCount; round++) {
     for (const lv of levelKeys) {
       const list = byLevel.get(lv) || [];
       if (list[round] && !usedIds.has(list[round].grammar.id)) {
@@ -286,7 +460,6 @@ export function findCrossLevelRelatedGrammar(
     }
   }
 
-  // Sort final list nicely: N3 -> N2 -> N1 or by score
   const lvRank: Record<string, number> = { N3: 1, N2: 2, N1: 3 };
   balanced.sort(
     (a, b) =>

@@ -108,7 +108,7 @@ export default function GrammarFlashcardSRS({
 
   const crossLevelRelated = useMemo(() => {
     if (!currentCard || allGrammar.length === 0) return [];
-    return findCrossLevelRelatedGrammar(currentCard, allGrammar, 4);
+    return findCrossLevelRelatedGrammar(currentCard, allGrammar, 6);
   }, [currentCard, allGrammar]);
 
   useEffect(() => {
@@ -550,7 +550,7 @@ export default function GrammarFlashcardSRS({
                       <div className="flex items-center justify-between gap-2 text-[11px] font-extrabold uppercase tracking-wider text-[#0f766e] dark:text-teal-400">
                         <span className="inline-flex items-center gap-1">
                           <Layers className="w-3.5 h-3.5" />
-                          Học gộp mẫu gần nghĩa ở cấp khác
+                          Học gộp mẫu cùng nghĩa (N3–N2–N1)
                         </span>
                         <span className="text-[10px] font-bold text-slate-400">Chạm để mở rộng</span>
                       </div>
