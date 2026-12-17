@@ -11,6 +11,7 @@ import {
   type SrsRating,
 } from "@/lib/srs";
 import { findCrossLevelRelatedGrammar, findGrammar2hongoSource } from "@/lib/related-grammar";
+import { findCooccurringAdverbs } from "@/lib/grammar-adverbs";
 import RubyText from "./RubyText";
 
 export type { SrsCardState };
@@ -115,6 +116,11 @@ export default function GrammarFlashcardSRS({
     if (!currentCard || allGrammar.length === 0) return undefined;
     return findGrammar2hongoSource(currentCard, allGrammar);
   }, [currentCard, allGrammar]);
+
+  const cooccurringAdverbs = useMemo(
+    () => (currentCard ? findCooccurringAdverbs(currentCard) : []),
+    [currentCard]
+  );
 
   useEffect(() => {
     setExpandedRelId(null);
@@ -543,6 +549,44 @@ export default function GrammarFlashcardSRS({
                   {nuanceText && (
                     <div className="bg-[#fffbeb] dark:bg-amber-500/12 border border-[#fde68a] dark:border-amber-500/35 rounded-xl px-3.5 py-2 text-xs sm:text-[13px] text-[#78350f] dark:text-amber-200 leading-relaxed whitespace-pre-line max-h-36 overflow-y-auto">
                       <strong>💡 Sắc thái / Lưu ý:</strong> {nuanceText}
+                    </div>
+                  )}
+
+                  {/* Phó từ cố định hay đi kèm (呼応の副詞) */}
+                  {cooccurringAdverbs.length > 0 && (
+                    <div
+                      onClick={(e) => e.stopPropagation()}
+                      className="rounded-xl bg-violet-50/80 dark:bg-violet-950/25 border border-violet-200 dark:border-violet-800/60 px-3 py-2.5 space-y-1.5"
+                    >
+                      <div className="text-[11px] font-extrabold uppercase tracking-wider text-violet-700 dark:text-violet-300">
+                        ⚡ Phó từ hay đi kèm (呼応の副詞)
+                      </div>
+                      <div className="space-y-1.5">
+                        {cooccurringAdverbs.map((adv) => (
+                          <div
+                            key={adv.id}
+                            className="rounded-lg bg-white/90 dark:bg-[#111c20]/90 border border-violet-100 dark:border-violet-900/50 px-2.5 py-1.5 space-y-0.5"
+                          >
+                            <div className="flex flex-wrap items-baseline gap-1.5 text-xs">
+                              <span className="font-jp font-extrabold text-violet-800 dark:text-violet-200">
+                                {adv.adverb}
+                              </span>
+                              <span className="font-jp text-[11px] font-bold text-slate-500 dark:text-slate-400">
+                                ＋ {adv.ending}
+                              </span>
+                            </div>
+                            <div className="text-[11px] text-slate-600 dark:text-slate-300">
+                              → {adv.meaning}
+                            </div>
+                            <div className="text-[11.5px] font-jp text-slate-800 dark:text-slate-200 pt-0.5">
+                              <RubyText text={adv.exampleJp} />
+                              <span className="font-sans text-[10.5px] text-slate-500 dark:text-slate-400 ml-1.5">
+                                ({adv.exampleVi})
+                              </span>
+                            </div>
+                          </div>
+                        ))}
+                      </div>
                     </div>
                   )}
 

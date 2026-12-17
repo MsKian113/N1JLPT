@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import type { GrammarPoint, GrammarQuizItem } from "@/lib/types";
 import { findCrossLevelRelatedGrammar, findGrammar2hongoSource } from "@/lib/related-grammar";
+import { findCooccurringAdverbs } from "@/lib/grammar-adverbs";
 import RubyText from "./RubyText";
 
 interface Props {
@@ -56,6 +57,8 @@ export default function GrammarDetailView({
     () => findGrammar2hongoSource(grammar, allGrammar),
     [grammar, allGrammar]
   );
+
+  const cooccurringAdverbs = useMemo(() => findCooccurringAdverbs(grammar), [grammar]);
 
   const structureLines = (grammar.structure || "")
     .split("\n")
@@ -225,6 +228,41 @@ export default function GrammarDetailView({
               <p className="text-sm leading-7 text-slate-700 dark:text-slate-300 whitespace-pre-line">
                 {grammar.comparison}
               </p>
+            </section>
+          )}
+
+          {/* Phó từ cố định hay đi kèm (呼応の副詞) */}
+          {cooccurringAdverbs.length > 0 && (
+            <section className="rounded-2xl bg-violet-50/70 dark:bg-violet-950/20 border border-violet-200 dark:border-violet-800/60 p-5 space-y-3">
+              <h3 className="text-sm font-extrabold uppercase tracking-wide text-violet-800 dark:text-violet-300">
+                ⚡ Phó từ hay đi kèm (呼応の副詞)
+              </h3>
+              <div className="space-y-2">
+                {cooccurringAdverbs.map((adv) => (
+                  <div
+                    key={adv.id}
+                    className="rounded-xl bg-white dark:bg-[#111c20] border border-violet-100 dark:border-violet-900/50 p-3 space-y-1"
+                  >
+                    <div className="flex flex-wrap items-baseline gap-2">
+                      <span className="font-jp font-extrabold text-sm text-violet-800 dark:text-violet-200">
+                        {adv.adverb}
+                      </span>
+                      <span className="font-jp text-xs font-bold text-slate-500 dark:text-slate-400">
+                        ＋ {adv.ending}
+                      </span>
+                    </div>
+                    <p className="text-xs font-semibold text-slate-700 dark:text-slate-300">
+                      → {adv.meaning}
+                    </p>
+                    <div className="text-xs font-jp text-slate-900 dark:text-slate-100 pt-0.5">
+                      <RubyText text={adv.exampleJp} />
+                    </div>
+                    <p className="text-[11px] text-slate-500 dark:text-slate-400">
+                      {adv.exampleVi}
+                    </p>
+                  </div>
+                ))}
+              </div>
             </section>
           )}
 
