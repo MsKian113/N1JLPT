@@ -47,7 +47,7 @@ export default function GrammarDetailView({
   const [copied, setCopied] = useState(false);
   const [microPicked, setMicroPicked] = useState<number | null>(null);
   const crossLevelRelated = useMemo(
-    () => findCrossLevelRelatedGrammar(grammar, allGrammar, 6),
+    () => findCrossLevelRelatedGrammar(grammar, allGrammar),
     [grammar, allGrammar]
   );
 
@@ -222,54 +222,75 @@ export default function GrammarDetailView({
             </section>
           )}
 
-          {/* Học gộp mẫu gần giống cách dùng ở cấp độ khác (N3 ↔ N2 ↔ N1) */}
+          {/* Học gộp mẫu cùng nghĩa từ file JSON đã cung cấp (N1 → N5) */}
           {crossLevelRelated.length > 0 && (
             <section className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 p-5 space-y-3">
               <div className="flex items-center justify-between gap-2">
                 <h3 className="inline-flex items-center gap-1.5 text-sm font-extrabold uppercase tracking-wide text-[#004646] dark:text-[#27c4b5]">
                   <Layers className="w-4 h-4" />
-                  Học gộp mẫu cùng nghĩa (N3–N2–N1)
+                  Học gộp mẫu cùng nghĩa (N1 → N5)
                 </h3>
                 <span className="text-[11px] font-bold text-slate-400">
                   {crossLevelRelated.length} mẫu
                 </span>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                {crossLevelRelated.map(({ grammar: rel, reason }) => {
-                  const lv = rel.level || "N1";
+                {crossLevelRelated.map((item) => {
+                  const lv = item.level;
+                  const rel = item.grammar;
                   const badgeCls =
-                    lv === "N3"
-                      ? "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300"
+                    lv === "N1"
+                      ? "bg-rose-100 text-rose-800 dark:bg-rose-950/60 dark:text-rose-300"
                       : lv === "N2"
                       ? "bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300"
-                      : "bg-rose-100 text-rose-800 dark:bg-rose-950/60 dark:text-rose-300";
+                      : lv === "N3"
+                      ? "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300"
+                      : lv === "N4"
+                      ? "bg-sky-100 text-sky-800 dark:bg-sky-950/60 dark:text-sky-300"
+                      : "bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-300";
+
+                  if (rel) {
+                    return (
+                      <button
+                        key={item.key}
+                        type="button"
+                        onClick={() => onSelectGrammar(rel.id)}
+                        className="text-left p-3.5 rounded-xl bg-[#f8fbfa] dark:bg-[#152227] border border-[#d9e3e4] dark:border-slate-700/80 hover:border-[#27c4b5] transition cursor-pointer space-y-1.5"
+                      >
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="font-jp font-extrabold text-base text-[#004646] dark:text-[#27c4b5] leading-snug">
+                            {rel.pattern}
+                          </span>
+                          <span className={`px-2 py-0.5 rounded-full text-[10px] font-extrabold shrink-0 ${badgeCls}`}>
+                            {lv}
+                          </span>
+                        </div>
+                        <p className="text-xs font-semibold text-slate-700 dark:text-slate-200 line-clamp-2">
+                          {rel.meaning}
+                        </p>
+                        {rel.structure && (
+                          <p className="text-[11px] font-jp-sans text-slate-500 dark:text-slate-400 truncate">
+                            {rel.structure.split("\n")[0]}
+                          </p>
+                        )}
+                      </button>
+                    );
+                  }
+
                   return (
-                    <button
-                      key={rel.id}
-                      type="button"
-                      onClick={() => onSelectGrammar(rel.id)}
-                      className="text-left p-3.5 rounded-xl bg-[#f8fbfa] dark:bg-[#152227] border border-[#d9e3e4] dark:border-slate-700/80 hover:border-[#27c4b5] transition cursor-pointer space-y-1.5"
+                    <div
+                      key={item.key}
+                      className="text-left p-3.5 rounded-xl bg-[#f8fbfa]/70 dark:bg-[#152227]/60 border border-[#e2e8f0] dark:border-slate-800 space-y-1"
                     >
                       <div className="flex items-center justify-between gap-2">
-                        <span className="font-jp font-extrabold text-base text-[#004646] dark:text-[#27c4b5] leading-snug">
-                          {rel.pattern}
+                        <span className="font-jp font-extrabold text-base text-slate-800 dark:text-slate-100 leading-snug">
+                          {item.pattern}
                         </span>
                         <span className={`px-2 py-0.5 rounded-full text-[10px] font-extrabold shrink-0 ${badgeCls}`}>
                           {lv}
                         </span>
                       </div>
-                      <p className="text-xs font-semibold text-slate-700 dark:text-slate-200 line-clamp-2">
-                        {rel.meaning}
-                      </p>
-                      {rel.structure && (
-                        <p className="text-[11px] font-jp-sans text-slate-500 dark:text-slate-400 truncate">
-                          {rel.structure.split("\n")[0]}
-                        </p>
-                      )}
-                      <div className="text-[10px] font-bold text-teal-700 dark:text-teal-400">
-                        {reason}
-                      </div>
-                    </button>
+                    </div>
                   );
                 })}
               </div>

@@ -108,7 +108,7 @@ export default function GrammarFlashcardSRS({
 
   const crossLevelRelated = useMemo(() => {
     if (!currentCard || allGrammar.length === 0) return [];
-    return findCrossLevelRelatedGrammar(currentCard, allGrammar, 6);
+    return findCrossLevelRelatedGrammar(currentCard, allGrammar);
   }, [currentCard, allGrammar]);
 
   useEffect(() => {
@@ -541,7 +541,7 @@ export default function GrammarFlashcardSRS({
                     </div>
                   )}
 
-                  {/* Tier 4: Học gộp mẫu gần nghĩa ở cấp khác (N3 ↔ N2 ↔ N1) */}
+                  {/* Tier 4: Học gộp mẫu cùng nghĩa từ file JSON đã cung cấp (N1 → N5) */}
                   {crossLevelRelated.length > 0 && (
                     <div
                       onClick={(e) => e.stopPropagation()}
@@ -550,24 +550,46 @@ export default function GrammarFlashcardSRS({
                       <div className="flex items-center justify-between gap-2 text-[11px] font-extrabold uppercase tracking-wider text-[#0f766e] dark:text-teal-400">
                         <span className="inline-flex items-center gap-1">
                           <Layers className="w-3.5 h-3.5" />
-                          Học gộp mẫu cùng nghĩa (N3–N2–N1)
+                          Học gộp mẫu cùng nghĩa (N1 → N5)
                         </span>
                         <span className="text-[10px] font-bold text-slate-400">Chạm để mở rộng</span>
                       </div>
                       <div className="space-y-1.5">
-                        {crossLevelRelated.map(({ grammar: rel, reason }) => {
-                          const lv = rel.level || "N1";
-                          const isExp = expandedRelId === rel.id;
+                        {crossLevelRelated.map((item) => {
+                          const lv = item.level;
+                          const rel = item.grammar;
+                          const isExp = rel ? expandedRelId === rel.id : false;
                           const badgeCls =
-                            lv === "N3"
-                              ? "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300"
+                            lv === "N1"
+                              ? "bg-rose-100 text-rose-800 dark:bg-rose-950/70 dark:text-rose-300"
                               : lv === "N2"
                               ? "bg-amber-100 text-amber-800 dark:bg-amber-950/70 dark:text-amber-300"
-                              : "bg-rose-100 text-rose-800 dark:bg-rose-950/70 dark:text-rose-300";
-                          const relEx = rel.examples?.[0];
+                              : lv === "N3"
+                              ? "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300"
+                              : lv === "N4"
+                              ? "bg-sky-100 text-sky-800 dark:bg-sky-950/70 dark:text-sky-300"
+                              : "bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-300";
+                          const relEx = rel?.examples?.[0];
+
+                          if (!rel) {
+                            return (
+                              <div
+                                key={item.key}
+                                className="rounded-lg bg-white/80 dark:bg-[#111c20]/80 border border-[#e2e8f0] dark:border-slate-700/60 px-2.5 py-2 flex items-center gap-1.5 flex-wrap"
+                              >
+                                <span className={`px-1.5 py-0.5 rounded text-[10px] font-extrabold shrink-0 ${badgeCls}`}>
+                                  {lv}
+                                </span>
+                                <span className="font-jp font-extrabold text-xs sm:text-sm text-slate-700 dark:text-slate-200">
+                                  {item.pattern}
+                                </span>
+                              </div>
+                            );
+                          }
+
                           return (
                             <div
-                              key={rel.id}
+                              key={item.key}
                               className="rounded-lg bg-white dark:bg-[#111c20] border border-[#e2e8f0] dark:border-slate-700/70 overflow-hidden"
                             >
                               <button
@@ -594,9 +616,6 @@ export default function GrammarFlashcardSRS({
                               </button>
                               {isExp && (
                                 <div className="px-3 pb-2.5 pt-1 border-t border-slate-100 dark:border-slate-800 space-y-1.5 text-xs">
-                                  <div className="text-[11px] font-bold text-teal-700 dark:text-teal-400">
-                                    {reason}
-                                  </div>
                                   <p className="font-semibold text-slate-800 dark:text-slate-100">
                                     {rel.meaning}
                                   </p>

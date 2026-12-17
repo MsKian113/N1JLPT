@@ -2,9 +2,10 @@ import type { GrammarPoint } from "./types";
 import raw2hongoRelated from "../../data/related_grammar_2hongo.json";
 
 export interface RelatedGrammarMatch {
-  grammar: GrammarPoint;
-  reason: string;
-  score: number;
+  key: string;
+  level: string;
+  pattern: string;
+  grammar?: GrammarPoint;
 }
 
 interface Raw2hongoEntry {
@@ -14,6 +15,14 @@ interface Raw2hongoEntry {
 }
 
 const CURATED_2HONGO: Raw2hongoEntry[] = raw2hongoRelated as Raw2hongoEntry[];
+
+const LEVEL_RANK: Record<string, number> = {
+  N1: 1,
+  N2: 2,
+  N3: 3,
+  N4: 4,
+  N5: 5,
+};
 
 const KANJI_TO_KANA_MAP: [string, string][] = [
   ["間", "あいだ"], ["最中", "さいちゅう"], ["代わり", "かわり"], ["限", "かぎ"],
@@ -62,7 +71,7 @@ function toKanaCanonical(s: string): string {
   return out;
 }
 
-/** High-precision variant keys for matching 2hongo pattern names to DB GrammarPoints without false positives. */
+/** High-precision variant keys for matching JSON pattern names to DB GrammarPoints without false positives. */
 function buildStrictMatchKeys(pattern: string): Set<string> {
   const parts = (pattern || "").split(/[／\/、,]+/);
   const keys = new Set<string>();
@@ -76,7 +85,6 @@ function buildStrictMatchKeys(pattern: string): Set<string> {
         keys.add(c);
         keys.add(kana);
       }
-      // Trim copula endings only when remaining stem is >= 3 chars (prevents ところだ -> ところ confusion)
       for (const cop of ["である", "です", "だ"]) {
         if (c.endsWith(cop) && c.length - cop.length >= 3) {
           const cut = c.slice(0, -cop.length);
@@ -92,10 +100,10 @@ function buildStrictMatchKeys(pattern: string): Set<string> {
   return keys;
 }
 
-const curatedIndexCache = new WeakMap<GrammarPoint[], Map<number, Set<number>>>();
+const curatedResultCache = new WeakMap<GrammarPoint[], Map<number, RelatedGrammarMatch[]>>();
 
-function getCurated2hongoAdjacency(allGrammar: GrammarPoint[]): Map<number, Set<number>> {
-  const cached = curatedIndexCache.get(allGrammar);
+function buildCuratedLookup(allGrammar: GrammarPoint[]): Map<number, RelatedGrammarMatch[]> {
+  const cached = curatedResultCache.get(allGrammar);
   if (cached) return cached;
 
   const dbWithKeys = allGrammar.map((g) => ({
@@ -104,27 +112,27 @@ function getCurated2hongoAdjacency(allGrammar: GrammarPoint[]): Map<number, Set<
     keys: buildStrictMatchKeys(g.pattern),
   }));
 
-  const resolveDbIds = (level: string, name: string): number[] => {
+  const resolveDbPoints = (level: string, name: string): GrammarPoint[] => {
     const nv = buildStrictMatchKeys(name);
     if (nv.size === 0) return [];
-    // 1. Prefer exact level match
-    const exactLv: number[] = [];
+    const exactLv: GrammarPoint[] = [];
     for (const item of dbWithKeys) {
       if (item.level !== level) continue;
       for (const k of nv) {
         if (item.keys.has(k)) {
-          exactLv.push(item.g.id);
+          exactLv.push(item.g);
           break;
         }
       }
     }
     if (exactLv.length > 0) return exactLv;
-    // 2. Fallback: pattern exists in our DB under a different JLPT level (e.g., 2hongo N4 ～間に == DB N3 ～間／～間に)
-    const anyLv: number[] = [];
+
+    // Fallback when JSON and DB assign different JLPT levels to the same pattern (e.g. ～間に N4 vs N3)
+    const anyLv: GrammarPoint[] = [];
     for (const item of dbWithKeys) {
       for (const k of nv) {
         if (item.keys.has(k)) {
-          anyLv.push(item.g.id);
+          anyLv.push(item.g);
           break;
         }
       }
@@ -132,340 +140,78 @@ function getCurated2hongoAdjacency(allGrammar: GrammarPoint[]): Map<number, Set<
     return anyLv;
   };
 
-  const adj = new Map<number, Set<number>>();
-  const addEdge = (a: number, b: number) => {
-    if (a === b) return;
-    let s = adj.get(a);
-    if (!s) {
-      s = new Set<number>();
-      adj.set(a, s);
+  // Map dbId -> deduplicated map of related items (strictly from the 5 uploaded JSON files)
+  const perDbId = new Map<number, Map<string, RelatedGrammarMatch>>();
+  const addRelated = (srcId: number, item: RelatedGrammarMatch) => {
+    if (item.grammar && item.grammar.id === srcId) return;
+    let bucket = perDbId.get(srcId);
+    if (!bucket) {
+      bucket = new Map<string, RelatedGrammarMatch>();
+      perDbId.set(srcId, bucket);
     }
-    s.add(b);
+    const dedupKey = item.grammar ? `db:${item.grammar.id}` : `raw:${item.level}:${item.pattern}`;
+    if (!bucket.has(dedupKey)) {
+      bucket.set(dedupKey, item);
+    }
   };
 
   for (const entry of CURATED_2HONGO) {
-    const srcIds = resolveDbIds(entry.level, entry.name);
-    if (srcIds.length === 0) continue;
+    const srcPoints = resolveDbPoints(entry.level, entry.name);
+    if (srcPoints.length === 0) continue;
+
     for (const rel of entry.related) {
-      const dstIds = resolveDbIds(rel.level, rel.name);
-      for (const sId of srcIds) {
-        for (const dId of dstIds) {
-          addEdge(sId, dId);
-          addEdge(dId, sId);
+      const dstPoints = resolveDbPoints(rel.level, rel.name);
+      if (dstPoints.length > 0) {
+        for (const src of srcPoints) {
+          for (const dst of dstPoints) {
+            if (dst.id === src.id) continue;
+            addRelated(src.id, {
+              key: `db:${dst.id}`,
+              level: dst.level || rel.level,
+              pattern: dst.pattern,
+              grammar: dst,
+            });
+          }
+        }
+      } else {
+        // Keep N4 / N5 (or unmapped) items strictly as listed in the JSON, without inventing meaning/examples
+        for (const src of srcPoints) {
+          addRelated(src.id, {
+            key: `raw:${rel.level}:${rel.name}`,
+            level: rel.level,
+            pattern: rel.name,
+          });
         }
       }
     }
   }
 
-  curatedIndexCache.set(allGrammar, adj);
-  return adj;
-}
-
-interface SemanticCluster {
-  id: string;
-  label: string;
-  stems: string[];
-}
-
-const SEMANTIC_CLUSTERS: SemanticCluster[] = [
-  {
-    id: "while_during",
-    label: "Trong lúc / Đang khi",
-    stems: ["うちに", "間に", "間", "最中に", "ところに", "ところへ", "つつ", "かたわら", "ながらに"],
-  },
-  {
-    id: "as_soon_as",
-    label: "Ngay khi / Vừa mới",
-    stems: ["たとたん", "か～ないかのうちに", "ないかのうちに", "次第", "が早いか", "や否や", "なり", "そばから", "たばかり", "てはじめて"],
-  },
-  {
-    id: "not_only_but_also",
-    label: "Không chỉ… mà còn / Bổ sung",
-    stems: ["ばかりでなく", "ばかりか", "はもちろん", "はもとより", "うえに", "うえ", "に加えて", "のみならず", "にとどまらず", "もさることながら", "はおろか", "まして", "どころか"],
-  },
-  {
-    id: "cause_reason",
-    label: "Nguyên nhân / Lý do",
-    stems: ["ため", "おかげ", "せい", "ことから", "だけに", "ことだから", "ばかりに", "ゆえ", "とあって", "ばこそ", "こととて", "につき", "あまり"],
-  },
-  {
-    id: "concession_although",
-    label: "Mặc dù / Nhượng bộ",
-    stems: ["にもかかわらず", "ものの", "とはいえ", "くせに", "ながらも", "つつも", "といえども", "たところで", "とて", "わりに", "にしては"],
-  },
-  {
-    id: "regardless_despite",
-    label: "Bất chấp / Không quản",
-    stems: ["をものともせず", "をよそに", "をおして", "を顧みず", "にかかわらず", "を問わず", "抜きで", "はともかく", "はさておき"],
-  },
-  {
-    id: "condition_hypothetical",
-    label: "Điều kiện / Giả định",
-    stems: ["としたら", "とすれば", "とすると", "ものなら", "ないことには", "ようでは", "とあれば", "なくして", "てからでないと", "てからでなければ", "限り"],
-  },
-  {
-    id: "basis_standard",
-    label: "Căn cứ / Dựa trên / Theo",
-    stems: ["に基づいて", "をもとに", "に沿って", "とおり", "に応じて", "によって", "による", "に即して", "にのっとって", "を踏まえて", "に照らして", "次第で", "いかんで"],
-  },
-  {
-    id: "target_standpoint",
-    label: "Đối tượng / Lập trường / Liên quan",
-    stems: ["に対して", "に対する", "について", "にとって", "をめぐって", "に関して", "にかけて", "において", "を中心に", "を込めて", "をもって"],
-  },
-  {
-    id: "obligation_compulsion",
-    label: "Nghĩa vụ / Không thể không",
-    stems: ["べきだ", "わけにはいかない", "ないわけにはいかない", "ざるをえない", "ざるを得ない", "ほかない", "しかない", "を禁じ得ない", "ねばならない"],
-  },
-  {
-    id: "prohibition",
-    label: "Cấm đoán / Không được phép",
-    stems: ["禁止形", "べきではない", "わけにはいかない", "べからず", "まじき", "ものではない", "てはならない"],
-  },
-  {
-    id: "no_need",
-    label: "Không cần thiết / Chưa đến mức",
-    stems: ["ことはない", "ずにすむ", "ないですむ", "までもない", "には及ばない", "にはあたらない", "に足りない", "に足る"],
-  },
-  {
-    id: "certainty_inference",
-    label: "Suy đoán / Chắc chắn / Nguy cơ",
-    stems: ["はずがない", "わけがない", "わけはない", "わけだ", "に違いない", "おそれがある", "かねない", "に相違ない", "に決まっている", "にほかならない"],
-  },
-  {
-    id: "partial_negation",
-    label: "Phủ định một phần / Không hẳn",
-    stems: ["とは限らない", "わけではない", "というわけではない", "ないことはない", "ないものでもない", "に限ったことではない", "とも限らない"],
-  },
-  {
-    id: "simile_appearance",
-    label: "Ví von / Dáng vẻ / Như thể",
-    stems: ["かのようだ", "のようだ", "のように", "んばかり", "とばかりに", "ともなく", "ともなしに", "ながらに", "っぽい", "げ"],
-  },
-  {
-    id: "progressive_change",
-    label: "Biến đổi / Càng… càng / Song song",
-    stems: ["ばかりだ", "一方だ", "につれて", "にしたがって", "とともに", "に伴って", "につけ", "次第に", "ますます"],
-  },
-  {
-    id: "extreme_emphasis",
-    label: "Nhấn mạnh / Ví dụ cực đoan",
-    stems: ["こそ", "でも", "すら", "ですら", "だに", "たりとも", "にして", "さえ"],
-  },
-  {
-    id: "exclusive_unique",
-    label: "Giới hạn / Duy nhất / Đặc trưng",
-    stems: ["に限る", "をおいて", "ならでは", "きっての", "に限って", "に限らず", "のみ", "ばかり"],
-  },
-  {
-    id: "extreme_emotion",
-    label: "Cảm xúc mạnh / Cực điểm",
-    stems: ["てたまらない", "てならない", "極まる", "極まりない", "の至り", "の極み", "てやまない", "に耐えない", "ものか"],
-  },
-  {
-    id: "end_result",
-    label: "Kết cục / Cuối cùng / Làm tới cùng",
-    stems: ["あげく", "末に", "たきり", "ずじまい", "が関の山", "に至る", "に至って", "きる", "通す", "っぱなし"],
-  },
-  {
-    id: "impossibility_difficulty",
-    label: "Khả năng / Khó / Không thể",
-    stems: ["ようがない", "かねる", "得る", "えない", "っこない", "べくもない", "がたい", "づらい"],
-  },
-  {
-    id: "hearsay_report",
-    label: "Truyền đạt / Dẫn lời",
-    stems: ["ということだ", "とのことだ", "と言われている", "とか", "って"],
-  },
-  {
-    id: "comparison_degree",
-    label: "So sánh / Mức độ",
-    stems: ["くらい", "ぐらい", "ほど", "に比べて", "に比べ", "くらいなら", "に越したことはない", "にすぎない"],
-  },
-];
-
-const VI_STOPWORDS = new Set([
-  "là", "và", "của", "cho", "với", "trong", "khi", "mà", "thì", "nhưng", "hoặc",
-  "để", "nên", "vì", "do", "bị", "được", "không", "có", "đã", "đang", "sẽ", "cũng",
-  "rất", "quá", "hơn", "nhất", "một", "những", "các", "cái", "người", "việc", "sự",
-  "đó", "này", "kia", "nào", "như", "từ", "đến", "về", "ra", "vào", "lên", "xuống",
-  "lại", "đi", "theo", "tại", "bằng", "nhiều", "ít", "dùng", "diễn", "tả", "biểu",
-  "thị", "nghĩa", "cách", "nói", "mẫu", "câu", "hành", "động", "trạng", "thái",
-]);
-
-function normalizeJp(s: string): string {
-  return (s || "")
-    .replace(/[～〜~\s・()（）「」『』\[\]【】]/g, "")
-    .replace(/…/g, "");
-}
-
-function extractPatternCores(pattern: string): string[] {
-  return (pattern || "")
-    .split(/[／\/、,]+/)
-    .map((p) => normalizeJp(p.replace(/（[^）]*）|\([^)]*\)/g, "")))
-    .filter((p) => p.length >= 2);
-}
-
-function getClusterIdsForGrammar(g: GrammarPoint): SemanticCluster[] {
-  const normPat = normalizeJp(g.pattern);
-  const matched: SemanticCluster[] = [];
-  for (const cluster of SEMANTIC_CLUSTERS) {
-    const hit = cluster.stems.some((stem) => {
-      const ns = normalizeJp(stem);
-      if (!ns) return false;
-      if (ns.length === 1) return normPat === ns;
-      return normPat.includes(ns);
-    });
-    if (hit) matched.push(cluster);
+  const finalMap = new Map<number, RelatedGrammarMatch[]>();
+  for (const [id, bucket] of perDbId.entries()) {
+    const list = Array.from(bucket.values()).sort(
+      (a, b) =>
+        (LEVEL_RANK[a.level] || 9) - (LEVEL_RANK[b.level] || 9) ||
+        a.pattern.localeCompare(b.pattern, "ja")
+    );
+    finalMap.set(id, list);
   }
-  return matched;
-}
 
-function extractViTokens(text: string): Set<string> {
-  const cleaned = (text || "")
-    .toLowerCase()
-    .replace(/[^a-zàáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ\s]/g, " ");
-  const out = new Set<string>();
-  for (const w of cleaned.split(/\s+/)) {
-    if (w.length >= 3 && !VI_STOPWORDS.has(w)) {
-      out.add(w);
-    }
-  }
-  return out;
+  curatedResultCache.set(allGrammar, finalMap);
+  return finalMap;
 }
 
 /**
- * Finds related / similar-meaning grammar points from existing N3/N2/N1 DB,
- * prioritizing curated 2hongo N5–N1 relatedGrammar links (resolved to DB entries
- * so meanings and examples come 100% from existing data), then falling back to
- * cross-level comparison notes & semantic clusters.
+ * Returns related grammar points STRICTLY from the user-provided N5–N1 JSON files,
+ * enriched with meaning & examples from existing N3/N2/N1 DB when available,
+ * sorted strictly from N1 → N5.
  */
 export function findCrossLevelRelatedGrammar(
   target: GrammarPoint,
   allGrammar: GrammarPoint[],
-  maxCount = 6
+  maxCount?: number
 ): RelatedGrammarMatch[] {
   if (!target || allGrammar.length === 0) return [];
-
-  const targetLevel = target.level || "N1";
-  const curatedAdj = getCurated2hongoAdjacency(allGrammar);
-  const curatedLinkedIds = curatedAdj.get(target.id) || new Set<number>();
-
-  const targetClusters = getClusterIdsForGrammar(target);
-  const targetClusterIds = new Set(targetClusters.map((c) => c.id));
-  const targetCores = extractPatternCores(target.pattern);
-  const targetCompNorm = normalizeJp(target.comparison || "");
-  const targetVi = extractViTokens(`${target.meaning} ${target.core || ""}`);
-
-  const scored: RelatedGrammarMatch[] = [];
-
-  for (const cand of allGrammar) {
-    if (cand.id === target.id) continue;
-    const candLevel = cand.level || "N1";
-    const isCurated2hongo = curatedLinkedIds.has(cand.id);
-
-    // Allow same-level matches ONLY when explicitly linked in the curated 2hongo dataset;
-    // otherwise restrict heuristic matches to OTHER JLPT levels.
-    if (!isCurated2hongo && candLevel === targetLevel) continue;
-
-    let score = 0;
-    let reason = "";
-
-    // 0. Curated 2hongo N5–N1 relatedGrammar graph (highest priority!)
-    if (isCurated2hongo) {
-      score += candLevel !== targetLevel ? 26 : 22;
-      reason = candLevel !== targetLevel ? "Cùng nghĩa (liên cấp)" : "Cùng nghĩa (cùng cấp)";
-    }
-
-    // 1. Direct mention in comparison notes
-    const candCores = extractPatternCores(cand.pattern);
-    const candCompNorm = normalizeJp(cand.comparison || "");
-    const targetMentionsCand =
-      targetCompNorm.length > 0 &&
-      candCores.some((core) => core.length >= 2 && targetCompNorm.includes(core));
-    const candMentionsTarget =
-      candCompNorm.length > 0 &&
-      targetCores.some((core) => core.length >= 2 && candCompNorm.includes(core));
-
-    if (targetMentionsCand || candMentionsTarget) {
-      score += 14;
-      if (!reason) reason = "Dễ nhầm / Đối chiếu trực tiếp";
-    }
-
-    // 2. Shared semantic cluster
-    const candClusters = getClusterIdsForGrammar(cand);
-    const sharedCluster = candClusters.find((c) => targetClusterIds.has(c.id));
-    if (sharedCluster) {
-      score += 10;
-      if (!reason) reason = `Cùng nhóm: ${sharedCluster.label}`;
-    }
-
-    // 3. Exact or near-exact same pattern form across levels
-    const exactFormOverlap =
-      candLevel !== targetLevel &&
-      targetCores.some((tc) =>
-        candCores.some(
-          (cc) => tc.length >= 3 && cc.length >= 3 && (tc === cc || tc.includes(cc) || cc.includes(tc))
-        )
-      );
-    if (exactFormOverlap) {
-      score += 8;
-      if (!reason) reason = "Cấu trúc liên thông cấp độ";
-    }
-
-    // 4. Vietnamese meaning/core keyword overlap
-    const candVi = extractViTokens(`${cand.meaning} ${cand.core || ""}`);
-    let viOverlap = 0;
-    for (const tok of targetVi) {
-      if (candVi.has(tok)) viOverlap++;
-    }
-    if (viOverlap >= 2) {
-      score += Math.min(6, viOverlap * 2);
-      if (!reason) reason = "Gần nghĩa tiếng Việt";
-    }
-
-    if (score >= 6) {
-      scored.push({ grammar: cand, reason, score });
-    }
-  }
-
-  scored.sort((a, b) => b.score - a.score || a.grammar.id - b.grammar.id);
-
-  // If we already have strong curated 2hongo / comparison / cluster matches, drop noisy score-6 keyword filler
-  const hasStrongMatches = scored.some((m) => m.score >= 10);
-  const candidates = hasStrongMatches ? scored.filter((m) => m.score >= 10) : scored;
-
-  // Interleave levels so N3 / N2 / N1 appear balanced in top results while keeping curated 2hongo links on top
-  const byLevel = new Map<string, RelatedGrammarMatch[]>();
-  for (const m of candidates) {
-    const lv = m.grammar.level || "N1";
-    const arr = byLevel.get(lv) || [];
-    arr.push(m);
-    byLevel.set(lv, arr);
-  }
-
-  const levelKeys = ["N3", "N2", "N1"].filter((lv) => byLevel.has(lv));
-  const balanced: RelatedGrammarMatch[] = [];
-  const usedIds = new Set<number>();
-
-  for (let round = 0; round < maxCount && balanced.length < maxCount; round++) {
-    for (const lv of levelKeys) {
-      const list = byLevel.get(lv) || [];
-      if (list[round] && !usedIds.has(list[round].grammar.id)) {
-        balanced.push(list[round]);
-        usedIds.add(list[round].grammar.id);
-        if (balanced.length >= maxCount) break;
-      }
-    }
-  }
-
-  const lvRank: Record<string, number> = { N3: 1, N2: 2, N1: 3 };
-  balanced.sort(
-    (a, b) =>
-      b.score - a.score ||
-      (lvRank[a.grammar.level || "N1"] || 9) - (lvRank[b.grammar.level || "N1"] || 9)
-  );
-
-  return balanced;
+  const lookup = buildCuratedLookup(allGrammar);
+  const list = lookup.get(target.id) || [];
+  return typeof maxCount === "number" ? list.slice(0, maxCount) : list;
 }
