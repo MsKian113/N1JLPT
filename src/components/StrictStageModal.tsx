@@ -704,71 +704,58 @@ export default function StrictStageModal({
     const allAnswered = checkedCount >= starQuestions.length && starQuestions.length > 0;
 
     return (
-      <div className="space-y-4">
-        <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-slate-500 dark:text-slate-400">
-          <div className="flex items-center gap-2 flex-wrap">
-            <span>
-              Giải Sao ★ {sIdx + 1}/{starQuestions.length}
-            </span>
-            {node.kind === "stage" && (
-              <span className="px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[10.5px] font-bold">
-                Đã làm {checkedCount}/{starQuestions.length}
-              </span>
-            )}
-            {entry.isReview && (
-              <span className="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300 text-[10.5px] font-extrabold">
-                🔄 Ôn câu sai cũ
-              </span>
-            )}
-          </div>
-          <span className="text-emerald-600 dark:text-emerald-400 font-extrabold">
-            Đúng: {sScore}
+      <div className="space-y-3">
+        {/* Compact 1-row header + numbered question pills */}
+        <div className="flex flex-wrap items-center gap-1.5 text-xs font-bold text-slate-500 dark:text-slate-400">
+          <span className="text-slate-700 dark:text-slate-200 font-extrabold whitespace-nowrap mr-1">
+            ★ {sIdx + 1}/{starQuestions.length}
           </span>
-        </div>
-
-        <div className="h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
-          <div
-            className="h-full bg-amber-500 transition-all"
-            style={{ width: `${(checkedCount / Math.max(1, starQuestions.length)) * 100}%` }}
-          />
-        </div>
-
-        {/* Clickable question list so old questions never vanish & user can review any question in the group */}
-        {node.kind === "stage" && starQuestions.length > 1 && (
-          <div className="flex flex-wrap items-center gap-1.5">
-            {starQuestions.map((sq, idx) => {
-              const hist = sHistory[idx];
-              const isCur = idx === sIdx;
-              const pillCls = hist
-                ? hist.isCorrect
-                  ? "bg-emerald-100 text-emerald-800 border-emerald-400 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-700"
-                  : "bg-rose-100 text-rose-800 border-rose-400 dark:bg-rose-950/60 dark:text-rose-300 dark:border-rose-700"
-                : "bg-white dark:bg-[#0b1215] text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-amber-400";
-              return (
-                <button
-                  key={sq.item.id}
-                  type="button"
-                  onClick={() => goToStarQuestion(idx)}
-                  className={`min-w-[28px] h-7 px-1.5 rounded-lg border text-[11px] font-extrabold transition cursor-pointer ${pillCls} ${
-                    isCur ? "ring-2 ring-amber-500 scale-105" : ""
-                  }`}
-                  title={`Câu ${idx + 1}${hist ? (hist.isCorrect ? " (Đúng)" : " (Sai)") : ""}`}
-                >
-                  {idx + 1}
-                </button>
-              );
-            })}
-            {allAnswered && (
+          {node.kind === "stage" && starQuestions.length > 1 && (
+            <>
+              {starQuestions.map((sq, idx) => {
+                const hist = sHistory[idx];
+                const isCur = idx === sIdx;
+                const pillCls = hist
+                  ? hist.isCorrect
+                    ? "bg-emerald-100 text-emerald-800 border-emerald-400 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-700"
+                    : "bg-rose-100 text-rose-800 border-rose-400 dark:bg-rose-950/60 dark:text-rose-300 dark:border-rose-700"
+                  : "bg-white dark:bg-[#0b1215] text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-amber-400";
+                return (
+                  <button
+                    key={sq.item.id}
+                    type="button"
+                    onClick={() => goToStarQuestion(idx)}
+                    className={`min-w-[26px] h-6 px-1 rounded-md border text-[11px] font-extrabold transition cursor-pointer ${pillCls} ${
+                      isCur ? "ring-2 ring-amber-500 scale-105" : ""
+                    }`}
+                    title={`Câu ${idx + 1}${hist ? (hist.isCorrect ? " (Đúng)" : " (Sai)") : ""}`}
+                  >
+                    {idx + 1}
+                  </button>
+                );
+              })}
+            </>
+          )}
+          <div className="ml-auto flex items-center gap-1.5">
+            {entry.isReview && (
+              <span className="px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300 text-[10px] font-extrabold whitespace-nowrap">
+                🔄 Câu sai cũ
+              </span>
+            )}
+            <span className="text-emerald-600 dark:text-emerald-400 font-extrabold whitespace-nowrap">
+              Đúng {sScore}/{checkedCount}
+            </span>
+            {node.kind === "stage" && allAnswered && (
               <button
                 type="button"
                 onClick={finishStarPractice}
-                className="ml-auto px-3 h-7 rounded-lg bg-[#004646] hover:bg-[#005f5f] text-white text-[11px] font-extrabold cursor-pointer"
+                className="px-2.5 h-6 rounded-md bg-[#004646] hover:bg-[#005f5f] text-white text-[10.5px] font-extrabold cursor-pointer whitespace-nowrap"
               >
-                Chấm điểm ★ →
+                Chấm điểm →
               </button>
             )}
           </div>
-        )}
+        </div>
 
         {/* Sentence with 4 independent slots & ★ on 1 clean row */}
         <div className="rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-700 p-3.5 sm:p-4">
@@ -1194,18 +1181,6 @@ export default function StrictStageModal({
               }
             }}
           />
-          {stageProg?.lessonCompleted && (
-            <button
-              type="button"
-              onClick={() => {
-                setStageTab("quiz");
-                resetQuiz();
-              }}
-              className="w-full py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white text-sm font-extrabold shadow-sm cursor-pointer"
-            >
-              Sang Bước 2: Quiz →
-            </button>
-          )}
         </div>
       ) : (
         <div className="rounded-2xl bg-white dark:bg-[#111c20] border border-slate-200 dark:border-slate-800 p-4 sm:p-5">

@@ -48,6 +48,7 @@ export default function GrammarFlashcardSRS({
   // Chuẩn Anki: mặc định bật "Đến hạn" ở tab Ngữ pháp, còn trong ải Strict Mode ôn toàn bộ thẻ của nhóm
   const [dueOnly, setDueOnly] = useState<boolean>(!lockedGroupMode);
   const [queue, setQueue] = useState<number[]>([]);
+  const [cardPos, setCardPos] = useState(0);
   const [revealed, setRevealed] = useState(false);
   const [showHint, setShowHint] = useState(false);
   const [expandedRelId, setExpandedRelId] = useState<number | null>(null);
@@ -93,6 +94,7 @@ export default function GrammarFlashcardSRS({
     }
 
     setQueue(ordered.map((g) => g.id));
+    setCardPos(0);
     setRevealed(false);
     setShowHint(false);
   };
@@ -102,10 +104,12 @@ export default function GrammarFlashcardSRS({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [grammarPoints, groupFilter, dueOnly]);
 
+  const safeCardPos = queue.length > 0 ? Math.min(cardPos, queue.length - 1) : 0;
+
   const currentCard = useMemo(() => {
     if (queue.length === 0) return undefined;
-    return grammarPoints.find((g) => g.id === queue[0]);
-  }, [queue, grammarPoints]);
+    return grammarPoints.find((g) => g.id === queue[safeCardPos]);
+  }, [queue, safeCardPos, grammarPoints]);
 
   const crossLevelRelated = useMemo(() => {
     if (!currentCard || allGrammar.length === 0) return [];
@@ -179,14 +183,14 @@ export default function GrammarFlashcardSRS({
 
   const handlePrevCard = () => {
     if (queue.length <= 1) return;
-    setQueue((prev) => [prev[prev.length - 1], ...prev.slice(0, -1)]);
+    setCardPos((p) => (p - 1 + queue.length) % queue.length);
     setRevealed(false);
     setShowHint(false);
   };
 
   const handleNextCard = () => {
     if (queue.length <= 1) return;
-    setQueue((prev) => [...prev.slice(1), prev[0]]);
+    setCardPos((p) => (p + 1) % queue.length);
     setRevealed(false);
     setShowHint(false);
   };
@@ -206,21 +210,25 @@ export default function GrammarFlashcardSRS({
     setTimeout(() => setToastMsg(""), 2200);
 
     setQueue((prev) => {
-      const rest = prev.slice(1);
+      const idx = Math.min(cardPos, Math.max(0, prev.length - 1));
+      const rest = [...prev.slice(0, idx), ...prev.slice(idx + 1)];
       if (rating === "again") {
-        const insertAt = Math.min(2, rest.length);
+        const insertAt = Math.min(idx + 2, rest.length);
         const next = [...rest];
         next.splice(insertAt, 0, currentCard.id);
         return next;
       }
       if (rating === "hard" && preview.delayMs < 3_600_000) {
-        const insertAt = Math.min(5, rest.length);
+        const insertAt = Math.min(idx + 5, rest.length);
         const next = [...rest];
         next.splice(insertAt, 0, currentCard.id);
         return next;
       }
       if (rest.length === 0 && onAllDone) {
         setTimeout(() => onAllDone(), 0);
+      }
+      if (idx >= rest.length) {
+        setCardPos(0);
       }
       return rest;
     });
@@ -240,7 +248,7 @@ export default function GrammarFlashcardSRS({
     setShowHint(false);
   };
 
-  // Keyboard shortcuts (ngầm): Space/Enter lật thẻ, chỉ chấm 1-4 sau khi đã lật
+  // Keyboard shortcuts (ngầm): Space/Enter lật thẻ, ←/→ đổi thẻ, chấm 1-4 sau khi đã lật
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (
@@ -269,7 +277,7 @@ export default function GrammarFlashcardSRS({
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [revealed, currentCard, queue]);
+  }, [revealed, currentCard, queue, cardPos]);
 
   const touchStartRef = useRef<{ x: number; y: number } | null>(null);
   const handleTouchStart = (e: React.TouchEvent) => {
@@ -289,8 +297,9 @@ export default function GrammarFlashcardSRS({
     }
   };
 
-  const totalInSession = Math.max(1, sessionDone + queue.length);
-  const progressPct = Math.min(100, Math.round(((sessionDone + 1) / totalInSession) * 100));
+  void sessionDone;
+  const totalInSession = Math.max(1, queue.length);
+  const progressPct = Math.min(100, Math.round(((safeCardPos + 1) / totalInSession) * 100));
   const firstExample = currentCard?.examples?.[0];
   const nuanceText =
     currentCard?.comparison || currentCard?.notes || currentCard?.core || "";
@@ -442,7 +451,7 @@ export default function GrammarFlashcardSRS({
                       <ChevronLeft className="w-3.5 h-3.5" />
                     </button>
                     <span className="px-1 text-[11px] font-bold text-[#475569] dark:text-slate-300 whitespace-nowrap tabular-nums">
-                      {sessionDone + 1}/{totalInSession}
+                      {safeCardPos + 1}/{totalInSession}
                     </span>
                     <button
                       type="button"
