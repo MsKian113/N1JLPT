@@ -116,6 +116,17 @@ function formatShortVi(d: Date): string {
   return `${d.getDate()}/${d.getMonth() + 1}`;
 }
 
+function formatWeekdayShort(d: Date): string {
+  const names = ["CN", "T2", "T3", "T4", "T5", "T6", "T7"];
+  return names[d.getDay()] || "";
+}
+
+function diffCalendarDays(target: Date, base: Date): number {
+  const t = new Date(target.getFullYear(), target.getMonth(), target.getDate()).getTime();
+  const b = new Date(base.getFullYear(), base.getMonth(), base.getDate()).getTime();
+  return Math.round((t - b) / 86400000);
+}
+
 interface WorldTheme {
   id: JlptLevel;
   worldNum: number;
@@ -284,8 +295,15 @@ function RaccoonMarioSprite({
 }
 
 /** Avatar mặt Chibi cận cảnh rõ nét ở thanh hành động dưới bản đồ. */
-function ChibiAvatarBadge({ mood }: { mood: ChibiMood }) {
+function ChibiAvatarBadge({
+  mood,
+  badgeText,
+}: {
+  mood: ChibiMood;
+  badgeText?: string;
+}) {
   const meta = CHIBI_MOOD_META[mood];
+  const label = badgeText || meta.badge;
   return (
     <div className="relative shrink-0">
       <div
@@ -293,7 +311,7 @@ function ChibiAvatarBadge({ mood }: { mood: ChibiMood }) {
       >
         <img
           src={meta.faceSrc}
-          alt={meta.badge}
+          alt={label}
           width={64}
           height={64}
           loading="eager"
@@ -303,7 +321,7 @@ function ChibiAvatarBadge({ mood }: { mood: ChibiMood }) {
         />
       </div>
       <span className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 px-1.5 py-0.5 rounded-full bg-slate-900/90 text-white text-[9px] font-extrabold whitespace-nowrap shadow-xs">
-        {meta.badge}
+        {label}
       </span>
     </div>
   );
@@ -353,6 +371,8 @@ function BossFortressSvg({
   isFinal,
   isSelected,
   weekNum,
+  dueDateStr,
+  isOverdue,
   onClick,
 }: {
   x: number;
@@ -361,6 +381,8 @@ function BossFortressSvg({
   isFinal?: boolean;
   isSelected: boolean;
   weekNum: number;
+  dueDateStr?: string;
+  isOverdue?: boolean;
   onClick: () => void;
 }) {
   const isCleared = status === "CLEARED";
@@ -381,6 +403,13 @@ function BossFortressSvg({
     : isFinal
     ? "#9f1239"
     : "#6b21a8";
+
+  const pillLabel = dueDateStr
+    ? `${isFinal ? "FINAL" : `BOSS W${weekNum}`} · ${dueDateStr}`
+    : isFinal
+    ? "FINAL"
+    : `BOSS W${weekNum}`;
+  const pillW = dueDateStr ? 76 : 48;
 
   return (
     <g
@@ -426,10 +455,24 @@ function BossFortressSvg({
         </g>
       )}
       {/* Label pill under fortress */}
-      <g transform="translate(0, 24)">
-        <rect x="-24" y="-7.5" width="48" height="14" rx="7" fill="rgba(15,23,42,0.86)" />
-        <text x="0" y="2.5" textAnchor="middle" fontSize="8.8" fontWeight="900" fill={isFinal ? "#fde047" : "#f9a8d4"}>
-          {isFinal ? "FINAL" : `BOSS W${weekNum}`}
+      <g transform="translate(0, 25)">
+        <rect
+          x={-pillW / 2}
+          y="-7.5"
+          width={pillW}
+          height="15"
+          rx="7.5"
+          fill={isOverdue ? "rgba(190,18,60,0.95)" : "rgba(15,23,42,0.88)"}
+        />
+        <text
+          x="0"
+          y="2.8"
+          textAnchor="middle"
+          fontSize="8.3"
+          fontWeight="900"
+          fill={isOverdue ? "#ffffff" : isFinal ? "#fde047" : "#f9a8d4"}
+        >
+          {pillLabel}
         </text>
       </g>
     </g>
@@ -544,6 +587,8 @@ export default function MarioWorldMapCard({
     [activeLv, levelWeeks, grammarPoints, strictState, worldUnlockedMap]
   );
 
+  const [activeWeek, setActiveWeek] = useState<number | "all">(1);
+
   useEffect(() => {
     setSelectedNodeId(null);
   }, [activeLv]);
@@ -558,6 +603,16 @@ export default function MarioWorldMapCard({
     nodes.find((n) => n.status !== "CLEARED" && n.status !== "LOCKED") ||
     nodes[nodes.length - 1] ||
     null;
+
+  // Auto-focus map on the week where Mario currently stands when switching world
+  useEffect(() => {
+    if (frontierNode) {
+      setActiveWeek(frontierNode.weekNum);
+    } else {
+      setActiveWeek(1);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activeLv]);
 
   const selectedNode =
     nodes.find((n) => n.id === selectedNodeId) || frontierNode;
@@ -575,17 +630,201 @@ export default function MarioWorldMapCard({
     ).length;
   }, [strictState.wrongBank, activeLv]);
 
-  // Compute zig-zag S-curve coordinates for ALL nodes (Stages + Boss Fortresses!)
+  const totalWeeks = config.weeksN3 + config.weeksN2 + config.weeksN1;
+
+  const startBase = parseLocalDate(config.startDate);
+  const offsetDays =
+    activeLv === "N3"
+      ? 0
+      : activeLv === "N2"
+      ? config.weeksN3 * 7
+      : (config.weeksN3 + config.weeksN2) * 7;
+  const levelStart = addDays(startBase, offsetDays);
+  const levelEnd = addDays(levelStart, levelWeeks * 7 - 1);
+  const todayDate = parseLocalDate(getLocalDateKey());
+
+  // Compute per-node due dates, week summaries, and day-by-day checklist
+  const { nodeScheduleMap, weeksSummary } = useMemo(() => {
+    type NodeSchedule = {
+      dueDate: Date;
+      dateStr: string;
+      weekday: string;
+      dayInWeek: number; // 1..7
+      daysLeft: number; // <0 overdue, 0 today, >0 upcoming
+      isOverdue: boolean;
+      isDueToday: boolean;
+    };
+    type DayPlan = {
+      dayNum: number; // 1..7
+      date: Date;
+      dateStr: string;
+      weekday: string;
+      daysLeft: number;
+      nodes: WorldMapNode[];
+      allCleared: boolean;
+      hasOverdue: boolean;
+      isToday: boolean;
+    };
+    type WeekSummary = {
+      weekNum: number;
+      weekStart: Date;
+      weekEnd: Date;
+      rangeLabel: string;
+      bossDueStr: string;
+      bossWeekday: string;
+      daysLeftToBoss: number;
+      stagesTotal: number;
+      stagesCleared: number;
+      remainingStages: number;
+      stagesPerDayNeeded: string;
+      bossCleared: boolean;
+      isOverdue: boolean;
+      days: DayPlan[];
+    };
+
+    const schedMap: Record<string, NodeSchedule> = {};
+    const weekNums = Array.from(new Set(nodes.map((n) => n.weekNum))).sort((a, b) => a - b);
+    const summaries: WeekSummary[] = [];
+
+    for (const wNum of weekNums) {
+      const wStart = addDays(levelStart, (wNum - 1) * 7);
+      const wEnd = addDays(levelStart, wNum * 7 - 1);
+      const wNodes = nodes.filter((n) => n.weekNum === wNum);
+      const wStages = wNodes.filter((n) => n.kind === "stage");
+      const wBoss = wNodes.find((n) => n.kind === "boss");
+
+      const dayBuckets = new Map<number, WorldMapNode[]>();
+
+      wStages.forEach((st, idx) => {
+        // Spread week stages evenly across 6 study days (day 0..5), reserving day 6 (7th day) for Boss
+        const dayOffset = Math.min(5, Math.floor((idx * 6) / Math.max(1, wStages.length)));
+        const dueDate = addDays(wStart, dayOffset);
+        const daysLeft = diffCalendarDays(dueDate, todayDate);
+        schedMap[st.id] = {
+          dueDate,
+          dateStr: formatShortVi(dueDate),
+          weekday: formatWeekdayShort(dueDate),
+          dayInWeek: dayOffset + 1,
+          daysLeft,
+          isOverdue: st.status !== "CLEARED" && daysLeft < 0,
+          isDueToday: st.status !== "CLEARED" && daysLeft === 0,
+        };
+        const list = dayBuckets.get(dayOffset) || [];
+        list.push(st);
+        dayBuckets.set(dayOffset, list);
+      });
+
+      if (wBoss) {
+        const daysLeft = diffCalendarDays(wEnd, todayDate);
+        schedMap[wBoss.id] = {
+          dueDate: wEnd,
+          dateStr: formatShortVi(wEnd),
+          weekday: formatWeekdayShort(wEnd),
+          dayInWeek: 7,
+          daysLeft,
+          isOverdue: wBoss.status !== "CLEARED" && daysLeft < 0,
+          isDueToday: wBoss.status !== "CLEARED" && daysLeft === 0,
+        };
+        const list = dayBuckets.get(6) || [];
+        list.push(wBoss);
+        dayBuckets.set(6, list);
+      }
+
+      const days: DayPlan[] = [];
+      for (let dOff = 0; dOff < 7; dOff++) {
+        const dNodes = dayBuckets.get(dOff) || [];
+        if (dNodes.length === 0) continue;
+        const dDate = addDays(wStart, dOff);
+        const dLeft = diffCalendarDays(dDate, todayDate);
+        const allCleared = dNodes.every((x) => x.status === "CLEARED");
+        days.push({
+          dayNum: dOff + 1,
+          date: dDate,
+          dateStr: formatShortVi(dDate),
+          weekday: formatWeekdayShort(dDate),
+          daysLeft: dLeft,
+          nodes: dNodes,
+          allCleared,
+          hasOverdue: !allCleared && dLeft < 0,
+          isToday: dLeft === 0,
+        });
+      }
+
+      const stagesCleared = wStages.filter((s) => s.status === "CLEARED").length;
+      const remainingStages = Math.max(0, wStages.length - stagesCleared);
+      const daysLeftToBoss = diffCalendarDays(wEnd, todayDate);
+      const studyDaysLeft = Math.max(1, daysLeftToBoss);
+      const perDay = remainingStages / studyDaysLeft;
+
+      summaries.push({
+        weekNum: wNum,
+        weekStart: wStart,
+        weekEnd: wEnd,
+        rangeLabel: `${formatShortVi(wStart)}–${formatShortVi(wEnd)}`,
+        bossDueStr: formatShortVi(wEnd),
+        bossWeekday: formatWeekdayShort(wEnd),
+        daysLeftToBoss,
+        stagesTotal: wStages.length,
+        stagesCleared,
+        remainingStages,
+        stagesPerDayNeeded: perDay >= 10 ? String(Math.round(perDay)) : perDay.toFixed(1).replace(/\.0$/, ""),
+        bossCleared: Boolean(wBoss && wBoss.status === "CLEARED"),
+        isOverdue: Boolean(wBoss && wBoss.status !== "CLEARED" && daysLeftToBoss < 0),
+        days,
+      });
+    }
+
+    return { nodeScheduleMap: schedMap, weeksSummary: summaries };
+  }, [nodes, levelStart, todayDate]);
+
+  // Chibi mood & pace badge driven by deadline urgency!
+  const { chibiMood, chibiBadge } = useMemo((): { chibiMood: ChibiMood; chibiBadge: string } => {
+    const fSched = frontierNode ? nodeScheduleMap[frontierNode.id] : null;
+    if (frontierNode?.status === "REVIEW_REQUIRED") {
+      return { chibiMood: "oops", chibiBadge: "💦 Ôn câu sai!" };
+    }
+    if (fSched?.isOverdue) {
+      return { chibiMood: "oops", chibiBadge: `😢 Trễ ${Math.abs(fSched.daysLeft)} ngày!` };
+    }
+    if (fSched && fSched.daysLeft > 0) {
+      return { chibiMood: "super", chibiBadge: `🚀 Sớm ${fSched.daysLeft} ngày!` };
+    }
+    if (fSched?.isDueToday && todayCount === 0) {
+      return { chibiMood: "sleepy", chibiBadge: "⏰ Hạn hôm nay!" };
+    }
+    if (todayCount >= dailyTarget) {
+      return { chibiMood: "super", chibiBadge: "✨ Sung sức!" };
+    }
+    if (todayCount > 0) {
+      return { chibiMood: "happy", chibiBadge: "🔥 Đúng tiến độ!" };
+    }
+    return { chibiMood: "sleepy", chibiBadge: "😴 Dậy học nào!" };
+  }, [frontierNode, nodeScheduleMap, todayCount, dailyTarget]);
+
+  const visibleNodes = useMemo(
+    () => (activeWeek === "all" ? nodes : nodes.filter((n) => n.weekNum === activeWeek)),
+    [nodes, activeWeek]
+  );
+
+  const activeWeekSummary = useMemo(
+    () =>
+      activeWeek === "all"
+        ? weeksSummary.find((w) => w.weekNum === (frontierNode?.weekNum || 1)) || weeksSummary[0]
+        : weeksSummary.find((w) => w.weekNum === activeWeek) || weeksSummary[0],
+    [weeksSummary, activeWeek, frontierNode]
+  );
+
+  // Compute zig-zag S-curve coordinates for visible nodes (focused by week so dates & steps are crystal clear!)
   const mapLayout = useMemo(() => {
     const cols = 6;
-    const totalItems = nodes.length;
+    const totalItems = visibleNodes.length;
     const rows = Math.max(1, Math.ceil(totalItems / cols));
     const width = 600;
     const padX = 68;
     const stepX = (width - padX * 2) / (cols - 1);
     const padTop = 78;
-    const rowGap = 74;
-    const height = Math.max(220, padTop + (rows - 1) * rowGap + 56);
+    const rowGap = 86;
+    const height = Math.max(230, padTop + (rows - 1) * rowGap + 62);
 
     const positions: { x: number; y: number }[] = [];
     for (let i = 0; i < totalItems; i++) {
@@ -602,7 +841,7 @@ export default function MarioWorldMapCard({
     for (let i = 0; i < positions.length - 1; i++) {
       const a = positions[i];
       const b = positions[i + 1];
-      const isCleared = nodes[i]?.status === "CLEARED";
+      const isCleared = visibleNodes[i]?.status === "CLEARED";
       let d = "";
       if (Math.abs(a.y - b.y) < 30) {
         const mx = (a.x + b.x) / 2;
@@ -616,21 +855,10 @@ export default function MarioWorldMapCard({
     }
 
     return { width, height, positions, segments };
-  }, [nodes]);
+  }, [visibleNodes]);
 
-  const frontierIdx = frontierNode ? nodes.findIndex((n) => n.id === frontierNode.id) : -1;
+  const frontierIdx = frontierNode ? visibleNodes.findIndex((n) => n.id === frontierNode.id) : -1;
   const marioPos = frontierIdx >= 0 ? mapLayout.positions[frontierIdx] : null;
-  const totalWeeks = config.weeksN3 + config.weeksN2 + config.weeksN1;
-
-  const startBase = parseLocalDate(config.startDate);
-  const offsetDays =
-    activeLv === "N3"
-      ? 0
-      : activeLv === "N2"
-      ? config.weeksN3 * 7
-      : (config.weeksN3 + config.weeksN2) * 7;
-  const levelStart = addDays(startBase, offsetDays);
-  const levelEnd = addDays(levelStart, levelWeeks * 7 - 1);
 
   const sceneryTrees = [
     { x: 42, y: 66 },
@@ -822,9 +1050,90 @@ export default function MarioWorldMapCard({
           </div>
         )}
 
+        {/* WEEK FOCUS TABS + WEEKLY BOSS DEADLINE COUNTDOWN */}
+        {weeksSummary.length > 0 && (
+          <div className="px-3 sm:px-4 py-2 bg-slate-50/90 dark:bg-[#0d161a] border-b border-slate-200/80 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div className="flex items-center gap-1 flex-wrap">
+              {weeksSummary.map((w) => {
+                const isAct = activeWeek === w.weekNum;
+                return (
+                  <button
+                    key={w.weekNum}
+                    type="button"
+                    onClick={() => setActiveWeek(w.weekNum)}
+                    className={`px-2.5 py-1 rounded-lg text-[11px] font-extrabold transition cursor-pointer whitespace-nowrap ${
+                      isAct
+                        ? "bg-[#004646] text-white shadow-xs"
+                        : w.bossCleared
+                        ? "bg-emerald-50 text-emerald-700 border border-emerald-200 dark:bg-emerald-950/40 dark:text-emerald-300 dark:border-emerald-800 hover:bg-emerald-100"
+                        : w.isOverdue
+                        ? "bg-rose-50 text-rose-700 border border-rose-200 dark:bg-rose-950/40 dark:text-rose-300 dark:border-rose-800 hover:bg-rose-100"
+                        : "bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-teal-400"
+                    }`}
+                  >
+                    Tuần {w.weekNum} ({w.rangeLabel}){w.bossCleared ? " ✓" : ""}
+                  </button>
+                );
+              })}
+              {weeksSummary.length > 1 && (
+                <button
+                  type="button"
+                  onClick={() => setActiveWeek("all")}
+                  className={`px-2 py-1 rounded-lg text-[11px] font-bold transition cursor-pointer whitespace-nowrap ${
+                    activeWeek === "all"
+                      ? "bg-slate-800 text-white"
+                      : "bg-white dark:bg-slate-900 text-slate-500 border border-slate-200 dark:border-slate-700 hover:border-slate-400"
+                  }`}
+                >
+                  Tất cả
+                </button>
+              )}
+            </div>
+
+            {activeWeekSummary && (
+              <div
+                className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-extrabold ${
+                  activeWeekSummary.bossCleared
+                    ? "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/50 dark:text-emerald-300"
+                    : activeWeekSummary.isOverdue
+                    ? "bg-rose-100 text-rose-800 dark:bg-rose-950/60 dark:text-rose-200"
+                    : activeWeekSummary.daysLeftToBoss <= 1
+                    ? "bg-amber-100 text-amber-900 dark:bg-amber-950/60 dark:text-amber-200"
+                    : "bg-teal-50 text-[#004646] dark:bg-teal-950/50 dark:text-teal-200"
+                }`}
+              >
+                {activeWeekSummary.bossCleared ? (
+                  <span>👑 Đã hạ Boss Tuần {activeWeekSummary.weekNum}!</span>
+                ) : activeWeekSummary.isOverdue ? (
+                  <span>
+                    🚨 Quá hạn Boss W{activeWeekSummary.weekNum} ({activeWeekSummary.bossDueStr}) · Trễ{" "}
+                    {Math.abs(activeWeekSummary.daysLeftToBoss)} ngày · Còn {activeWeekSummary.remainingStages} ải!
+                  </span>
+                ) : activeWeekSummary.daysLeftToBoss === 0 ? (
+                  <span>
+                    🔥 Hạn chốt Boss W{activeWeekSummary.weekNum}: HÔM NAY ({activeWeekSummary.bossDueStr})
+                    {activeWeekSummary.remainingStages > 0
+                      ? ` · Còn ${activeWeekSummary.remainingStages} ải!`
+                      : " · Đánh Boss ngay!"}
+                  </span>
+                ) : (
+                  <span>
+                    ⏰ Hạn Boss W{activeWeekSummary.weekNum}: {activeWeekSummary.bossWeekday}{" "}
+                    {activeWeekSummary.bossDueStr} (Còn {activeWeekSummary.daysLeftToBoss} ngày
+                    {activeWeekSummary.remainingStages > 0
+                      ? ` · ~${activeWeekSummary.stagesPerDayNeeded} ải/ngày`
+                      : " · Mở Boss rồi!"}
+                    )
+                  </span>
+                )}
+              </div>
+            )}
+          </div>
+        )}
+
         {/* INTERACTIVE SUPER MARIO 3 STRICT OVERWORLD MAP */}
         <div className="relative w-full overflow-x-auto bg-gradient-to-b from-sky-400/20 to-sky-500/20 py-1.5 px-1.5 flex justify-center">
-          {nodes.length === 0 ? (
+          {visibleNodes.length === 0 ? (
             <div className="h-[180px] w-full flex items-center justify-center bg-gradient-to-b from-sky-200 via-emerald-100 to-emerald-200 text-[#004646] text-xs font-bold rounded-xl">
               Đang mở bản đồ {theme.title}...
             </div>
@@ -913,10 +1222,11 @@ export default function MarioWorldMapCard({
               ))}
 
               {/* Nodes: Stages & Weekly Boss Fortresses */}
-              {nodes.map((n, idx) => {
+              {visibleNodes.map((n, idx) => {
                 const pos = mapLayout.positions[idx];
                 if (!pos) return null;
                 const isSelected = selectedNode?.id === n.id;
+                const sched = nodeScheduleMap[n.id];
 
                 if (n.kind === "boss") {
                   return (
@@ -928,6 +1238,8 @@ export default function MarioWorldMapCard({
                       isFinal={n.isFinalBoss}
                       isSelected={isSelected}
                       weekNum={n.weekNum}
+                      dueDateStr={sched?.dateStr}
+                      isOverdue={sched?.isOverdue}
                       onClick={() => setSelectedNodeId(n.id)}
                     />
                   );
@@ -937,6 +1249,30 @@ export default function MarioWorldMapCard({
                 const isLocked = n.status === "LOCKED";
                 const isReview = n.status === "REVIEW_REQUIRED";
                 const isActive = frontierNode?.id === n.id;
+                const isOverdue = Boolean(sched?.isOverdue);
+                const isDueToday = Boolean(sched?.isDueToday);
+
+                const datePillFill = isCleared
+                  ? "#d1fae5"
+                  : isOverdue
+                  ? "#be123c"
+                  : isDueToday
+                  ? "#fef3c7"
+                  : "rgba(255,255,255,0.92)";
+                const datePillText = isCleared
+                  ? "#065f46"
+                  : isOverdue
+                  ? "#ffffff"
+                  : isDueToday
+                  ? "#92400e"
+                  : "#334155";
+                const datePillStroke = isCleared
+                  ? "#10b981"
+                  : isOverdue
+                  ? "#881337"
+                  : isDueToday
+                  ? "#f59e0b"
+                  : "#94a3b8";
 
                 return (
                   <g
@@ -948,7 +1284,7 @@ export default function MarioWorldMapCard({
                     role="button"
                   >
                     <title>
-                      {`Ải ${n.stageNum}: ${n.groupName} (${n.status})`}
+                      {`Ải ${n.stageNum}: ${n.groupName}${sched ? ` · Hạn ${sched.weekday} ${sched.dateStr}` : ""} (${n.status})`}
                     </title>
 
                     {isActive && (
@@ -1010,6 +1346,32 @@ export default function MarioWorldMapCard({
                         <path d="M0,-3 L11,1.5 L0,6 Z" fill="#facc15" stroke="#92400e" strokeWidth="1" />
                       </g>
                     )}
+
+                    {/* Date milestone pill right below each stage circle */}
+                    {sched && (
+                      <g transform="translate(0, 27)">
+                        <rect
+                          x="-22"
+                          y="-7"
+                          width="44"
+                          height="14"
+                          rx="7"
+                          fill={datePillFill}
+                          stroke={datePillStroke}
+                          strokeWidth="1"
+                        />
+                        <text
+                          x="0"
+                          y="2.6"
+                          textAnchor="middle"
+                          fontSize="8.2"
+                          fontWeight="900"
+                          fill={datePillText}
+                        >
+                          {isOverdue ? `! ${sched.dateStr}` : sched.dateStr}
+                        </text>
+                      </g>
+                    )}
                   </g>
                 );
               })}
@@ -1019,15 +1381,7 @@ export default function MarioWorldMapCard({
                 <RaccoonMarioSprite
                   x={marioPos.x}
                   y={marioPos.y - 16}
-                  mood={
-                    frontierNode?.status === "REVIEW_REQUIRED"
-                      ? "oops"
-                      : todayCount >= dailyTarget
-                      ? "super"
-                      : todayCount > 0
-                      ? "happy"
-                      : "sleepy"
-                  }
+                  mood={chibiMood}
                 />
               )}
             </svg>
@@ -1035,20 +1389,13 @@ export default function MarioWorldMapCard({
         </div>
 
         {/* COMPACT ACTION BAR FOR SELECTED NODE */}
-        {selectedNode && (
+        {selectedNode && (() => {
+          const selSched = nodeScheduleMap[selectedNode.id];
+          const selWeek = weeksSummary.find((w) => w.weekNum === selectedNode.weekNum);
+          return (
           <div className="px-3.5 py-2.5 bg-gradient-to-r from-amber-50/90 via-white to-emerald-50/70 dark:from-slate-900 dark:via-[#111c20] dark:to-teal-950/30 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
             <div className="flex items-center gap-2.5 min-w-0">
-              <ChibiAvatarBadge
-                mood={
-                  frontierNode?.status === "REVIEW_REQUIRED"
-                    ? "oops"
-                    : todayCount >= dailyTarget
-                    ? "super"
-                    : todayCount > 0
-                    ? "happy"
-                    : "sleepy"
-                }
-              />
+              <ChibiAvatarBadge mood={chibiMood} badgeText={chibiBadge} />
               <div className="min-w-0 flex-1">
               <div className="flex items-center gap-1.5 flex-wrap">
                 <span
@@ -1067,9 +1414,27 @@ export default function MarioWorldMapCard({
                     : `Ải ${selectedNode.stageNum}`}
                 </span>
 
+                {selSched && selectedNode.status !== "CLEARED" && (
+                  <span
+                    className={`px-2 py-0.5 rounded-md text-[10.5px] font-extrabold whitespace-nowrap ${
+                      selSched.isOverdue
+                        ? "bg-rose-100 text-rose-800 dark:bg-rose-950/70 dark:text-rose-200 border border-rose-300 dark:border-rose-700"
+                        : selSched.isDueToday
+                        ? "bg-amber-100 text-amber-900 dark:bg-amber-950/70 dark:text-amber-200 border border-amber-300 dark:border-amber-700"
+                        : "bg-sky-50 text-sky-800 dark:bg-sky-950/50 dark:text-sky-200 border border-sky-200 dark:border-sky-800"
+                    }`}
+                  >
+                    {selSched.isOverdue
+                      ? `🚨 Trễ ${Math.abs(selSched.daysLeft)} ngày · Hạn ${selSched.weekday} ${selSched.dateStr}`
+                      : selSched.isDueToday
+                      ? `🔥 Hạn hôm nay (${selSched.weekday} ${selSched.dateStr})`
+                      : `⏰ Hạn ${selSched.weekday} ${selSched.dateStr} (Còn ${selSched.daysLeft} ngày)`}
+                  </span>
+                )}
+
                 {selectedNode.status === "CLEARED" && (
                   <span className="inline-flex items-center gap-0.5 text-[11px] font-extrabold text-emerald-600 whitespace-nowrap">
-                    <CheckCircle2 className="w-3.5 h-3.5" /> Đã qua
+                    <CheckCircle2 className="w-3.5 h-3.5" /> Đã qua{selSched ? ` (${selSched.dateStr})` : ""}
                   </span>
                 )}
                 {selectedNode.status === "REVIEW_REQUIRED" && (
@@ -1102,7 +1467,9 @@ export default function MarioWorldMapCard({
               {selectedNode.status === "LOCKED" && (
                 <div className="text-[11px] text-rose-600 dark:text-rose-400 font-semibold mt-0.5">
                   {selectedNode.kind === "boss"
-                    ? `Qua đủ ải Tuần ${selectedNode.weekNum} để mở Boss.`
+                    ? `Còn ${selWeek?.remainingStages ?? 0} ải Tuần ${selectedNode.weekNum} nữa để mở Boss${
+                        selSched ? ` · Chốt hạn ${selSched.weekday} ${selSched.dateStr}!` : "."
+                      }`
                     : "Qua ải trước để mở khóa."}
                 </div>
               )}
@@ -1113,7 +1480,10 @@ export default function MarioWorldMapCard({
               {frontierNode && selectedNode.id !== frontierNode.id && (
                 <button
                   type="button"
-                  onClick={() => setSelectedNodeId(null)}
+                  onClick={() => {
+                    setSelectedNodeId(null);
+                    setActiveWeek(frontierNode.weekNum);
+                  }}
                   className="px-2.5 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-xs font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-50 cursor-pointer"
                 >
                   Về Mario
@@ -1161,7 +1531,8 @@ export default function MarioWorldMapCard({
               </button>
             </div>
           </div>
-        )}
+          );
+        })()}
 
         {/* FOOTER: 7-DAY STREAK + SPACED REVIEW BADGE + CALENDAR TOGGLE */}
         <div className="px-3.5 sm:px-4 py-2.5 bg-slate-50/70 dark:bg-[#0b1215] border-t border-slate-200/80 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
@@ -1205,58 +1576,133 @@ export default function MarioWorldMapCard({
             >
               <Calendar className="w-3.5 h-3.5" />
               <span>
-                Lộ trình {levelWeeks} tuần ({formatShortVi(levelStart)}–{formatShortVi(levelEnd)})
+                Lịch từng ngày ({formatShortVi(levelStart)}–{formatShortVi(levelEnd)})
               </span>
               {showCalendar ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
             </button>
           </div>
         </div>
 
-        {/* EXPANDABLE STRICT CHECKLIST BY WEEK */}
+        {/* EXPANDABLE DAY-BY-DAY ROADMAP BY WEEK */}
         {showCalendar && (
-          <div className="p-3 sm:p-4 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111c20] space-y-2 max-h-[320px] overflow-y-auto text-xs">
-            <div className="text-[11px] text-slate-500 font-semibold">
-              Quy tắc Strict Mode: Đạt ≥ {STRICT_PASS_STAGE_PCT}% Kiểm tra &amp; Giải Sao ★ để qua ải · Đạt ≥ {STRICT_BOSS_TOTAL_MIN}/20 &amp; ≥ {STRICT_BOSS_ROUND_MIN}/10 mỗi vòng để hạ Boss Chủ Nhật.
+          <div className="p-3 sm:p-4 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111c20] space-y-3 max-h-[380px] overflow-y-auto text-xs">
+            <div className="text-[11px] text-slate-500 dark:text-slate-400 font-semibold">
+              Strict Mode: Đạt ≥ {STRICT_PASS_STAGE_PCT}% Quiz &amp; ★ để qua ải · Đạt ≥ {STRICT_BOSS_TOTAL_MIN}/20 &amp; ≥ {STRICT_BOSS_ROUND_MIN}/10 mỗi vòng để hạ Boss.
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
-              {nodes.map((n) => (
-                <button
-                  key={n.id}
-                  type="button"
-                  disabled={n.status === "LOCKED"}
-                  onClick={() => handleOpenNode(n)}
-                  className={`text-left px-3 py-2 rounded-xl border flex items-center justify-between gap-2 transition ${
-                    n.status === "CLEARED"
-                      ? "border-emerald-300 bg-emerald-50/70 dark:border-emerald-800 dark:bg-emerald-950/30 cursor-pointer"
-                      : n.status === "LOCKED"
-                      ? "border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-900/50 opacity-55 cursor-not-allowed"
-                      : n.kind === "boss"
-                      ? "border-purple-400 bg-purple-50 dark:border-purple-800 dark:bg-purple-950/30 cursor-pointer"
-                      : "border-rose-300 bg-rose-50/50 dark:border-rose-800 dark:bg-rose-950/20 cursor-pointer"
-                  }`}
-                >
-                  <div className="min-w-0 flex items-center gap-1.5">
-                    {n.kind === "boss" ? (
-                      <Crown className="w-3.5 h-3.5 text-purple-600 shrink-0" />
-                    ) : n.status === "CLEARED" ? (
-                      <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                    ) : n.status === "LOCKED" ? (
-                      <Lock className="w-3.5 h-3.5 text-slate-400 shrink-0" />
-                    ) : (
-                      <Play className="w-3.5 h-3.5 text-rose-600 shrink-0" />
-                    )}
-                    <span className="font-bold truncate">
-                      {n.kind === "boss" ? n.bossTitle : `Ải ${n.stageNum}: ${n.groupName}`}
-                    </span>
-                  </div>
-                  <span className="text-[10.5px] font-extrabold shrink-0">
-                    {n.kind === "boss"
-                      ? `${n.bossProgress?.totalBest || 0}/20`
-                      : `${n.stageProgress?.quizBestPct || 0}% / ★${n.stageProgress?.practiceBestPct || 0}%`}
+            {(activeWeek === "all"
+              ? weeksSummary
+              : weeksSummary.filter((w) => w.weekNum === activeWeek)
+            ).map((week) => (
+              <div key={week.weekNum} className="space-y-1.5">
+                <div className="flex flex-wrap items-center justify-between gap-2 px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800/80">
+                  <span className="font-extrabold text-[#004646] dark:text-teal-300">
+                    Tuần {week.weekNum} · {week.rangeLabel} ({week.stagesCleared}/{week.stagesTotal} ải)
                   </span>
-                </button>
-              ))}
-            </div>
+                  <span
+                    className={`text-[11px] font-extrabold ${
+                      week.bossCleared
+                        ? "text-emerald-600 dark:text-emerald-400"
+                        : week.isOverdue
+                        ? "text-rose-600 dark:text-rose-400"
+                        : "text-purple-700 dark:text-purple-300"
+                    }`}
+                  >
+                    {week.bossCleared
+                      ? "👑 Đã hạ Boss"
+                      : week.isOverdue
+                      ? `🚨 Quá hạn Boss ${week.bossDueStr} (${Math.abs(week.daysLeftToBoss)} ngày)`
+                      : `⏰ Chốt Boss: ${week.bossWeekday} ${week.bossDueStr}`}
+                  </span>
+                </div>
+
+                <div className="space-y-1.5 pl-1">
+                  {week.days.map((d) => (
+                    <div
+                      key={`${week.weekNum}-d${d.dayNum}`}
+                      className={`rounded-xl border p-2 space-y-1.5 ${
+                        d.allCleared
+                          ? "border-emerald-200 bg-emerald-50/40 dark:border-emerald-900/60 dark:bg-emerald-950/20"
+                          : d.hasOverdue
+                          ? "border-rose-300 bg-rose-50/50 dark:border-rose-900/70 dark:bg-rose-950/25"
+                          : d.isToday
+                          ? "border-amber-300 bg-amber-50/60 dark:border-amber-800 dark:bg-amber-950/25"
+                          : "border-slate-200/80 dark:border-slate-800 bg-slate-50/40 dark:bg-slate-900/30"
+                      }`}
+                    >
+                      <div className="flex items-center justify-between gap-2 text-[11px]">
+                        <span className="font-extrabold text-slate-700 dark:text-slate-200">
+                          Ngày {d.dayNum} · {d.weekday} {d.dateStr}
+                          {d.isToday && (
+                            <span className="ml-1.5 px-1.5 py-0.5 rounded bg-amber-400 text-slate-950 text-[10px] font-black">
+                              HÔM NAY
+                            </span>
+                          )}
+                        </span>
+                        <span
+                          className={`font-extrabold text-[10.5px] ${
+                            d.allCleared
+                              ? "text-emerald-600 dark:text-emerald-400"
+                              : d.hasOverdue
+                              ? "text-rose-600 dark:text-rose-400"
+                              : d.isToday
+                              ? "text-amber-700 dark:text-amber-300"
+                              : "text-slate-400"
+                          }`}
+                        >
+                          {d.allCleared
+                            ? "✅ Hoàn thành"
+                            : d.hasOverdue
+                            ? `🚨 Trễ ${Math.abs(d.daysLeft)} ngày`
+                            : d.isToday
+                            ? "🔥 Mục tiêu hôm nay"
+                            : `Còn ${d.daysLeft} ngày`}
+                        </span>
+                      </div>
+
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-1.5">
+                        {d.nodes.map((n) => (
+                          <button
+                            key={n.id}
+                            type="button"
+                            disabled={n.status === "LOCKED"}
+                            onClick={() => handleOpenNode(n)}
+                            className={`text-left px-2.5 py-1.5 rounded-lg border flex items-center justify-between gap-2 transition ${
+                              n.status === "CLEARED"
+                                ? "border-emerald-300 bg-white dark:border-emerald-800 dark:bg-emerald-950/40 cursor-pointer"
+                                : n.status === "LOCKED"
+                                ? "border-slate-200 dark:border-slate-800 bg-white/60 dark:bg-slate-900/40 opacity-55 cursor-not-allowed"
+                                : n.kind === "boss"
+                                ? "border-purple-400 bg-purple-50 dark:border-purple-800 dark:bg-purple-950/40 cursor-pointer"
+                                : "border-rose-300 bg-white dark:border-rose-800 dark:bg-rose-950/30 cursor-pointer"
+                            }`}
+                          >
+                            <div className="min-w-0 flex items-center gap-1.5">
+                              {n.kind === "boss" ? (
+                                <Crown className="w-3.5 h-3.5 text-purple-600 shrink-0" />
+                              ) : n.status === "CLEARED" ? (
+                                <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
+                              ) : n.status === "LOCKED" ? (
+                                <Lock className="w-3.5 h-3.5 text-slate-400 shrink-0" />
+                              ) : (
+                                <Play className="w-3.5 h-3.5 text-rose-600 shrink-0" />
+                              )}
+                              <span className="font-bold truncate">
+                                {n.kind === "boss" ? n.bossTitle : `Ải ${n.stageNum}: ${n.groupName}`}
+                              </span>
+                            </div>
+                            <span className="text-[10.5px] font-extrabold shrink-0">
+                              {n.kind === "boss"
+                                ? `${n.bossProgress?.totalBest || 0}/20`
+                                : `${n.stageProgress?.quizBestPct || 0}% / ★${n.stageProgress?.practiceBestPct || 0}%`}
+                            </span>
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ))}
           </div>
         )}
       </div>
