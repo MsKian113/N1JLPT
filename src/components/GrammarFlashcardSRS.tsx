@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import { BookOpen, ChevronDown, ChevronLeft, ChevronRight, ExternalLink, Layers, Lightbulb, Pencil, RotateCcw, Shuffle } from "lucide-react";
 import type { GrammarPoint } from "@/lib/types";
 import {
@@ -253,6 +253,12 @@ export default function GrammarFlashcardSRS({
       if (e.code === "Space" || e.key === "Enter") {
         e.preventDefault();
         setRevealed((r) => !r);
+      } else if (e.key === "ArrowLeft") {
+        e.preventDefault();
+        handlePrevCard();
+      } else if (e.key === "ArrowRight") {
+        e.preventDefault();
+        handleNextCard();
       } else if (revealed) {
         if (e.key === "1") handleRate("again");
         if (e.key === "2") handleRate("hard");
@@ -263,7 +269,25 @@ export default function GrammarFlashcardSRS({
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [revealed, currentCard]);
+  }, [revealed, currentCard, queue]);
+
+  const touchStartRef = useRef<{ x: number; y: number } | null>(null);
+  const handleTouchStart = (e: React.TouchEvent) => {
+    const t = e.touches[0];
+    if (t) touchStartRef.current = { x: t.clientX, y: t.clientY };
+  };
+  const handleTouchEnd = (e: React.TouchEvent) => {
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
+    const t = e.changedTouches[0];
+    if (!start || !t) return;
+    const dx = t.clientX - start.x;
+    const dy = t.clientY - start.y;
+    if (Math.abs(dx) > 52 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+      if (dx < 0) handlePrevCard();
+      else handleNextCard();
+    }
+  };
 
   const totalInSession = Math.max(1, sessionDone + queue.length);
   const progressPct = Math.min(100, Math.round(((sessionDone + 1) / totalInSession) * 100));
@@ -272,20 +296,19 @@ export default function GrammarFlashcardSRS({
     currentCard?.comparison || currentCard?.notes || currentCard?.core || "";
 
   return (
-    <div className="max-w-[820px] mx-auto space-y-4">
-      {/* Compact Control Bar (không rớt hàng trên mobile) */}
-      <div className="bg-white dark:bg-[#1e293b] p-3 rounded-xl border border-[#e2e8f0] dark:border-slate-700 space-y-2.5">
-        {/* Hàng 1: Chọn nhóm + Nút Xáo trộn */}
-        <div className="flex items-center gap-2">
+    <div className="max-w-[820px] mx-auto space-y-2.5">
+      {/* Compact Single-Row Control Bar */}
+      <div className="bg-white dark:bg-[#1e293b] px-3 py-2 rounded-xl border border-[#e2e8f0] dark:border-slate-700 flex flex-wrap items-center justify-between gap-2">
+        <div className="flex items-center gap-2 min-w-0 flex-1">
           {lockedGroupMode ? (
-            <div className="flex-1 min-w-0 text-xs font-extrabold text-[#004646] dark:text-teal-300 truncate">
-              {grammarGroups[0]?.[1] || "Ôn tập Flashcard"} ({grammarPoints.length} mẫu)
+            <div className="text-xs font-extrabold text-[#004646] dark:text-teal-300 truncate">
+              {grammarGroups[0]?.[1] || "Ôn tập Flashcard"} ({grammarPoints.length})
             </div>
           ) : (
             <select
               value={groupFilter}
               onChange={(e) => setGroupFilter(Number(e.target.value))}
-              className="flex-1 min-w-0 px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-[#f8fafc] dark:bg-[#0b1120] border border-[#e2e8f0] dark:border-slate-700 text-slate-800 dark:text-slate-100"
+              className="min-w-0 max-w-[260px] flex-1 px-2 py-1 text-xs font-semibold rounded-lg bg-[#f8fafc] dark:bg-[#0b1120] border border-[#e2e8f0] dark:border-slate-700 text-slate-800 dark:text-slate-100"
             >
               <option value={0}>Tất cả ({grammarPoints.length} mẫu)</option>
               {grammarGroups.map(([id, name]) => (
@@ -295,20 +318,7 @@ export default function GrammarFlashcardSRS({
               ))}
             </select>
           )}
-
-          <button
-            onClick={() => buildQueue(true)}
-            className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-[#e2e8f0] dark:border-slate-700 bg-[#f0fdfa] dark:bg-teal-500/15 text-[#0f766e] dark:text-teal-300 hover:bg-[#ccfbf1]/60 cursor-pointer transition shrink-0 whitespace-nowrap"
-            title="Xáo trộn thứ tự thẻ"
-          >
-            <Shuffle className="w-3.5 h-3.5" />
-            <span>Trộn</span>
-          </button>
-        </div>
-
-        {/* Hàng 2: Checkbox Đến hạn + Status Pills gọn gàng trên 1 dòng */}
-        <div className="flex items-center justify-between gap-2 flex-wrap">
-          <label className="flex items-center gap-1.5 text-[11px] sm:text-xs font-semibold text-[#64748b] dark:text-slate-300 cursor-pointer select-none shrink-0 whitespace-nowrap">
+          <label className="flex items-center gap-1 text-[11px] font-semibold text-[#64748b] dark:text-slate-300 cursor-pointer select-none shrink-0 whitespace-nowrap">
             <input
               type="checkbox"
               checked={dueOnly}
@@ -317,23 +327,33 @@ export default function GrammarFlashcardSRS({
             />
             Đến hạn
           </label>
+        </div>
 
-          <div className="flex items-center gap-1 text-[11px] font-bold flex-wrap">
+        <div className="flex items-center gap-1.5 shrink-0">
+          <div className="flex items-center gap-1 text-[10.5px] font-bold">
             {stats.dueCnt > 0 && (
-              <span className="px-2 py-0.5 rounded-full bg-[#fef2f2] dark:bg-rose-500/15 text-[#dc2626] dark:text-rose-300 border border-[#fecaca] dark:border-rose-500/30 whitespace-nowrap">
+              <span className="px-1.5 py-0.5 rounded-full bg-[#fef2f2] dark:bg-rose-500/15 text-[#dc2626] dark:text-rose-300 border border-[#fecaca] dark:border-rose-500/30 whitespace-nowrap">
                 Hạn {stats.dueCnt}
               </span>
             )}
-            <span className="px-2 py-0.5 rounded-full bg-[#eff6ff] dark:bg-blue-500/15 text-[#1d4ed8] dark:text-blue-300 border border-[#dbeafe] dark:border-blue-500/30 whitespace-nowrap">
+            <span className="px-1.5 py-0.5 rounded-full bg-[#eff6ff] dark:bg-blue-500/15 text-[#1d4ed8] dark:text-blue-300 border border-[#dbeafe] dark:border-blue-500/30 whitespace-nowrap">
               Mới {stats.newCnt}
             </span>
-            <span className="px-2 py-0.5 rounded-full bg-[#fff7ed] dark:bg-orange-500/15 text-[#c2410c] dark:text-orange-300 border border-[#ffedd5] dark:border-orange-500/30 whitespace-nowrap">
+            <span className="px-1.5 py-0.5 rounded-full bg-[#fff7ed] dark:bg-orange-500/15 text-[#c2410c] dark:text-orange-300 border border-[#ffedd5] dark:border-orange-500/30 whitespace-nowrap">
               Học {stats.learningCnt}
             </span>
-            <span className="px-2 py-0.5 rounded-full bg-[#f0fdf4] dark:bg-emerald-500/15 text-[#15803d] dark:text-emerald-300 border border-[#dcfce7] dark:border-emerald-500/30 whitespace-nowrap">
+            <span className="px-1.5 py-0.5 rounded-full bg-[#f0fdf4] dark:bg-emerald-500/15 text-[#15803d] dark:text-emerald-300 border border-[#dcfce7] dark:border-emerald-500/30 whitespace-nowrap">
               Thuộc {stats.masteredCnt}
             </span>
           </div>
+          <button
+            onClick={() => buildQueue(true)}
+            className="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-[11px] font-semibold border border-[#e2e8f0] dark:border-slate-700 bg-[#f0fdfa] dark:bg-teal-500/15 text-[#0f766e] dark:text-teal-300 hover:bg-[#ccfbf1]/60 cursor-pointer transition whitespace-nowrap"
+            title="Xáo trộn thứ tự thẻ"
+          >
+            <Shuffle className="w-3 h-3" />
+            <span>Trộn</span>
+          </button>
         </div>
       </div>
 
@@ -376,7 +396,11 @@ export default function GrammarFlashcardSRS({
               className="absolute left-1/2 -translate-x-1/2 bottom-0 w-[92%] h-7 rounded-[20px] bg-white/70 dark:bg-[#1e293b]/70 border border-[#e2e8f0] dark:border-slate-700"
             />
 
-            <section className="relative z-10 rounded-[20px] bg-white dark:bg-[#1e293b] border border-[#e2e8f0] dark:border-slate-700 shadow-[0_12px_32px_-4px_rgba(15,23,42,0.08),0_4px_12px_-2px_rgba(15,23,42,0.04)] min-h-[340px] flex flex-col overflow-hidden">
+            <section
+              onTouchStart={handleTouchStart}
+              onTouchEnd={handleTouchEnd}
+              className="relative z-10 rounded-[20px] bg-white dark:bg-[#1e293b] border border-[#e2e8f0] dark:border-slate-700 shadow-[0_12px_32px_-4px_rgba(15,23,42,0.08),0_4px_12px_-2px_rgba(15,23,42,0.04)] min-h-[340px] flex flex-col overflow-hidden"
+            >
               {/* Thin Progress Bar */}
               <div className="h-[5px] w-full bg-[#e2e8f0] dark:bg-slate-700">
                 <div
@@ -404,9 +428,35 @@ export default function GrammarFlashcardSRS({
                   >
                     {currentBadge.label}
                   </span>
-                  <span className="text-[11px] font-semibold text-[#64748b] dark:text-slate-400 whitespace-nowrap">
-                    {sessionDone + 1}/{totalInSession}
-                  </span>
+                  <div className="inline-flex items-center gap-0.5 rounded-full border border-[#e2e8f0] dark:border-slate-700 bg-[#f8fafc] dark:bg-slate-800/80 px-1 py-0.5">
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        handlePrevCard();
+                      }}
+                      disabled={queue.length <= 1}
+                      className="p-0.5 rounded-full hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 disabled:opacity-30 cursor-pointer transition"
+                      title="Thẻ trước (← hoặc quẹt trái)"
+                    >
+                      <ChevronLeft className="w-3.5 h-3.5" />
+                    </button>
+                    <span className="px-1 text-[11px] font-bold text-[#475569] dark:text-slate-300 whitespace-nowrap tabular-nums">
+                      {sessionDone + 1}/{totalInSession}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        handleNextCard();
+                      }}
+                      disabled={queue.length <= 1}
+                      className="p-0.5 rounded-full hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 disabled:opacity-30 cursor-pointer transition"
+                      title="Thẻ tiếp (→ hoặc quẹt phải)"
+                    >
+                      <ChevronRight className="w-3.5 h-3.5" />
+                    </button>
+                  </div>
                 </div>
 
                 <div className="flex items-center gap-1.5 shrink-0">
@@ -755,33 +805,6 @@ export default function GrammarFlashcardSRS({
                 </div>
               )}
             </section>
-          </div>
-
-          {/* Prev / Flip / Next navigation bar so user can browse freely between flashcards */}
-          <div className="flex items-center justify-between gap-2">
-            <button
-              type="button"
-              onClick={handlePrevCard}
-              disabled={queue.length <= 1}
-              className="inline-flex items-center gap-1 px-3.5 py-2 rounded-xl border border-[#e2e8f0] dark:border-slate-700 bg-white dark:bg-[#1e293b] text-xs font-bold text-slate-700 dark:text-slate-200 hover:border-[#0f766e] hover:text-[#0f766e] disabled:opacity-40 cursor-pointer transition shadow-xs"
-            >
-              <ChevronLeft className="w-4 h-4" /> Thẻ trước
-            </button>
-            <button
-              type="button"
-              onClick={() => setRevealed((r) => !r)}
-              className="px-3.5 py-2 rounded-xl border border-[#e2e8f0] dark:border-slate-700 bg-[#f8fafc] dark:bg-slate-800/70 text-xs font-bold text-[#0f766e] dark:text-teal-300 hover:bg-teal-50 dark:hover:bg-teal-950/40 cursor-pointer transition"
-            >
-              {revealed ? "Úp thẻ" : "Lật thẻ"}
-            </button>
-            <button
-              type="button"
-              onClick={handleNextCard}
-              disabled={queue.length <= 1}
-              className="inline-flex items-center gap-1 px-3.5 py-2 rounded-xl border border-[#e2e8f0] dark:border-slate-700 bg-white dark:bg-[#1e293b] text-xs font-bold text-slate-700 dark:text-slate-200 hover:border-[#0f766e] hover:text-[#0f766e] disabled:opacity-40 cursor-pointer transition shadow-xs"
-            >
-              Thẻ tiếp <ChevronRight className="w-4 h-4" />
-            </button>
           </div>
 
           {/* 4 Dynamic Anki SRS Rating Buttons (chỉ hiện sau khi lật thẻ để tránh bấm nhầm) */}
