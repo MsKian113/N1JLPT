@@ -25,7 +25,7 @@ import type {
 } from "@/lib/types";
 import type { SrsCardState, SrsRating } from "@/lib/srs";
 import GrammarFlashcardSRS from "./GrammarFlashcardSRS";
-import { GrammarQuizStepHint, GrammarQuizStrategyGuide } from "./GrammarQuizStrategyGuide";
+import { GrammarQuizStepHint } from "./GrammarQuizStrategyGuide";
 import RubyText from "./RubyText";
 import {
   STRICT_BOSS_ROUND_MIN,
@@ -230,9 +230,35 @@ export default function StrictStageModal({
     levelMimikaraDrills,
   ]);
 
+  const QUIZ_STATUS_STORAGE_KEY = "n1_quiz_item_status_v1";
+  const [savedQuizStatus, setSavedQuizStatus] = useState<Record<string, "correct" | "wrong">>(() => {
+    if (typeof window === "undefined") return {};
+    try {
+      const raw = window.localStorage.getItem(QUIZ_STATUS_STORAGE_KEY);
+      return raw ? (JSON.parse(raw) as Record<string, "correct" | "wrong">) : {};
+    } catch {
+      return {};
+    }
+  });
+
+  const persistQuizStatus = (questionId: string, status: "correct" | "wrong") => {
+    setSavedQuizStatus((prev) => {
+      const next = { ...prev, [questionId]: status };
+      try {
+        window.localStorage.setItem(QUIZ_STATUS_STORAGE_KEY, JSON.stringify(next));
+      } catch {
+        // ignore storage quota errors
+      }
+      return next;
+    });
+  };
+
   const [qIdx, setQIdx] = useState(0);
   const [qSelected, setQSelected] = useState<number | null>(null);
   const [qEliminated, setQEliminated] = useState<Set<number>>(new Set());
+  const [qHistory, setQHistory] = useState<
+    Record<number, { selected: number; isCorrect: boolean; grammarId: number }>
+  >({});
   const [qScore, setQScore] = useState(0);
   const [qWrongIds, setQWrongIds] = useState<number[]>([]);
   const [qFinished, setQFinished] = useState(false);
@@ -246,11 +272,54 @@ export default function StrictStageModal({
     });
   };
 
+  const getQuizPillStatus = (idx: number): "correct" | "wrong" | null => {
+    const hist = qHistory[idx];
+    if (hist) return hist.isCorrect ? "correct" : "wrong";
+    const cur = quizQuestions[idx];
+    if (!cur) return null;
+    const saved = savedQuizStatus[cur.id];
+    if (saved) return saved;
+    if (cur.isReview) return "wrong";
+    return null;
+  };
+
+  const goToQuizQuestion = (nextIdx: number, forceRetry = false) => {
+    if (nextIdx < 0 || nextIdx >= quizQuestions.length) return;
+    setQIdx(nextIdx);
+    const saved = !forceRetry ? qHistory[nextIdx] : undefined;
+    if (saved) {
+      setQSelected(saved.selected);
+      setQEliminated(new Set());
+    } else {
+      setQSelected(null);
+      setQEliminated(new Set());
+    }
+  };
+
+  const retryQuizQuestion = (targetIdx: number) => {
+    setQHistory((prev) => {
+      const next = { ...prev };
+      delete next[targetIdx];
+      return next;
+    });
+    goToQuizQuestion(targetIdx, true);
+  };
+
+  const jumpToNextWrongQuiz = () => {
+    const wrongIndices = quizQuestions
+      .map((_, idx) => idx)
+      .filter((idx) => getQuizPillStatus(idx) === "wrong");
+    if (wrongIndices.length === 0) return;
+    const nextWrong = wrongIndices.find((idx) => idx > qIdx) ?? wrongIndices[0];
+    retryQuizQuestion(nextWrong);
+  };
+
   const resetQuiz = () => {
     setQuizSeed((s) => s + 1);
     setQIdx(0);
     setQSelected(null);
     setQEliminated(new Set());
+    setQHistory({});
     setQScore(0);
     setQWrongIds([]);
     setQFinished(false);
@@ -383,28 +452,43 @@ export default function StrictStageModal({
     if (!cur) return;
     setQSelected(choiceIdx);
     const ok = choiceIdx === cur.correctIndex;
-    if (ok) {
-      setQScore((prev) => prev + 1);
-    } else {
-      setQWrongIds((prev) => (prev.includes(cur.grammarId) ? prev : [...prev, cur.grammarId]));
-    }
+    persistQuizStatus(cur.id, ok ? "correct" : "wrong");
+    const nextHistory = {
+      ...qHistory,
+      [qIdx]: { selected: choiceIdx, isCorrect: ok, grammarId: cur.grammarId },
+    };
+    setQHistory(nextHistory);
+    const answeredList = Object.values(nextHistory);
+    setQScore(answeredList.filter((h) => h.isCorrect).length);
+    setQWrongIds(
+      Array.from(new Set(answeredList.filter((h) => !h.isCorrect).map((h) => h.grammarId)))
+    );
     onRecordAction?.(1);
+  };
+
+  const finishQuizPractice = () => {
+    const answeredList = Object.values(qHistory);
+    const finalScore = answeredList.filter((h) => h.isCorrect).length;
+    const finalWrongs = Array.from(
+      new Set(answeredList.filter((h) => !h.isCorrect).map((h) => h.grammarId))
+    );
+    setQScore(finalScore);
+    setQWrongIds(finalWrongs);
+    setQFinished(true);
+    if (node.kind === "stage" && node.groupId != null) {
+      const pct = Math.round((finalScore / Math.max(1, quizQuestions.length)) * 100);
+      onFinishStageQuiz(level, node.groupId, pct, finalWrongs);
+    } else if (node.kind === "boss") {
+      // Move to Round 2 (Star Boss)
+      setBossPhase("round2");
+    }
   };
 
   const handleNextMcq = () => {
     if (qIdx + 1 < quizQuestions.length) {
-      setQIdx((i) => i + 1);
-      setQSelected(null);
-      setQEliminated(new Set());
+      goToQuizQuestion(qIdx + 1);
     } else {
-      setQFinished(true);
-      if (node.kind === "stage" && node.groupId != null) {
-        const pct = Math.round((qScore / Math.max(1, quizQuestions.length)) * 100);
-        onFinishStageQuiz(level, node.groupId, pct, qWrongIds);
-      } else if (node.kind === "boss") {
-        // Move to Round 2 (Star Boss)
-        setBossPhase("round2");
-      }
+      finishQuizPractice();
     }
   };
 
@@ -545,33 +629,76 @@ export default function StrictStageModal({
     }
     const answered = qSelected !== null;
     const isCorrect = qSelected === cur.correctIndex;
+    const answeredCount = Object.keys(qHistory).length;
+    const allAnswered = answeredCount >= quizQuestions.length && quizQuestions.length > 0;
+
+    const wrongPillCount = quizQuestions.reduce(
+      (acc, _, idx) => acc + (getQuizPillStatus(idx) === "wrong" ? 1 : 0),
+      0
+    );
+    const correctPillCount = quizQuestions.reduce(
+      (acc, _, idx) => acc + (getQuizPillStatus(idx) === "correct" ? 1 : 0),
+      0
+    );
 
     return (
-      <div className="space-y-3.5">
-        <GrammarQuizStrategyGuide compact />
-
-        <div className="flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400">
-          <div className="flex items-center gap-2">
-            <span>
-              Câu {qIdx + 1}/{quizQuestions.length}
+      <div className="space-y-3">
+        {/* Compact 1-row header + numbered question pills (xanh = đúng, đỏ = sai để làm lại) */}
+        <div className="flex flex-wrap items-center gap-1.5 text-xs font-bold text-slate-500 dark:text-slate-400">
+          <span className="text-slate-700 dark:text-slate-200 font-extrabold whitespace-nowrap mr-1">
+            Quiz {qIdx + 1}/{quizQuestions.length}
+          </span>
+          {node.kind === "stage" && quizQuestions.length > 1 && (
+            <>
+              {quizQuestions.map((qq, idx) => {
+                const status = getQuizPillStatus(idx);
+                const isCur = idx === qIdx;
+                const pillCls =
+                  status === "correct"
+                    ? "bg-emerald-100 text-emerald-800 border-emerald-400 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-700"
+                    : status === "wrong"
+                    ? "bg-rose-100 text-rose-800 border-rose-400 dark:bg-rose-950/60 dark:text-rose-300 dark:border-rose-700"
+                    : "bg-white dark:bg-[#0b1215] text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-teal-400";
+                return (
+                  <button
+                    key={`${qq.id}-${idx}`}
+                    type="button"
+                    onClick={() => goToQuizQuestion(idx)}
+                    className={`min-w-[26px] h-6 px-1 rounded-md border text-[11px] font-extrabold transition cursor-pointer ${pillCls} ${
+                      isCur ? "ring-2 ring-teal-500 scale-105" : ""
+                    }`}
+                    title={`Câu ${idx + 1}${status === "correct" ? " (Đã đúng)" : status === "wrong" ? " (Sai — bấm để làm lại)" : ""}`}
+                  >
+                    {idx + 1}
+                  </button>
+                );
+              })}
+            </>
+          )}
+          <div className="ml-auto flex items-center gap-1.5">
+            {node.kind === "stage" && wrongPillCount > 0 && (
+              <button
+                type="button"
+                onClick={jumpToNextWrongQuiz}
+                className="px-2 h-6 rounded-md bg-rose-100 hover:bg-rose-200 text-rose-800 dark:bg-rose-950/70 dark:hover:bg-rose-900/70 dark:text-rose-200 border border-rose-300 dark:border-rose-700 text-[10.5px] font-extrabold cursor-pointer whitespace-nowrap transition"
+                title="Nhảy tới câu sai tiếp theo để làm lại ngay"
+              >
+                🔄 Ôn câu sai ({wrongPillCount})
+              </button>
+            )}
+            <span className="text-emerald-600 dark:text-emerald-400 font-extrabold whitespace-nowrap">
+              Đúng {node.kind === "stage" ? correctPillCount : qScore}/{quizQuestions.length}
             </span>
-            {cur.isReview && (
-              <span className="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300 text-[10.5px] font-extrabold">
-                🔄 Ôn ngắt quãng (bài cũ)
-              </span>
+            {node.kind === "stage" && allAnswered && (
+              <button
+                type="button"
+                onClick={finishQuizPractice}
+                className="px-2.5 h-6 rounded-md bg-[#004646] hover:bg-[#005f5f] text-white text-[10.5px] font-extrabold cursor-pointer whitespace-nowrap"
+              >
+                Chấm điểm →
+              </button>
             )}
           </div>
-          <span className="text-emerald-600 dark:text-emerald-400 font-extrabold">
-            Đúng: {qScore}
-          </span>
-        </div>
-
-        {/* Progress bar */}
-        <div className="h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
-          <div
-            className="h-full bg-teal-500 transition-all"
-            style={{ width: `${((qIdx + (answered ? 1 : 0)) / quizQuestions.length) * 100}%` }}
-          />
         </div>
 
         {/* Prompt box */}
@@ -589,7 +716,7 @@ export default function StrictStageModal({
           )}
         </div>
 
-        {/* 3-step zero-spoiler hint */}
+        {/* Merged 4-step strategy + 3-step zero-spoiler hint */}
         {!answered && (
           <GrammarQuizStepHint
             question={cur.promptMain}
@@ -599,6 +726,7 @@ export default function StrictStageModal({
             promptType={cur.promptType}
             structure={cur.structure}
             exampleJp={cur.exampleJp}
+            includeStrategy
           />
         )}
 
@@ -707,10 +835,30 @@ export default function StrictStageModal({
                 <strong>{cur.pattern}</strong> ({cur.structure}): {cur.meaning}
               </div>
             )}
-            <div className="pt-2 flex justify-end">
+            <div className="pt-2 flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2">
+                {node.kind === "stage" && qIdx > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => goToQuizQuestion(qIdx - 1)}
+                    className="px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer"
+                  >
+                    ← Câu trước
+                  </button>
+                )}
+                {node.kind === "stage" && (
+                  <button
+                    type="button"
+                    onClick={() => retryQuizQuestion(qIdx)}
+                    className="inline-flex items-center gap-1 px-3 py-2 rounded-xl border border-rose-300 dark:border-rose-700 bg-white dark:bg-slate-900 text-xs font-bold text-rose-700 dark:text-rose-300 hover:bg-rose-50 dark:hover:bg-rose-950/50 cursor-pointer"
+                  >
+                    <RotateCcw className="w-3.5 h-3.5" /> Làm lại câu này
+                  </button>
+                )}
+              </div>
               <button
                 type="button"
-                onClick={handleNextMcq}
+                onClick={allAnswered && qIdx + 1 >= quizQuestions.length ? finishQuizPractice : handleNextMcq}
                 className="px-4 py-2 rounded-xl bg-[#004646] hover:bg-[#005f5f] text-white text-xs font-extrabold cursor-pointer"
               >
                 {qIdx + 1 < quizQuestions.length

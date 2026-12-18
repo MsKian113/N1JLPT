@@ -117,6 +117,7 @@ interface StepHintProps {
   promptType?: "meaning" | "cloze" | "book_mcq";
   structure?: string;
   exampleJp?: string;
+  includeStrategy?: boolean;
 }
 
 export function GrammarQuizStepHint({
@@ -127,6 +128,7 @@ export function GrammarQuizStepHint({
   promptType,
   structure,
   exampleJp,
+  includeStrategy = false,
 }: StepHintProps) {
   const [openKey, setOpenKey] = useState<string | number | null>(null);
   const isOpen = openKey === questionKey;
@@ -151,7 +153,11 @@ export function GrammarQuizStepHint({
         <Lightbulb className="w-3.5 h-3.5 shrink-0" />
         <span>
           {isOpen
-            ? "Ẩn gợi ý"
+            ? includeStrategy
+              ? "Ẩn mẹo & gợi ý"
+              : "Ẩn gợi ý"
+            : includeStrategy
+            ? "Mẹo giải & Gợi ý 3 bước"
             : hint.mode === "meaning"
             ? "Gợi ý ngữ cảnh (không lộ đáp án)"
             : "Gợi ý 3 bước cho câu này"}
@@ -269,6 +275,18 @@ export function GrammarQuizStepHint({
                 </div>
               </div>
             </>
+          )}
+          {includeStrategy && (
+            <div className="pt-2 border-t border-amber-200/80 dark:border-amber-800/60 text-[11px] text-teal-900 dark:text-teal-200 leading-relaxed">
+              <span className="font-extrabold">🧭 Mẹo 4 bước (không dịch ngay cả câu): </span>
+              <span>① Soi tiếp nối</span>
+              <span className="mx-1 opacity-50">→</span>
+              <span>② Nhìn vế sau</span>
+              <span className="mx-1 opacity-50">→</span>
+              <span>③ Bắt từ khóa</span>
+              <span className="mx-1 opacity-50">→</span>
+              <span>④ Bấm ✕ gạch loại</span>
+            </div>
           )}
         </div>
       )}
