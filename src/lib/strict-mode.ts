@@ -866,6 +866,72 @@ export function generateStarPractice(
   return shuffle(result);
 }
 
+const STAR_GENERIC_STEMS = new Set([
+  ...GENERIC_SHORT_STEMS,
+  "なら",
+  "たら",
+  "ても",
+  "のに",
+  "ので",
+  "ほど",
+  "そう",
+  "よう",
+  "たい",
+  "ほしい",
+  "ください",
+]);
+
+/**
+ * Returns ALL Star ★ questions related to a stage's grammar group in stable ID order
+ * (so previously seen questions never disappear on reload/retry).
+ * Falls back deterministically to 5 same-level Star ★ questions if a group has 0 direct matches.
+ */
+export function getAllStageStarQuestions(
+  targetPoints: GrammarPoint[],
+  levelStars: StarQuestionItem[],
+  wrongStarIds: number[],
+  groupId: number
+): { item: StarQuestionItem; isReview: boolean; isDirectMatch: boolean }[] {
+  if (levelStars.length === 0) return [];
+
+  const stems = Array.from(
+    new Set(
+      targetPoints.flatMap((g) =>
+        extractPatternStems(g.pattern).filter(
+          (s) => s.length >= 2 && !STAR_GENERIC_STEMS.has(s)
+        )
+      )
+    )
+  );
+
+  const wrongSet = new Set(wrongStarIds);
+  const sortedStars = [...levelStars].sort((a, b) => a.id - b.id);
+  const matched: { item: StarQuestionItem; isReview: boolean; isDirectMatch: boolean }[] = [];
+
+  for (const s of sortedStars) {
+    const expHead = (s.explanation || "").split("|")[0] || "";
+    const hay = `${s.full_sentence || ""} ${expHead}`;
+    const hits = stems.some((st) => hay.includes(st));
+    if (hits) {
+      matched.push({ item: s, isReview: wrongSet.has(s.id), isDirectMatch: true });
+    }
+  }
+
+  if (matched.length > 0) {
+    return matched;
+  }
+
+  // Deterministic 5-question fallback for groups with 0 direct Star ★ matches (e.g. Keigo)
+  const fallbackCount = Math.min(5, sortedStars.length);
+  const start = ((Math.max(1, groupId) - 1) * 5) % sortedStars.length;
+  const fallback: { item: StarQuestionItem; isReview: boolean; isDirectMatch: boolean }[] = [];
+  for (let i = 0; i < fallbackCount; i++) {
+    const item = sortedStars[(start + i) % sortedStars.length];
+    fallback.push({ item, isReview: wrongSet.has(item.id), isDirectMatch: false });
+  }
+  return fallback;
+}
+
 /** Spaced-repetition interval for wrongBank: +1d -> +3d -> +7d */
 export function recordWrongInBank(
   bank: Record<string, StrictWrongItem>,

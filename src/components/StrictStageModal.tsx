@@ -33,6 +33,7 @@ import {
   STRICT_PASS_STAGE_PCT,
   generateGrammarQuiz,
   generateStarPractice,
+  getAllStageStarQuestions,
   getBossProgress,
   getStageProgress,
   type JlptLevel,
@@ -257,16 +258,21 @@ export default function StrictStageModal({
 
   // ==================== STAR PRACTICE STATE ====================
   const [starSeed, setStarSeed] = useState(0);
-  const starCount = node.kind === "boss" ? 10 : 5;
   const starQuestions = useMemo(() => {
     void starSeed;
-    return generateStarPractice(targetPoints, levelStars, wrongStarIds, starCount);
-  }, [targetPoints, levelStars, wrongStarIds, starCount, starSeed]);
+    if (node.kind === "stage" && node.groupId != null) {
+      return getAllStageStarQuestions(targetPoints, levelStars, wrongStarIds, node.groupId);
+    }
+    return generateStarPractice(targetPoints, levelStars, wrongStarIds, 10);
+  }, [targetPoints, levelStars, wrongStarIds, node.kind, node.groupId, starSeed]);
 
   const [sIdx, setSIdx] = useState(0);
   const [sSlots, setSSlots] = useState<(number | null)[]>([null, null, null, null]);
   const [sActiveSlot, setSActiveSlot] = useState<number | null>(0);
   const [sChecked, setSChecked] = useState(false);
+  const [sHistory, setSHistory] = useState<
+    Record<number, { slots: (number | null)[]; checked: boolean; isCorrect: boolean; itemId: number }>
+  >({});
   const [sScore, setSScore] = useState(0);
   const [sWrongIds, setSWrongIds] = useState<number[]>([]);
   const [sFinished, setSFinished] = useState(false);
@@ -279,12 +285,30 @@ export default function StrictStageModal({
     return null;
   };
 
+  const goToStarQuestion = (nextIdx: number) => {
+    if (nextIdx < 0 || nextIdx >= starQuestions.length) return;
+    setSIdx(nextIdx);
+    const saved = sHistory[nextIdx];
+    if (saved) {
+      setSSlots([...saved.slots]);
+      setSChecked(saved.checked);
+      setSActiveSlot(saved.checked ? null : findNextEmptySlot(saved.slots, 3));
+    } else {
+      setSSlots([null, null, null, null]);
+      setSActiveSlot(0);
+      setSChecked(false);
+    }
+  };
+
   const resetStar = () => {
-    setStarSeed((s) => s + 1);
+    if (node.kind === "boss") {
+      setStarSeed((s) => s + 1);
+    }
     setSIdx(0);
     setSSlots([null, null, null, null]);
     setSActiveSlot(0);
     setSChecked(false);
+    setSHistory({});
     setSScore(0);
     setSWrongIds([]);
     setSFinished(false);
@@ -393,29 +417,43 @@ export default function StrictStageModal({
         ? cur.order[starPos]
         : Math.max(0, (cur.answer || 1) - 1);
     const ok = pickedAtStar === correctStarChoiceIdx;
-    if (ok) {
-      setSScore((prev) => prev + 1);
-    } else {
-      setSWrongIds((prev) => (prev.includes(cur.id) ? prev : [...prev, cur.id]));
-    }
+    const nextHistory = {
+      ...sHistory,
+      [sIdx]: { slots: [...sSlots], checked: true, isCorrect: ok, itemId: cur.id },
+    };
+    setSHistory(nextHistory);
+    const checkedList = Object.values(nextHistory);
+    setSScore(checkedList.filter((h) => h.isCorrect).length);
+    setSWrongIds(
+      Array.from(new Set(checkedList.filter((h) => !h.isCorrect).map((h) => h.itemId)))
+    );
     onRecordAction?.(1);
   };
 
+  const finishStarPractice = () => {
+    const checkedList = Object.values(sHistory);
+    const finalScore = checkedList.filter((h) => h.isCorrect).length;
+    const finalWrongs = Array.from(
+      new Set(checkedList.filter((h) => !h.isCorrect).map((h) => h.itemId))
+    );
+    setSScore(finalScore);
+    setSWrongIds(finalWrongs);
+    setSFinished(true);
+    if (node.kind === "stage" && node.groupId != null) {
+      const pct = Math.round((finalScore / Math.max(1, starQuestions.length)) * 100);
+      onFinishStagePractice(level, node.groupId, pct, finalWrongs);
+    } else if (node.kind === "boss") {
+      setBossPhase("result");
+      onFinishBoss(level, node.weekNum, qScore, finalScore, qWrongIds, finalWrongs);
+    }
+  };
+
   const handleNextStar = () => {
+    // Find next unanswered question first if navigating sequentially, else go to sIdx + 1
     if (sIdx + 1 < starQuestions.length) {
-      setSIdx((i) => i + 1);
-      setSSlots([null, null, null, null]);
-      setSActiveSlot(0);
-      setSChecked(false);
+      goToStarQuestion(sIdx + 1);
     } else {
-      setSFinished(true);
-      if (node.kind === "stage" && node.groupId != null) {
-        const pct = Math.round((sScore / Math.max(1, starQuestions.length)) * 100);
-        onFinishStagePractice(level, node.groupId, pct, sWrongIds);
-      } else if (node.kind === "boss") {
-        setBossPhase("result");
-        onFinishBoss(level, node.weekNum, qScore, sScore, qWrongIds, sWrongIds);
-      }
+      finishStarPractice();
     }
   };
 
@@ -662,14 +700,21 @@ export default function StrictStageModal({
         : Math.max(0, (cur.answer || 1) - 1);
     const isCorrect = sChecked && sSlots[starPos] === correctStarChoiceIdx;
     const anyFilled = sSlots.some((x) => x !== null);
+    const checkedCount = Object.keys(sHistory).length;
+    const allAnswered = checkedCount >= starQuestions.length && starQuestions.length > 0;
 
     return (
       <div className="space-y-4">
-        <div className="flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400">
-          <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-slate-500 dark:text-slate-400">
+          <div className="flex items-center gap-2 flex-wrap">
             <span>
               Giải Sao ★ {sIdx + 1}/{starQuestions.length}
             </span>
+            {node.kind === "stage" && (
+              <span className="px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[10.5px] font-bold">
+                Đã làm {checkedCount}/{starQuestions.length}
+              </span>
+            )}
             {entry.isReview && (
               <span className="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300 text-[10.5px] font-extrabold">
                 🔄 Ôn câu sai cũ
@@ -684,9 +729,46 @@ export default function StrictStageModal({
         <div className="h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
           <div
             className="h-full bg-amber-500 transition-all"
-            style={{ width: `${((sIdx + (sChecked ? 1 : 0)) / starQuestions.length) * 100}%` }}
+            style={{ width: `${(checkedCount / Math.max(1, starQuestions.length)) * 100}%` }}
           />
         </div>
+
+        {/* Clickable question list so old questions never vanish & user can review any question in the group */}
+        {node.kind === "stage" && starQuestions.length > 1 && (
+          <div className="flex flex-wrap items-center gap-1.5">
+            {starQuestions.map((sq, idx) => {
+              const hist = sHistory[idx];
+              const isCur = idx === sIdx;
+              const pillCls = hist
+                ? hist.isCorrect
+                  ? "bg-emerald-100 text-emerald-800 border-emerald-400 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-700"
+                  : "bg-rose-100 text-rose-800 border-rose-400 dark:bg-rose-950/60 dark:text-rose-300 dark:border-rose-700"
+                : "bg-white dark:bg-[#0b1215] text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-amber-400";
+              return (
+                <button
+                  key={sq.item.id}
+                  type="button"
+                  onClick={() => goToStarQuestion(idx)}
+                  className={`min-w-[28px] h-7 px-1.5 rounded-lg border text-[11px] font-extrabold transition cursor-pointer ${pillCls} ${
+                    isCur ? "ring-2 ring-amber-500 scale-105" : ""
+                  }`}
+                  title={`Câu ${idx + 1}${hist ? (hist.isCorrect ? " (Đúng)" : " (Sai)") : ""}`}
+                >
+                  {idx + 1}
+                </button>
+              );
+            })}
+            {allAnswered && (
+              <button
+                type="button"
+                onClick={finishStarPractice}
+                className="ml-auto px-3 h-7 rounded-lg bg-[#004646] hover:bg-[#005f5f] text-white text-[11px] font-extrabold cursor-pointer"
+              >
+                Chấm điểm ★ →
+              </button>
+            )}
+          </div>
+        )}
 
         {/* Sentence with 4 independent slots & ★ */}
         <div className="rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-700 p-4 space-y-3">
@@ -848,10 +930,21 @@ export default function StrictStageModal({
                 {cur.explanation}
               </div>
             )}
-            <div className="pt-2 flex justify-end">
+            <div className="pt-2 flex items-center justify-between gap-2">
+              {node.kind === "stage" && sIdx > 0 ? (
+                <button
+                  type="button"
+                  onClick={() => goToStarQuestion(sIdx - 1)}
+                  className="px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer"
+                >
+                  ← Câu trước
+                </button>
+              ) : (
+                <span />
+              )}
               <button
                 type="button"
-                onClick={handleNextStar}
+                onClick={allAnswered && sIdx + 1 >= starQuestions.length ? finishStarPractice : handleNextStar}
                 className="px-4 py-2 rounded-xl bg-[#004646] hover:bg-[#005f5f] text-white text-xs font-extrabold cursor-pointer"
               >
                 {sIdx + 1 < starQuestions.length ? "Câu tiếp theo →" : "Xem kết quả →"}
