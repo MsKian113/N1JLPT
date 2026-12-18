@@ -770,20 +770,10 @@ export default function StrictStageModal({
           </div>
         )}
 
-        {/* Sentence with 4 independent slots & ★ */}
-        <div className="rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-700 p-4 space-y-3">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="text-[11px] font-extrabold text-amber-700 dark:text-amber-300">
-              Chạm bất kỳ ô nào (#1–#4 hoặc ★) rồi chọn mảnh ghép — ghép ô nào trước cũng được:
-            </div>
-            {!sChecked && sActiveSlot !== null && (
-              <span className="px-2 py-0.5 rounded-full bg-teal-100 dark:bg-teal-900/50 text-teal-800 dark:text-teal-200 text-[10.5px] font-extrabold whitespace-nowrap">
-                Đang chọn: {sActiveSlot === starPos ? "ô ★" : `ô #${sActiveSlot + 1}`}
-              </span>
-            )}
-          </div>
+        {/* Sentence with 4 independent slots & ★ on 1 clean row */}
+        <div className="rounded-xl bg-slate-50 dark:bg-slate-900/80 border border-slate-200 dark:border-slate-700 p-3.5 sm:p-4">
           <div className="text-base font-bold text-slate-900 dark:text-white leading-loose flex flex-wrap items-center gap-1.5">
-            {cur.prefix && <RubyText text={cur.prefix} />}
+            {cur.prefix && <RubyText text={cur.prefix} inline />}
             {[0, 1, 2, 3].map((slot) => {
               const pickedChoiceIdx = sSlots[slot];
               const isStarSlot = slot === starPos;
@@ -809,7 +799,7 @@ export default function StrictStageModal({
                       ? "Chạm để bỏ mảnh này và chọn lại"
                       : `Chạm để điền vào ${isStarSlot ? "ô ★" : `ô #${slot + 1}`}`
                   }
-                  className={`inline-flex items-center justify-center gap-1 min-w-[74px] px-2.5 py-1 rounded-lg border-2 text-sm font-extrabold transition cursor-pointer ${
+                  className={`inline-flex items-center justify-center gap-1 min-w-[54px] px-2 py-0.5 rounded-lg border-2 text-sm font-extrabold transition cursor-pointer ${
                     slotOk
                       ? "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-900 dark:text-emerald-200"
                       : slotBad
@@ -838,7 +828,7 @@ export default function StrictStageModal({
                 </button>
               );
             })}
-            {cur.suffix && <RubyText text={cur.suffix} />}
+            {cur.suffix && <RubyText text={cur.suffix} inline />}
           </div>
         </div>
 

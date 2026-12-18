@@ -13,6 +13,7 @@ interface RubyTextProps {
   disabled?: boolean;
   className?: string;
   highlightPattern?: string;
+  inline?: boolean;
 }
 
 const HIGHLIGHT_CLS =
@@ -72,6 +73,7 @@ export default function RubyText({
   disabled = false,
   className = "",
   highlightPattern,
+  inline = false,
 }: RubyTextProps) {
   const [selectedIdx, setSelectedIdx] = useState<number | null>(null);
   const dict = useKanjiDict();
@@ -105,7 +107,7 @@ export default function RubyText({
   let offset = 0;
 
   return (
-    <span className="inline-block w-full">
+    <span className={inline ? "inline" : "inline-block w-full"}>
       <span className={`${className} leading-relaxed`}>
         {tokens.map((tok, i) => {
           const tokStart = offset;

@@ -2203,11 +2203,7 @@ export default function N1MasterApp() {
                               </div>
                             </div>
 
-                            <div className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">
-                              Chạm bất kỳ ô nào (#1–#4 hoặc ★) rồi chọn mảnh ghép — có thể ghép ô #2–#3 hoặc #4 trước tùy ý:
-                            </div>
-
-                            <div className="font-jp text-lg sm:text-xl leading-loose flex flex-wrap items-center gap-2">
+                            <div className="font-jp text-base sm:text-lg leading-loose flex flex-wrap items-center gap-1.5">
                               <span>{currentStar.prefix}</span>
                               {[0, 1, 2, 3].map((slotIdx) => {
                                 const isStarSlot = slotIdx === currentStar.star - 1;
@@ -2240,7 +2236,7 @@ export default function N1MasterApp() {
                                         setStarActiveSlot(slotIdx);
                                       }
                                     }}
-                                    className={`inline-flex items-center justify-center gap-1 min-w-[84px] px-3 py-1.5 rounded-xl border-2 text-sm font-bold transition cursor-pointer ${
+                                    className={`inline-flex items-center justify-center gap-1 min-w-[56px] px-2 py-1 rounded-xl border-2 text-sm font-bold transition cursor-pointer ${
                                       slotOk
                                         ? "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-900 dark:text-emerald-200"
                                         : slotBad

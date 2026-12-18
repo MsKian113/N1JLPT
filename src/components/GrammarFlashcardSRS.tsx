@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useMemo, useState } from "react";
-import { BookOpen, ChevronDown, ExternalLink, Layers, Lightbulb, Pencil, RotateCcw, Shuffle } from "lucide-react";
+import { BookOpen, ChevronDown, ChevronLeft, ChevronRight, ExternalLink, Layers, Lightbulb, Pencil, RotateCcw, Shuffle } from "lucide-react";
 import type { GrammarPoint } from "@/lib/types";
 import {
   formatDurationVi,
@@ -176,6 +176,20 @@ export default function GrammarFlashcardSRS({
     }),
     [currentSrsState]
   );
+
+  const handlePrevCard = () => {
+    if (queue.length <= 1) return;
+    setQueue((prev) => [prev[prev.length - 1], ...prev.slice(0, -1)]);
+    setRevealed(false);
+    setShowHint(false);
+  };
+
+  const handleNextCard = () => {
+    if (queue.length <= 1) return;
+    setQueue((prev) => [...prev.slice(1), prev[0]]);
+    setRevealed(false);
+    setShowHint(false);
+  };
 
   const handleRate = (rating: SrsRating) => {
     if (!currentCard || !revealed) return;
@@ -741,6 +755,33 @@ export default function GrammarFlashcardSRS({
                 </div>
               )}
             </section>
+          </div>
+
+          {/* Prev / Flip / Next navigation bar so user can browse freely between flashcards */}
+          <div className="flex items-center justify-between gap-2">
+            <button
+              type="button"
+              onClick={handlePrevCard}
+              disabled={queue.length <= 1}
+              className="inline-flex items-center gap-1 px-3.5 py-2 rounded-xl border border-[#e2e8f0] dark:border-slate-700 bg-white dark:bg-[#1e293b] text-xs font-bold text-slate-700 dark:text-slate-200 hover:border-[#0f766e] hover:text-[#0f766e] disabled:opacity-40 cursor-pointer transition shadow-xs"
+            >
+              <ChevronLeft className="w-4 h-4" /> Thẻ trước
+            </button>
+            <button
+              type="button"
+              onClick={() => setRevealed((r) => !r)}
+              className="px-3.5 py-2 rounded-xl border border-[#e2e8f0] dark:border-slate-700 bg-[#f8fafc] dark:bg-slate-800/70 text-xs font-bold text-[#0f766e] dark:text-teal-300 hover:bg-teal-50 dark:hover:bg-teal-950/40 cursor-pointer transition"
+            >
+              {revealed ? "Úp thẻ" : "Lật thẻ"}
+            </button>
+            <button
+              type="button"
+              onClick={handleNextCard}
+              disabled={queue.length <= 1}
+              className="inline-flex items-center gap-1 px-3.5 py-2 rounded-xl border border-[#e2e8f0] dark:border-slate-700 bg-white dark:bg-[#1e293b] text-xs font-bold text-slate-700 dark:text-slate-200 hover:border-[#0f766e] hover:text-[#0f766e] disabled:opacity-40 cursor-pointer transition shadow-xs"
+            >
+              Thẻ tiếp <ChevronRight className="w-4 h-4" />
+            </button>
           </div>
 
           {/* 4 Dynamic Anki SRS Rating Buttons (chỉ hiện sau khi lật thẻ để tránh bấm nhầm) */}
