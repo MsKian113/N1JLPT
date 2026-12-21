@@ -59,9 +59,19 @@ function addVariants(set: Set<string>, s: string) {
   }
 }
 
+export function splitPatternLines(pattern: string): string[] {
+  if (!pattern) return [];
+  const rawLines = pattern
+    .split(/\n+/)
+    .flatMap((line) => line.split(/\s*／\s*/))
+    .map((s) => s.trim())
+    .filter(Boolean);
+  return rawLines.length > 0 ? rawLines : [pattern];
+}
+
 export function extractGrammarCandidates(pattern: string): string[] {
   const alts: string[] = [];
-  for (const rawPart of pattern.split(/[／/]/)) {
+  for (const rawPart of pattern.split(/[／/\n]/)) {
     const part = rawPart.trim();
     if (!part) continue;
 

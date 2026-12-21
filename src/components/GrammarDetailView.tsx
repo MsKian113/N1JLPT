@@ -15,6 +15,7 @@ import {
 import type { GrammarPoint, GrammarQuizItem } from "@/lib/types";
 import { findCrossLevelRelatedGrammar, findGrammar2hongoSource } from "@/lib/related-grammar";
 import { findCooccurringAdverbs } from "@/lib/grammar-adverbs";
+import { splitPatternLines } from "@/lib/highlight-grammar";
 import RubyText from "./RubyText";
 
 interface Props {
@@ -100,8 +101,10 @@ export default function GrammarDetailView({
                 {grammar.level || "N1"} · Nhóm {grammar.group_id} — Quay lại danh sách
               </button>
 
-              <h2 className="font-jp text-3xl sm:text-5xl font-bold tracking-tight text-white leading-snug">
-                {grammar.pattern}
+              <h2 className="font-jp text-3xl sm:text-5xl font-bold tracking-tight text-white leading-snug space-y-1">
+                {splitPatternLines(grammar.pattern).map((line, i) => (
+                  <div key={i}>{line}</div>
+                ))}
               </h2>
 
               <p className="text-sm sm:text-base text-white/90 font-medium">

@@ -31,20 +31,13 @@ import {
   buildWorldNodes,
   isWorldUnlocked,
   type JlptLevel,
+  type RoadmapConfig,
   type StrictGameState,
   type WorldMapNode,
 } from "@/lib/strict-mode";
 import StrictStageModal from "./StrictStageModal";
 
 const STORAGE_KEY = "jlpt_study_roadmap_v1";
-
-interface RoadmapConfig {
-  startDate: string;
-  weeksN3: number;
-  weeksN2: number;
-  weeksN1: number;
-  restSunday: boolean;
-}
 
 const DEFAULT_CONFIG: RoadmapConfig = {
   startDate: getLocalDateKey(),
@@ -69,6 +62,7 @@ interface Props {
   srsMap: Record<number, SrsCardState>;
   masteredGrammar: Set<number>;
   strictState: StrictGameState;
+  stateReady?: boolean;
   streak: number;
   todayCount: number;
   dailyTarget: number;
@@ -100,6 +94,7 @@ interface Props {
     wrongStarIds: number[]
   ) => void;
   onClearBossReview: (level: JlptLevel, weekNum: number) => void;
+  onSaveRoadmapConfig?: (cfg: RoadmapConfig) => void;
   onRecordAction?: (count?: number) => void;
 }
 
@@ -486,6 +481,7 @@ export default function MarioWorldMapCard({
   mimikaraDrills = [],
   srsMap,
   strictState,
+  stateReady = false,
   streak,
   todayCount,
   dailyTarget,
@@ -498,35 +494,109 @@ export default function MarioWorldMapCard({
   onClearStageReview,
   onFinishBoss,
   onClearBossReview,
+  onSaveRoadmapConfig,
   onRecordAction,
 }: Props) {
-  const [config, setConfig] = useState<RoadmapConfig>(DEFAULT_CONFIG);
-  const [draft, setDraft] = useState<RoadmapConfig>(DEFAULT_CONFIG);
+  const [config, setConfig] = useState<RoadmapConfig>(() => {
+    if (typeof window !== "undefined") {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw) as Partial<RoadmapConfig>;
+          if (parsed.startDate) {
+            return {
+              startDate: parsed.startDate,
+              weeksN3: Math.max(1, Math.min(12, Number(parsed.weeksN3) || 2)),
+              weeksN2: Math.max(1, Math.min(16, Number(parsed.weeksN2) || 3)),
+              weeksN1: Math.max(1, Math.min(20, Number(parsed.weeksN1) || 5)),
+              restSunday: parsed.restSunday ?? true,
+              updatedAt: parsed.updatedAt,
+            };
+          }
+        }
+      } catch {
+        // ignore
+      }
+    }
+    return DEFAULT_CONFIG;
+  });
+  const [draft, setDraft] = useState<RoadmapConfig>(config);
   const [editing, setEditing] = useState(false);
   const [activeLv, setActiveLv] = useState<JlptLevel>("N3");
   const [selectedNodeId, setSelectedNodeId] = useState<string | null>(null);
   const [playingNodeId, setPlayingNodeId] = useState<string | null>(null);
   const [showCalendar, setShowCalendar] = useState(false);
 
+  // Sync roadmap config from Neon DB (strictState.roadmapConfig) or lock original startDate once hydrated
   useEffect(() => {
+    const sanitize = (p: Partial<RoadmapConfig>, fallbackStart: string): RoadmapConfig => ({
+      startDate: p.startDate || fallbackStart,
+      weeksN3: Math.max(1, Math.min(12, Number(p.weeksN3) || 2)),
+      weeksN2: Math.max(1, Math.min(16, Number(p.weeksN2) || 3)),
+      weeksN1: Math.max(1, Math.min(20, Number(p.weeksN1) || 5)),
+      restSunday: p.restSunday ?? true,
+      updatedAt: p.updatedAt,
+    });
+
+    const remoteCfg = strictState.roadmapConfig;
+    let localCfg: Partial<RoadmapConfig> | null = null;
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw) as Partial<RoadmapConfig>;
-        const merged: RoadmapConfig = {
-          startDate: parsed.startDate || getLocalDateKey(),
-          weeksN3: Math.max(1, Math.min(12, Number(parsed.weeksN3) || 2)),
-          weeksN2: Math.max(1, Math.min(16, Number(parsed.weeksN2) || 3)),
-          weeksN1: Math.max(1, Math.min(20, Number(parsed.weeksN1) || 5)),
-          restSunday: parsed.restSunday ?? true,
-        };
-        setConfig(merged);
-        setDraft(merged);
-      }
+      if (raw) localCfg = JSON.parse(raw) as Partial<RoadmapConfig>;
     } catch {
-      // ignore
+      localCfg = null;
     }
-  }, []);
+
+    if (remoteCfg?.startDate) {
+      const clean = sanitize(remoteCfg, remoteCfg.startDate);
+      setConfig(clean);
+      if (!editing) setDraft(clean);
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(clean));
+      } catch {
+        // ignore
+      }
+      return;
+    }
+
+    if (localCfg?.startDate) {
+      const clean = sanitize(localCfg, localCfg.startDate);
+      setConfig(clean);
+      if (!editing) setDraft(clean);
+      if (stateReady && onSaveRoadmapConfig) {
+        onSaveRoadmapConfig(clean);
+      }
+      return;
+    }
+
+    // Never saved yet: infer the original start date from the earliest cleared stage (or today) and lock it!
+    if (stateReady) {
+      let earliestKey = getLocalDateKey();
+      Object.values(strictState.stages || {}).forEach((st) => {
+        if (st.clearedAt) {
+          const d = new Date(st.clearedAt);
+          if (!Number.isNaN(d.getTime())) {
+            const k = getLocalDateKey(d);
+            if (k < earliestKey) earliestKey = k;
+          }
+        }
+      });
+      const locked: RoadmapConfig = {
+        ...DEFAULT_CONFIG,
+        startDate: earliestKey,
+        updatedAt: Date.now(),
+      };
+      setConfig(locked);
+      if (!editing) setDraft(locked);
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(locked));
+      } catch {
+        // ignore
+      }
+      onSaveRoadmapConfig?.(locked);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [strictState.roadmapConfig, stateReady]);
 
   const saveConfig = () => {
     const clean: RoadmapConfig = {
@@ -535,6 +605,7 @@ export default function MarioWorldMapCard({
       weeksN2: Math.max(1, Math.min(16, Number(draft.weeksN2) || 3)),
       weeksN1: Math.max(1, Math.min(20, Number(draft.weeksN1) || 5)),
       restSunday: Boolean(draft.restSunday),
+      updatedAt: Date.now(),
     };
     setConfig(clean);
     setDraft(clean);
@@ -543,11 +614,16 @@ export default function MarioWorldMapCard({
     } catch {
       // ignore
     }
+    onSaveRoadmapConfig?.(clean);
     setEditing(false);
   };
 
   const resetConfig = () => {
-    const fresh: RoadmapConfig = { ...DEFAULT_CONFIG, startDate: getLocalDateKey() };
+    const fresh: RoadmapConfig = {
+      ...DEFAULT_CONFIG,
+      startDate: getLocalDateKey(),
+      updatedAt: Date.now(),
+    };
     setConfig(fresh);
     setDraft(fresh);
     try {
@@ -555,6 +631,7 @@ export default function MarioWorldMapCard({
     } catch {
       // ignore
     }
+    onSaveRoadmapConfig?.(fresh);
     setEditing(false);
   };
 

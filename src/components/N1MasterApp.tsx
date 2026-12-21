@@ -57,6 +57,7 @@ import {
   recordWrongInBank,
   stageKey,
   type JlptLevel,
+  type RoadmapConfig,
   type StrictGameState,
 } from "@/lib/strict-mode";
 import AiTranslateButton from "./AiTranslateButton";
@@ -430,6 +431,13 @@ export default function N1MasterApp() {
         },
       };
     });
+  };
+
+  const handleSaveRoadmapConfig = (cfg: RoadmapConfig) => {
+    updateStrictState((prev) => ({
+      ...prev,
+      roadmapConfig: cfg,
+    }));
   };
 
   const handleStrictFinishQuiz = (
@@ -1506,6 +1514,7 @@ export default function N1MasterApp() {
             onClearStageReview={handleStrictClearStageReview}
             onFinishBoss={handleStrictFinishBoss}
             onClearBossReview={handleStrictClearBossReview}
+            onSaveRoadmapConfig={handleSaveRoadmapConfig}
             onRecordAction={(cnt = 1) => {
               for (let i = 0; i < cnt; i++) recordStudyActivity();
             }}

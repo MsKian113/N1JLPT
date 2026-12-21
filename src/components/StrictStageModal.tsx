@@ -279,7 +279,6 @@ export default function StrictStageModal({
     if (!cur) return null;
     const saved = savedQuizStatus[cur.id];
     if (saved) return saved;
-    if (cur.isReview) return "wrong";
     return null;
   };
 
@@ -384,7 +383,6 @@ export default function StrictStageModal({
     if (!entry) return null;
     const saved = savedStarStatus[entry.item.id];
     if (saved) return saved;
-    if (entry.isReview) return "wrong";
     return null;
   };
 
@@ -446,31 +444,72 @@ export default function StrictStageModal({
   };
 
   // ==================== HANDLERS ====================
+  const computeEffectiveQuizSummary = (
+    histMap: Record<number, { selected: number; isCorrect: boolean; grammarId: number }>,
+    statusMap: Record<string, "correct" | "wrong">
+  ) => {
+    if (node.kind !== "stage") {
+      const answeredList = Object.values(histMap);
+      return {
+        correctCount: answeredList.filter((h) => h.isCorrect).length,
+        answeredCount: answeredList.length,
+        wrongIds: Array.from(
+          new Set(answeredList.filter((h) => !h.isCorrect).map((h) => h.grammarId))
+        ),
+      };
+    }
+    let correctCount = 0;
+    let answeredCount = 0;
+    const wrongSet = new Set<number>();
+    quizQuestions.forEach((qq, idx) => {
+      const h = histMap[idx];
+      const st = h ? (h.isCorrect ? "correct" : "wrong") : statusMap[qq.id] || null;
+      if (st) {
+        answeredCount += 1;
+        if (st === "correct") correctCount += 1;
+        else wrongSet.add(qq.grammarId);
+      }
+    });
+    return {
+      correctCount,
+      answeredCount,
+      wrongIds: Array.from(wrongSet),
+    };
+  };
+
   const handleSelectMcq = (choiceIdx: number) => {
     if (qSelected !== null) return;
     const cur = quizQuestions[qIdx];
     if (!cur) return;
     setQSelected(choiceIdx);
     const ok = choiceIdx === cur.correctIndex;
+    const nextStatusMap: Record<string, "correct" | "wrong"> = {
+      ...savedQuizStatus,
+      [cur.id]: ok ? "correct" : "wrong",
+    };
     persistQuizStatus(cur.id, ok ? "correct" : "wrong");
     const nextHistory = {
       ...qHistory,
       [qIdx]: { selected: choiceIdx, isCorrect: ok, grammarId: cur.grammarId },
     };
     setQHistory(nextHistory);
-    const answeredList = Object.values(nextHistory);
-    setQScore(answeredList.filter((h) => h.isCorrect).length);
-    setQWrongIds(
-      Array.from(new Set(answeredList.filter((h) => !h.isCorrect).map((h) => h.grammarId)))
-    );
+    const { correctCount, wrongIds } = computeEffectiveQuizSummary(nextHistory, nextStatusMap);
+    setQScore(correctCount);
+    setQWrongIds(wrongIds);
+    // Auto-save immediately as soon as stage Quiz reaches passing threshold (>= 80%) so switching tabs never loses progress
+    if (node.kind === "stage" && node.groupId != null) {
+      const pct = Math.round((correctCount / Math.max(1, quizQuestions.length)) * 100);
+      if (pct >= STRICT_PASS_STAGE_PCT) {
+        onFinishStageQuiz(level, node.groupId, pct, wrongIds);
+      }
+    }
     onRecordAction?.(1);
   };
 
   const finishQuizPractice = () => {
-    const answeredList = Object.values(qHistory);
-    const finalScore = answeredList.filter((h) => h.isCorrect).length;
-    const finalWrongs = Array.from(
-      new Set(answeredList.filter((h) => !h.isCorrect).map((h) => h.grammarId))
+    const { correctCount: finalScore, wrongIds: finalWrongs } = computeEffectiveQuizSummary(
+      qHistory,
+      savedQuizStatus
     );
     setQScore(finalScore);
     setQWrongIds(finalWrongs);
@@ -540,6 +579,39 @@ export default function StrictStageModal({
     setSActiveSlot(findNextEmptySlot(next, target));
   };
 
+  const computeEffectiveStarSummary = (
+    histMap: Record<number, { slots: (number | null)[]; checked: boolean; isCorrect: boolean; itemId: number }>,
+    statusMap: Record<number, "correct" | "wrong">
+  ) => {
+    if (node.kind !== "stage") {
+      const checkedList = Object.values(histMap);
+      return {
+        correctCount: checkedList.filter((h) => h.isCorrect).length,
+        answeredCount: checkedList.length,
+        wrongIds: Array.from(
+          new Set(checkedList.filter((h) => !h.isCorrect).map((h) => h.itemId))
+        ),
+      };
+    }
+    let correctCount = 0;
+    let answeredCount = 0;
+    const wrongSet = new Set<number>();
+    starQuestions.forEach((sq, idx) => {
+      const h = histMap[idx];
+      const st = h ? (h.isCorrect ? "correct" : "wrong") : statusMap[sq.item.id] || null;
+      if (st) {
+        answeredCount += 1;
+        if (st === "correct") correctCount += 1;
+        else wrongSet.add(sq.item.id);
+      }
+    });
+    return {
+      correctCount,
+      answeredCount,
+      wrongIds: Array.from(wrongSet),
+    };
+  };
+
   const handleCheckStar = () => {
     const cur = starQuestions[sIdx]?.item;
     if (!cur || sChecked) return;
@@ -553,25 +625,33 @@ export default function StrictStageModal({
         ? cur.order[starPos]
         : Math.max(0, (cur.answer || 1) - 1);
     const ok = pickedAtStar === correctStarChoiceIdx;
+    const nextStatusMap: Record<number, "correct" | "wrong"> = {
+      ...savedStarStatus,
+      [cur.id]: ok ? "correct" : "wrong",
+    };
     persistStarStatus(cur.id, ok ? "correct" : "wrong");
     const nextHistory = {
       ...sHistory,
       [sIdx]: { slots: [...sSlots], checked: true, isCorrect: ok, itemId: cur.id },
     };
     setSHistory(nextHistory);
-    const checkedList = Object.values(nextHistory);
-    setSScore(checkedList.filter((h) => h.isCorrect).length);
-    setSWrongIds(
-      Array.from(new Set(checkedList.filter((h) => !h.isCorrect).map((h) => h.itemId)))
-    );
+    const { correctCount, wrongIds } = computeEffectiveStarSummary(nextHistory, nextStatusMap);
+    setSScore(correctCount);
+    setSWrongIds(wrongIds);
+    // Auto-save immediately as soon as stage Star ★ reaches passing threshold (>= 80%)
+    if (node.kind === "stage" && node.groupId != null) {
+      const pct = Math.round((correctCount / Math.max(1, starQuestions.length)) * 100);
+      if (pct >= STRICT_PASS_STAGE_PCT) {
+        onFinishStagePractice(level, node.groupId, pct, wrongIds);
+      }
+    }
     onRecordAction?.(1);
   };
 
   const finishStarPractice = () => {
-    const checkedList = Object.values(sHistory);
-    const finalScore = checkedList.filter((h) => h.isCorrect).length;
-    const finalWrongs = Array.from(
-      new Set(checkedList.filter((h) => !h.isCorrect).map((h) => h.itemId))
+    const { correctCount: finalScore, wrongIds: finalWrongs } = computeEffectiveStarSummary(
+      sHistory,
+      savedStarStatus
     );
     setSScore(finalScore);
     setSWrongIds(finalWrongs);
@@ -629,7 +709,7 @@ export default function StrictStageModal({
     }
     const answered = qSelected !== null;
     const isCorrect = qSelected === cur.correctIndex;
-    const answeredCount = Object.keys(qHistory).length;
+    const answeredCount = computeEffectiveQuizSummary(qHistory, savedQuizStatus).answeredCount;
     const allAnswered = answeredCount >= quizQuestions.length && quizQuestions.length > 0;
 
     const wrongPillCount = quizQuestions.reduce(
@@ -901,7 +981,7 @@ export default function StrictStageModal({
         : Math.max(0, (cur.answer || 1) - 1);
     const isCorrect = sChecked && sSlots[starPos] === correctStarChoiceIdx;
     const anyFilled = sSlots.some((x) => x !== null);
-    const checkedCount = Object.keys(sHistory).length;
+    const checkedCount = computeEffectiveStarSummary(sHistory, savedStarStatus).answeredCount;
     const allAnswered = checkedCount >= starQuestions.length && starQuestions.length > 0;
 
     const wrongPillCount = starQuestions.reduce(
@@ -1323,7 +1403,7 @@ export default function StrictStageModal({
               disabled={!stageProg.lessonCompleted}
               onClick={() => {
                 setStageTab("quiz");
-                resetQuiz();
+                if (qFinished) resetQuiz();
               }}
               className={`px-2 py-2 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1 border transition whitespace-nowrap ${
                 !stageProg.lessonCompleted
@@ -1348,7 +1428,7 @@ export default function StrictStageModal({
               disabled={!stageProg.lessonCompleted}
               onClick={() => {
                 setStageTab("practice");
-                resetStar();
+                if (sFinished) resetStar();
               }}
               className={`px-2 py-2 rounded-xl text-xs font-extrabold flex items-center justify-center gap-1 border transition whitespace-nowrap ${
                 !stageProg.lessonCompleted

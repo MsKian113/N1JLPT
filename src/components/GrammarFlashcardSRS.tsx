@@ -12,6 +12,7 @@ import {
 } from "@/lib/srs";
 import { findCrossLevelRelatedGrammar, findGrammar2hongoSource } from "@/lib/related-grammar";
 import { findCooccurringAdverbs } from "@/lib/grammar-adverbs";
+import { splitPatternLines } from "@/lib/highlight-grammar";
 import RubyText from "./RubyText";
 
 export type { SrsCardState };
@@ -513,11 +514,13 @@ export default function GrammarFlashcardSRS({
                 }
               >
                 <div
-                  className={`font-jp font-extrabold text-[#0f766e] dark:text-teal-300 tracking-wide transition-all ${
+                  className={`font-jp font-extrabold text-[#0f766e] dark:text-teal-300 tracking-wide leading-tight space-y-1 transition-all ${
                     revealed ? "text-2xl sm:text-3xl" : "text-3xl sm:text-5xl"
                   }`}
                 >
-                  {currentCard.pattern}
+                  {splitPatternLines(currentCard.pattern).map((line, i) => (
+                    <div key={i}>{line}</div>
+                  ))}
                 </div>
 
                 {!revealed && firstExample && (() => {

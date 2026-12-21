@@ -49,11 +49,21 @@ export interface StrictWrongItem {
   nextReviewAt: number; // epoch ms
 }
 
+export interface RoadmapConfig {
+  startDate: string; // YYYY-MM-DD
+  weeksN3: number;
+  weeksN2: number;
+  weeksN1: number;
+  restSunday: boolean;
+  updatedAt?: number;
+}
+
 export interface StrictGameState {
   version: number;
   stages: Record<string, StageProgress>; // key: "N3:1"
   bosses: Record<string, BossProgress>; // key: "N3:W1"
   wrongBank: Record<string, StrictWrongItem>;
+  roadmapConfig?: RoadmapConfig;
 }
 
 export const STRICT_PASS_STAGE_PCT = 80;
@@ -213,6 +223,24 @@ export function mergeStrictStates(
     else if (a && b) {
       base.wrongBank[k] =
         a.nextReviewAt >= b.nextReviewAt ? a : b;
+    }
+  }
+
+  const lCfg = l.roadmapConfig;
+  const rCfg = r.roadmapConfig;
+  if (lCfg && !rCfg) {
+    base.roadmapConfig = lCfg;
+  } else if (!lCfg && rCfg) {
+    base.roadmapConfig = rCfg;
+  } else if (lCfg && rCfg) {
+    const lTs = lCfg.updatedAt || 0;
+    const rTs = rCfg.updatedAt || 0;
+    if (lTs > 0 || rTs > 0) {
+      base.roadmapConfig = lTs >= rTs ? lCfg : rCfg;
+    } else {
+      // If neither has explicit updatedAt, preserve the earlier startDate so a newly opened device doesn't reset it
+      base.roadmapConfig =
+        lCfg.startDate && rCfg.startDate && lCfg.startDate <= rCfg.startDate ? lCfg : rCfg;
     }
   }
 
@@ -421,7 +449,7 @@ export function cleanPatternCore(pattern: string): string {
   return pattern
     .replace(/[～〜~]/g, "")
     .replace(/（.*?）|\(.*?\)/g, "")
-    .split(/[／/・、]/)[0]
+    .split(/[／/・、\n]/)[0]
     .trim();
 }
 
@@ -444,7 +472,7 @@ const KANJI_KANA_ALIASES: [string, string][] = [
 
 /** Extract ALL valid Japanese stems from multi-variant patterns like "～とおりだ／～とおり(に)／～どおり(に)" */
 export function extractPatternStems(pattern: string): string[] {
-  const rawParts = (pattern || "").split(/[／/]+/);
+  const rawParts = (pattern || "").split(/[／/\n]+/);
   const stems = new Set<string>();
 
   for (const part of rawParts) {
@@ -567,6 +595,7 @@ function makeGrammarQuestion(
   isReview: boolean,
   idx: number
 ): StrictGrammarQuestion {
+  void idx;
   const distractors = shuffle(
     allPool.filter((x) => x.id !== g.id && x.pattern !== g.pattern)
   ).slice(0, 3);
@@ -595,7 +624,7 @@ function makeGrammarQuestion(
       ...distractors.map((d) => ({ label: d.pattern, ok: false })),
     ]);
     return {
-      id: `gq-${g.id}-${idx}`,
+      id: `gq-${g.id}`,
       grammarId: g.id,
       isReview,
       promptType: "cloze",
@@ -617,7 +646,7 @@ function makeGrammarQuestion(
   ]);
   const ex0 = g.examples?.[0];
   return {
-    id: `gq-${g.id}-${idx}`,
+    id: `gq-${g.id}`,
     grammarId: g.id,
     isReview,
     promptType: "meaning",

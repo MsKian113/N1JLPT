@@ -115,22 +115,24 @@ export default function GrammarEditModal({
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             <label className="block space-y-1">
               <span className="text-xs font-bold text-[#004646] dark:text-[#27c4b5]">
-                Mẫu ngữ pháp
+                Mẫu ngữ pháp (tự xuống dòng theo ／ hoặc Enter)
               </span>
-              <input
+              <textarea
+                rows={2}
                 value={pattern}
                 onChange={(e) => setPattern(e.target.value)}
-                className="w-full px-3 py-2 rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-700 font-jp font-bold"
+                className="w-full px-3 py-2 rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-700 font-jp font-bold leading-snug"
               />
             </label>
             <label className="block space-y-1">
               <span className="text-xs font-bold text-[#004646] dark:text-[#27c4b5]">
                 Nghĩa tiếng Việt
               </span>
-              <input
+              <textarea
+                rows={2}
                 value={meaning}
                 onChange={(e) => setMeaning(e.target.value)}
-                className="w-full px-3 py-2 rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-700 font-semibold"
+                className="w-full px-3 py-2 rounded-xl bg-[#f8fbfa] dark:bg-[#0b1215] border border-[#d9e3e4] dark:border-slate-700 font-semibold leading-snug"
               />
             </label>
           </div>

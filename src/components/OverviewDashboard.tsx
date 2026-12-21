@@ -24,7 +24,7 @@ import type {
   StarQuestionItem,
 } from "@/lib/types";
 import { getLocalDateKey, type SrsCardState, type SrsRating } from "@/lib/srs";
-import type { JlptLevel, StrictGameState } from "@/lib/strict-mode";
+import type { JlptLevel, RoadmapConfig, StrictGameState } from "@/lib/strict-mode";
 import MarioWorldMapCard from "./MarioWorldMapCard";
 
 export const ACTIONS_PER_WATER = 20;
@@ -95,6 +95,7 @@ interface Props {
     wrongStarIds: number[]
   ) => void;
   onClearBossReview: (level: JlptLevel, weekNum: number) => void;
+  onSaveRoadmapConfig?: (cfg: RoadmapConfig) => void;
   onRecordAction?: (count?: number) => void;
   focusActive: boolean;
   onStartFocus: (minutes: number) => void;
@@ -512,6 +513,7 @@ export default function OverviewDashboard({
   onClearStageReview,
   onFinishBoss,
   onClearBossReview,
+  onSaveRoadmapConfig,
   onRecordAction,
   focusActive,
   onStartFocus,
@@ -673,6 +675,7 @@ export default function OverviewDashboard({
         srsMap={srsMap}
         masteredGrammar={masteredGrammar}
         strictState={strictState}
+        stateReady={activityReady}
         streak={streak}
         todayCount={activity.todayCount}
         dailyTarget={ACTIONS_PER_WATER}
@@ -690,6 +693,7 @@ export default function OverviewDashboard({
         onClearStageReview={onClearStageReview}
         onFinishBoss={onFinishBoss}
         onClearBossReview={onClearBossReview}
+        onSaveRoadmapConfig={onSaveRoadmapConfig}
         onRecordAction={onRecordAction}
       />
 
