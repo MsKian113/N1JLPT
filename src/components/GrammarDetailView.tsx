@@ -101,11 +101,39 @@ export default function GrammarDetailView({
                 {grammar.level || "N1"} · Nhóm {grammar.group_id} — Quay lại danh sách
               </button>
 
-              <h2 className="font-jp text-3xl sm:text-5xl font-bold tracking-tight text-white leading-snug space-y-1">
-                {splitPatternLines(grammar.pattern).map((line, i) => (
-                  <div key={i}>{line}</div>
-                ))}
-              </h2>
+              {(() => {
+                const pLines = splitPatternLines(grammar.pattern);
+                if (pLines.length >= 3) {
+                  return (
+                    <div className="space-y-2">
+                      <h2 className="font-jp text-2xl sm:text-4xl font-bold tracking-tight text-white leading-snug">
+                        {pLines[0]}
+                      </h2>
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        {pLines.slice(1).map((variant, i) => (
+                          <span
+                            key={i}
+                            className="px-2.5 py-0.5 rounded-lg bg-white/15 border border-white/20 font-jp font-bold text-sm sm:text-base text-white/95"
+                          >
+                            {variant}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  );
+                }
+                return (
+                  <h2
+                    className={`font-jp font-bold tracking-tight text-white leading-snug space-y-1 ${
+                      pLines.length === 2 ? "text-2xl sm:text-4xl" : "text-3xl sm:text-5xl"
+                    }`}
+                  >
+                    {pLines.map((line, i) => (
+                      <div key={i}>{line}</div>
+                    ))}
+                  </h2>
+                );
+              })()}
 
               <p className="text-sm sm:text-base text-white/90 font-medium">
                 {grammar.meaning}

@@ -515,15 +515,47 @@ export default function GrammarFlashcardSRS({
                     : "flex-1 flex flex-col items-center justify-center px-4 sm:px-7 py-6 sm:py-8 text-center cursor-pointer select-none"
                 }
               >
-                <div
-                  className={`font-jp font-extrabold text-[#0f766e] dark:text-teal-300 tracking-wide leading-tight space-y-1 transition-all ${
-                    revealed ? "text-2xl sm:text-3xl" : "text-3xl sm:text-5xl"
-                  }`}
-                >
-                  {splitPatternLines(currentCard.pattern).map((line, i) => (
-                    <div key={i}>{line}</div>
-                  ))}
-                </div>
+                {(() => {
+                  const pLines = splitPatternLines(currentCard.pattern);
+                  if (pLines.length >= 3) {
+                    return (
+                      <div className="space-y-2 transition-all">
+                        <div
+                          className={`font-jp font-extrabold text-[#0f766e] dark:text-teal-300 tracking-wide leading-tight ${
+                            revealed ? "text-xl sm:text-3xl" : "text-2xl sm:text-4xl"
+                          }`}
+                        >
+                          {pLines[0]}
+                        </div>
+                        <div className="flex flex-wrap items-center justify-center gap-1.5 max-w-[560px] mx-auto">
+                          {pLines.slice(1).map((variant, i) => (
+                            <span
+                              key={i}
+                              className="px-2.5 py-0.5 rounded-lg bg-[#f0fdfa] dark:bg-teal-950/60 border border-[#ccfbf1] dark:border-teal-800/70 font-jp font-bold text-sm sm:text-base text-[#0f766e] dark:text-teal-300"
+                            >
+                              {variant}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
+                    );
+                  }
+                  return (
+                    <div
+                      className={`font-jp font-extrabold text-[#0f766e] dark:text-teal-300 tracking-wide leading-tight space-y-1 transition-all ${
+                        revealed
+                          ? "text-xl sm:text-3xl"
+                          : pLines.length === 2
+                          ? "text-2xl sm:text-4xl"
+                          : "text-3xl sm:text-5xl"
+                      }`}
+                    >
+                      {pLines.map((line, i) => (
+                        <div key={i}>{line}</div>
+                      ))}
+                    </div>
+                  );
+                })()}
 
                 {!revealed && firstExample && (() => {
                   const hasTwoMeanings =
