@@ -51,6 +51,7 @@ export default function GrammarFlashcardSRS({
   const [cardPos, setCardPos] = useState(0);
   const [revealed, setRevealed] = useState(false);
   const [showHint, setShowHint] = useState(false);
+  const [showRelated, setShowRelated] = useState(false);
   const [expandedRelId, setExpandedRelId] = useState<number | null>(null);
   const [sessionDone, setSessionDone] = useState(0);
   const [sessionLearning, setSessionLearning] = useState<Set<number>>(new Set());
@@ -128,6 +129,7 @@ export default function GrammarFlashcardSRS({
 
   useEffect(() => {
     setExpandedRelId(null);
+    setShowRelated(false);
   }, [currentCard?.id]);
 
   const stats = useMemo(() => {
@@ -663,36 +665,59 @@ export default function GrammarFlashcardSRS({
                     </div>
                   )}
 
-                  {/* Tier 4: Học gộp mẫu cùng nghĩa từ file JSON đã cung cấp (N1 → N5) */}
+                  {/* Tier 4: Mẫu cùng nghĩa (N1 → N5) — gom gọn 1 hàng, click để mở */}
                   {(crossLevelRelated.length > 0 || current2hongoSource) && (
                     <div
                       onClick={(e) => e.stopPropagation()}
-                      className="rounded-xl bg-[#f1f5f9] dark:bg-[#0b151a] border border-[#cbd5e1] dark:border-slate-700/80 px-3 py-2.5 space-y-2"
+                      className="rounded-xl bg-[#f1f5f9] dark:bg-[#0b151a] border border-[#cbd5e1] dark:border-slate-700/80 px-3 py-2"
                     >
-                      <div className="flex items-center justify-between gap-2 text-[11px] font-extrabold uppercase tracking-wider text-[#0f766e] dark:text-teal-400">
-                        <span className="inline-flex items-center gap-1">
-                          <Layers className="w-3.5 h-3.5" />
-                          Học gộp mẫu cùng nghĩa (N1 → N5)
-                        </span>
-                        <div className="flex items-center gap-2">
+                      <div className="flex items-center justify-between gap-2">
+                        <button
+                          type="button"
+                          onClick={() => crossLevelRelated.length > 0 && setShowRelated((v) => !v)}
+                          className={`flex-1 min-w-0 flex items-center gap-1.5 text-left text-xs font-extrabold text-[#0f766e] dark:text-teal-400 whitespace-nowrap ${
+                            crossLevelRelated.length > 0 ? "cursor-pointer" : "cursor-default"
+                          }`}
+                        >
+                          <Layers className="w-3.5 h-3.5 shrink-0" />
+                          <span className="truncate">
+                            Mẫu cùng nghĩa
+                            {crossLevelRelated.length > 0 ? ` (${crossLevelRelated.length})` : ""}
+                          </span>
+                        </button>
+                        <div className="flex items-center gap-1.5 shrink-0">
                           {current2hongoSource && (
                             <a
                               href={current2hongoSource}
                               target="_blank"
                               rel="noopener noreferrer"
                               onClick={(e) => e.stopPropagation()}
-                              className="inline-flex items-center gap-0.5 text-[10px] font-bold normal-case tracking-normal text-sky-600 dark:text-sky-400 hover:underline"
-                              title="Mở trang gốc trên 2hongo để đối chiếu"
+                              className="p-1 rounded-md text-sky-600 dark:text-sky-400 hover:bg-sky-50 dark:hover:bg-sky-950/40 transition"
+                              title="Mở trang gốc để đối chiếu"
+                              aria-label="Mở trang gốc"
                             >
-                              2hongo <ExternalLink className="w-3 h-3" />
+                              <ExternalLink className="w-3.5 h-3.5" />
                             </a>
                           )}
-                          {crossLevelRelated.some((x) => !!x.grammar) && (
-                            <span className="text-[10px] font-bold text-slate-400">Chạm để mở rộng</span>
+                          {crossLevelRelated.length > 0 && (
+                            <button
+                              type="button"
+                              onClick={() => setShowRelated((v) => !v)}
+                              className="p-1 rounded-md text-slate-500 dark:text-slate-400 hover:bg-slate-200/70 dark:hover:bg-slate-800 transition cursor-pointer"
+                              title={showRelated ? "Thu gọn" : "Mở rộng"}
+                              aria-label={showRelated ? "Thu gọn" : "Mở rộng"}
+                            >
+                              <ChevronDown
+                                className={`w-4 h-4 transition-transform ${
+                                  showRelated ? "rotate-180" : ""
+                                }`}
+                              />
+                            </button>
                           )}
                         </div>
                       </div>
-                      <div className="space-y-1.5">
+                      {showRelated && crossLevelRelated.length > 0 && (
+                      <div className="space-y-1.5 pt-2">
                         {crossLevelRelated.map((item) => {
                           const lv = item.level;
                           const rel = item.grammar;
@@ -715,11 +740,11 @@ export default function GrammarFlashcardSRS({
                                 key={item.key}
                                 className="rounded-lg bg-white/80 dark:bg-[#111c20]/80 border border-[#e2e8f0] dark:border-slate-700/60 px-2.5 py-2 flex items-center justify-between gap-2"
                               >
-                                <div className="min-w-0 flex items-center gap-1.5 flex-wrap">
+                                <div className="min-w-0 flex items-center gap-1.5">
                                   <span className={`px-1.5 py-0.5 rounded text-[10px] font-extrabold shrink-0 ${badgeCls}`}>
                                     {lv}
                                   </span>
-                                  <span className="font-jp font-extrabold text-xs sm:text-sm text-slate-700 dark:text-slate-200">
+                                  <span className="font-jp font-extrabold text-xs sm:text-sm text-slate-700 dark:text-slate-200 truncate">
                                     {item.pattern}
                                   </span>
                                 </div>
@@ -729,10 +754,11 @@ export default function GrammarFlashcardSRS({
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     onClick={(e) => e.stopPropagation()}
-                                    className="inline-flex items-center gap-0.5 text-[10px] font-bold text-sky-600 dark:text-sky-400 hover:underline shrink-0"
-                                    title="Mở trên 2hongo"
+                                    className="p-0.5 text-sky-600 dark:text-sky-400 hover:opacity-80 shrink-0"
+                                    title="Mở trang gốc để đối chiếu"
+                                    aria-label="Mở trang gốc"
                                   >
-                                    2hongo <ExternalLink className="w-3 h-3" />
+                                    <ExternalLink className="w-3.5 h-3.5" />
                                   </a>
                                 )}
                               </div>
@@ -750,14 +776,14 @@ export default function GrammarFlashcardSRS({
                                   onClick={() => setExpandedRelId(isExp ? null : rel.id)}
                                   className="flex-1 min-w-0 px-2.5 py-2 flex items-center justify-between gap-2 text-left cursor-pointer"
                                 >
-                                  <div className="min-w-0 flex items-center gap-1.5 flex-wrap">
+                                  <div className="min-w-0 flex items-center gap-1.5">
                                     <span className={`px-1.5 py-0.5 rounded text-[10px] font-extrabold shrink-0 ${badgeCls}`}>
                                       {lv}
                                     </span>
-                                    <span className="font-jp font-extrabold text-xs sm:text-sm text-[#004646] dark:text-[#27c4b5]">
+                                    <span className="font-jp font-extrabold text-xs sm:text-sm text-[#004646] dark:text-[#27c4b5] shrink-0">
                                       {rel.pattern}
                                     </span>
-                                    <span className="text-[11px] text-slate-600 dark:text-slate-300 truncate max-w-[180px] sm:max-w-[260px]">
+                                    <span className="text-[11px] text-slate-600 dark:text-slate-300 truncate">
                                       — {rel.meaning}
                                     </span>
                                   </div>
@@ -773,8 +799,9 @@ export default function GrammarFlashcardSRS({
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     onClick={(e) => e.stopPropagation()}
-                                    className="pr-2.5 py-2 inline-flex items-center gap-0.5 text-[10px] font-bold text-sky-600 dark:text-sky-400 hover:underline shrink-0"
-                                    title="Mở trên 2hongo để đối chiếu"
+                                    className="pr-2.5 py-2 inline-flex items-center text-sky-600 dark:text-sky-400 hover:opacity-80 shrink-0"
+                                    title="Mở trang gốc để đối chiếu"
+                                    aria-label="Mở trang gốc"
                                   >
                                     <ExternalLink className="w-3.5 h-3.5" />
                                   </a>
@@ -809,6 +836,7 @@ export default function GrammarFlashcardSRS({
                           );
                         })}
                       </div>
+                      )}
                     </div>
                   )}
                 </div>

@@ -266,30 +266,29 @@ export default function GrammarDetailView({
             </section>
           )}
 
-          {/* Học gộp mẫu cùng nghĩa từ file JSON đã cung cấp (N1 → N5) */}
+          {/* Mẫu cùng nghĩa (N1 → N5) */}
           {(crossLevelRelated.length > 0 || current2hongoSource) && (
-            <section className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 p-5 space-y-3">
-              <div className="flex items-center justify-between gap-2 flex-wrap">
-                <h3 className="inline-flex items-center gap-1.5 text-sm font-extrabold uppercase tracking-wide text-[#004646] dark:text-[#27c4b5]">
-                  <Layers className="w-4 h-4" />
-                  Học gộp mẫu cùng nghĩa (N1 → N5)
-                </h3>
-                <div className="flex items-center gap-2.5">
-                  {current2hongoSource && (
-                    <a
-                      href={current2hongoSource}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-bold text-sky-600 dark:text-sky-400 hover:underline"
-                      title="Mở trang gốc trên 2hongo để đối chiếu"
-                    >
-                      Check 2hongo <ExternalLink className="w-3.5 h-3.5" />
-                    </a>
-                  )}
-                  <span className="text-[11px] font-bold text-slate-400">
-                    {crossLevelRelated.length} mẫu
+            <section className="rounded-2xl bg-white dark:bg-[#111c20] border border-[#d9e3e4] dark:border-slate-800 p-4 sm:p-5 space-y-3">
+              <div className="flex items-center justify-between gap-2">
+                <h3 className="inline-flex items-center gap-1.5 text-sm font-extrabold text-[#004646] dark:text-[#27c4b5] whitespace-nowrap">
+                  <Layers className="w-4 h-4 shrink-0" />
+                  <span>
+                    Mẫu cùng nghĩa
+                    {crossLevelRelated.length > 0 ? ` (${crossLevelRelated.length})` : ""}
                   </span>
-                </div>
+                </h3>
+                {current2hongoSource && (
+                  <a
+                    href={current2hongoSource}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="p-1.5 rounded-lg text-sky-600 dark:text-sky-400 hover:bg-sky-50 dark:hover:bg-sky-950/40 transition shrink-0"
+                    title="Mở trang gốc để đối chiếu"
+                    aria-label="Mở trang gốc"
+                  >
+                    <ExternalLink className="w-4 h-4" />
+                  </a>
+                )}
               </div>
               {crossLevelRelated.length > 0 && (
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
@@ -333,10 +332,11 @@ export default function GrammarDetailView({
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 onClick={(e) => e.stopPropagation()}
-                                className="inline-flex items-center gap-0.5 text-[10px] font-bold text-sky-600 dark:text-sky-400 hover:underline"
-                                title="Mở trên 2hongo"
+                                className="p-0.5 text-sky-600 dark:text-sky-400 hover:opacity-80"
+                                title="Mở trang gốc để đối chiếu"
+                                aria-label="Mở trang gốc"
                               >
-                                2hongo <ExternalLink className="w-3 h-3" />
+                                <ExternalLink className="w-3.5 h-3.5" />
                               </a>
                             )}
                             <span className={`px-2 py-0.5 rounded-full text-[10px] font-extrabold ${badgeCls}`}>
@@ -371,10 +371,11 @@ export default function GrammarDetailView({
                               href={item.source}
                               target="_blank"
                               rel="noopener noreferrer"
-                              className="inline-flex items-center gap-0.5 text-[10px] font-bold text-sky-600 dark:text-sky-400 hover:underline"
-                              title="Mở trên 2hongo"
+                              className="p-0.5 text-sky-600 dark:text-sky-400 hover:opacity-80"
+                              title="Mở trang gốc để đối chiếu"
+                              aria-label="Mở trang gốc"
                             >
-                              2hongo <ExternalLink className="w-3 h-3" />
+                              <ExternalLink className="w-3.5 h-3.5" />
                             </a>
                           )}
                           <span className={`px-2 py-0.5 rounded-full text-[10px] font-extrabold ${badgeCls}`}>
