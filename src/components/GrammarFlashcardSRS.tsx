@@ -74,9 +74,11 @@ export default function GrammarFlashcardSRS({
     let ordered: GrammarPoint[];
     if (shuffle) {
       ordered = [...filtered].sort(() => Math.random() - 0.5);
+    } else if (lockedGroupMode || !useDueFilter) {
+      // Giữ nguyên thứ tự gốc của nhóm trong dữ liệu (không tự ý xáo vị trí theo dueAt)
+      ordered = [...filtered].sort((a, b) => a.id - b.id);
     } else {
-      // Thứ tự chuẩn Anki:
-      // 1) Thẻ đến hạn ôn (dueAt cũ nhất trước) -> 2) Thẻ mới -> 3) Thẻ chưa đến hạn (nếu tắt dueOnly)
+      // Chế độ "Đến hạn" ở tab Ngữ pháp: ưu tiên thẻ đến hạn ôn cũ nhất -> thẻ mới
       ordered = [...filtered].sort((a, b) => {
         const sa = srsMap[a.id];
         const sb = srsMap[b.id];
