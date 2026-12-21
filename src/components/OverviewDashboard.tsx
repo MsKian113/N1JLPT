@@ -67,6 +67,7 @@ interface Props {
   strictState: StrictGameState;
   activity: StudyActivity;
   activityReady?: boolean;
+  remoteSyncDone?: boolean;
   onWaterTree: () => void;
   onRateSrs: (grammarId: number, rating: SrsRating) => void;
   onEditGrammar?: (grammar: GrammarPoint) => void;
@@ -502,6 +503,7 @@ export default function OverviewDashboard({
   strictState,
   activity,
   activityReady = true,
+  remoteSyncDone = false,
   onWaterTree,
   onRateSrs,
   onEditGrammar,
@@ -675,7 +677,7 @@ export default function OverviewDashboard({
         srsMap={srsMap}
         masteredGrammar={masteredGrammar}
         strictState={strictState}
-        stateReady={activityReady}
+        stateReady={remoteSyncDone}
         streak={streak}
         todayCount={activity.todayCount}
         dailyTarget={ACTIONS_PER_WATER}

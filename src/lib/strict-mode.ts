@@ -56,6 +56,7 @@ export interface RoadmapConfig {
   weeksN1: number;
   restSunday: boolean;
   updatedAt?: number;
+  userEdited?: boolean;
 }
 
 export interface StrictGameState {
@@ -233,12 +234,16 @@ export function mergeStrictStates(
   } else if (!lCfg && rCfg) {
     base.roadmapConfig = rCfg;
   } else if (lCfg && rCfg) {
-    const lTs = lCfg.updatedAt || 0;
-    const rTs = rCfg.updatedAt || 0;
-    if (lTs > 0 || rTs > 0) {
+    if (lCfg.userEdited && !rCfg.userEdited) {
+      base.roadmapConfig = lCfg;
+    } else if (!lCfg.userEdited && rCfg.userEdited) {
+      base.roadmapConfig = rCfg;
+    } else if (lCfg.userEdited && rCfg.userEdited) {
+      const lTs = lCfg.updatedAt || 0;
+      const rTs = rCfg.updatedAt || 0;
       base.roadmapConfig = lTs >= rTs ? lCfg : rCfg;
     } else {
-      // If neither has explicit updatedAt, preserve the earlier startDate so a newly opened device doesn't reset it
+      // Neither was explicitly edited by user: always preserve the earlier startDate
       base.roadmapConfig =
         lCfg.startDate && rCfg.startDate && lCfg.startDate <= rCfg.startDate ? lCfg : rCfg;
     }

@@ -523,7 +523,7 @@ export default function MarioWorldMapCard({
   const [playingNodeId, setPlayingNodeId] = useState<string | null>(null);
   const [showCalendar, setShowCalendar] = useState(false);
 
-  // Sync roadmap config from Neon DB (strictState.roadmapConfig) or lock original startDate once hydrated
+  // Sync roadmap config from Neon DB (strictState.roadmapConfig) or lock original startDate once DB sync finishes
   useEffect(() => {
     const sanitize = (p: Partial<RoadmapConfig>, fallbackStart: string): RoadmapConfig => ({
       startDate: p.startDate || fallbackStart,
@@ -532,6 +532,7 @@ export default function MarioWorldMapCard({
       weeksN1: Math.max(1, Math.min(20, Number(p.weeksN1) || 5)),
       restSunday: p.restSunday ?? true,
       updatedAt: p.updatedAt,
+      userEdited: p.userEdited,
     });
 
     const remoteCfg = strictState.roadmapConfig;
@@ -565,7 +566,7 @@ export default function MarioWorldMapCard({
       return;
     }
 
-    // Never saved yet: infer the original start date from the earliest cleared stage (or today) and lock it!
+    // Never saved yet (after Neon DB sync completed): infer earliest startDate from cleared stages or 7-day history and lock it without userEdited
     if (stateReady) {
       let earliestKey = getLocalDateKey();
       Object.values(strictState.stages || {}).forEach((st) => {
@@ -577,10 +578,16 @@ export default function MarioWorldMapCard({
           }
         }
       });
+      last7Days.forEach((d) => {
+        if (d.studied && d.key && d.key < earliestKey) {
+          earliestKey = d.key;
+        }
+      });
       const locked: RoadmapConfig = {
         ...DEFAULT_CONFIG,
         startDate: earliestKey,
-        updatedAt: Date.now(),
+        updatedAt: 0,
+        userEdited: false,
       };
       setConfig(locked);
       if (!editing) setDraft(locked);
@@ -602,6 +609,7 @@ export default function MarioWorldMapCard({
       weeksN1: Math.max(1, Math.min(20, Number(draft.weeksN1) || 5)),
       restSunday: Boolean(draft.restSunday),
       updatedAt: Date.now(),
+      userEdited: true,
     };
     setConfig(clean);
     setDraft(clean);
@@ -619,6 +627,7 @@ export default function MarioWorldMapCard({
       ...DEFAULT_CONFIG,
       startDate: getLocalDateKey(),
       updatedAt: Date.now(),
+      userEdited: true,
     };
     setConfig(fresh);
     setDraft(fresh);

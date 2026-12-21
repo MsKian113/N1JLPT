@@ -134,6 +134,7 @@ export default function N1MasterApp() {
     waterUsed: 0,
   });
   const [activityReady, setActivityReady] = useState(false);
+  const [remoteSyncDone, setRemoteSyncDone] = useState(false);
   const [strictState, setStrictState] = useState<StrictGameState>(createEmptyStrictState);
 
   // Focus Mode (Chế độ Tập Trung — ẩn menu + Wake Lock + Pomodoro)
@@ -824,6 +825,7 @@ export default function N1MasterApp() {
       // keep localStorage smoothly
     } finally {
       clearTimeout(timer);
+      setRemoteSyncDone(true);
     }
   };
 
@@ -1491,6 +1493,7 @@ export default function N1MasterApp() {
             strictState={strictState}
             activity={activity}
             activityReady={activityReady}
+            remoteSyncDone={remoteSyncDone}
             onWaterTree={handleWaterTree}
             onRateSrs={handleRateSrs}
             onEditGrammar={(g) => setEditingGrammar(g)}
