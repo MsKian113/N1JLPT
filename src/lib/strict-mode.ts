@@ -828,6 +828,153 @@ export function generateGrammarQuiz(
 }
 
 /**
+ * Collects ALL grammar exercises (book MCQs + Mimikara structure drills) belonging to a stage's group
+ * in deterministic stable ID order (no fixed 10-question cap, no reshuffling on reload).
+ * Any grammar pattern in the group with 0 book/drill exercises gets 1 deterministic example cloze fallback.
+ */
+export function getAllStageGrammarQuiz(
+  targetPoints: GrammarPoint[],
+  allLevelPoints: GrammarPoint[],
+  levelQuizItems: GrammarQuizItem[] = [],
+  mimikaraDrills: MimikaraDrillItem[] = [],
+  stageGroupId?: number
+): StrictGrammarQuestion[] {
+  if (targetPoints.length === 0) return [];
+
+  const sortedTargets = [...targetPoints].sort((a, b) => a.id - b.id);
+  const pool = (allLevelPoints.length >= 4 ? allLevelPoints : sortedTargets)
+    .slice()
+    .sort((a, b) => a.id - b.id);
+  const results: StrictGrammarQuestion[] = [];
+  const usedQuizIds = new Set<number>();
+  const usedDrillIds = new Set<number>();
+  const coveredGrammarIds = new Set<number>();
+
+  // 1. All matching book MCQs in stable ID order
+  const sortedBookQs = [...levelQuizItems].sort((a, b) => a.id - b.id);
+  for (const q of sortedBookQs) {
+    if (usedQuizIds.has(q.id)) continue;
+    let matchedG = sortedTargets.find((g) => quizMatchesGrammarPoint(q, g));
+    // For N2/N1 (curated 1-to-1 per group_id) or N3 Group 9 Keigo, include all book MCQs tagged with this group_id
+    if (
+      !matchedG &&
+      stageGroupId != null &&
+      q.group_id === stageGroupId &&
+      (sortedTargets[0]?.level === "N2" || sortedTargets[0]?.level === "N1" || stageGroupId === 9)
+    ) {
+      matchedG = sortedTargets[0];
+    }
+    if (matchedG) {
+      usedQuizIds.add(q.id);
+      coveredGrammarIds.add(matchedG.id);
+      results.push(makeBookQuizQuestion(q, false, matchedG));
+    }
+  }
+
+  // 2. All matching Mimikara structure drills in stable ID order
+  const sortedDrills = [...mimikaraDrills].sort((a, b) => a.id - b.id);
+  for (const dr of sortedDrills) {
+    if (usedDrillIds.has(dr.id)) continue;
+    const matchedG = sortedTargets.find((g) => drillMatchesGrammarPoint(dr, g));
+    if (matchedG) {
+      usedDrillIds.add(dr.id);
+      coveredGrammarIds.add(matchedG.id);
+      results.push(makeDrillQuizQuestion(dr, false, matchedG));
+    }
+  }
+
+  // 3. Ensure every grammar pattern in the group has at least 1 exercise (deterministic cloze/meaning fallback)
+  for (let i = 0; i < sortedTargets.length; i++) {
+    const g = sortedTargets[i];
+    if (coveredGrammarIds.has(g.id)) continue;
+
+    // Deterministic distractors based on g.id
+    const others = pool.filter((x) => x.id !== g.id && x.pattern !== g.pattern);
+    const distractors: GrammarPoint[] = [];
+    if (others.length > 0) {
+      const start = (g.id * 7) % others.length;
+      for (let k = 0; k < Math.min(3, others.length); k++) {
+        distractors.push(others[(start + k * 3) % others.length]);
+      }
+    }
+
+    const stems = extractPatternStems(g.pattern);
+    if (g.pattern.includes("間")) stems.push("間に", "間");
+    let matchingEx: { jp: string; vi: string } | undefined;
+    let matchedStem = "";
+    for (const ex of g.examples || []) {
+      for (const s of stems) {
+        if (s.length >= 1 && ex.jp.includes(s)) {
+          matchingEx = ex;
+          matchedStem = s;
+          break;
+        }
+      }
+      if (matchingEx) break;
+    }
+
+    const rotateOptions = <T,>(arr: T[], seed: number): T[] => {
+      if (arr.length <= 1) return arr;
+      const shift = seed % arr.length;
+      return [...arr.slice(shift), ...arr.slice(0, shift)];
+    };
+
+    if (matchingEx && matchedStem) {
+      const masked = matchingEx.jp.replace(matchedStem, "（　　　）");
+      const optionObjs = rotateOptions(
+        [
+          { label: g.pattern, ok: true },
+          ...distractors.map((d) => ({ label: d.pattern, ok: false })),
+        ],
+        g.id
+      );
+      results.push({
+        id: `gq-${g.id}`,
+        grammarId: g.id,
+        isReview: false,
+        promptType: "cloze",
+        promptMain: masked,
+        choices: optionObjs.map((o) => o.label),
+        correctIndex: optionObjs.findIndex((o) => o.ok),
+        pattern: g.pattern,
+        meaning: g.meaning,
+        structure: g.structure || "",
+        explanation: g.explanation || g.core || undefined,
+        exampleJp: matchingEx.jp,
+        exampleVi: matchingEx.vi,
+      });
+    } else {
+      const optionObjs = rotateOptions(
+        [
+          { label: g.meaning, ok: true },
+          ...distractors.map((d) => ({ label: d.meaning, ok: false })),
+        ],
+        g.id
+      );
+      const ex0 = g.examples?.[0];
+      results.push({
+        id: `gq-${g.id}`,
+        grammarId: g.id,
+        isReview: false,
+        promptType: "meaning",
+        promptMain: g.pattern,
+        promptSub: g.structure || undefined,
+        choices: optionObjs.map((o) => o.label),
+        correctIndex: optionObjs.findIndex((o) => o.ok),
+        pattern: g.pattern,
+        meaning: g.meaning,
+        structure: g.structure || "",
+        explanation: g.explanation || g.core || undefined,
+        exampleJp: ex0?.jp,
+        exampleVi: ex0?.vi,
+      });
+    }
+  }
+
+  return results;
+}
+
+/**
  * Pick Star (Giải Sao ★) questions prioritizing:
  * 1) Star questions matching grammar patterns in targetPoints (via all pattern stems)
  * 2) Missed Star questions from wrongBank (spaced repetition)

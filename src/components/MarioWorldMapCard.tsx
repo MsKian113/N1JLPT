@@ -300,24 +300,20 @@ function ChibiAvatarBadge({
   const meta = CHIBI_MOOD_META[mood];
   const label = badgeText || meta.badge;
   return (
-    <div className="relative shrink-0">
-      <div
-        className={`w-16 h-16 rounded-full border-2 overflow-hidden shadow-sm ${meta.ring}`}
-      >
-        <img
-          src={meta.faceSrc}
-          alt={label}
-          width={64}
-          height={64}
-          loading="eager"
-          decoding="async"
-          className="w-full h-full object-cover"
-          draggable={false}
-        />
-      </div>
-      <span className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 px-1.5 py-0.5 rounded-full bg-slate-900/90 text-white text-[9px] font-extrabold whitespace-nowrap shadow-xs">
-        {label}
-      </span>
+    <div
+      className={`w-14 h-14 sm:w-16 sm:h-16 rounded-full border-2 overflow-hidden shadow-sm shrink-0 ${meta.ring}`}
+      title={label}
+    >
+      <img
+        src={meta.faceSrc}
+        alt={label}
+        width={64}
+        height={64}
+        loading="eager"
+        decoding="async"
+        className="w-full h-full object-cover"
+        draggable={false}
+      />
     </div>
   );
 }

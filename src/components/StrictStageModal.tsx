@@ -33,6 +33,7 @@ import {
   STRICT_PASS_STAGE_PCT,
   generateGrammarQuiz,
   generateStarPractice,
+  getAllStageGrammarQuiz,
   getAllStageStarQuestions,
   getBossProgress,
   getStageProgress,
@@ -202,16 +203,23 @@ export default function StrictStageModal({
 
   // ==================== QUIZ (MCQ) STATE ====================
   const [quizSeed, setQuizSeed] = useState(0);
-  const stageQuizCount = 10;
   const quizQuestions: StrictGrammarQuestion[] = useMemo(() => {
     void quizSeed;
     if (targetPoints.length === 0 && levelGrammarQuiz.length === 0) return [];
-    const cnt = node.kind === "boss" ? 10 : stageQuizCount;
+    if (node.kind === "stage" && node.groupId != null) {
+      return getAllStageGrammarQuiz(
+        targetPoints,
+        levelGrammar,
+        levelGrammarQuiz,
+        levelMimikaraDrills,
+        node.groupId
+      );
+    }
     return generateGrammarQuiz(
       targetPoints,
       reviewPool,
       levelGrammar,
-      cnt,
+      10,
       levelGrammarQuiz,
       targetGroupIdsList,
       clearedGroupIdsList,
@@ -222,7 +230,7 @@ export default function StrictStageModal({
     reviewPool,
     levelGrammar,
     node.kind,
-    stageQuizCount,
+    node.groupId,
     quizSeed,
     levelGrammarQuiz,
     targetGroupIdsList,
@@ -314,7 +322,9 @@ export default function StrictStageModal({
   };
 
   const resetQuiz = () => {
-    setQuizSeed((s) => s + 1);
+    if (node.kind === "boss") {
+      setQuizSeed((s) => s + 1);
+    }
     setQIdx(0);
     setQSelected(null);
     setQEliminated(new Set());
